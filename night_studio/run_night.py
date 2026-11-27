@@ -35,14 +35,17 @@ def write_info(p, final_mp4, out_dir):
     txt = ["TITLE OPTIONS"] + [f"{i + 1}. {t}" for i, t in enumerate(p.get('youtube_title_options') or [p['title']])]
     txt += ["", "DESCRIPTION", p.get('description', ''), "", "CHAPTERS"] + ch
     txt += ["", "HASHTAGS (paste at the very end of the description)", ' '.join(p.get('hashtags', [])[:5])]
-    txt += ["", "BEFORE UPLOADING: watch it fully, check every fact and number,",
-            "and tick YouTube's 'Altered or synthetic content' (this uses realistic AI footage)."]
+    src = final_mp4[:-4] + '_sources.txt'
+    if os.path.exists(src):
+        txt += ["", "FOOTAGE CREDITS (optional, nice to add)"] + open(src).read().splitlines()[1:]
+    txt += ["", "BEFORE UPLOADING: watch it fully and check every fact and number.",
+            "If any clip is realistic AI footage, tick YouTube's 'Altered or synthetic content' = Yes."]
     open(final_mp4[:-4] + '_youtube_info.txt', 'w').write('\n'.join(txt))
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('topics'); ap.add_argument('--out', default='output')
-    ap.add_argument('--engine', default='ltx', help='ltx | wan | dummy')
+    ap.add_argument('--engine', default='hybrid', help='stock | hybrid | ltx | wan | dummy')
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--models_dir', default=os.path.expanduser('~/.cache/kokoro'))
     ap.add_argument('--skip_llm_stop', action='store_true')

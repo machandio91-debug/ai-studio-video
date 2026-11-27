@@ -28,7 +28,8 @@ SCHEMA = """Return JSON exactly in this shape:
   "scenes": [
     {"title": "chapter title",
      "narration": "4 to 8 spoken sentences",
-     "shots": ["one realistic camera shot prompt per 1-2 sentences, describing a real-looking scene, camera move and lighting, no text on screen"]}
+     "shots": ["one realistic camera shot prompt per 1-2 sentences, describing a real-looking scene, camera move and lighting, no text on screen"],
+     "stock_queries": ["2-4 word stock-footage search term for each shot, same order and count as shots, e.g. 'desert sand dunes'"]}
   ]
 }"""
 
@@ -77,7 +78,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('topic'); ap.add_argument('--minutes', type=float, default=5)
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--out', default='projects')
-    ap.add_argument('--engine', default='ltx'); ap.add_argument('--voice', default='am_michael')
+    ap.add_argument('--engine', default='hybrid'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--aspect', default='16:9')
     ap.add_argument('--style', default='photorealistic documentary footage, natural lighting, highly detailed, smooth camera motion')
     a = ap.parse_args()

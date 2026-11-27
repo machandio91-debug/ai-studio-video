@@ -6,7 +6,8 @@ Shaam ko topics daalein → raat bhar khud: **script (free LLM) → awaaz → re
 |---|---|
 | Script + shot prompts | Ollama + Qwen 2.5 7B (ya Llama 3.1 8B, Mistral 7B) |
 | Voice | Kokoro TTS |
-| Realistic clips | LTX-Video (tez) ya Wan 2.1 1.3B (behtar) |
+| Asli (real) stock videos | **Pexels + Pixabay** free API (license YouTube par istemal ki ijazat deta hai) |
+| Realistic AI clips | LTX-Video (tez) ya Wan 2.1 1.3B (behtar) |
 | Editing, music, captions | ffmpeg + original generated music |
 
 ## Kahan chalayein
@@ -36,3 +37,17 @@ Why sunlight on your face is eight minutes old | 1 | 9:16
 
 ## Test (bina GPU)
 `python3 run_night.py topics.txt --engine dummy` — rang wale dummy clips se poora flow check hota hai (Ollama phir bhi chahiye).
+
+## ENGINE kaun sa chunein
+| ENGINE | Kya karta hai | GPU | Raftaar |
+|---|---|---|---|
+| `stock` | Sirf asli stock videos (Pexels/Pixabay) | **Nahi chahiye** | Sab se tez (6-min video ~10–20 min) |
+| `hybrid` (default) | Pehle stock, na mile to AI clip | Chahiye | Tez |
+| `ltx` / `wan` | Sirf AI clips | Chahiye | Dheema |
+
+## Free stock keys kaise lein (2 min)
+- **Pexels:** pexels.com/api → Get Started → free account → API key copy
+- **Pixabay:** pixabay.com/api/docs → login → page par aap ki key likhi hoti hai
+- Key **chat ya code me paste na karein**. Kaggle: *Add-ons → Secrets* me `PEXELS_API_KEY` / `PIXABAY_API_KEY`. Colab: left side 🔑 Secrets.
+- Har video ke saath `_sources.txt` banti hai (kaun si clip kis ki). Credit dena zaroori nahi, lekin achha hai.
+- Stock footage hai to "Altered or synthetic content" ki zaroorat nahi; agar `hybrid` me koi AI clip bani ho to **Yes** chunein.

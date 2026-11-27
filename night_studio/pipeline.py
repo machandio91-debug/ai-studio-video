@@ -12,6 +12,7 @@ Everything is cached in the output folder, so if Colab disconnects you can just 
 and it continues from the last finished clip.
 """
 import argparse, json, math, os, re, shutil, subprocess, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 # ---------------------------------------------------------------- helpers
 def log(*a):
@@ -154,25 +155,39 @@ class Engine:
         export_to_video(out, tmp, fps=c['fps'])
         os.replace(tmp, out_path)  # only a fully written clip counts as done
 
-def make_clips(project, work, engine):
+def make_clips(project, work, engine, stock=None):
+    """engine may be None (stock-only). stock may be None (AI-only)."""
     clip_dir = os.path.join(work, 'clips'); os.makedirs(clip_dir, exist_ok=True)
     style = project.get('style', '')
     negative = project.get('negative', DEFAULT_NEG)
+    credits_path = os.path.join(work, 'stock_credits.json')
+    if stock is not None and os.path.exists(credits_path):
+        stock.credits = json.load(open(credits_path)); stock.used = {c['id'] for c in stock.credits}
     jobs = []
     for i, sc in enumerate(project['scenes']):
+        queries = sc.get('stock_queries') or []
         for j, shot in enumerate(sc['shots']):
-            jobs.append((i, j, shot))
-    done = 0; t0 = time.time()
-    for n, (i, j, shot) in enumerate(jobs):
+            jobs.append((i, j, shot, queries[j] if j < len(queries) else None, sc.get('title')))
+    t0 = time.time(); last_ok = None
+    for n, (i, j, shot, query, scene_title) in enumerate(jobs):
         path = os.path.join(clip_dir, f's{i:02d}_{j:02d}.mp4')
         if os.path.exists(path):
-            done += 1; continue
-        prompt = shot if not style else f'{shot}. {style}'
+            last_ok = path; continue
         log(f'clip {n + 1}/{len(jobs)}  scene {i + 1} shot {j + 1}: {shot[:70]}')
-        engine.generate(prompt, negative, seed=1000 + i * 37 + j, out_path=path)
-        done += 1
-        el = (time.time() - t0) / 60
-        log(f'   done in {el:.1f} min total so far')
+        if stock is not None:
+            c = stock.find_and_download(shot, path, query=query, fallback=scene_title)
+            if c:
+                json.dump(stock.credits, open(credits_path, 'w'), indent=1)
+                log(f'   stock: {c["source"]} ({c["query"]})'); last_ok = path; continue
+            log('   no stock match')
+        if engine is not None:
+            prompt = shot if not style else f'{shot}. {style}'
+            engine.generate(prompt, negative, seed=1000 + i * 37 + j, out_path=path)
+            log(f'   AI clip done ({(time.time() - t0) / 60:.1f} min so far)'); last_ok = path; continue
+        if last_ok:  # stock-only and nothing found: reuse the previous clip so the video still completes
+            shutil.copy(last_ok, path); log('   reused previous clip')
+        else:
+            raise RuntimeError('no stock footage found for the first shot and no AI engine to fall back on')
     log(f'all {len(jobs)} clips ready')
     return clip_dir
 
@@ -253,6 +268,11 @@ def assemble(project, work, timeline, clip_dir, out_dir, engine):
     run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', fc, '-map', '0:v', '-map', '[a]',
          *vargs, '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', final])
     shutil.copy(srt, os.path.join(out_dir, name + '_captions.srt'))
+    cp = os.path.join(work, 'stock_credits.json')
+    if os.path.exists(cp):
+        rows = json.load(open(cp))
+        lines = ['Stock footage used (free licenses; credit is appreciated):'] + [f"- {r['source']}: {r['author']} {r['page']}" for r in rows]
+        open(os.path.join(out_dir, name + '_sources.txt'), 'w').write('\n'.join(lines) + '\n')
     log(f'FINAL VIDEO: {final}  ({probe_duration(final) / 60:.2f} min)')
     return final
 
@@ -260,7 +280,7 @@ def assemble(project, work, timeline, clip_dir, out_dir, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project'); ap.add_argument('--out', default='output')
-    ap.add_argument('--engine', default=None, help='ltx | wan | dummy (overrides project)')
+    ap.add_argument('--engine', default=None, help='stock | hybrid | ltx | wan | dummy (overrides project)')
     ap.add_argument('--models', default=os.path.expanduser('~/.cache/kokoro'))
     a = ap.parse_args()
     project = json.load(open(a.project))
@@ -270,8 +290,18 @@ def main():
     log(f'project: {project.get("title")}  engine: {eng_name}  scenes: {len(project["scenes"])}  '
         f'shots: {sum(len(s["shots"]) for s in project["scenes"])}')
     timeline = make_narration(project, work, a.models)
-    engine = Engine(eng_name, project.get('engine_settings', {}).get(eng_name), project.get('aspect', '16:9'))
-    clip_dir = make_clips(project, work, engine)
+    stock = None; engine = None
+    if eng_name in ('stock', 'hybrid'):
+        from stock import StockSource
+        stock = StockSource(project.get('aspect', '16:9'), log=log)
+        if not stock.available():
+            if eng_name == 'stock':
+                raise SystemExit('No PEXELS_API_KEY / PIXABAY_API_KEY set. Add a free key, or use --engine ltx.')
+            log('no stock keys found: hybrid will use AI clips only'); stock = None
+    if eng_name != 'stock':
+        ai = project.get('ai_engine', 'ltx') if eng_name in ('stock', 'hybrid') else eng_name
+        engine = Engine(ai, project.get('engine_settings', {}).get(ai), project.get('aspect', '16:9'))
+    clip_dir = make_clips(project, work, engine, stock)
     assemble(project, work, timeline, clip_dir, a.out, engine)
 
 if __name__ == '__main__':
