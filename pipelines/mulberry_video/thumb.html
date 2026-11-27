@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Montserrat;src:url(fonts/Montserrat.ttf);font-weight:100 900}body{margin:0}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="farm.js"></script><script>
+function draw(){ctx=document.getElementById('c').getContext('2d');const u=1;
+ // left: bare desert, right: lush orchard, split diagonal
+ desertBG(u,'noon',{shimmer:false}); sandField(600,'noon');
+ save(); ctx.beginPath(); ctx.moveTo(900,0); ctx.lineTo(W,0); ctx.lineTo(W,H); ctx.lineTo(700,H); ctx.closePath(); ctx.clip();
+ desertBG(u,'morning',{shimmer:false}); sandField(600,'morning'); orchard(u,{g:1,fruit:{stage:2.3,amount:1},rows:3,drip:true,offX:600}); tree(1450,1080,3.0,u,{g:1,seed:4,fruit:{stage:2.3,amount:1}}); restore();
+ ln(900,0,700,H,'#fff',10);
+ for(let i=0;i<6;i++) berry(1150+i*90, 300+ (i%2)*40, 3.4, berryCol(2.25+(i%3)*0.15), (i-3)*0.1);
+ save(); ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.shadowColor='rgba(0,0,0,0.55)'; ctx.shadowBlur=24;
+ ctx.font='900 150px Montserrat'; ctx.fillStyle='#fff'; ctx.fillText('PURE',70,330); ctx.fillText('SAND',70,480);
+ ctx.font='900 110px Montserrat'; ctx.fillStyle='#ffe08a'; ctx.fillText('→ FRUIT?!',70,640); restore();
+ thermometer(560,860,1.1,0.9);
+}
+</script></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Lilita;src:url(fonts/LilitaOne-Regular.ttf)}@font-face{font-family:Lucky;src:url(fonts/LuckiestGuy-Regular.ttf)}body{margin:0}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="cartoon.js"></script><script>
+function big(s,x,y,size,col,rot=0){save();ctx.translate(x,y);ctx.rotate(rot);ctx.font=size+'px Lucky';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=size*0.17;ctx.strokeStyle='#1a1210';ctx.lineJoin='round';ctx.strokeText(s,0,0);ctx.fillStyle=col;ctx.fillText(s,0,0);restore();}
+function drawB(){ctx=document.getElementById('c').getContext('2d');const u=0.8;
+ sky('#e7cf98','#d9b97a'); chinaMap(W/2,600,1.9);
+ quake(360,560,u,1); quake(360,560,u+0.6,1); cracks(360,580,0.7,1);
+ city(1180,500,'',1);
+ ctx.setLineDash([28,20]); ln(420,560,1150,500,RED,12); ctx.setLineDash([]);
+ jar(1450,1060,0.6,u,{drop:2,dp:0.6});
+ big('400 MILES',760,150,150,'#fff',-0.03); big('AWAY',760,300,130,GOLD,-0.03);
+ save();ctx.fillStyle='rgba(0,0,0,0)';restore();
+}
+function drawC(){ctx=document.getElementById('c').getContext('2d');const u=2.1;
+ landscape(u,'night'); const g=ctx.createRadialGradient(1300,600,40,1300,600,650);g.addColorStop(0,'rgba(255,200,110,0.6)');g.addColorStop(1,'rgba(255,200,110,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ jar(1300,1070,1.15,u,{});
+ person(380,1070,1.55,u,{robe:'#d9a628',trim:RED,hat:'emperor',beard:true,mood:'shock',arms:'shrug'});
+ big('2,000',560,170,170,GOLD,-0.05); big('YEARS AGO?!',600,330,120,'#fff',-0.05);
+}
+</script></body></html>
