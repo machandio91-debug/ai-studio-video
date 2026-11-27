@@ -49,6 +49,7 @@ def main():
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--models_dir', default=os.path.expanduser('~/.cache/kokoro'))
     ap.add_argument('--skip_llm_stop', action='store_true')
+    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='ollama | github (GitHub Models, needs GITHUB_TOKEN)')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True); pdir = os.path.join(a.out, 'projects'); os.makedirs(pdir, exist_ok=True)
     topics = read_topics(a.topics)
@@ -63,7 +64,7 @@ def main():
         log(f'script {i + 1}/{len(topics)}: {t["topic"]}')
         try:
             p = sw.write_project(t['topic'], t['minutes'], a.model, 'photorealistic documentary footage, natural lighting, highly detailed, smooth camera motion',
-                                 a.engine, a.voice, t['aspect'])
+                                 a.engine, a.voice, t['aspect'], backend=a.llm)
         except Exception as e:
             log('  FAILED:', e); continue
         # keep every video's file name unique, also against videos from earlier nights

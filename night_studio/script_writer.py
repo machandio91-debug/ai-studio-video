@@ -5,9 +5,11 @@ Turn a topic into a project.json (script + shot prompts) with a FREE local LLM v
   python script_writer.py "Why your savings lose value" --minutes 6 --out projects/
 Requires: an Ollama server running (ollama serve) with a model pulled (default qwen2.5:7b).
 """
-import argparse, json, os, re, sys, time, urllib.request
+import argparse, json, os, re, sys, time, urllib.error, urllib.request
 
 OLLAMA = os.environ.get('OLLAMA_URL', 'http://127.0.0.1:11434')
+GH_URL = os.environ.get('GITHUB_MODELS_URL', 'https://models.github.ai/inference/chat/completions')
+GH_MODEL = os.environ.get('GITHUB_MODELS_MODEL', 'openai/gpt-4o-mini')
 
 SYSTEM = """You are a professional YouTube scriptwriter. You write ORIGINAL scripts only.
 Rules:
@@ -42,6 +44,35 @@ def ollama(prompt, model, temperature=0.8, timeout=600):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())['response']
 
+def github_llm(prompt, model=None, temperature=0.8, timeout=180):
+    """GitHub Models (OpenAI-compatible). Needs env GITHUB_TOKEN with 'Models: read' permission."""
+    token = os.environ.get('GITHUB_TOKEN', '').strip()
+    if not token:
+        raise RuntimeError('GITHUB_TOKEN not set')
+    body = json.dumps({'model': model or GH_MODEL, 'temperature': temperature, 'max_tokens': 4000,
+                       'response_format': {'type': 'json_object'},
+                       'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
+    for attempt in range(4):
+        req = urllib.request.Request(GH_URL, data=body, headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {token}'})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read())
+            return data['choices'][0]['message']['content']
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:   # free-tier rate limit: wait and retry
+                wait = int(e.headers.get('retry-after') or 30 * (attempt + 1)); print(f'  GitHub Models rate limit, waiting {wait}s', flush=True); time.sleep(min(wait, 300)); continue
+            raise RuntimeError(f'GitHub Models HTTP {e.code}: {e.read()[:200]!r}')
+    raise RuntimeError('GitHub Models: rate limit not cleared')
+
+def llm(prompt, model, backend):
+    """backend: 'github' (falls back to Ollama on failure) or 'ollama'."""
+    if backend == 'github':
+        try:
+            return github_llm(prompt)
+        except Exception as e:
+            print(f'  GitHub Models failed ({str(e)[:120]}); falling back to Ollama', flush=True)
+    return ollama(prompt, model)
+
 def valid(p, min_words):
     if not isinstance(p, dict) or not p.get('title') or not isinstance(p.get('scenes'), list) or len(p['scenes']) < 3:
         return 'need title and at least 3 scenes'
@@ -53,7 +84,7 @@ def valid(p, min_words):
         return f'script too short ({words} words, need {min_words})'
     return None
 
-def write_project(topic, minutes, model, style, engine, voice, aspect, tries=4):
+def write_project(topic, minutes, model, style, engine, voice, aspect, tries=4, backend='ollama'):
     target = int(minutes * 140)
     nscenes = max(4, round(minutes * 1.3))
     prompt = (f"Topic: {topic}\nWrite a {minutes}-minute video (about {target} words of narration total) "
@@ -61,7 +92,7 @@ def write_project(topic, minutes, model, style, engine, voice, aspect, tries=4):
     last = None
     for k in range(tries):
         try:
-            raw = ollama(prompt + (f"\nYour previous answer was rejected: {last}. Fix it." if last else ''), model)
+            raw = llm(prompt + (f"\nYour previous answer was rejected: {last}. Fix it." if last else ''), model, backend)
             p = json.loads(raw)
         except Exception as e:
             last = f'invalid JSON or LLM error: {e}'; print('  retry:', last, flush=True); time.sleep(2); continue
@@ -82,9 +113,10 @@ def main():
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--out', default='projects')
     ap.add_argument('--engine', default='hybrid'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--aspect', default='16:9')
+    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='ollama | github')
     ap.add_argument('--style', default='photorealistic documentary footage, natural lighting, highly detailed, smooth camera motion')
     a = ap.parse_args()
-    p = write_project(a.topic, a.minutes, a.model, a.style, a.engine, a.voice, a.aspect)
+    p = write_project(a.topic, a.minutes, a.model, a.style, a.engine, a.voice, a.aspect, backend=a.llm)
     os.makedirs(a.out, exist_ok=True)
     path = os.path.join(a.out, slug(p['title']) + '.json')
     json.dump(p, open(path, 'w'), indent=2, ensure_ascii=False)

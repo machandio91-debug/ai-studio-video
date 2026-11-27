@@ -4,7 +4,7 @@ Shaam ko topics daalein → raat bhar khud: **script (free LLM) → awaaz → re
 
 | Hissa | Tool (free) |
 |---|---|
-| Script + shot prompts | Ollama + Qwen 2.5 7B (ya Llama 3.1 8B, Mistral 7B) |
+| Script + shot prompts | **GitHub Models** free API (default) ya Ollama + Qwen 2.5 7B apni GPU par |
 | Voice | Kokoro TTS |
 | Asli (real) stock videos | **Pexels + Pixabay** free API (license YouTube par istemal ki ijazat deta hai) |
 | Realistic AI clips | LTX-Video (tez) ya Wan 2.1 1.3B (behtar) |
@@ -57,3 +57,9 @@ Why sunlight on your face is eight minutes old | 1 | 9:16
 - Genre: flat 2D vector explainer (gehra background, chamakdar rang, glow, bade bold alfaaz). **Kisi channel ke characters ya pehchana jane wala style copy nahi** — sab templates aur character "Pip" original hain.
 - LLM har shot ke liye `visuals: {scene, label}` chunta hai; na de to keywords (aur scene ki narration) se scene khud chuna jata hai.
 - Har video ka rang ka palette title se badalta hai (4 palettes), taake videos ek jaisi na lagein.
+
+## GitHub Models (free LLM API) — `LLM_BACKEND = "github"`
+1. github.com/settings/personal-access-tokens/new → Fine-grained token → **Account permissions → Models → Read-only** → Generate.
+2. Kaggle: *Add-ons → Secrets* me `GITHUB_TOKEN` naam se daalein (Colab: 🔑 Secrets). Token chat ya code me kabhi paste na karein.
+3. Default model `openai/gpt-4o-mini` (env `GITHUB_MODELS_MODEL` se badal sakte hain).
+4. Free hadd (rate limit) par ye khud intezaar karke dobara koshish karta hai; token galat ho ya hadd khatam ho to **khud Ollama par chala jata hai**.
