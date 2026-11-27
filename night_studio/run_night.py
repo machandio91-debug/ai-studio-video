@@ -10,7 +10,7 @@ topics.txt format (one per line):   Topic text | minutes | 16:9 or 9:16
 Phase 1 writes ALL scripts with Ollama, then stops Ollama to free the GPU.
 Phase 2 makes each video with pipeline.py. Re-running skips finished work.
 """
-import argparse, json, os, subprocess, sys, time
+import argparse, hashlib, json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import script_writer as sw
 
@@ -53,7 +53,8 @@ def main():
     # ---- phase 1: scripts
     projects = []
     for i, t in enumerate(topics):
-        marker = os.path.join(pdir, f'topic_{i:03d}.json')
+        key = hashlib.sha1(f"{t['topic'].strip().lower()}|{t['minutes']}|{t['aspect']}".encode()).hexdigest()[:10]
+        marker = os.path.join(pdir, f'{sw.slug(t["topic"])[:40]}_{key}.json')   # same topic text = same script; new topic = new script
         if os.path.exists(marker):
             projects.append(marker); log(f'script {i + 1}: cached'); continue
         log(f'script {i + 1}/{len(topics)}: {t["topic"]}')
@@ -62,9 +63,10 @@ def main():
                                  a.engine, a.voice, t['aspect'])
         except Exception as e:
             log('  FAILED:', e); continue
-        used = {sw.slug(json.load(open(m))['title']) for m in projects}
-        if sw.slug(p['title']) in used:
-            p['title'] = f"{p['title']} {i + 1}"   # keep every video's file name unique
+        # keep every video's file name unique, also against videos from earlier nights
+        used = {sw.slug(json.load(open(os.path.join(pdir, f)))['title']) for f in os.listdir(pdir) if f.endswith('.json')}
+        if sw.slug(p['title']) in used or os.path.exists(os.path.join(a.out, sw.slug(p['title']) + '.mp4')):
+            p['title'] = f"{p['title']} {key[:4]}"
         json.dump(p, open(marker, 'w'), indent=2, ensure_ascii=False); projects.append(marker)
     if not a.skip_llm_stop:
         subprocess.run(['pkill', '-f', 'ollama'], check=False); log('LLM stopped (GPU memory freed)')
