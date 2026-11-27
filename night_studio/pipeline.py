@@ -98,6 +98,8 @@ ENGINE_DEFAULTS = {
     # Wan 2.1 1.3B: better realism, slower. Best on Colab L4/A100. frames = 4k+1
     'wan': dict(model='Wan-AI/Wan2.1-T2V-1.3B-Diffusers', width=832, height=480, num_frames=81, fps=16, steps=30, guidance=5.0),
     'dummy': dict(width=768, height=448, num_frames=121, fps=24),
+    # 2D flat-vector animation from original templates (no GPU). One 5 s clip per shot.
+    'anim2d': dict(width=1920, height=1080, fps=30, seconds=5),
 }
 DEFAULT_NEG = ('worst quality, low quality, blurry, jittery, distorted, deformed, inconsistent motion, '
                'watermark, text, logo, subtitles, cartoon, illustration, extra limbs, bad hands, morphing')
@@ -111,6 +113,12 @@ class Engine:
         self.pipe = None
 
     def load(self):
+        if self.name == 'anim2d':
+            if self.pipe is None:
+                sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'anim2d'))
+                from anim2d import Anim2D
+                c = self.cfg; self.pipe = Anim2D(c['width'], c['height'], c['fps'], c['seconds'], c.get('palette', 0), log=log)
+            return
         if self.name == 'dummy' or self.pipe is not None:
             return
         import torch
@@ -134,8 +142,13 @@ class Engine:
             pass
         self.pipe = pipe
 
-    def generate(self, prompt, negative, seed, out_path):
+    def generate(self, prompt, negative, seed, out_path, meta=None):
         c = self.cfg
+        if self.name == 'anim2d':
+            self.load(); meta = meta or {}
+            used = self.pipe.render(out_path, scene=meta.get('scene'), label=meta.get('label', ''), text_for_route=meta.get('shot', prompt), seed=seed, context=meta.get('context', ''))
+            log(f'   2D scene: {used}' + (f" | label: {meta.get('label')}" if meta.get('label') else ''))
+            return
         if self.name == 'dummy':
             # placeholder clip for testing the edit without a GPU
             col = ['0x6b8e4e', '0xc9a46b', '0x4f7ea8', '0x8a5a3b', '0xd9b97a'][seed % 5]
@@ -166,10 +179,12 @@ def make_clips(project, work, engine, stock=None):
     jobs = []
     for i, sc in enumerate(project['scenes']):
         queries = sc.get('stock_queries') or []
+        visuals = sc.get('visuals') or []
         for j, shot in enumerate(sc['shots']):
-            jobs.append((i, j, shot, queries[j] if j < len(queries) else None, sc.get('title')))
+            vis = visuals[j] if j < len(visuals) and isinstance(visuals[j], dict) else {}
+            jobs.append((i, j, shot, queries[j] if j < len(queries) else None, sc.get('title'), {**vis, 'shot': shot, 'context': f"{sc.get('title', '')} {sc.get('narration', '')}"}))
     t0 = time.time(); last_ok = None
-    for n, (i, j, shot, query, scene_title) in enumerate(jobs):
+    for n, (i, j, shot, query, scene_title, meta) in enumerate(jobs):
         path = os.path.join(clip_dir, f's{i:02d}_{j:02d}.mp4')
         if os.path.exists(path):
             last_ok = path; continue
@@ -182,8 +197,8 @@ def make_clips(project, work, engine, stock=None):
             log('   no stock match')
         if engine is not None:
             prompt = shot if not style else f'{shot}. {style}'
-            engine.generate(prompt, negative, seed=1000 + i * 37 + j, out_path=path)
-            log(f'   AI clip done ({(time.time() - t0) / 60:.1f} min so far)'); last_ok = path; continue
+            engine.generate(prompt, negative, seed=1000 + i * 37 + j, out_path=path, meta=meta)
+            log(f'   clip done ({(time.time() - t0) / 60:.1f} min so far)'); last_ok = path; continue
         if last_ok:  # stock-only and nothing found: reuse the previous clip so the video still completes
             shutil.copy(last_ok, path); log('   reused previous clip')
         else:
@@ -280,7 +295,7 @@ def assemble(project, work, timeline, clip_dir, out_dir, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project'); ap.add_argument('--out', default='output')
-    ap.add_argument('--engine', default=None, help='stock | hybrid | ltx | wan | dummy (overrides project)')
+    ap.add_argument('--engine', default=None, help='anim2d | stock | hybrid | ltx | wan | dummy (overrides project)')
     ap.add_argument('--models', default=os.path.expanduser('~/.cache/kokoro'))
     a = ap.parse_args()
     project = json.load(open(a.project))
@@ -300,7 +315,9 @@ def main():
             log('no stock keys found: hybrid will use AI clips only'); stock = None
     if eng_name != 'stock':
         ai = project.get('ai_engine', 'ltx') if eng_name in ('stock', 'hybrid') else eng_name
-        engine = Engine(ai, project.get('engine_settings', {}).get(ai), project.get('aspect', '16:9'))
+        settings = dict(project.get('engine_settings', {}).get(ai) or {})
+        if ai == 'anim2d': settings.setdefault('palette', project.get('palette', sum(map(ord, project.get('title', ''))) % 4))
+        engine = Engine(ai, settings, project.get('aspect', '16:9'))
     clip_dir = make_clips(project, work, engine, stock)
     assemble(project, work, timeline, clip_dir, a.out, engine)
 

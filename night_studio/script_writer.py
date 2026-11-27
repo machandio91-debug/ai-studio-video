@@ -29,7 +29,9 @@ SCHEMA = """Return JSON exactly in this shape:
     {"title": "chapter title",
      "narration": "4 to 8 spoken sentences",
      "shots": ["one realistic camera shot prompt per 1-2 sentences, describing a real-looking scene, camera move and lighting, no text on screen"],
-     "stock_queries": ["2-4 word stock-footage search term for each shot, same order and count as shots, e.g. 'desert sand dunes'"]}
+     "stock_queries": ["2-4 word stock-footage search term for each shot, same order and count as shots, e.g. 'desert sand dunes'"],
+     "visuals": [{"scene": "one of: space, sun, cell, body, city, nature, ocean, chart_up, chart_down, money, globe, atom, clock, character, warning, brain, abstract", "label": "1-3 BIG words to show on screen"}]}
+"visuals" must have the same count and order as "shots".
   ]
 }"""
 

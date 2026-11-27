@@ -45,7 +45,7 @@ def write_info(p, final_mp4, out_dir):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('topics'); ap.add_argument('--out', default='output')
-    ap.add_argument('--engine', default='hybrid', help='stock | hybrid | ltx | wan | dummy')
+    ap.add_argument('--engine', default='hybrid', help='anim2d | stock | hybrid | ltx | wan | dummy')
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--models_dir', default=os.path.expanduser('~/.cache/kokoro'))
     ap.add_argument('--skip_llm_stop', action='store_true')

@@ -41,6 +41,7 @@ Why sunlight on your face is eight minutes old | 1 | 9:16
 ## ENGINE kaun sa chunein
 | ENGINE | Kya karta hai | GPU | Raftaar |
 |---|---|---|---|
+| `anim2d` | **2D flat cartoon animation** (17 original scene templates: space, sun, cells, body, city, nature, ocean, charts, money, globe, atom, clock, character, warning, brain…) + bade bold labels | **Nahi chahiye** | Tez (har 5-sec clip ~5–10 sec) |
 | `stock` | Sirf asli stock videos (Pexels/Pixabay) | **Nahi chahiye** | Sab se tez (6-min video ~10–20 min) |
 | `hybrid` (default) | Pehle stock, na mile to AI clip | Chahiye | Tez |
 | `ltx` / `wan` | Sirf AI clips | Chahiye | Dheema |
@@ -51,3 +52,8 @@ Why sunlight on your face is eight minutes old | 1 | 9:16
 - Key **chat ya code me paste na karein**. Kaggle: *Add-ons → Secrets* me `PEXELS_API_KEY` / `PIXABAY_API_KEY`. Colab: left side 🔑 Secrets.
 - Har video ke saath `_sources.txt` banti hai (kaun si clip kis ki). Credit dena zaroori nahi, lekin achha hai.
 - Stock footage hai to "Altered or synthetic content" ki zaroorat nahi; agar `hybrid` me koi AI clip bani ho to **Yes** chunein.
+
+## 2D animation (`anim2d`) ke baare me
+- Genre: flat 2D vector explainer (gehra background, chamakdar rang, glow, bade bold alfaaz). **Kisi channel ke characters ya pehchana jane wala style copy nahi** — sab templates aur character "Pip" original hain.
+- LLM har shot ke liye `visuals: {scene, label}` chunta hai; na de to keywords (aur scene ki narration) se scene khud chuna jata hai.
+- Har video ka rang ka palette title se badalta hai (4 palettes), taake videos ek jaisi na lagein.
