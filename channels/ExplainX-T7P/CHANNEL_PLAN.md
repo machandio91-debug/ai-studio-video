@@ -46,7 +46,10 @@ Long videos (Train Tracks, Phone 20% in Cold, Bronze Jar) par 0 se 1 view.
 ## 4. Strategy (agle 30 din)
 
 - **Shorts:** roz 1, 20–30 second, sirf everyday science.
-- **Long:** hafte mein sirf 1 (8–12 minute), aur sirf us topic par jis ka Short sab se zyada chala ho.
+- **Long:** har teesre din 1 (8–12 minute). Owner ne 28 Nov 2026 ko ye faisla kiya.
+  - Long video ke din: **1 Dec, 4 Dec, 7 Dec, 10 Dec 2026…** (har 3 din baad).
+  - Upload ka waqt: **8 PM Pakistan time (15:00 UTC)**, Shorts aur long dono.
+  - Roz subah ~8:41 AM (Pakistan time) is chat mein reminder aata hai ke aaj kya upload karna hai.
 - Jo bhi Short **500 views** se upar jaye, us ka Part 2 ya long version banana hai.
 - **Thumbnail:** 1 bada object, 2–3 lafz, high contrast, red arrow ya circle.
 - **Title:** asal claim likho, generic lines nahi.
