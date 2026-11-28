@@ -141,7 +141,7 @@ Subscribe and never look at ordinary things the same way again.
 | 5 | Why Is Snow White if Ice Is Clear? ❄️ | Idea |
 | 6 | Why Does Your Voice Sound Weird on Recordings? 🎙️ | Idea |
 | 7 | Why Do Cats Purr? 🐱 | Idea |
-| 8 | Why Is the Sunset Red? 🌅 (Sky Blue sequel) | Idea |
+| 8 | The Sun Doesn't Turn Red at Sunset 🌅 (Sky Blue sequel) | Script ready, 35 sec (28 Nov) |
 | 9 | Why Does Your Stomach Growl? 🍔 | Idea |
 | 10 | Why Can't You Tickle Yourself? 🤭 | Idea |
 
@@ -161,6 +161,20 @@ Subscribe and never look at ordinary things the same way again.
 | 22–24s | Wapas ocean shot | So no, the ocean isn't blue… *(loop to start)* |
 
 Pinned comment: "What should I explain next? 👇"
+
+### Short #2: "The Sun Doesn't Turn Red at Sunset 🌅🤯 #shorts" (35 sec)
+
+| Time | Visual | Voiceover |
+|---|---|---|
+| 0–3s | Laal sunset, text "THE SUN ISN'T RED" | The sun doesn't actually turn red at sunset. |
+| 3–7s | Dopahar ka safed suraj, red ❌ | It's the same white sun all day long. |
+| 7–14s | Sunlight prism mein 7 rangon mein toot-ti hui | Sunlight is every color mixed together, and air scatters blue light the most. That's why the sky is blue. |
+| 14–22s | Earth animation: dopahar ki seedhi line vs sunset ki lambi tirchhi line | But at sunset, light comes in sideways, through almost 40 times more air. |
+| 22–28s | Blue rang raaste mein bikharta hua, sirf red/orange aankh tak pahunchta | Along the way, the blue gets scattered out, and only red and orange reach your eyes. |
+| 28–33s | Mars ka neela sunset (NASA style) | And on Mars? It's the opposite. Sunsets there are BLUE. |
+| 33–35s | Wapas Earth ka laal sunset | So no, the sun doesn't turn red… *(loop)* |
+
+Pinned comment: "Earth = red sunsets, Mars = blue sunsets 🤯 What should I explain next? 👇"
 
 ---
 
