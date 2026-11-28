@@ -318,6 +318,52 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 
 ---
 
+## Part 13 – Upload ka fixed format (har video isi tarteeb se)
+
+### Shorts
+| Cheez | Rule |
+|---|---|
+| Size | 1080 × 1920 (9:16, khari video) |
+| Length | 20–35 sec (60 sec se zyada nahi) |
+| Pehla second | Hook line + sab se strong visual, koi intro/logo nahi |
+| Captions | Bare, bold, beech me, 3–5 lafz ek waqt par, phone ke neeche wale hisse se door |
+| Aakhri line | Pehli line se jure (loop) |
+| Title | 40–50 characters, sawal ki shakal, 1 emoji. Format: `Why Do We ___? 🥶` ya `What If ___? 🌍` |
+| Description | Line 1: sawal ka chhota jawab/teaser. Line 2: "Roz naya science sawal 👉 @explainerwithmr". Line 3: 2–3 hashtags |
+| Hashtags | Sirf 3: `#shorts #science` + 1 topic wala (`#humanbody`, `#space`, `#earth`) |
+| Related video | Hamesha matching long video |
+| Pinned comment | Ek sawal: "Aap ke saath kab hota hai? 👇" / "Agla What-If kya ho? 👇" |
+| Playlist | Har Short sahi playlist me |
+| Settings | Not made for kids · Science & Technology · AI content ho to "Altered content: Yes" |
+| Upload time | Roz ek hi waqt (jaise 7 PM Pakistan time) |
+
+### Long videos
+| Cheez | Rule |
+|---|---|
+| Size | 1920 × 1080 (16:9) |
+| Length | 8–10 min |
+| Pehle 30 sec | Hook + promise ("end tak aap ko pata hoga…"), koi lamba intro nahi |
+| Title | 50–60 characters, keyword shuru me: `What If Earth Was a Cube? (Full Breakdown)` |
+| Thumbnail | 1280 × 720, 2 MB se kam, max 3 lafz, ek bara object, tez contrast |
+| Description | Pehli 2 lines me keyword + summary → chapters (0:00 Intro…) → Shorts/playlist link → 3 hashtags |
+| Chapters | Kam az kam 3, pehla `0:00` se |
+| Tags | 5–8: topic, "what if", "science explained", channel naam |
+| End screen | Last 20 sec: 1 video + 1 playlist + subscribe |
+| Cards | 1–2, jahan doosri video ka zikr ho |
+| Upload | Har 2 hafte, Saturday, same time |
+
+### Upload se pehle checklist
+- [ ] Hook pehle 1 sec me?
+- [ ] Length theek?
+- [ ] Captions saaf aur safe area me?
+- [ ] Title ≤ 50 characters, 1 emoji?
+- [ ] Description ki 3 lines + 3 hashtags?
+- [ ] Related video / end screen?
+- [ ] Playlist, category, kids setting, AI disclosure?
+- [ ] Pinned comment?
+
+---
+
 ## Part 12 – Video Ideas Log (isi chat se)
 
 ### Video #1 – Goosebumps (Short, 25–30 sec)
