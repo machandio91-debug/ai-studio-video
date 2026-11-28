@@ -292,6 +292,7 @@ Yeh hisaab aap ke diye hue YouTube Studio summary se nikala gaya hai (har video 
 4. **Subscribers:** 2,865 views par +5, yani har **573 views par 1 subscriber**.
 5. **CTR 1.05%** zyada tar thumbnails (browse, search, suggested, channel page) ka hai. Shorts feed ke views is me nahi gine jaate. 2,669 impressions × 1.05% ≈ 28 clicks, aur long videos ko 28 din me sirf 15 views mile. Yani **long video ka thumbnail/title click nahi karwa raha.**
 6. Coffee video ke 39 views aur "Videos 15 views" match nahi karte. Shayad 39 lifetime views hain. Summary me "bacteria" wali ek aur long video ka zikr bhi hai.
+7. **Coffee (long video):** 0.1 h (~360 s) ÷ 39 views = **~9 second per view**. Jo log long video kholte hain woh bhi 10 second me nikal jaate hain, yani video ka **shuru (intro) kamzor hai**. Shuru ke 30 second me hook aur promise chahiye.
 
 ### Is data se kya pakka hua
 - Masla **pehle 1–3 second ka hook** hai. Topic nahi.
