@@ -500,3 +500,5 @@ Descriptions: chat me har video ke liye alag di gayi hain (neeche bhi).
 12. Asteroids, black holes, deadly radiation. Is space out to get us? ☄️ / New science question every day 👉 @explainerwithmr / #shorts #science #space
 13. Why do we yawn, and why is it contagious? Did you yawn just now? 🥱 / New science question every day 👉 @explainerwithmr / #shorts #science #humanbody
 14. Almost every atom in your body was made inside a star. ✨ / New science question every day 👉 @explainerwithmr / #shorts #science #space
+
+**Faisla (28 Nov):** Playlists me sirf **long videos** rakhi jaayengi. Shorts playlist me nahi daale jaayenge. Har long video: "Full Science Explainers 🎬" + us ke topic wali playlist.
