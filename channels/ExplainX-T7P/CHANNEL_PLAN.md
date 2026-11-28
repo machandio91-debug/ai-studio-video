@@ -141,7 +141,7 @@ Subscribe and never look at ordinary things the same way again.
 | 5 | Why Is Snow White if Ice Is Clear? ❄️ | Idea |
 | 6 | Why Does Your Voice Sound Weird on Recordings? 🎙️ | Idea |
 | 7 | Why Do Cats Purr? 🐱 | Idea |
-| 8 | The Sun Doesn't Turn Red at Sunset 🌅 (Sky Blue sequel) | Script ready, 35 sec (28 Nov) |
+| 8 | The Sun Doesn't Turn Red at Sunset 🌅 (Sky Blue sequel) | ✅ Video bani (28 Nov), upload baaki hai |
 | 9 | Why Does Your Stomach Growl? 🍔 | Idea |
 | 10 | Why Can't You Tickle Yourself? 🤭 | Idea |
 
@@ -178,7 +178,16 @@ Pinned comment: "Earth = red sunsets, Mars = blue sunsets 🤯 What should I exp
 
 ---
 
-## 8. Video audit (28 Nov 2026)
+## 8. Video banane ka pipeline (`tools/`)
+
+1. `tts.py`: Kokoro (free, offline) se voiceover banata hai. Voice `am_michael`, speed 0.94. Har line ki timing `timings_*.json` mein save hoti hai. Model files GitHub release `thewh1teagle/kokoro-onnx` `model-files-v1.0` se aati hain.
+2. `render.py`: PIL se 2D animation, title pop-ins aur captions (1080×1920, 30fps), ffmpeg se render.
+3. `audio.py`: music pad, whoosh/ding/pop SFX, voice ke neeche music ducking, aur mix.
+4. Mux: `ffmpeg -i video_silent.mp4 -i mix.wav -c:v copy -c:a aac -af loudnorm=I=-14:TP=-1.5 ...`
+
+ElevenLabs account mein sirf ~101 credits bache hain, jabke 35s ki voiceover ke liye ~481 chahiye. Is liye Kokoro use kiya.
+
+## 9. Video audit (28 Nov 2026)
 
 **Rakhni hain (niche ke andar):** Sky Blue (1,074), Stars in Day (32), Doorway Effect (1), Phone 20% Cold, Train Tracks, Bronze Jar, Japan Paid-to-Do-Nothing Room (ye borderline hai, aage is tarah ki video nahi banani).
 
@@ -190,9 +199,10 @@ Pinned comment: "Earth = red sunsets, Mars = blue sunsets 🤯 What should I exp
 
 **Seekh:** 9–12 second ke Shorts bohot chhote hain. Sky Blue 23 second ki thi aur woh hi sab se zyada chali. Target 20–30 second rakhna hai.
 
-## 9. Progress log
+## 10. Progress log
 
 | Date | Kya hua |
 |---|---|
 | 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
+| 28 Nov 2026 | Sunset Short ki poori video bani (35s, Kokoro voice, code se 2D animation). Pipeline `tools/` mein hai |
 | 28 Nov 2026 | Sab videos ka audit kiya: 8 private karni hain, misleading hashtags hatane hain, setup texts tayyar kiye |
