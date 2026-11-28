@@ -84,6 +84,49 @@ Aakhir    : Jawab, phir agli video ka teaser ya end screen
 - [ ] Sky Blue Short ka title badal kar test karo: "The Sky Isn't Actually Blue 🤯"
 - [ ] Long video ka schedule: hafte mein 1 (misal ke taur par har Saturday)
 
+### Setup ke liye tayyar texts
+
+**Channel description:**
+```
+Ever wondered why the sky is blue, or why onions make you cry? 🤯
+
+ExplainX breaks down the hidden science behind everyday things, in 30 seconds or less.
+No boring lectures. Just "wait, WHAT?" moments you'll want to share.
+
+🔬 New Science Shorts every day
+🎬 Deep-dive explainer every week
+
+Subscribe and never look at ordinary things the same way again.
+
+👇 Comment a "Why...?" question and it might be our next video!
+```
+
+**Channel keywords:**
+`science, everyday science, science explained, why is the sky blue, science facts, fun facts, explained, science shorts, curiosity, physics, biology, how things work`
+
+**Upload default description:**
+```
+🔬 Comment your "Why...?" question 👇 and it could be our next video!
+
+🔔 Subscribe for daily science Shorts: https://www.youtube.com/@ExplainX-t7p
+
+#science #explained #sciencefacts #shorts
+```
+
+**Upload default tags:** `science, science explained, everyday science, science facts, explainx`
+
+**Playlists:**
+| Name | Description |
+|---|---|
+| Everyday Science Shorts 🔬 | The hidden science behind everyday things, in under 30 seconds. |
+| Colors & Light 🌈 | Why the sky is blue, the sunset is red, and the ocean isn't what it seems. |
+| Your Body Is Weird 🧠 | Goosebumps, hiccups, growling stomachs: why your body does strange things. |
+| Explainer Deep Dives 🎬 | Longer videos that go deep into one big "why" question. |
+| Imagination Shorts ✨ | Purane fantasy/"what if" Shorts (unlisted nahi, bas alag rakhe) |
+
+**Banner text:** "Everyday Things. Hidden Science." + "New Shorts Daily". Dark background aur neon blue/purple.
+**Profile picture:** bold "X" logo ya question-mark + atom icon, 1 rang, choti size mein bhi saaf dikhe.
+
 ## 6. Ideas bank
 
 | # | Short idea | Status |
