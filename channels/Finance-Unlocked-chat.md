@@ -29,3 +29,9 @@ Agla video: **Rule of 72, Part 2** — "Inflation aapke paise kitne saal mein aa
 
 ## Nayi chat mein kaise shuru karein
 > "channels/finance-unlocked-playbook.md aur channels/Finance-Unlocked-chat.md padho, phir agla video banao"
+
+## Update: channel remove ho gaya (2026-11-28)
+- YouTube ne channel **spam, deceptive practices and scams** policy ke tehat permanently remove kar diya.
+- Email ke mutabiq: koi aur YouTube channel banana bhi mana hai, is liye naya channel NAHI banana.
+- Appeal email ke "Appeal here" link se bhejni hai, aur form mein channel URL dena hai: https://www.youtube.com/channel/UCmoyUrPyzoo6A293_XQc52g
+- Appeal mein maana gaya: misleading titles ("Millionaire Overnight (Guaranteed)", "Market Crash NOW") aur ek duplicate Short.
