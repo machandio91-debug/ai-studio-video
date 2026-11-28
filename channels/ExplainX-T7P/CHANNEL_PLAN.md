@@ -161,8 +161,21 @@ Pinned comment: "What should I explain next? 👇"
 
 ---
 
-## 8. Progress log
+## 8. Video audit (28 Nov 2026)
+
+**Rakhni hain (niche ke andar):** Sky Blue (1,074), Stars in Day (32), Doorway Effect (1), Phone 20% Cold, Train Tracks, Bronze Jar, Japan Paid-to-Do-Nothing Room (ye borderline hai, aage is tarah ki video nahi banani).
+
+**Off-niche lekin views achhe hain, is liye "Imagination Shorts" playlist mein rakhni hain:** Wizard Sword (302), Ran Through Time (242), Time Stopped (220).
+
+**Private karni hain (off-niche aur 15 se kam views):** Chest (8), Demon (4), Shooting Star (7), Interview (5), Duck Button (1), 5-Second Safe (6), AI Dream Car (14), Inspire Story (14).
+
+**Fix:** descriptions se #MrBeast, #Kurzgesagt, #AlanBecker, #JaidenAnimations, #JayShetty, #Veritasium, #MotivationHub, #PracticalWisdom, #BenLionelScott, #Minecraft hatane hain. Ye misleading metadata hai aur YouTube ki spam policy ke khilaf hai. "Other notices" wali 2 videos (Ran Through Time, Time Stopped) ka notice bhi check karna hai.
+
+**Seekh:** 9–12 second ke Shorts bohot chhote hain. Sky Blue 23 second ki thi aur woh hi sab se zyada chali. Target 20–30 second rakhna hai.
+
+## 9. Progress log
 
 | Date | Kya hua |
 |---|---|
 | 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
+| 28 Nov 2026 | Sab videos ka audit kiya: 8 private karni hain, misleading hashtags hatane hain, setup texts tayyar kiye |
