@@ -272,4 +272,38 @@ Rule: **Jo topic sab se zyada % viewed le → usi jaisa aur banao. Jo 50% se kam
 6. Setup checklist (Part 4) is hafte complete karein.
 
 ---
+
+## Part 10 – Numbers ka detailed analysis (28 Nov 2026)
+
+Yeh hisaab aap ke diye hue YouTube Studio summary se nikala gaya hai (har video ka watch time ÷ views).
+
+### Har Short par ek view me kitne second dekha gaya
+| Short | Views | Watch time | Ek view me |
+|---|---|---|---|
+| Why Do We Yawn | 839 | 2.3 h (8,280 s) | **~9.9 s** |
+| Earth Was a Cube | 744 | 1.6 h (5,760 s) | **~7.7 s** |
+| Sun Vanished | 582 | 0.7 h (2,520 s) | **~4.3 s** |
+| Universe Never Ends | 550 | 0.5 h (1,800 s) | **~3.3 s** |
+
+**Natija:**
+1. **Asal watch time ek view me sirf ~7 second hai.** Shorts ka 5.3 h ÷ 2,850 views = 6.7 s. Studio jo "15–16 s average" dikhata hai woh is hisaab se match nahi karta. Shayad 16 Nov ke naye view counting rule (replay bhi view gina jaata hai) ki wajah se aisa hai. Har haal me, log Short **pehle 3–10 second me chhor rahe hain.**
+2. **Sun aur Universe wale Shorts ka hook sab se kamzor hai** (3–4 s). Log title/pehla frame dekh kar swipe kar gaye. Yawn (10 s) aur Cube (8 s) ka shuru behtar tha.
+3. **Channel sirf 4 Shorts par chal raha hai.** Top 4 = 2,715 views, yani Shorts ke 95% views. Baaqi uploads ko YouTube ne lag bhag test hi nahi kiya.
+4. **Subscribers:** 2,865 views par +5, yani har **573 views par 1 subscriber**.
+5. **CTR 1.05%** zyada tar thumbnails (browse, search, suggested, channel page) ka hai. Shorts feed ke views is me nahi gine jaate. 2,669 impressions × 1.05% ≈ 28 clicks, aur long videos ko 28 din me sirf 15 views mile. Yani **long video ka thumbnail/title click nahi karwa raha.**
+6. Coffee video ke 39 views aur "Videos 15 views" match nahi karte. Shayad 39 lifetime views hain. Summary me "bacteria" wali ek aur long video ka zikr bhi hai.
+
+### Is data se kya pakka hua
+- Masla **pehle 1–3 second ka hook** hai. Topic nahi.
+- Jo Short rozmarra ki cheez se jura (yawn), woh sab se zyada dekha gaya. Space wale bare "what if" kam ruke.
+- Agle 10 Shorts me **pehla frame + pehli line** par sab se zyada mehnat karein, aur **Yawn/Cube style** (relatable + visual) repeat karein.
+
+### Abhi kaunsa data missing hai
+Pakki tashkhees ke liye har Short ka yeh data chahiye:
+- **Length** (sec): is se % viewed nikalega
+- **Viewed vs Swiped away %**: Shorts algorithm ka sab se aham number
+- **Traffic source**
+- **Upload date**: is se pata chalega kitne Shorts dale gaye aur kab
+
+---
 *Yeh plan Claude ne aap ke 28-din ke YouTube Studio data ki buniyad par banaya hai. Har mahine naya data share karein to plan update kar diya jaayega.*
