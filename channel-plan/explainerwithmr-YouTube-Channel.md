@@ -397,11 +397,7 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 > New science question every day 👉 @explainerwithmr
 > #shorts #science
 
-**Playlists:**
-- What If? – Space
-- What If? – Earth
-- Weird Human Body Facts
-- Full Science Explainers
+**Playlists:** Part 15 dekhein (12 topic playlists).
 
 **Titles:**
 - Why Do We Yawn? 🥱
@@ -409,3 +405,40 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 - What If the Sun Vanished? ☀️
 - Does the Universe Ever End? 🌌
 - Your Coffee Is 13 Billion Years Old ☕
+
+---
+
+## Part 15 – Topic Playlists (12)
+
+| # | Playlist name | Playlist description | Purani videos |
+|---|---|---|---|
+| 1 | Everyday Science Explained 🔬 | Simple science behind the things you see and do every day. | Coffee |
+| 2 | Secrets of the Universe 🌌 | How big is the universe, how did it begin, and will it ever end? | Universe Never Ends |
+| 3 | Space & Planets 🪐 | Planets, stars, the Sun and the strange "what ifs" of our solar system. | Earth Was a Cube, Sun Vanished |
+| 4 | Black Holes Explained 🕳️ | The most mysterious objects in the universe, explained simply. | – |
+| 5 | Life & The Human Body 🫀 | Why your body does weird things, from yawning to goosebumps. | Why Do We Yawn, Goosebumps |
+| 6 | Viruses & Bacteria 🦠 | The tiny invisible world that shapes our health and our planet. | Bacteria video |
+| 7 | Climate & Our Planet 🌍 | How Earth's climate works, why it is changing, and what it means for us. | – |
+| 8 | History Explained 📜 | Surprising stories and science from the past. | – |
+| 9 | Learn Something New 🎓 | Quick lessons that make you smarter in under a minute. | – |
+| 10 | Evolution Explained 🧬 | How life changed over millions of years, and why we look the way we do. | – |
+| 11 | Biology Basics 🧫 | Cells, DNA, animals and plants, explained simply. | – |
+| 12 | Humanism & Big Questions 🤝 | Reason, ethics and what it means to be human. | – |
+
+Note: ek video 2 playlists me bhi daal sakte hain (jaise Goosebumps → Life & The Human Body + Evolution Explained).
+
+### Har topic ke 2 Short ideas
+| Topic | Idea 1 | Idea 2 |
+|---|---|---|
+| Science | Why Is the Sky Blue? 🌤️ | Why Does Ice Float? 🧊 |
+| Universe | What Was Before the Big Bang? 💥 | How Big Is the Universe? 🌌 |
+| Space | What If the Moon Disappeared? 🌙 | Why Is Mars Red? 🔴 |
+| Black hole | What If You Fell Into a Black Hole? 🕳️ | Can a Black Hole Die? ⚫ |
+| Life | Why Do We Dream? 💭 | Why Do We Get Goosebumps? 🥶 |
+| Virus | Is a Virus Alive? 🦠 | How Does a Cold Spread So Fast? 🤧 |
+| Climate | What If All the Ice Melted? 🌊 | Why Is Earth Getting Hotter? 🔥 |
+| History | Why Did the Dinosaurs Die? 🦖 | How Were the Pyramids Built? 🏜️ |
+| Education | Why Is a Year 365 Days? 📅 | Why Is Zero So Important? 0️⃣ |
+| Evolution | Why Don't Humans Have Tails? 🐒 | Did We Come From Fish? 🐟 |
+| Biology | How Many Cells Are in You? 🧫 | Why Is Blood Red? 🩸 |
+| Humanism | Why Do Humans Help Strangers? 🤝 | What Makes Us Human? 🧠 |
