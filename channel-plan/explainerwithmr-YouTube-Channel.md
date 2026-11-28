@@ -447,3 +447,56 @@ Note: ek video 2 playlists me bhi daal sakte hain (jaise Goosebumps → Life & T
 - 12 topic playlists me **sirf Shorts** daalein.
 - Long videos ke liye ek alag playlist: **Full Science Explainers 🎬** – "Deep-dive videos that explain big science questions step by step."
 - Long video ko us ke topic wali playlist ke **shuru me** bhi daal sakte hain, taake Shorts dekhne wale ko long video nazar aaye.
+
+---
+
+## Part 16 – Poori video list ka analysis + fix list (28 Nov 2026)
+
+### Nayi baatein jo list se pata chaleen
+1. **Zyada tar Shorts sirf 10–11 second ke hain.** Sirf Yawn (41s) aur Stardust (36s) lambe hain. 10 second me na kahani banti hai na payoff, is liye log ruk kar subscribe nahi karte.
+2. **Retention (watch per view ÷ length):** Cube ~77% (10s) · Sun ~43% (10s) · Universe ~30% (11s) · Yawn ~24% (41s). Cube ka hook sab se achha tha.
+3. **Descriptions me doosre channels ke naam:** #MrBeast, #Kurzgesagt, "kurzgesagt – In a Nutshell", #TheOdd1sOut, #AlanBecker, #StickmanMatt, #learnontiktok. Yeh **YouTube ki misleading metadata/spam policy ke khilaf** hai aur algorithm ko galat audience batata hai. **Sab se pehle yeh hatana lazmi hai.**
+4. **"Other notices"** Sun, Cube aur Simulation par hain – teeno ki description me "kurzgesagt – In a Nutshell" likha hai. Notice khol kar parhein.
+5. **Bohat zyada hashtags** (8–14). Sirf 3 rakhein.
+6. **Ek hi topic 3 baar:** Stardust (8 Nov), Drinking the Universe (20 Nov), Coffee (21 Nov). Repeat se views baTte hain.
+7. **Simulation wali video:** title "simulation" ka hai, description asteroids/black holes ki. Title aur video ek hi baat kahein.
+8. **Coffee bhi Short (0:11) hai**, long video nahi. Long videos (bacteria waghera) is list me nahi – woh "Videos" tab me hongi.
+9. **Upload consistency achhi hai:** 8–24 Nov me 14 Shorts. Isey jaari rakhein.
+10. **Hits 10–17 Nov ke beech the**, us ke baad sab 0–18 views. Baad wali videos ke titles lambe, emoji zyada aur topic zyada abstract hain (dark matter alive, time stopped).
+
+### Har video ka fix (sab text English me, paste ke liye)
+Har video me: Title badlein → Description poori replace karein → Playlist lagayein → Save.
+
+| # | Video | Naya title | Playlist |
+|---|---|---|---|
+| 1 | Duck + Black Hole | What If a Duck Fell Into a Black Hole? 🦆 | Black Holes Explained |
+| 2 | Time Stopped | What If Time Stopped Everywhere? ⏳ | Secrets of the Universe |
+| 3 | Expanding | Are You Expanding Right Now? 🌌 | Secrets of the Universe |
+| 4 | Coffee 13B | Your Coffee Is 13 Billion Years Old ☕ (same) | Everyday Science Explained |
+| 5 | Drinking the Universe | You Drink Stardust Every Morning ☕ | Everyday Science Explained |
+| 6 | Dark Matter Alive | What If Dark Matter Is Alive? 🤯 | Secrets of the Universe |
+| 7 | Live Forever | Can Science Make You Live Forever? 🧠 | Humanism & Big Questions |
+| 8 | Universe End | Does the Universe Ever End? 🌌 (same) | Secrets of the Universe |
+| 9 | Potato | What If the Universe Runs on a Potato? 🥔 | Secrets of the Universe |
+| 10 | Sun Vanished | What If the Sun Vanished? ☀️ (same) | Space & Planets |
+| 11 | Earth Cube | What If Earth Was a Cube? 🌍 | Space & Planets |
+| 12 | Simulation | Is the Universe Trying to Kill Us? ☄️ (agar video asteroids/black holes dikhati hai) ya Are We Living in a Simulation? 💻 (agar simulation dikhati hai) | Secrets of the Universe |
+| 13 | Yawn | Why Do We Yawn? 🥱 (same) | Life & The Human Body |
+| 14 | Stardust | You Are Made of Stardust ✨ | Life & The Human Body |
+
+Descriptions: chat me har video ke liye alag di gayi hain (neeche bhi).
+
+1. A tiny duck meets a massive black hole. What really happens? 🕳️ / New science question every day 👉 @explainerwithmr / #shorts #science #blackhole
+2. If time stopped everywhere, every atom would freeze. Then what? ⏳ / New science question every day 👉 @explainerwithmr / #shorts #science #universe
+3. The universe is expanding every second. Are you expanding too? 🌌 / New science question every day 👉 @explainerwithmr / #shorts #science #physics
+4. Every atom in your coffee was made inside an ancient star. ☕ / New science question every day 👉 @explainerwithmr / #shorts #science #space
+5. Every sip you take is made of atoms born in dying stars. ☕ / New science question every day 👉 @explainerwithmr / #shorts #science #universe
+6. What if dark matter was not just invisible, but alive? 🤯 / New science question every day 👉 @explainerwithmr / #shorts #science #darkmatter
+7. Could we upload our minds and live forever? Here's what science says. 🧠 / New science question every day 👉 @explainerwithmr / #shorts #science #future
+8. Will the universe end, or will it go on forever? 🌌 / New science question every day 👉 @explainerwithmr / #shorts #science #universe
+9. What if the whole universe was a simulation running on a potato? 🥔 / New science question every day 👉 @explainerwithmr / #shorts #science #simulation
+10. If the Sun vanished, how long until we noticed? ☀️ / New science question every day 👉 @explainerwithmr / #shorts #science #space
+11. What if Earth was a giant cube instead of a sphere? 🌍 / New science question every day 👉 @explainerwithmr / #shorts #science #physics
+12. Asteroids, black holes, deadly radiation. Is space out to get us? ☄️ / New science question every day 👉 @explainerwithmr / #shorts #science #space
+13. Why do we yawn, and why is it contagious? Did you yawn just now? 🥱 / New science question every day 👉 @explainerwithmr / #shorts #science #humanbody
+14. Almost every atom in your body was made inside a star. ✨ / New science question every day 👉 @explainerwithmr / #shorts #science #space
