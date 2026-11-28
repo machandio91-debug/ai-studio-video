@@ -307,4 +307,30 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 - **Upload date**: is se pata chalega kitne Shorts dale gaye aur kab
 
 ---
+
+## Part 11 – Faisla: Channel sahi hai? Videos private karein?
+
+- **Channel sahi hai.** Topic aur niche theek hain. Masla pehle 3 second ka hook, video ki length aur upload consistency ka hai.
+- **Koi video private ya delete NAHI karni.** Private karne se us video ke views/watch time/subscribers channel se hat jaate hain, aur algorithm ko koi faida nahi hota. Purani kamzor videos agli videos ko nuqsan nahi detin.
+- **Sirf in haalaat me private/unlisted karein:** galat science fact, copyright wala music/clip, ya bilkul alag niche ki video.
+- **Purani videos me sirf yeh badlein:** title chhota karein (1 emoji, #shorts ki zaroorat nahi), Shorts me Related video link lagayein, pinned comment add karein.
+
+---
+
+## Part 12 – Video Ideas Log (isi chat se)
+
+### Video #1 – Goosebumps (Short, 25–30 sec)
+- **Title:** Why Do We Get Goosebumps? 🥶
+- **Pehla frame:** baazu ke rongte khare hote hue, bahut close-up
+- **Script:**
+  - (0–2s) "Aap ka jism abhi bhi ek janwar ki tarah behave karta hai."
+  - (2–8s) "Jab thand lagti hai ya darr lagta hai, har baal ke neeche ek chhota muscle khinchta hai."
+  - (8–16s) "Hazaron saal pehle hamare jism par ghane baal the. Baal khare hote to garmi qaid hoti aur hum bare aur khatarnak dikhte, bilkul billi ki tarah."
+  - (16–24s) "Ab baal chale gaye, lekin dimagh ka yeh purana system abhi bhi on hai. Isi liye gaana sun kar bhi rongte khare ho jaate hain."
+  - (24–28s, loop) "Yani agli baar jab aisa ho... yaad rakhna, aap ka jism abhi bhi ek janwar ki tarah behave karta hai."
+- **Visuals:** har 2–3 sec badlein (baal → muscle animation → ghane baalon wala insaan → billi → concert crowd)
+- **Description:** "Rongte kyun khare hote hain? Is ka jawab lakhon saal purana hai. #science #humanbody"
+- **Pinned comment:** "Aap ke rongte kab khare hote hain? 👇"
+
+---
 *Yeh plan Claude ne aap ke 28-din ke YouTube Studio data ki buniyad par banaya hai. Har mahine naya data share karein to plan update kar diya jaayega.*
