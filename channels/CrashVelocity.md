@@ -5,6 +5,10 @@
 - **Niche:** BeamNG.drive crash Shorts
 - **Audit date:** 2026-11-28 (public data only)
 
+## ⚠️ Channel status: REMOVED by YouTube (reported 2026-11-28)
+- Reason: not yet known — check YouTube's email
+- Next step: appeal. Do NOT create a new channel before the appeal is decided (circumvention policy)
+
 ## Status (audit 2026-11-28)
 - 5 subscribers; ~21 uploads from 1 Nov to 24 Nov 2026
 - 19 of the 20 Shorts are 11 seconds long; views range from 1 to 2.3K, zero comments
