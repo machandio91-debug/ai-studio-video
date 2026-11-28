@@ -502,3 +502,29 @@ Descriptions: chat me har video ke liye alag di gayi hain (neeche bhi).
 14. Almost every atom in your body was made inside a star. ✨ / New science question every day 👉 @explainerwithmr / #shorts #science #space
 
 **Faisla (28 Nov):** Playlists me sirf **long videos** rakhi jaayengi. Shorts playlist me nahi daale jaayenge. Har long video: "Full Science Explainers 🎬" + us ke topic wali playlist.
+
+---
+
+### Long Video #1 – What If Earth Was a Cube? (8–10 min, 16:9)
+Har 3 din subah 9:47 (Pakistan time) is chat me agli long video ka idea aata rahega (scheduled task).
+
+- **Title:** What If Earth Was a Cube? (Full Breakdown) 🌍
+- **Thumbnail text:** EARTH IS A CUBE?
+- **Hook (0:00–0:30):** "Imagine waking up on a planet with corners. Walk toward an edge and the ground starts to feel like a hill, even though it's perfectly flat. Oceans pile up in the middle, the air disappears at the corners, and the weather goes completely crazy. By the end of this video, you'll know exactly why Earth could never be a cube, and what would happen if it suddenly became one."
+- **Chapters:**
+  - 0:00 What if Earth had corners?
+  - 0:30 Why planets are round
+  - 1:30 Gravity on a cube
+  - 3:00 Where the oceans would go
+  - 4:30 No air at the edges
+  - 5:30 Weather and seasons gone wrong
+  - 7:00 Could anything live here?
+  - 8:30 What happens next
+- **Description:**
+  > What if Earth was a giant cube instead of a sphere? Gravity, oceans, air and life would all change in strange ways. Here's the full breakdown.
+  > New science question every day 👉 @explainerwithmr
+  > (chapters upar wale)
+  > #science #space #whatif
+- **Tags:** what if earth was a cube, cube earth, gravity explained, science explained, what if, space, explainer with mr
+- **Playlists:** Full Science Explainers 🎬 + Space & Planets 🪐
+- **Upload ke baad:** "What If Earth Was a Cube? 🌍" Short me yeh video Related video me lagayein.
