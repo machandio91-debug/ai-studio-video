@@ -1,0 +1,125 @@
+# ExplainX - T7P — Channel Plan
+
+- **Handle:** @ExplainX-t7p
+- **Channel ID:** UCyrIR2Bphl0URLIiZOHSgrg
+- **Created:** 11 Oct 2026
+- **Language of videos:** English (owner talks in Roman Urdu)
+- **Last updated:** 28 Nov 2026
+
+---
+
+## 1. Niche (data se confirm hua)
+
+**"Roz ki cheezon ka chhupa hua science"**: everyday science mysteries, "Why…?" sawal.
+
+Fantasy, story ya "what if" Shorts ko kam karna hai. Data ke hisaab se science sawal 3.5 guna zyada chalte hain.
+
+## 2. Analytics snapshot (31 Oct – 27 Nov 2026)
+
+| Metric | Last 28 days | Previous (11–30 Oct) |
+|---|---|---|
+| Views | 2,137 | 120 |
+| Watch time | 3.52 h | 1.10 h |
+| Subscribers | +8 | 0 |
+| Impressions | 4,004 | 4,237 |
+| CTR | 1.22% | 0.92% |
+| Avg view duration | 0:14 | 1:20 |
+
+16 Nov 2026 se YouTube Shorts mein har replay bhi view count hota hai, is liye growth ka kuch hissa is change ki wajah se hai.
+
+**Top Shorts:**
+1. Why Is the Sky REALLY Blue? — **1,074 views**, 61% retention (14s / 23s) ✅ winner
+2. He Took the Wizard's Free Magic Sword… — 304 (fantasy)
+3. I Ran Through ALL of Time in 10 Seconds — 242 (imagination)
+4. What If Time Just… Stopped? — 220 ("what if")
+
+Long videos (Train Tracks, Phone 20% in Cold, Bronze Jar) par 0 se 1 view.
+
+## 3. Masle (problems)
+
+1. **CTR 1.22% bohot kam hai** (target 4–6%). Long video ke thumbnails aur titles kamzor hain.
+2. **Long videos ko YouTube push nahi kar raha.** Daily long upload aur alag alag lengths (2 se 9 minute).
+3. **Topics bikhre hue hain.** Science, fantasy aur history mix hain, is liye algorithm audience nahi pehchanta.
+4. Channel par **language aur country set nahi** hain.
+5. Shorts ki retention 61% hai. Viral ke liye 80% se upar chahiye.
+
+## 4. Strategy (agle 30 din)
+
+- **Shorts:** roz 1, 20–30 second, sirf everyday science.
+- **Long:** hafte mein sirf 1 (8–12 minute), aur sirf us topic par jis ka Short sab se zyada chala ho.
+- Jo bhi Short **500 views** se upar jaye, us ka Part 2 ya long version banana hai.
+- **Thumbnail:** 1 bada object, 2–3 lafz, high contrast, red arrow ya circle.
+- **Title:** asal claim likho, generic lines nahi.
+  - ❌ "Why Is the Sky REALLY Blue? The Science Will Surprise You! 🤯"
+  - ✅ "The Sky Isn't Actually Blue 🤯"
+- **Pinned comment** har video par: "What should I explain next? 👇"
+
+### Short ka fixed structure (har script isi par bane)
+
+```
+0–2 sec  : Shocking claim + visual  ("The sky isn't blue.")
+2–8 sec  : Jo sab sochte hain (galat jawab)
+8–22 sec : Asli science, 2-3 tez visuals
+22–25 sec: Twist ya punchline jo pehli line se LOOP ho jaye
+```
+
+### Long video ka structure
+
+```
+0–5 sec   : Shocking claim (intro ya logo nahi)
+5–30 sec  : Ye ajeeb kyun hai + video mein kya milega
+Darmiyan  : 3 twist ya reveal, har 1–2 minute par naya hook
+Aakhir    : Jawab, phir agli video ka teaser ya end screen
+```
+
+## 5. Setup checklist (raat ko karna hai)
+
+- [ ] YouTube Studio → Settings → Channel → **Country** set karo
+- [ ] Settings → Upload defaults → **Language: English**, category: Education
+- [ ] Channel description mein niche likho: "Everyday science mysteries explained in 30 seconds"
+- [ ] Banner aur profile picture niche ke hisaab se
+- [ ] Purane fantasy/"what if" Shorts ko ek alag playlist mein daalo (delete nahi karna)
+- [ ] Playlists banao: "Everyday Science Shorts", "Colors & Light", "Human Body"
+- [ ] Upload default mein pinned comment ka sawal tayyar rakho
+- [ ] Sky Blue Short ka title badal kar test karo: "The Sky Isn't Actually Blue 🤯"
+- [ ] Long video ka schedule: hafte mein 1 (misal ke taur par har Saturday)
+
+## 6. Ideas bank
+
+| # | Short idea | Status |
+|---|---|---|
+| 1 | The Ocean Isn't Actually Blue 🌊 | Script ready (neeche) |
+| 2 | Why Do Onions Make You Cry? 🧅 | Idea |
+| 3 | Blood Is Red, So Why Do Veins Look Blue? 🩸 | Idea |
+| 4 | Why Do We Get Goosebumps? 😨 | Idea |
+| 5 | Why Is Snow White if Ice Is Clear? ❄️ | Idea |
+| 6 | Why Does Your Voice Sound Weird on Recordings? 🎙️ | Idea |
+| 7 | Why Do Cats Purr? 🐱 | Idea |
+| 8 | Why Is the Sunset Red? 🌅 (Sky Blue sequel) | Idea |
+| 9 | Why Does Your Stomach Growl? 🍔 | Idea |
+| 10 | Why Can't You Tickle Yourself? 🤭 | Idea |
+
+**Long video idea:** "Why Sunsets Are Red, Mars Sky Is Pink, and the Ocean Is Blue" (Sky Blue Short ka long version).
+
+## 7. Ready scripts
+
+### Short #1: "The Ocean Isn't Actually Blue 🌊🤯 #shorts" (~24 sec)
+
+| Time | Visual | Voiceover |
+|---|---|---|
+| 0–2s | Ocean close-up, text "THIS IS A LIE" | The ocean isn't blue. |
+| 2–6s | Glass mein samandar ka saaf paani | Put ocean water in a glass and it's totally clear. |
+| 6–10s | Sky reflection, red ❌ | Most people think it's reflecting the sky. Wrong. |
+| 10–18s | Light spectrum animation, red fade hota hua | Water actually absorbs red light. The deeper you go, the more red disappears, and only blue survives. |
+| 18–22s | Deep ocean, laal machhli kaali dikhti hui | That's why red fish look black deep underwater. |
+| 22–24s | Wapas ocean shot | So no, the ocean isn't blue… *(loop to start)* |
+
+Pinned comment: "What should I explain next? 👇"
+
+---
+
+## 8. Progress log
+
+| Date | Kya hua |
+|---|---|
+| 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
