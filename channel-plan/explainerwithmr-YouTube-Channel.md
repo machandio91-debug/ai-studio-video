@@ -1,7 +1,8 @@
-# Claude – YouTube Channel Growth Plan (A to Z)
+# @explainerwithmr – YouTube Channel Growth Plan (A to Z)
 
 **Tayyar kiya:** Claude
 **Tareekh:** 28 November 2026
+**Channel:** @explainerwithmr
 **Data period:** 31 October – 27 November 2026 (28 din)
 
 Is file me poori chat save hai: aap ka sawal, channel ka data, Claude ka analysis, aur aage ka plan.
