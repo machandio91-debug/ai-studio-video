@@ -376,8 +376,36 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
   - (16–24s) "Ab baal chale gaye, lekin dimagh ka yeh purana system abhi bhi on hai. Isi liye gaana sun kar bhi rongte khare ho jaate hain."
   - (24–28s, loop) "Yani agli baar jab aisa ho... yaad rakhna, aap ka jism abhi bhi ek janwar ki tarah behave karta hai."
 - **Visuals:** har 2–3 sec badlein (baal → muscle animation → ghane baalon wala insaan → billi → concert crowd)
-- **Description:** "Rongte kyun khare hote hain? Is ka jawab lakhon saal purana hai. #science #humanbody"
-- **Pinned comment:** "Aap ke rongte kab khare hote hain? 👇"
+- **Description:** "Why does your skin get goosebumps? The answer is millions of years old. New science question every day 👉 @explainerwithmr #shorts #science #humanbody"
+- **Pinned comment:** "When do YOU get goosebumps? 👇"
 
 ---
 *Yeh plan Claude ne aap ke 28-din ke YouTube Studio data ki buniyad par banaya hai. Har mahine naya data share karein to plan update kar diya jaayega.*
+
+---
+
+## Part 14 – YouTube me paste karne wala text (English)
+
+**Channel name:** Explainer With MR
+
+**Channel description:**
+> Every day, one mind-bending science question. What if Earth was a cube? Why do we yawn? What happens if the Sun disappears? Short, simple and fun science explained in under a minute. New Short every day at 7 PM (PKT). Subscribe and stay curious! 🌍
+
+**Banner text:** Explainer With MR · One Science Question Every Day · New Shorts Daily 7 PM
+
+**Upload default description:**
+> New science question every day 👉 @explainerwithmr
+> #shorts #science
+
+**Playlists:**
+- What If? – Space
+- What If? – Earth
+- Weird Human Body Facts
+- Full Science Explainers
+
+**Titles:**
+- Why Do We Yawn? 🥱
+- What If Earth Was a Cube? 🌍
+- What If the Sun Vanished? ☀️
+- Does the Universe Ever End? 🌌
+- Your Coffee Is 13 Billion Years Old ☕
