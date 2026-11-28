@@ -442,3 +442,8 @@ Note: ek video 2 playlists me bhi daal sakte hain (jaise Goosebumps → Life & T
 | Evolution | Why Don't Humans Have Tails? 🐒 | Did We Come From Fish? 🐟 |
 | Biology | How Many Cells Are in You? 🧫 | Why Is Blood Red? 🩸 |
 | Humanism | Why Do Humans Help Strangers? 🤝 | What Makes Us Human? 🧠 |
+
+**Shorts + long videos ek playlist me?** Haan, YouTube allow karta hai. Lekin behtar tareeqa:
+- 12 topic playlists me **sirf Shorts** daalein.
+- Long videos ke liye ek alag playlist: **Full Science Explainers 🎬** – "Deep-dive videos that explain big science questions step by step."
+- Long video ko us ke topic wali playlist ke **shuru me** bhi daal sakte hain, taake Shorts dekhne wale ko long video nazar aaye.
