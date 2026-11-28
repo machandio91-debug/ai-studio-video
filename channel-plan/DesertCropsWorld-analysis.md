@@ -121,7 +121,41 @@ Have you ever tasted <fruit>? Comment below 👇
 
 ---
 
-## 7. Video Log
+## 7. Channel setup checklist
+
+- [x] Volcano snake fruit aur bamboo paper wali videos private kar di gayin
+- [ ] Settings → Channel → Basic info: Country = Pakistan
+- [ ] Settings → Channel → Basic info: Keywords (neeche wali line)
+- [ ] Settings → Channel → Advanced: "No, it's not made for kids"
+- [ ] Settings → Channel → Feature eligibility: phone verify
+- [ ] Settings → Upload defaults: category, language, description template, tags
+- [ ] Customization → Profile → Description (neeche wala text)
+- [ ] Customization → Branding: logo (800x800), banner (2560x1440, text 1546x423 ke beech)
+- [ ] Customization → Layout: Shorts aur Popular sections
+- [ ] 2 playlists: "Desert Fruit Harvest", "Desert Farming Technology"
+- [ ] Purani AI videos par "Altered or synthetic content" = Yes
+- [ ] Clickbait wale purane titles theek karne hain
+
+**Channel keywords:**
+```
+desert farming, desert agriculture, desert crops, desert fruits, harvesting, dates harvest, cactus fruit, farming in sand, drip irrigation, thal desert, cholistan
+```
+
+**Channel description:**
+```
+Welcome to Desert Crops World 🌵
+
+Discover how fruits and crops grow in the world's driest deserts — dates, cactus fruit, pomegranates, figs, melons and more. Short, satisfying harvest videos and simple facts about desert farming, drip irrigation and turning sand into green farms.
+
+New Shorts every day at 8 PM (Pakistan time).
+Subscribe and tell us in the comments which desert fruit we should show next! 👇
+
+Note: Some videos use AI-generated visuals to illustrate desert farming.
+```
+
+---
+
+## 8. Video Log
 
 | Tareekh | Idea # | Title | Views (48 ghante) | Note |
 |---|---|---|---|---|
