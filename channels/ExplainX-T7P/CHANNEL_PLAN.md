@@ -134,7 +134,7 @@ Subscribe and never look at ordinary things the same way again.
 
 | # | Short idea | Status |
 |---|---|---|
-| 1 | The Ocean Isn't Actually Blue 🌊 | Script ready (neeche) |
+| 1 | The Ocean Isn't Actually Blue 🌊 | ✅ Video bani (29 Nov, 34s), upload baaki hai |
 | 2 | Why Do Onions Make You Cry? 🧅 | Idea |
 | 3 | Blood Is Red, So Why Do Veins Look Blue? 🩸 | Idea |
 | 4 | Why Do We Get Goosebumps? 😨 | Idea |
@@ -181,7 +181,7 @@ Pinned comment: "Earth = red sunsets, Mars = blue sunsets 🤯 What should I exp
 ## 8. Video banane ka pipeline (`tools/`)
 
 1. `tts.py`: Kokoro (free, offline) se voiceover banata hai. Voice `am_michael`, speed 0.94. Har line ki timing `timings_*.json` mein save hoti hai. Model files GitHub release `thewh1teagle/kokoro-onnx` `model-files-v1.0` se aati hain.
-2. `render.py`: PIL se 2D animation, title pop-ins aur captions (1080×1920, 30fps), ffmpeg se render.
+2. `lib.py` shared helpers (gradients, glow, titles, captions, ffmpeg writer). Har video ki apni scene file hai, jaise `ocean.py`. `render.py` purani Sunset scene file hai (us mein paths hardcoded hain). PIL se 2D animation, title pop-ins aur captions (1080×1920, 30fps), ffmpeg se render.
 3. `audio.py`: music pad, whoosh/ding/pop SFX, voice ke neeche music ducking, aur mix.
 4. Mux: `ffmpeg -i video_silent.mp4 -i mix.wav -c:v copy -c:a aac -af loudnorm=I=-14:TP=-1.5 ...`
 
@@ -204,5 +204,6 @@ ElevenLabs account mein sirf ~101 credits bache hain, jabke 35s ki voiceover ke 
 | Date | Kya hua |
 |---|---|
 | 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
+| 29 Nov 2026 | Ocean Short ki poori video bani (34s). Tools generic kiye: `tts.py` script.json leta hai, `lib.py` mein shared helpers, `ocean.py` scenes, `audio.py <dir> <dur> [ding]` |
 | 28 Nov 2026 | Sunset Short ki poori video bani (35s, Kokoro voice, code se 2D animation). Pipeline `tools/` mein hai |
 | 28 Nov 2026 | Sab videos ka audit kiya: 8 private karni hain, misleading hashtags hatane hain, setup texts tayyar kiye |

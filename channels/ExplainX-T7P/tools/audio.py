@@ -1,10 +1,11 @@
 import json, sys, numpy as np, soundfile as sf
-B=sys.argv[1]; SR=48000; DUR=35.0; n=int(SR*DUR); t=np.arange(n)/SR
+"""Music + SFX + voice mix. Usage: python3 -I audio.py <build_dir> <duration_s> [ding_at_s]"""
+B=sys.argv[1]; SR=48000; DUR=float(sys.argv[2]); n=int(SR*DUR); t=np.arange(n)/SR
 rng=np.random.default_rng(3)
-v,vsr=sf.read(f"{B}/voice_am_michael.wav")
+v,vsr=sf.read(f"{B}/voice.wav")
 v=np.interp(np.arange(int(len(v)*SR/vsr))/SR, np.arange(len(v))/vsr, v)
 voice=np.zeros(n); voice[:min(n,len(v))]=v[:n]; voice*=0.92/np.abs(voice).max()
-T=json.load(open(f"{B}/timings_am_michael.json")); STARTS=[0.0]+[x[0] for x in T[1:]]
+T=json.load(open(f"{B}/timings.json")); STARTS=[0.0]+[x[0] for x in T[1:]]
 def note(m): return 440*2**((m-69)/12)
 chords=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]  # Am F C G
 music=np.zeros(n); cl=DUR/8
@@ -37,7 +38,7 @@ W=whoosh()
 for s in STARTS[1:]: add(W, max(0,s-0.2))
 tt=np.arange(int(1.2*SR))/SR
 ding=(np.sin(2*np.pi*1318*tt)+0.5*np.sin(2*np.pi*1976*tt))*np.exp(-tt*3.5)*0.35
-dur5=STARTS[6]-STARTS[5]; add(ding, STARTS[5]+dur5*0.42)
+if len(sys.argv)>3: add(ding, float(sys.argv[3]))
 tt=np.arange(int(0.12*SR))/SR
 pop=np.sin(2*np.pi*(600-3000*tt)*tt)*np.exp(-tt*30)*0.5
 add(pop,0.1)
