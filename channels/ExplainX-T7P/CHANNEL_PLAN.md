@@ -145,7 +145,7 @@ Subscribe and never look at ordinary things the same way again.
 | 9 | Why Does Your Stomach Growl? 🍔 | Idea |
 | 10 | Why Can't You Tickle Yourself? 🤭 | Idea |
 
-**Long video idea:** "Why Sunsets Are Red, Mars Sky Is Pink, and the Ocean Is Blue" (Sky Blue Short ka long version).
+**Long video #1 (1 Dec 2026):** "Why Sunsets Are Red, Mars Sunsets Are Blue, and the Ocean Is Blue". 7:22 ki video bani (29 Nov). Script `tools/long_sunsets_lines.py` mein, scenes `tools/long_sunsets.py` mein. Chapters: 0:00 Intro, 1:21 Sky Blue, 2:44 Sunsets, 3:59 Mars, 5:05 Ocean, 6:27 Summary.
 
 ## 7. Ready scripts
 
@@ -204,6 +204,7 @@ ElevenLabs account mein sirf ~101 credits bache hain, jabke 35s ki voiceover ke 
 | Date | Kya hua |
 |---|---|
 | 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
+| 29 Nov 2026 | Long video #1 bani (7:22, 1920×1080, 22 scenes, thumbnail bhi). `lib.py` ab landscape bhi support karta hai, aur `audio.py` mein 4th arg = scene-cut times json |
 | 29 Nov 2026 | Ocean Short ki poori video bani (34s). Tools generic kiye: `tts.py` script.json leta hai, `lib.py` mein shared helpers, `ocean.py` scenes, `audio.py <dir> <dur> [ding]` |
 | 28 Nov 2026 | Sunset Short ki poori video bani (35s, Kokoro voice, code se 2D animation). Pipeline `tools/` mein hai |
 | 28 Nov 2026 | Sab videos ka audit kiya: 8 private karni hain, misleading hashtags hatane hain, setup texts tayyar kiye |

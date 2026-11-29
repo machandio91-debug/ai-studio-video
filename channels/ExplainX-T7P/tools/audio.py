@@ -23,7 +23,7 @@ for k in range(int(DUR*2)):
     music[a:a+L]+=seg[:max(0,min(L,n-a))]
 music*=0.5*(1+0.15*np.sin(2*np.pi*0.2*t))
 # duck music under voice
-envv=np.convolve(np.abs(voice),np.ones(4800)/4800,'same'); duck=1-0.45*np.clip(envv/0.05,0,1)
+_c=np.concatenate([[0],np.cumsum(np.abs(voice))]); _i=np.arange(n); envv=(_c[np.minimum(n,_i+2400)]-_c[np.maximum(0,_i-2400)])/4800; duck=1-0.45*np.clip(envv/0.05,0,1)
 music*=duck
 sfx=np.zeros(n)
 def add(x,at):
@@ -35,14 +35,15 @@ def whoosh(L=0.45):
         c=0.02+0.25*(i/m); y+=c*(w[i]-y); out[i]=y
     env=np.sin(np.pi*np.arange(m)/m)**2; return out*env*0.9
 W=whoosh()
-for s in STARTS[1:]: add(W, max(0,s-0.2))
+CUTS=json.load(open(sys.argv[4])) if len(sys.argv)>4 else STARTS[1:]  # optional: only whoosh at scene changes
+for s in CUTS: add(W, max(0,s-0.2))
 tt=np.arange(int(1.2*SR))/SR
 ding=(np.sin(2*np.pi*1318*tt)+0.5*np.sin(2*np.pi*1976*tt))*np.exp(-tt*3.5)*0.35
 if len(sys.argv)>3: add(ding, float(sys.argv[3]))
 tt=np.arange(int(0.12*SR))/SR
 pop=np.sin(2*np.pi*(600-3000*tt)*tt)*np.exp(-tt*30)*0.5
 add(pop,0.1)
-for s in STARTS[1:]: add(pop*0.6, s+0.1)
+for s in CUTS: add(pop*0.6, s+0.1)
 mix=voice+music*0.55+sfx*0.5
 mix/=max(1,np.abs(mix).max()/0.97)
 sf.write(f"{B}/mix.wav", np.stack([mix,mix],1), SR)

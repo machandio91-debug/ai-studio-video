@@ -15,7 +15,8 @@ def font(sz):
     return _font_cache[sz]
 
 
-def grad(stops, h=H, w=W):
+def grad(stops, h=None, w=None):
+    h = h or H; w = w or W
     ys = np.linspace(0, 1, h)
     out = np.zeros((h, 3))
     for c in range(3):
@@ -114,11 +115,11 @@ def make_chunks(T):
     return out
 
 
-def caption(frame, t, CHUNKS, KEY):
+def caption(frame, t, CHUNKS, KEY, y=1360, size=92, maxw=1000):
     for i, (a, b, gr) in enumerate(CHUNKS):
         nxt = CHUNKS[i + 1][0] if i + 1 < len(CHUNKS) else b + 0.3
         if a <= t < max(b, min(nxt, b + 0.35)):
-            f = font(92)
+            f = font(size)
             words = [w.upper() for w in gr]
             widths = [f.getbbox(w + " ", stroke_width=10)[2] for w in words]
             tw = sum(widths)
@@ -128,8 +129,8 @@ def caption(frame, t, CHUNKS, KEY):
             for w, wd in zip(words, widths):
                 d.text((x, 20), w, font=f, fill=YEL if w in KEY else (255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0))
                 x += wd
-            fit = min(1.0, 1000 / im.width)
-            paste(frame, im, W / 2, 1360, fit * (0.85 + 0.15 * back((t - a) / 0.15)))
+            fit = min(1.0, maxw / im.width)
+            paste(frame, im, W / 2, y, fit * (0.85 + 0.15 * back((t - a) / 0.15)))
             return
 
 
