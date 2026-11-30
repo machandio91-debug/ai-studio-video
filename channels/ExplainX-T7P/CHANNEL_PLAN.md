@@ -137,7 +137,7 @@ Subscribe and never look at ordinary things the same way again.
 | 1 | The Ocean Isn't Actually Blue 🌊 | ✅ Video bani (29 Nov, 34s), upload baaki hai |
 | 2 | Why Do Onions Make You Cry? 🧅 | ✅ Video bani (30 Nov, 37s), upload baaki hai |
 | 3 | Blood Is Red, So Why Do Veins Look Blue? 🩸 | Idea |
-| 4 | Why Do We Get Goosebumps? 😨 | Idea |
+| 4 | ~~Why Do We Get Goosebumps? 😨~~ | ❌ Cancel: owner ne ye topic doosre channel par bana diya hai (30 Nov). Is channel par nahi banana |
 | 5 | Why Is Snow White if Ice Is Clear? ❄️ | Idea |
 | 6 | Why Does Your Voice Sound Weird on Recordings? 🎙️ | Idea |
 | 7 | Why Do Cats Purr? 🐱 | Idea |
