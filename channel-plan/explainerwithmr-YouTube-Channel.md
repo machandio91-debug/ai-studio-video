@@ -547,3 +547,14 @@ Har 3 din subah 9:47 (Pakistan time) is chat me agli long video ka idea aata rah
 - **Title:** What If the Moon Disappeared? 🌙
 - **Description:** Without the Moon, Earth would change in ways you never imagined. 🌙 / New science question every day 👉 @explainerwithmr / #shorts #science #space
 - **Pinned comment:** Would you miss the Moon? 👇
+
+---
+
+## Keywords / Tags
+Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat spelling pakarne ke liye). Title, description aur hook zyada aham hain. Phir bhi daal dein, 5–8 kaafi hain.
+
+**Channel keywords** (Studio → Settings → Channel → Basic info → Keywords):
+`science` `science explained` `what if` `space` `universe` `black hole` `human body` `science shorts` `explainer` `explainer with mr`
+
+**Video #1 – Goosebumps tags:** why do we get goosebumps, goosebumps, goosebumps explained, human body facts, evolution, science shorts, explainer with mr
+**Video #2 – Moon tags:** what if the moon disappeared, moon, no moon, earth without moon, tides, space facts, science shorts, explainer with mr
