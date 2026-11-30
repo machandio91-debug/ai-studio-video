@@ -46,6 +46,7 @@ Subscribe and see how small (or big) everything really is.
 ## 3. Schedule
 
 - Roz 1 Short, **8 PM Pakistan time**
+- **Roz ek Community Post bhi hoti hai:** 1080x1080 quiz image (`tools/ss_post.py`), post ka text aur poll. Sawal aaj ki video ke topic par hota hai, jawab video mein. Post din mein (2–4 PM) lagti hai, video raat 8 PM.
 - **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
 - Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
 
@@ -92,6 +93,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 30 Nov 2026 | Roz ki Community Post shuru ki. Pehli post: 'Which star is the biggest?' |
 | 30 Nov 2026 | Topics ka risk review: #13 (countries map) cancel, #2 se sailfish hataya, risk rules add kiye |
 | 30 Nov 2026 | Roz subah ki auto-video shuru ki, aur ideas bank 15 tak badhaya |
 | 30 Nov 2026 | #1 ka music badla: naya energetic synth track (music.py) |
