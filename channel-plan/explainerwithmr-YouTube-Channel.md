@@ -558,3 +558,13 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 
 **Video #1 – Goosebumps tags:** why do we get goosebumps, goosebumps, goosebumps explained, human body facts, evolution, science shorts, explainer with mr
 **Video #2 – Moon tags:** what if the moon disappeared, moon, no moon, earth without moon, tides, space facts, science shorts, explainer with mr
+
+---
+
+## Bani hui videos ka review (Goosebumps, Moon)
+**Theek:** length 25–31s · loop ending · bare captions · original script + voiceover · sahi facts · 9:16.
+**Behtar karna hai:**
+1. Visuals emoji/cartoon level ke hain – baaqi science Shorts se simple lagte hain. Aage AI images / stock footage mix karein.
+2. Background music nahi – YouTube app me upload karte waqt "Add sound" se halka music (10–15% volume) lagayein.
+3. Awaaz ek rakhein – Goosebumps (ElevenLabs "Anass") aur Moon (Kokoro "Michael") ki awaaz alag hai. Ab se sirf Kokoro "Michael".
+4. Moon ka pehla second kamzor ("Tonight, look up…") – aage hook seedha shocking line se: "The Moon just vanished."
