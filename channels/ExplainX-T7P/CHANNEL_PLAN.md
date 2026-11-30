@@ -10,7 +10,7 @@
 
 ## 1. Niche (data se confirm hua)
 
-**"Roz ki cheezon ka chhupa hua science"**: everyday science mysteries, "Why…?" sawal.
+**Science facts: "Roz ki cheezon ka chhupa hua science"**. Har Short mein 1 fact ho, jis mein shocking claim, phir "kyun?" ka jawab, phir twist aaye. "5 facts you didn't know" jaisi list wale videos nahi banane. (30 Nov 2026: owner ne confirm kiya ke channel science facts par hi rahega.)
 
 Fantasy, story ya "what if" Shorts ko kam karna hai. Data ke hisaab se science sawal 3.5 guna zyada chalte hain.
 
@@ -144,6 +144,11 @@ Subscribe and never look at ordinary things the same way again.
 | 8 | The Sun Doesn't Turn Red at Sunset 🌅 (Sky Blue sequel) | ✅ Video bani (28 Nov), upload baaki hai |
 | 9 | Why Does Your Stomach Growl? 🍔 | Idea |
 | 10 | Why Can't You Tickle Yourself? 🤭 | Idea |
+| 11 | Bananas Are Slightly Radioactive 🍌 | Idea |
+| 12 | Honey Never Spoils (3,000-year-old honey) 🍯 | Idea |
+| 13 | Hot Water Can Freeze Faster Than Cold (sometimes) ⚡ | Idea, video mein "sometimes" aur scientists ki behes batani hai |
+| 14 | The Moon Drifts ~4 cm Away Every Year 🌙 | Idea |
+| 15 | Your Brain Uses ~20% of Your Energy 🧠 | Idea |
 
 **Long video #1 (1 Dec 2026):** "Why Sunsets Are Red, Mars Sunsets Are Blue, and the Ocean Is Blue". 7:22 ki video bani (29 Nov). Script `tools/long_sunsets_lines.py` mein, scenes `tools/long_sunsets.py` mein. Chapters: 0:00 Intro, 1:21 Sky Blue, 2:44 Sunsets, 3:59 Mars, 5:05 Ocean, 6:27 Summary.
 
