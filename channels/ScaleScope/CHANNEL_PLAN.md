@@ -1,6 +1,8 @@
 # ScaleScope — Channel Plan
 
 - **Naam:** ScaleScope (alternate, agar naam na mile: SizeShock / XScale)
+- **Handle:** @ScaleScope-l3g (30 Nov 2026). Saaf handle jaise @ScaleScopeHQ ya @ScaleScopeTV mile to badalna hai
+- **Link:** https://www.youtube.com/@ScaleScope-l3g
 - **Kahan se aaya:** ExplainX - T7P (@ExplainX-t7p, UCyrIR2Bphl0URLIiZOHSgrg) ka rebrand ya naya channel. Owner ne 30 Nov 2026 ko faisla kiya. ExplainX ka science niche owner ke doosre (growing) science channel se takra raha tha, is liye niche badla.
 - **Shuru:** 30 Nov 2026
 - **Audience:** poori duniya. Video mein bolne ki zaroorat nahi, on-screen text English mein.
@@ -69,4 +71,5 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 30 Nov 2026 | Channel bana: @ScaleScope-l3g |
 | 30 Nov 2026 | Channel ka naam ScaleScope rakha. Logo, banner, watermark, description aur keywords bane. Owner pehli video ka number batayega, tab banegi |
