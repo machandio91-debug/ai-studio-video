@@ -1,0 +1,72 @@
+# ScaleScope — Channel Plan
+
+- **Naam:** ScaleScope (alternate, agar naam na mile: SizeShock / XScale)
+- **Kahan se aaya:** ExplainX - T7P (@ExplainX-t7p, UCyrIR2Bphl0URLIiZOHSgrg) ka rebrand ya naya channel. Owner ne 30 Nov 2026 ko faisla kiya. ExplainX ka science niche owner ke doosre (growing) science channel se takra raha tha, is liye niche badla.
+- **Shuru:** 30 Nov 2026
+- **Audience:** poori duniya. Video mein bolne ki zaroorat nahi, on-screen text English mein.
+
+## 1. Niche
+
+**Comparison / Scale animations: "The world, compared."**
+Size, speed, depth, height, age, number. Ek video mein ek comparison ho jo zoom, race ya bars se dikhaya jaye.
+
+- Har video 20–30 second ki vertical Short
+- **Voice nahi hogi.** Sirf music, SFX aur bada on-screen text
+- Aakhir mein twist ho ("…and this one is still growing"), aur loop ending
+- **Data 100% sahi hona chahiye.** Har number ka source note karna hai (NASA, Guinness, Britannica, Wikipedia). Ghalat number se comments mein trust jata hai.
+- Science facts wale "Why…?" explainer **nahi** banane. Woh owner ke doosre science channel ka kaam hai, aur dono channels mein takkar nahi honi chahiye.
+
+## 2. Branding (`branding/`)
+
+- `logo_800.png`: kaala gola, peeli ruler ring aur 3 badhte bars
+- `banner_2048x1152.png`: "HOW BIG? HOW FAST? HOW DEEP? / THE WORLD, COMPARED. / New comparison Shorts every day"
+- `watermark_150.png`: logo ka chhota version
+- Rang: peela `#FFCC00` aur kaala `#0E0E12`. ExplainX ke neele se alag hai.
+- Generator: `channels/ExplainX-T7P/tools/branding_scalescope.py`
+
+**Channel description:**
+```
+How big is the biggest star? How deep is the ocean, really? How fast is the fastest animal? 🌍📏
+
+ScaleScope shows you the world, compared, in under 30 seconds.
+No talking. Just jaw-dropping comparisons you'll want to replay.
+
+📊 New comparison Shorts every day
+
+Subscribe and see how small (or big) everything really is.
+
+👇 Comment what we should compare next!
+```
+
+**Keywords:**
+`scale comparison, size comparison, comparison, how big, how fast, how deep, universe size comparison, animal speed comparison, ocean depth, tallest buildings, biggest animals, data visualization, scalescope`
+
+## 3. Schedule
+
+- Roz 1 Short, **8 PM Pakistan time**
+- Roz subah ~8:41 AM (Pakistan time) chat mein reminder aata hai
+- Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
+
+## 4. Ideas bank
+
+| # | Idea | Status |
+|---|---|---|
+| 1 | 🌍☀️ Earth vs the biggest star ever found (zoom out) | Idea |
+| 2 | 🐆 Fastest animals race (cheetah, falcon, sailfish, human) | Idea |
+| 3 | 🌊 How deep is the ocean really? (Titanic, submarine, Mariana Trench) | Idea |
+| 4 | 🏙️ Tallest buildings race 1900 → 2026 | Idea |
+| 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea |
+
+## 5. QA checklist
+
+ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) yahan bhi lagti hai, saath mein ye:
+- Har number ka source likha ho
+- Text bada ho aur 1 second mein parha ja sake (bina voice ke yehi sab kuch hai)
+- Har 2–3 second mein kuch naya dikhe: naya object, zoom ya number
+- Pehle frame mein sawal ho ("How big is the biggest star?")
+
+## 6. Progress log
+
+| Date | Kya hua |
+|---|---|
+| 30 Nov 2026 | Channel ka naam ScaleScope rakha. Logo, banner, watermark, description aur keywords bane. Owner pehli video ka number batayega, tab banegi |
