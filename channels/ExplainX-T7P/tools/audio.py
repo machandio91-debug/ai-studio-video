@@ -22,6 +22,12 @@ for k in range(int(DUR*2)):
     seg=np.sin(2*np.pi*note(m)*tt)*np.exp(-tt*7)*0.07
     music[a:a+L]+=seg[:max(0,min(L,n-a))]
 music*=0.5*(1+0.15*np.sin(2*np.pi*0.2*t))
+import os
+if os.path.exists(f"{B}/music.wav"):  # use the full synth track (music.py) instead of the soft pad
+    mm,msr=sf.read(f"{B}/music.wav")
+    mm=mm.mean(1) if mm.ndim>1 else mm
+    mm=np.interp(np.arange(n)/SR*msr, np.arange(len(mm)), mm)
+    music=mm*1.6
 # duck music under voice
 _c=np.concatenate([[0],np.cumsum(np.abs(voice))]); _i=np.arange(n); envv=(_c[np.minimum(n,_i+2400)]-_c[np.maximum(0,_i-2400)])/4800; duck=1-0.45*np.clip(envv/0.05,0,1)
 music*=duck

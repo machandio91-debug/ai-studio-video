@@ -70,11 +70,13 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 - Text bada ho aur 1 second mein parha ja sake (bina voice ke yehi sab kuch hai)
 - Har 2–3 second mein kuch naya dikhe: naya object, zoom ya number
 - Pehle frame mein sawal ho ("How big is the biggest star?")
+- **Music bharpoor ho.** Owner ne 30 Nov ko kaha ke pehle wala soft pad "na ke barabar" tha. Ab `tools/music.py` use hota hai: 124 BPM, drums, sidechained bass, supersaw chords, arp, aur sab se bade reveal se pehle riser aur drop. Video ke `<build>/music.wav` mein rakho, phir `audio.py` khud use kar leta hai. Music ki RMS ~-8 dB rakhni hai, aur breakdown/drop video ke beats ke saath align hone chahiye.
 
 ## 6. Progress log
 
 | Date | Kya hua |
 |---|---|
+| 30 Nov 2026 | #1 ka music badla: naya energetic synth track (music.py) |
 | 30 Nov 2026 | Pehli video bani: Earth vs biggest stars (29s, music only, loop). Safe zone ke liye BASE 1200 kiya |
 | 30 Nov 2026 | ScaleScope naya channel hai. Owner ExplainX ki saari videos private karega |
 | 30 Nov 2026 | Channel bana: @ScaleScope-l3g |
