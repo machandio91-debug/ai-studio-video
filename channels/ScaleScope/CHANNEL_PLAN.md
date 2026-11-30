@@ -46,7 +46,7 @@ Subscribe and see how small (or big) everything really is.
 ## 3. Schedule
 
 - Roz 1 Short, **8 PM Pakistan time**
-- Roz subah ~8:41 AM (Pakistan time) chat mein reminder aata hai
+- **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
 - Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
 
 ## 4. Ideas bank
@@ -58,6 +58,16 @@ Subscribe and see how small (or big) everything really is.
 | 3 | 🌊 How deep is the ocean really? (Titanic, submarine, Mariana Trench) | Idea |
 | 4 | 🏙️ Tallest buildings race 1900 → 2026 | Idea |
 | 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea |
+| 6 | 🪐 All planets size comparison (Mercury → Jupiter, then the Sun) | Idea |
+| 7 | 🏔️ Tallest mountains: Everest vs Mauna Kea vs Olympus Mons (Mars) | Idea |
+| 8 | 🌳 Tallest trees vs Statue of Liberty vs Big Ben | Idea |
+| 9 | 🚀 Fastest things ever made (car, jet, rocket, Parker Solar Probe) | Idea |
+| 10 | 🌙 Biggest moons in the Solar System vs Earth's Moon | Idea |
+| 11 | 🕳️ Deepest holes ever dug (Kola Superdeep vs mines vs ocean) | Idea |
+| 12 | 🔊 Loudest sounds (whisper → jet → rocket launch → Krakatoa) | Idea |
+| 13 | 🗺️ Biggest countries by area (true size) | Idea |
+| 14 | 🐋 Smallest to biggest: virus → cell → ant → human → blue whale | Idea |
+| 15 | ✈️ Biggest aircraft ever built | Idea |
 
 ## 4b. Data sources
 
@@ -76,6 +86,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 30 Nov 2026 | Roz subah ki auto-video shuru ki, aur ideas bank 15 tak badhaya |
 | 30 Nov 2026 | #1 ka music badla: naya energetic synth track (music.py) |
 | 30 Nov 2026 | Pehli video bani: Earth vs biggest stars (29s, music only, loop). Safe zone ke liye BASE 1200 kiya |
 | 30 Nov 2026 | ScaleScope naya channel hai. Owner ExplainX ki saari videos private karega |
