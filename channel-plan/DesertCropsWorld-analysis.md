@@ -121,6 +121,27 @@ Have you ever tasted <fruit>? Comment below 👇
 
 ---
 
+## 6b. Daily Shorts calendar (roz 1 Short, 8 PM PKT)
+
+| Tareekh | Video | Status |
+|---|---|---|
+| 30 Nov | #1 Dates Harvest | ✅ Bani hui (final-v3) |
+| 1 Dec | #2 Cutting Open a Desert Cactus Fruit | ⬜ |
+| 2 Dec | #3 Watermelon Growing in Pure Sand | ⬜ |
+| 3 Dec | #4 Why Desert Farms Look Like Circles | ⬜ |
+| 4 Dec | #5 Pomegranate Harvest in 50°C Heat | ⬜ |
+| 5 Dec | #6 Fig Harvest From a Desert Tree | ⬜ |
+| 6 Dec | #7 Before vs After: Sand to Green Farm + **Long L1** | ⬜ |
+| 7 Dec | #8 Two Desert Fruits, Which Would You Eat? | ⬜ |
+| 8 Dec | #9 Melon Harvest in the Desert | ⬜ |
+| 9 Dec | #10 How Jojoba Oil Comes From a Desert Plant | ⬜ |
+| 10 Dec | Naye 10 ideas (analytics dekh kar) | ⬜ |
+
+**Kaam ka tareeqa:** ek din pehle video banao (ek sitting mein 2-3 videos bana lo), YouTube par Schedule karo 8 PM.
+Har video: script + Canva AI clips (asli harkat) + Kokoro voice-over + text → final MP4 + title/description.
+
+---
+
 ## 7. Channel setup checklist
 
 - [x] Volcano snake fruit aur bamboo paper wali videos private kar di gayin
