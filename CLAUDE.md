@@ -11,4 +11,5 @@ When the owner asks for a video:
 - Every script gives: title, timestamped visual + voiceover table, loop ending, pinned comment.
 - Prefer ideas from the plan's ideas bank, and mark them done once made.
 - If the owner shares new analytics, update the plan's snapshot, top content and progress log, then adjust the strategy.
+- Before handing over a video, check it against the plan's "Algorithm/QA checklist" and tell the owner about any problem.
 - Commit the updated plan after each session so the next chat continues from it.

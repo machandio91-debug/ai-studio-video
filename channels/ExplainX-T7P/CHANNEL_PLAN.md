@@ -187,6 +187,20 @@ Pinned comment: "Earth = red sunsets, Mars = blue sunsets 🤯 What should I exp
 
 ElevenLabs account mein sirf ~101 credits bache hain, jabke 35s ki voiceover ke liye ~481 chahiye. Is liye Kokoro use kiya.
 
+## 8b. Algorithm/QA checklist (har video se pehle)
+
+- **Shorts safe zone:** captions aur text y ≈ 250–1450 (1920 mein) ke beech hone chahiye. Neeche ~450px YouTube ka title, channel naam aur description dhak leta hai. Right side x > 900 par like/comment buttons hain. (Onion Short mein captions 1560 par the, 30 Nov ko 1380 par fix kiye.)
+- **Short ki length:** 25–35 second. Retention % jitni zyada, utna push. Sky Blue (23s) 61% par chali thi.
+- **Pehle 2 second:** claim aur visual dono. Koi intro nahi.
+- **Har 2–4 second mein** visual change ho (naya element, zoom ya title).
+- **Loop:** aakhri frame aur line pehle frame se jude.
+- **Voice:** sab se bada risk. Kokoro AI voice robotic lag sakti hai, jis se log swipe karte hain. Behtar options: owner ki apni awaaz, ya ElevenLabs credits.
+- **Inauthentic content (YPP):** ek hi template baar baar use karne se monetization ke waqt "mass-produced" lag sakta hai. Scenes, rang aur format badalte raho, aur owner ki apni awaaz/personality laao.
+- **AI disclosure:** cartoon/2D explainer mein "altered or synthetic content" label zaroori nahi, kyunke ye realistic footage nahi hai. Realistic AI insaan ya jagah ho to label lagana hai.
+- **Music:** khud ka synth hai, is liye copyright claim nahi aayega.
+- **Facts:** har claim sahi ho. Ghalat fact se comments mein trust jata hai.
+- **Long video:** pehle 30 second mein hook aur preview, har 60–90 second par naya "but here's the thing" moment, aur 15s end screen.
+
 ## 9. Video audit (28 Nov 2026)
 
 **Rakhni hain (niche ke andar):** Sky Blue (1,074), Stars in Day (32), Doorway Effect (1), Phone 20% Cold, Train Tracks, Bronze Jar, Japan Paid-to-Do-Nothing Room (ye borderline hai, aage is tarah ki video nahi banani).

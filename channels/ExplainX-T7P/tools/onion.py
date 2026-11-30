@@ -191,7 +191,7 @@ def frame_at(t):
     f = scene_img(i, t - STARTS[i])
     if i > 0 and t - STARTS[i] < 0.2:
         f = Image.blend(scene_img(i - 1, t - STARTS[i - 1]), f, (t - STARTS[i]) / 0.2)
-    caption(f, t, CHUNKS, KEY, y=1560)
+    caption(f, t, CHUNKS, KEY, y=1380)
     return f.convert("RGB")
 
 
