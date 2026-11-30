@@ -528,3 +528,22 @@ Har 3 din subah 9:47 (Pakistan time) is chat me agli long video ka idea aata rah
 - **Tags:** what if earth was a cube, cube earth, gravity explained, science explained, what if, space, explainer with mr
 - **Playlists:** Full Science Explainers 🎬 + Space & Planets 🪐
 - **Upload ke baad:** "What If Earth Was a Cube? 🌍" Short me yeh video Related video me lagayein.
+
+---
+
+## Daily Shorts plan (30 Nov 2026 se)
+- Roz subah **9:23 (PKT)** is chat me aaj ka Short aata hai (scheduled task): script, visuals, title, description, pinned comment.
+- Upload roz **7 PM PKT**.
+- Har 3 din subah **9:47** long video ka reminder alag se aata hai.
+
+### Video #2 – What If the Moon Disappeared? 🌙 (Space, ~28 sec)
+- **Script (English voiceover):**
+  - Tonight, look up... and imagine the Moon is gone. *(raat ka aasman, chaand fade out)*
+  - First, nights get darker than anything you've ever seen. *(shehar ke upar ghup andhera)*
+  - Then the oceans change. Tides shrink to about a third, because only the Sun is pulling. *(lehrein chhoti hoti hui)*
+  - And the scariest part: the Moon keeps Earth's tilt steady. *(Earth apne axis par)*
+  - Without it, our planet could slowly wobble, and seasons could go wild over millions of years. *(Earth dagmagati hui, baraf aur registan)*
+  - So tonight... look up, and thank the Moon. *(chaand wapas aata hai → loop)*
+- **Title:** What If the Moon Disappeared? 🌙
+- **Description:** Without the Moon, Earth would change in ways you never imagined. 🌙 / New science question every day 👉 @explainerwithmr / #shorts #science #space
+- **Pinned comment:** Would you miss the Moon? 👇
