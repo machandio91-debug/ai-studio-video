@@ -568,3 +568,9 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 2. Background music nahi – YouTube app me upload karte waqt "Add sound" se halka music (10–15% volume) lagayein.
 3. Awaaz ek rakhein – Goosebumps (ElevenLabs "Anass") aur Moon (Kokoro "Michael") ki awaaz alag hai. Ab se sirf Kokoro "Michael".
 4. Moon ka pehla second kamzor ("Tonight, look up…") – aage hook seedha shocking line se: "The Moon just vanished."
+
+---
+
+## Setup status (30 Nov 2026)
+✅ Setup complete: branding (logo, banner 8 PM, watermark), naam, description, keywords, phone verify, upload defaults, 14 Shorts ke title/description, playlists, doosre channels ke naam hataye.
+⏳ Baaqi: vidIQ me sahi channel (UCaX29IYNyTNYiLlyiwRW2Ug) connect karna – baad me.
