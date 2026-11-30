@@ -97,7 +97,7 @@ ExplainX breaks down the hidden science behind everyday things, in 30 seconds or
 No boring lectures. Just "wait, WHAT?" moments you'll want to share.
 
 🔬 New Science Shorts every day
-🎬 Deep-dive explainer every week
+🎬 Deep-dive explainer every 3 days
 
 Subscribe and never look at ordinary things the same way again.
 
