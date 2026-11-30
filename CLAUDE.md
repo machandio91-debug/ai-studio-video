@@ -9,6 +9,7 @@ When the owner asks for a video:
 - Reply in Roman Urdu. Write on-screen text, titles and descriptions in English.
 - Stay in the niche: comparison / scale animations ("The world, compared"). No voiceover; music, SFX and big on-screen text. 20–30 second vertical Shorts with a loop ending.
 - Every number must be correct. Note its source in the plan.
+- Avoid anything risky (owner's standing request): no politics, religion, war, disputed borders/maps, real people, brand logos or other people's footage/music; drop or mark "~ estimated" any disputed number. When unsure, skip the item and tell the owner.
 - Do not make "Why…?" science-fact explainers here: that is the owner's other science channel.
 - Prefer ideas from the plan's ideas bank, and mark them done once made.
 - If the owner shares new analytics, update the plan and adjust the strategy.
