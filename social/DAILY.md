@@ -35,7 +35,7 @@ Audience: USA, English. Pages and Windsor.ai account ids are in `pages.json`.
      (`00:00Z` next day in winter/EST, `23:00Z` same day in summer/EDT).
      If that time is less than 15 minutes away, use now + 30 minutes.
 7. Commit any new content file and push to `ccr-08bb17e9-dfrq1c`. Do not commit `out/`.
-8. Report: the 4 post ids and their scheduled time.
+8. Report: the 3 post ids and their scheduled time.
 
 Upload photos the same day they are posted: Facebook deletes unused uploaded photos after ~24 hours.
 ## Reel steps (Science Wonders; run once per day at about 6:45 PM ET)
