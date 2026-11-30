@@ -135,7 +135,7 @@ Subscribe and never look at ordinary things the same way again.
 | # | Short idea | Status |
 |---|---|---|
 | 1 | The Ocean Isn't Actually Blue 🌊 | ✅ Video bani (29 Nov, 34s), upload baaki hai |
-| 2 | Why Do Onions Make You Cry? 🧅 | Idea |
+| 2 | Why Do Onions Make You Cry? 🧅 | ✅ Video bani (30 Nov, 37s), upload baaki hai |
 | 3 | Blood Is Red, So Why Do Veins Look Blue? 🩸 | Idea |
 | 4 | Why Do We Get Goosebumps? 😨 | Idea |
 | 5 | Why Is Snow White if Ice Is Clear? ❄️ | Idea |
@@ -204,6 +204,7 @@ ElevenLabs account mein sirf ~101 credits bache hain, jabke 35s ki voiceover ke 
 | Date | Kya hua |
 |---|---|
 | 28 Nov 2026 | Pehla analysis kiya, niche confirm hua (everyday science), plan bana aur Ocean Short ka script likha |
+| 30 Nov 2026 | Onion Short bani (37s), `tools/onion.py` |
 | 29 Nov 2026 | Long video #1 bani (7:22, 1920×1080, 22 scenes, thumbnail bhi). `lib.py` ab landscape bhi support karta hai, aur `audio.py` mein 4th arg = scene-cut times json |
 | 29 Nov 2026 | Ocean Short ki poori video bani (34s). Tools generic kiye: `tts.py` script.json leta hai, `lib.py` mein shared helpers, `ocean.py` scenes, `audio.py <dir> <dur> [ding]` |
 | 28 Nov 2026 | Sunset Short ki poori video bani (35s, Kokoro voice, code se 2D animation). Pipeline `tools/` mein hai |
