@@ -4,7 +4,7 @@ B=sys.argv[1]; SR=48000; DUR=float(sys.argv[2]); n=int(SR*DUR); t=np.arange(n)/S
 rng=np.random.default_rng(3)
 v,vsr=sf.read(f"{B}/voice.wav")
 v=np.interp(np.arange(int(len(v)*SR/vsr))/SR, np.arange(len(v))/vsr, v)
-voice=np.zeros(n); voice[:min(n,len(v))]=v[:n]; voice*=0.92/np.abs(voice).max()
+voice=np.zeros(n); voice[:min(n,len(v))]=v[:n]; voice*=0.92/max(np.abs(voice).max(),1e-9)  # silent voice.wav allowed (music-only videos)
 T=json.load(open(f"{B}/timings.json")); STARTS=[0.0]+[x[0] for x in T[1:]]
 def note(m): return 440*2**((m-69)/12)
 chords=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]  # Am F C G

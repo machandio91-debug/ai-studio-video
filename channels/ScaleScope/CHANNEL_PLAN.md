@@ -53,11 +53,15 @@ Subscribe and see how small (or big) everything really is.
 
 | # | Idea | Status |
 |---|---|---|
-| 1 | 🌍☀️ Earth vs the biggest star ever found (zoom out) | Idea |
+| 1 | 🌍☀️ Earth vs the biggest stars (nested zoom out) | ✅ Video bani (30 Nov, 29s), `tools/ss_stars.py` |
 | 2 | 🐆 Fastest animals race (cheetah, falcon, sailfish, human) | Idea |
 | 3 | 🌊 How deep is the ocean really? (Titanic, submarine, Mariana Trench) | Idea |
 | 4 | 🏙️ Tallest buildings race 1900 → 2026 | Idea |
 | 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea |
+
+## 4b. Data sources
+
+**#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
 ## 5. QA checklist
 
@@ -71,6 +75,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 30 Nov 2026 | Pehli video bani: Earth vs biggest stars (29s, music only, loop). Safe zone ke liye BASE 1200 kiya |
 | 30 Nov 2026 | ScaleScope naya channel hai. Owner ExplainX ki saari videos private karega |
 | 30 Nov 2026 | Channel bana: @ScaleScope-l3g |
 | 30 Nov 2026 | Channel ka naam ScaleScope rakha. Logo, banner, watermark, description aur keywords bane. Owner pehli video ka number batayega, tab banegi |
