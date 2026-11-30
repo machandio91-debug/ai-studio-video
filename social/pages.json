@@ -1,0 +1,10 @@
+{
+  "science": {"name": "Science Wonders", "account": "1434080956460712", "theme": "science", "kicker": "DID YOU KNOW?", "footer": "Follow Science Wonders for daily science",
+              "tags": "#ScienceWonders #Science #ScienceFacts #DidYouKnow #STEM"},
+  "nature":  {"name": "Nature & Wildlife World", "account": "1398802116655644", "theme": "nature", "kicker": "WILDLIFE FACT", "footer": "Follow Nature & Wildlife World for daily wild facts",
+              "tags": "#NatureAndWildlifeWorld #Wildlife #Animals #Nature #AnimalFacts"},
+  "desert":  {"name": "Desert Crops World", "account": "1477202688800029", "theme": "desert", "kicker": "DESERT CROPS", "footer": "Follow Desert Crops World for daily growing facts",
+              "tags": "#DesertCropsWorld #DesertFarming #Agriculture #Gardening #GrowYourOwn"},
+  "rooms":   {"name": "Revamped Rooms", "account": "995996346934387", "theme": "rooms", "kicker": "DESIGN TIP", "footer": "Follow Revamped Rooms for daily home ideas",
+              "tags": "#RevampedRooms #InteriorDesign #HomeDecor #HomeMakeover #DecorTips"}
+}
