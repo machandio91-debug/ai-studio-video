@@ -107,7 +107,7 @@ Channel **mara hua nahi hai** – YouTube aap ke Shorts ko test kar raha hai (ha
 - [ ] **Channel name** short aur yaad rehne wala, niche se related (e.g. "WhatIf Lab", "Curious Cosmos" – apna original naam chunein, check karein ke koi aur bara channel same naam na ho).
 - [ ] **Handle** (@name) name se match kare.
 - [ ] **Profile picture:** simple logo/character, chhote size pe bhi saaf dikhe.
-- [ ] **Banner:** "Har hafte naya What-If 🌍 | Science jo dimagh hila de" + upload schedule (e.g. "Roz 7 PM").
+- [ ] **Banner:** "Har hafte naya What-If 🌍 | Science jo dimagh hila de" + upload schedule (e.g. "Roz 8 PM").
 - [ ] **Channel description** (pehli 2 lines me keywords): *"What if Earth was a cube? What if the Sun vanished? Har roz ek naya science 'what if' – simple, short aur mazedaar."*
 - [ ] **Links:** Instagram / TikTok jahan Shorts cross-post hon.
 
@@ -335,7 +335,7 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 | Pinned comment | Ek sawal: "Aap ke saath kab hota hai? 👇" / "Agla What-If kya ho? 👇" |
 | Playlist | Har Short sahi playlist me |
 | Settings | Not made for kids · Science & Technology · AI content ho to "Altered content: Yes" |
-| Upload time | Roz ek hi waqt (jaise 7 PM Pakistan time) |
+| Upload time | Roz ek hi waqt (jaise 8 PM Pakistan time) |
 
 ### Long videos
 | Cheez | Rule |
@@ -389,9 +389,9 @@ Pakki tashkhees ke liye har Short ka yeh data chahiye:
 **Channel name:** Explainer With MR
 
 **Channel description:**
-> Every day, one mind-bending science question. What if Earth was a cube? Why do we yawn? What happens if the Sun disappears? Short, simple and fun science explained in under a minute. New Short every day at 7 PM (PKT). Subscribe and stay curious! 🌍
+> Every day, one mind-bending science question. What if Earth was a cube? Why do we yawn? What happens if the Sun disappears? Short, simple and fun science explained in under a minute. New Short every day at 8 PM (PKT). Subscribe and stay curious! 🌍
 
-**Banner text:** Explainer With MR · One Science Question Every Day · New Shorts Daily 7 PM
+**Banner text:** Explainer With MR · One Science Question Every Day · New Shorts Daily 8 PM
 
 **Upload default description:**
 > New science question every day 👉 @explainerwithmr
@@ -533,7 +533,7 @@ Har 3 din subah 9:47 (Pakistan time) is chat me agli long video ka idea aata rah
 
 ## Daily Shorts plan (30 Nov 2026 se)
 - Roz subah **9:23 (PKT)** is chat me aaj ka Short aata hai (scheduled task): script, visuals, title, description, pinned comment.
-- Upload roz **7 PM PKT**.
+- Upload roz **8 PM PKT**.
 - Har 3 din subah **9:47** long video ka reminder alag se aata hai.
 
 ### Video #2 – What If the Moon Disappeared? 🌙 (Space, ~28 sec)
