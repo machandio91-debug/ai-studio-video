@@ -593,3 +593,9 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 
 ### Long Video #2 – Why Do We Yawn? The Real Reason (5:08) – 1 Dec 2026
 Script + upload text: `long-video-2-yawn-script.md` · Video: `videos/yawn_long_final.mp4`
+
+### Community post – Goosebumps Short (1 Dec 2026)
+Type: Poll
+> 🥶 Your body still thinks you're a wild animal… When do YOU get goosebumps?
+> Options: When I'm cold ❄️ / Listening to music 🎵 / Watching a scary movie 😱 / During an epic movie scene 🎬
+> Watch why it happens 👉 "Why Do We Get Goosebumps? 🥶" [paste Short link]
