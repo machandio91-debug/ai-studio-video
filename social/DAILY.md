@@ -56,3 +56,13 @@ Reels cannot be scheduled on Facebook: they publish as soon as they are created,
    `description` = the science caption from `out/manifest.json` (run `node render.js` to build it) plus ` #Reels`.
 7. Report the Reel post id.
 
+
+## Windsor.ai trial watch (owner's rule)
+
+The Windsor.ai account is on a Trial plan. If any Windsor.ai call fails because of the plan, trial,
+subscription or billing (or `get_current_user` no longer shows an active plan), stop posting and report exactly:
+
+> Windsor.ai ka trial khatam ho gaya hai, posting ruk gayi hai. Plan le lein, phir main dobara chala doonga.
+
+Send it as a push notification, and also with `send_message` to session `session_011WWKKwwE5LyxL2EdmPL51G`
+(the owner's setup chat) if that tool is available. The owner will renew it themselves.
