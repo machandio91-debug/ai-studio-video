@@ -599,3 +599,5 @@ Type: Poll
 > 🥶 Your body still thinks you're a wild animal… When do YOU get goosebumps?
 > Options: When I'm cold ❄️ / Listening to music 🎵 / Watching a scary movie 😱 / During an epic movie scene 🎬
 > Watch why it happens 👉 "Why Do We Get Goosebumps? 🥶" [paste Short link]
+
+**Faisla (1 Dec 2026):** Aage se Community polls **bina picture** ke (simple text Poll) honge.
