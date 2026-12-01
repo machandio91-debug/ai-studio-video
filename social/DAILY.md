@@ -46,7 +46,8 @@ Reels cannot be scheduled on Facebook: they publish as soon as they are created,
 2. Voiceover (free, offline Kokoro; the environment setup script installs it to /opt/kokoro):
    `python3 voice.py content/<file>.json <today> out/<today>_voice.wav`
    If Kokoro is missing, run the environment setup commands first (pip install kokoro-onnx soundfile + model download).
-   If the voiceover still cannot be made, skip it: run reel.js without the wav argument (silent Reel) and say so in the report.
+   The voiceover is REQUIRED (the user's rule). If it still cannot be made, do NOT post a silent Reel:
+   stop, post nothing for Science Wonders that day, and report the exact error.
 3. `node reel.js content/<file>.json <today> out/<today>_voice.wav` → `out/<today>_science_reel.mp4` (1080x1920, 30fps).
 4. Host it: Orshot `orshot_create_upload_url` (kind video, contentType video/mp4) → `curl -sS -f -X PUT --data-binary @out/<today>_science_reel.mp4 -H 'Content-Type: video/mp4' '<uploadUrl>'`
    → `orshot_confirm_upload` with the key → public `directUrl` on storage.orshot.com.
