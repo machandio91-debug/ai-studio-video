@@ -608,3 +608,5 @@ Type: Poll
 - Captions safe area me, kata hua text nahi (contact sheet dekh kar)
 - Facts check · title ≤50 chars (Short) · 3 hashtags · tags · pinned comment
 - Long video: chapters, thumbnail 1280×720, .srt subtitles, end screen
+
+**Note (1 Dec 2026):** Long Video #2 – Why Do We Yawn? – **uploaded**. Aage se har video QA checklist (awaaz -14/-16 LUFS, kata text, size, facts) poori karke hi user ko di jaayegi.
