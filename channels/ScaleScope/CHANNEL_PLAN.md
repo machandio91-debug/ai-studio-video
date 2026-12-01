@@ -46,7 +46,7 @@ Subscribe and see how small (or big) everything really is.
 ## 3. Schedule
 
 - Roz 1 Short, **8 PM Pakistan time**
-- **Roz ek Community Post bhi hoti hai:** 1080x1080 quiz image (`tools/ss_post.py`), post ka text aur poll. Sawal aaj ki video ke topic par hota hai, jawab video mein. Post din mein (2–4 PM) lagti hai, video raat 8 PM.
+- **Roz ek Community Post bhi hoti hai:** 1080x1080 quiz image (`tools/ss_post.py`), post ka text aur poll. **Poll mein hamesha 3 options** (owner ki pasand, 1 Dec), aur image mein bhi wohi 3. Sawal aaj ki video ke topic par hota hai, jawab video mein. Post din mein (2–4 PM) lagti hai, video raat 8 PM.
 - **Schedule ek din aage hai:** subah jo video/post banti hai, woh AGLE din upload hoti hai. 1 Dec: Stars video + Stars post. 2 Dec: Fastest Animals (1 Dec subah banegi). Isi tarah aage.
 - **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
 - Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
@@ -96,6 +96,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 1 Dec 2026 | Poll 3 options ka kiya, post_01 aur post_02 dobara bani |
 | 1 Dec 2026 (subah) | Auto-run: #2 Fastest animals video + post bani (upload 2 Dec). ss_post.py mein emoji support add kiya |
 | 1 Dec 2026 (raat 1 baje PKT) | Schedule ek din aage kiya: subah ki video agle din upload hogi |
 | 30 Nov 2026 | Roz ki Community Post shuru ki. Pehli post: 'Which star is the biggest?' |
