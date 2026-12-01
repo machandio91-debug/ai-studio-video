@@ -5,7 +5,8 @@
 - **Link:** https://www.youtube.com/@ScaleScope-l3g
 - **Kahan se aaya:** ExplainX - T7P (@ExplainX-t7p, UCyrIR2Bphl0URLIiZOHSgrg) ka rebrand ya naya channel. Owner ne 30 Nov 2026 ko faisla kiya. ExplainX ka science niche owner ke doosre (growing) science channel se takra raha tha, is liye niche badla.
 - **Shuru:** 30 Nov 2026
-- **Audience:** poori duniya. Video mein bolne ki zaroorat nahi, on-screen text English mein.
+- **Audience:** main target **USA** hai (owner ne 1 Dec ko kaha), saath mein poori duniya. Saara content English mein hai. Units mein km/h ke saath mph aur m ke saath ft bhi dikhane hain jahan munasib ho.
+- **Country of residence** setting mein owner ka asal mulk hi rehna chahiye. Audience USA hone ka matlab country USA likhna nahi hai.
 
 ## 1. Niche
 
@@ -45,8 +46,8 @@ Subscribe and see how small (or big) everything really is.
 
 ## 3. Schedule
 
-- Roz 1 Short, **8 PM Pakistan time**
-- **Roz ek Community Post bhi hoti hai:** 1080x1080 quiz image (`tools/ss_post.py`), post ka text aur poll. **Poll mein hamesha 3 options** (owner ki pasand, 1 Dec), aur image mein bhi wohi 3. Sawal aaj ki video ke topic par hota hai, jawab video mein. Post din mein (2–4 PM) lagti hai, video raat 8 PM.
+- Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
+- **Roz ek Community Post bhi hoti hai:** 1080x1080 quiz image (`tools/ss_post.py`), post ka text aur poll. **Poll mein hamesha 3 options** (owner ki pasand, 1 Dec), aur image mein bhi wohi 3. Sawal aaj ki video ke topic par hota hai, jawab video mein. Post 7 PM PKT, video 10 PM PKT (USA ke hisaab se).
 - **Schedule ek din aage hai:** subah jo video/post banti hai, woh AGLE din upload hoti hai. 1 Dec: Stars video + Stars post. 2 Dec: Fastest Animals (1 Dec subah banegi). Isi tarah aage.
 - **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
 - Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
@@ -96,6 +97,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 1 Dec 2026 | USA audience: upload ka waqt post 7 PM / video 10 PM PKT kiya, mph/ft units add karne ka rule |
 | 1 Dec 2026 | Poll 3 options ka kiya, post_01 aur post_02 dobara bani |
 | 1 Dec 2026 (subah) | Auto-run: #2 Fastest animals video + post bani (upload 2 Dec). ss_post.py mein emoji support add kiya |
 | 1 Dec 2026 (raat 1 baje PKT) | Schedule ek din aage kiya: subah ki video agle din upload hogi |
