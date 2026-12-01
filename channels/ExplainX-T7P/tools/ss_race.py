@@ -60,7 +60,7 @@ def race_frame(t_race, show_results):
         if show_results and t_race >= finish_time(v):
             place = order.index((name, _, v)) + 1
             col = YELLOW if place == 1 else WHITE
-            paste(img, text_img([f"#{place}  {v:g} km/h"], 40, [col], 6), X1 - 170, y - 70)
+            paste(img, text_img([f"#{place}  {v * 0.621371:.0f} mph | {v:g} km/h"], 36, [col], 6), X1 - 200, y - 70)
     return img
 
 
@@ -76,8 +76,8 @@ def dive_frame(t):
     bx = W / 2 - BIRD.width / 2 + 12 * math.sin(t * 20); by = 760 - BIRD.height / 2
     img.alpha_composite(BIRD, (int(bx), int(by)))
     v = 389 * ease(t / 3.0)
-    paste(img, text_img([f"{v:,.0f} km/h"], 130, [YELLOW], 12), W / 2, 1180, 1 + 0.04 * math.sin(t * 30) * (t < 3))
-    paste(img, text_img(["IN A DIVE"], 60, [WHITE], 8), W / 2, 1310)
+    paste(img, text_img([f"{v * 0.621371:,.0f} mph"], 130, [YELLOW], 12), W / 2, 1150, 1 + 0.04 * math.sin(t * 30) * (t < 3))
+    paste(img, text_img([f"{v:,.0f} km/h  IN A DIVE"], 56, [WHITE], 8), W / 2, 1290)
     return img
 
 
@@ -94,7 +94,7 @@ def bars_frame(t):
         e = EMO_SMALL[name]
         img.alpha_composite(e, (int(105 - e.width / 2), int(y + 35 - e.height / 2)))
         if g > 0.6:
-            txt = f"{v:g} km/h"
+            txt = f"{v * 0.621371:.0f} mph"
             if w > 400:
                 paste(img, text_img([txt], 42, [(14, 14, 18)], 0), 200 + w - 120, y + 36)
             else:
@@ -111,7 +111,7 @@ def frame_at(t):
         title(f, ["100 m RACE"], t - T_RACE, [YELLOW], y=330, size=96)
     elif t < T_WAIT:
         f = race_frame(t - T_RACE, True)
-        title(f, ["WINNER:", "CHEETAH ~100 km/h"], t - T_WIN, [WHITE, YELLOW], y=330, size=96)
+        title(f, ["WINNER:", "CHEETAH ~62 mph"], t - T_WIN, [WHITE, YELLOW], y=330, size=96)
     elif t < T_DIVE:
         f = race_frame(t - T_RACE, True)
         f = Image.blend(f, Image.new("RGBA", f.size, (0, 0, 0, 255)), 0.55 * ease((t - T_WAIT) / 0.4))
