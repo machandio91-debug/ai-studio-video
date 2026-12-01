@@ -56,7 +56,7 @@ Subscribe and see how small (or big) everything really is.
 | # | Idea | Status |
 |---|---|---|
 | 1 | 🌍☀️ Earth vs the biggest stars (nested zoom out) | ✅ Video bani (30 Nov, 29s), `tools/ss_stars.py` |
-| 2 | 🐆 Fastest animals race (human ~45, horse ~88, pronghorn ~88, cheetah ~100–120 km/h burst, peregrine falcon dive ~390 km/h) | Idea. ⚠️ Sailfish NAHI lena, us ki 110 km/h wali speed disputed hai |
+| 2 | 🐆 Fastest animals race → falcon dive → bars | ✅ Video + post bani (1 Dec), upload **2 Dec**. `tools/ss_race.py` |
 | 3 | 🌊 How deep is the ocean really? (Titanic, submarine, Mariana Trench) | Idea |
 | 4 | 🏙️ Tallest buildings race 1900 → 2026 | Idea |
 | 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea. Dinosaur sizes ke saath "~ estimated" likhna hai |
@@ -74,6 +74,8 @@ Subscribe and see how small (or big) everything really is.
 ## 4b. Data sources
 
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
+
+**#2 Fastest animals** (km/h): Human 44.7 (Usain Bolt peak, Berlin 2009, Wikipedia "Footspeed"), Horse 70.8 (Guinness: Winning Brew, 2008), Greyhound ~72 (Britannica ~45 mph), Pronghorn ~88 (~55 mph, Britannica/Wikipedia), Cheetah ~100 (measured 93–104 km/h, Wikipedia), Peregrine falcon dive ~389 (Wikipedia/National Geographic). Falcon/cheetah = 3.9 ("almost 4x"), falcon/human = 8.7 ("almost 9x"). Sailfish jaan boojh kar nahi liya (speed disputed). Note: video mein falcon ke liye 🦅 emoji hai, jo asal mein eagle hai.
 
 ## 5. QA checklist
 
@@ -94,6 +96,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 1 Dec 2026 (subah) | Auto-run: #2 Fastest animals video + post bani (upload 2 Dec). ss_post.py mein emoji support add kiya |
 | 1 Dec 2026 (raat 1 baje PKT) | Schedule ek din aage kiya: subah ki video agle din upload hogi |
 | 30 Nov 2026 | Roz ki Community Post shuru ki. Pehli post: 'Which star is the biggest?' |
 | 30 Nov 2026 | Topics ka risk review: #13 (countries map) cancel, #2 se sailfish hataya, risk rules add kiye |
