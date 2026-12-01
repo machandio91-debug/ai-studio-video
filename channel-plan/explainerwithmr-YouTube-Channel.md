@@ -590,3 +590,6 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 - **Tags:** black hole time dilation, time near a black hole, black hole, time dilation explained, gravity and time, space facts, science shorts, explainer with mr
 
 **Note (1 Dec 2026):** Long Video #1 – What If Earth Was a Cube? – **uploaded** (channel par pehle se long video maujood hai). Agla long video naya topic hoga.
+
+### Long Video #2 – Why Do We Yawn? The Real Reason (5:08) – 1 Dec 2026
+Script + upload text: `long-video-2-yawn-script.md` · Video: `videos/yawn_long_final.mp4`
