@@ -574,3 +574,17 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 ## Setup status (30 Nov 2026)
 ✅ Setup complete: branding (logo, banner 8 PM, watermark), naam, description, keywords, phone verify, upload defaults, 14 Shorts ke title/description, playlists, doosre channels ke naam hataye.
 ⏳ Baaqi: vidIQ me sahi channel (UCaX29IYNyTNYiLlyiwRW2Ug) connect karna – baad me.
+
+### Video #3 – 1 Hour Near a Black Hole (Black hole, ~30 sec) – 1 Dec 2026
+- **Script (English voiceover):**
+  - Spend one hour near a black hole, and your family back home could age for years. *(clock tick + black hole, Earth calendar pages udte hue)*
+  - A black hole's gravity is so strong, it actually slows down time. *(space-time grid andar dhansta hua)*
+  - The closer you get, the slower your clock ticks compared to everyone far away. *(do clocks: ek slow, ek fast)*
+  - You wouldn't feel a thing. Your watch would look totally normal. *(astronaut apni ghari dekhta hai)*
+  - But outside, days, then years, would race past. *(Earth par din-raat tez, calendar 2026 → 2040)*
+  - And this is real. Even GPS satellites have to correct their clocks for gravity's effect on time. *(GPS satellite + phone map)*
+  - So think twice before you spend one hour near a black hole. *(wapas black hole → loop)*
+- **Title:** 1 Hour Near a Black Hole = Years on Earth? 🕳️
+- **Description:** Near a black hole, time itself slows down. Here's why. 🕳️ / New science question every day 👉 @explainerwithmr / #shorts #science #blackhole
+- **Pinned comment:** Would you take the trip? 👇
+- **Tags:** black hole time dilation, time near a black hole, black hole, time dilation explained, gravity and time, space facts, science shorts, explainer with mr
