@@ -47,7 +47,7 @@ Subscribe and see how small (or big) everything really is.
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
-- **Roz ek Community Post bhi hoti hai:** sirf English text aur **3 options wala poll**, bina picture ke (owner ne 1 Dec ko kaha). Sawal aaj ki video ke topic par hota hai, jawab video mein. Post 7 PM PKT, video 10 PM PKT. (`tools/ss_post.py` picture bana sakta hai, lekin abhi use nahi karna.)
+- **Roz ek Community Post bhi hoti hai:** sirf English text aur **4 options wala poll** (owner ke mutabiq 4 par schedule hota hai), bina picture ke (owner ne 1 Dec ko kaha). Sawal aaj ki video ke topic par hota hai, jawab video mein. Post 7 PM PKT, video 10 PM PKT. (`tools/ss_post.py` picture bana sakta hai, lekin abhi use nahi karna.)
 - **Schedule ek din aage hai:** subah jo video/post banti hai, woh AGLE din upload hoti hai. 1 Dec: Stars video + Stars post. 2 Dec: Fastest Animals (1 Dec subah banegi). Isi tarah aage.
 - **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
 - Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
@@ -97,6 +97,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 1 Dec 2026 | Poll 4 options ka kiya. Kal subah ke run se pehle poora pipeline smoke test pass hua |
 | 1 Dec 2026 | Posts ab bina picture ke: sirf text + 3-option poll |
 | 1 Dec 2026 | USA audience: upload ka waqt post 7 PM / video 10 PM PKT kiya, mph/ft units add karne ka rule |
 | 1 Dec 2026 | Poll 3 options ka kiya, post_01 aur post_02 dobara bani |
