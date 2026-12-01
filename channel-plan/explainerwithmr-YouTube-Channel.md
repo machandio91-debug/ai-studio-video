@@ -601,3 +601,10 @@ Type: Poll
 > Watch why it happens 👉 "Why Do We Get Goosebumps? 🥶" [paste Short link]
 
 **Faisla (1 Dec 2026):** Aage se Community polls **bina picture** ke (simple text Poll) honge.
+
+## QA checklist (har video se pehle) – 1 Dec 2026
+- Size: Short 1080×1920 / Long 1920×1080 · Short 20–35s
+- Awaaz: ek hi voice (Kokoro am_michael) · loudness **-14 se -16 LUFS** (`ffmpeg -af loudnorm=I=-14:TP=-1.5:LRA=11`). Pehle ki videos -21 se -24 LUFS (dheemi) thin – 1 Dec ko theek ki.
+- Captions safe area me, kata hua text nahi (contact sheet dekh kar)
+- Facts check · title ≤50 chars (Short) · 3 hashtags · tags · pinned comment
+- Long video: chapters, thumbnail 1280×720, .srt subtitles, end screen
