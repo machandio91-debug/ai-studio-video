@@ -57,3 +57,19 @@ New science question every day 👉 @explainerwithmr
 **Tags:** why do we yawn, yawning, why are yawns contagious, contagious yawning, brain cooling, human body facts, science explained, explainer with mr
 **Playlists:** Full Science Explainers 🎬 + Life & The Human Body 🫀
 **After upload:** set as Related video on the "Why Do We Yawn? 🥱" Short.
+
+## Community post (after upload)
+**Image:** videos/yawn_long_thumbnail_B.jpg
+```
+🥱 Did you just yawn?
+
+Our new video explains why we yawn, and why it's NOT about oxygen. Scientists think a yawn may actually help cool your brain! 🧠❄️
+
+Watch the full video: Why Do We Yawn? The Real Reason 👉 [paste video link]
+
+Comment below: how many times did you yawn while reading this? 👇
+```
+
+## Community quizzes
+1. How long does an average yawn last? 🥱 — 2 seconds / **6 seconds** / 15 seconds / 30 seconds. Explanation: About 6 seconds! Watch the full science of yawning on our channel 👉 "Why Do We Yawn? The Real Reason"
+2. Why do scientists think we yawn? 🧠 — To get more oxygen / **To cool the brain** / Because we're bored / To stretch our face. Explanation: Most likely to cool the brain! The oxygen idea is actually a myth. Full video on our channel 🥱
