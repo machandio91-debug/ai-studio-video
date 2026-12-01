@@ -31,7 +31,7 @@
 
   {"date": "2026-12-05",
    "science": {"headline": "Earth is closest to the Sun in January.", "body": "Seasons aren't caused by distance. They come from Earth's 23.5 degree tilt, which changes how directly sunlight hits each half of the planet.", "question": "Did you know winter happens when we're closest to the Sun?"},
-   "nature": {"headline": "A blue whale's heart weighs about 400 pounds.", "body": "The blue whale is the largest animal that has ever lived. Its heartbeat can be detected from more than a mile away.", "question": "Would you like to see a blue whale?"},
+   "nature": {"headline": "A blue whale's heart weighs about 400 pounds.", "body": "The blue whale is the largest animal that has ever lived. During deep dives its heart can slow to just 2 beats per minute.", "question": "Would you like to see a blue whale?"},
    "desert": {"headline": "Pomegranates love the heat.", "body": "Pomegranate trees thrive in hot, dry summers and need little water once established. Each fruit is packed with hundreds of juicy seeds.", "question": "Pomegranate juice or fresh seeds?"},
    "rooms": {"headline": "Hang art at 57 inches.", "body": "Galleries hang art so its center sits about 57 inches from the floor, right at eye level. Most people hang their art far too high.", "question": "Is your art hung too high?"}},
 
