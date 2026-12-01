@@ -588,3 +588,5 @@ Tags lazmi nahi – YouTube ke mutabiq in ka asar bohat kam hai (zyada tar galat
 - **Description:** Near a black hole, time itself slows down. Here's why. 🕳️ / New science question every day 👉 @explainerwithmr / #shorts #science #blackhole
 - **Pinned comment:** Would you take the trip? 👇
 - **Tags:** black hole time dilation, time near a black hole, black hole, time dilation explained, gravity and time, space facts, science shorts, explainer with mr
+
+**Note (1 Dec 2026):** Long Video #1 – What If Earth Was a Cube? – **uploaded** (channel par pehle se long video maujood hai). Agla long video naya topic hoga.
