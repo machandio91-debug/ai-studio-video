@@ -1,3 +1,19 @@
+# Daily Facebook package runbook (MANUAL UPLOAD MODE)
+
+**Owner's rule (1 Dec 2026): nothing is posted automatically.** Every day, deliver the package in the
+owner's setup chat (session_011WWKKwwE5LyxL2EdmPL51G) and the owner uploads it themselves:
+- Science Wonders: voiced Reel MP4 (voiceover required) + caption (+ #Reels)
+- Nature & Wildlife World, Desert Crops World, Revamped Rooms: 1 photo card each + caption
+- Suggested posting time: 7:00 PM US Eastern (5:00 AM Pakistan next morning); Meta Business Suite can schedule it.
+
+Daily steps: pick today's date (America/New_York) from content/ (write the next week file if missing,
+following the content rules below, then commit + push) → `python3 voice.py` → `node reel.js <file> <date> <wav>`
+→ `node render.js <file>` → send the Reel + 3 photos with SendUserFile and the 4 captions as text.
+Do NOT use the Windsor/Orshot posting steps below unless the owner asks for automatic posting again.
+
+---
+(Reference: automatic-posting steps, currently disabled)
+
 # Daily Facebook autopost runbook
 
 Every day, scheduled for **7:00 PM US Eastern**:
