@@ -663,3 +663,5 @@ More books 👉 https://maccreativebooks.gumroad.com
 ```
 - Har baar Gumroad `list_products` se taaza list lo (naye published books add karo, unpublished hatao). Tool na mile to yahi list.
 - Note: Shorts ki description me links clickable nahi hote (YouTube rule); long videos aur channel "Links" me clickable hote hain.
+
+**Faisla (2 Dec 2026, baad me):** Gumroad books ke links description me **NAHI** daalne. Upar wala "Gumroad books" section ab lagu nahi.
