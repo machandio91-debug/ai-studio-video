@@ -72,6 +72,20 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 - **Music:** khud code se (`tools/music.py`), mood topic ke hisaab se. Non-commercial models (jaise MusicGen weights) use nahi karne.
 - **Mana:** PolyForm Noncommercial, CC-BY-NC, ya bina license wale repos/assets.
 
+## 2c. Gumroad books (har description mein, owner ne 2 Dec ko kaha)
+
+Har video ki description ke aakhir mein owner ki Gumroad books ke links lagane hain. Roz Gumroad connector (`list_products`) se taaza published list lo. Connector na chale to ye stored list use karo:
+- Store: https://maccreativebooks.gumroad.com
+- My First Alphabet & Coloring Workbook – Ages 3–6 ($5): https://maccreativebooks.gumroad.com/l/aqynu
+
+Format:
+```
+📚 Books by our creator:
+• <Book name>: <link>
+🛒 All books: https://maccreativebooks.gumroad.com
+```
+Note: Shorts ki description mein links clickable nahi hote, is liye store ka link channel ke "Links" section mein bhi hona chahiye. Channel "Not made for kids" hi rehna hai.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -137,6 +151,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 2 Dec 2026 | Gumroad books ka footer har description mein (section 2c) |
 | 2 Dec 2026 | Poora viral setup: playbook (section 2a), 10 naye viral ideas (#16–25), aur #2/#3 videos Fluent icons ke saath dobara bani |
 | 2 Dec 2026 | Visual/music guidance add ki. Fluent Emoji (MIT) helper `tools/fluent.py` banaya aur test kiya |
 | 2 Dec 2026 (subah) | Auto-run: #3 Ocean depth video + post bani (upload 3 Dec). QA mein do fix: rays ki transparency, aur har marker par 0.9s hold taake label sahi gehrai par dikhe |

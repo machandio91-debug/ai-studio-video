@@ -15,6 +15,7 @@ When the owner asks for a video:
 - If the owner shares new analytics, update the plan and adjust the strategy.
 - Before handing over a video, check it against the plan's QA checklist and tell the owner about any problem.
 - Do not start a new video unless the owner asks for it, except the daily morning task: every morning the scheduled task builds the next unmade idea from the ideas bank and sends it. The owner uploads it.
+- Every video description ends with the owner's Gumroad books footer (plan section 2c); get the current published list from the Gumroad connector when it is available.
 - Commit the updated plan after each session so the next chat continues from it.
 
 Video tools (shared helpers, renderers, audio mixer) live in `channels/ExplainX-T7P/tools/`.
