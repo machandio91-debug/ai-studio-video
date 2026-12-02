@@ -134,8 +134,9 @@ def render_test(tmp, models):
     check('thumbnail uploaded', UPLOADED.get('thumb', 0) > 10000)
     mp4s = [os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f.endswith('.mp4') and '_work' not in dp]
     check('final mp4 exists', bool(mp4s))
-    shutil.copy(mp4s[0], os.path.join(HERE, '..', 'agent_test_video.mp4'))
-    shutil.copy([os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f == 'thumbnail.jpg'][0], os.path.join(HERE, '..', 'agent_test_thumbnail.jpg'))
+    os.makedirs(os.path.join(HERE, '..', 'agent_output'), exist_ok=True)
+    shutil.copy(mp4s[0], os.path.join(HERE, '..', 'agent_output', 'agent_test_video.mp4'))
+    shutil.copy([os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f == 'thumbnail.jpg'][0], os.path.join(HERE, '..', 'agent_output', 'agent_test_thumbnail.jpg'))
 
 
 class MockMuse(http.server.BaseHTTPRequestHandler):
