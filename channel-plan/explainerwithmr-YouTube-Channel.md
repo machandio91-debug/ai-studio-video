@@ -665,3 +665,12 @@ More books 👉 https://maccreativebooks.gumroad.com
 - Note: Shorts ki description me links clickable nahi hote (YouTube rule); long videos aur channel "Links" me clickable hote hain.
 
 **Faisla (2 Dec 2026, baad me):** Gumroad books ke links description me **NAHI** daalne. Upar wala "Gumroad books" section ab lagu nahi.
+
+## ⭐ MASTER SETUP (3 Dec 2026) – user ka bana hua setup, ab yahi chalega
+Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain):
+1. `CLAUDE.md` – hard rules (original content, licenses, facts, AI disclosure, private uploads)
+2. `docs/EXPLAINERWITHMR_STYLE.md` – house style: dark navy/purple space, ek glowing focus object, **bubble-diver mascot** (`pipelines/venus_video/scenes.js` → `diver()`), bottom word-by-word captions (yellow keywords), shot change 3–6 s + slow camera push, "What If / Journey Down" story, Kokoro am_michael **0.92**, music + SFX code se (`audio.py` / `night_studio/make_music.py`), YouTube algorithm checklist (title <60, thumbnail 2–3 words jo title repeat na karein, tags 8–15 sirf is video ke, sources description me, max 3 hashtags)
+3. `skills/channel-inspired-video/SKILL.md` – workflow (stills contact sheet → full render → srt + thumbnail + youtube_info.txt)
+4. Template: `pipelines/venus_video/` (long 16:9) – Shorts ke liye isi look me 1080x1920, 30–50 s
+- Long videos: **Studio Agent** (GitHub Actions) Tue + Fri 17:23 PKT khud bana kar **private** upload karta hai (`studio_agent/channels.json`). Hand-made video: `ready/<name>/` → Actions → Upload Ready Video (private).
+- Mera pehle wala kurz_style.css / Fluent icons sirf madad ke liye; look house style ka hoga.
