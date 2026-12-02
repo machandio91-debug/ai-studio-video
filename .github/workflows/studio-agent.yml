@@ -62,7 +62,9 @@ jobs:
       - name: Run agent
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LLM_BACKEND: github
+          LLM_BACKEND: ${{ secrets.OMNIROUTE_BASE_URL != '' && 'omniroute' || 'github' }}   # OmniRoute if you added it, else GitHub Models
+          OMNIROUTE_BASE_URL: ${{ secrets.OMNIROUTE_BASE_URL }}   # optional: your OmniRoute server, e.g. https://xyz.trycloudflare.com/v1
+          OMNIROUTE_API_KEY: ${{ secrets.OMNIROUTE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}

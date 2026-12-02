@@ -49,7 +49,7 @@ def main():
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--models_dir', default=os.path.expanduser('~/.cache/kokoro'))
     ap.add_argument('--skip_llm_stop', action='store_true')
-    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='ollama | github (GitHub Models, needs GITHUB_TOKEN)')
+    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='ollama | github (GitHub Models, needs GITHUB_TOKEN) | omniroute (needs OMNIROUTE_BASE_URL)')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True); pdir = os.path.join(a.out, 'projects'); os.makedirs(pdir, exist_ok=True)
     topics = read_topics(a.topics)

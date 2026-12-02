@@ -26,6 +26,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `night_studio/animate_images.py` | User photos + motion prompts → real AI clips (LTX / Wan 2.2) → one labeled video with music |
 | `night_studio/make_music.py` | Original music from code: `upbeat`, `lofi`, `ambient`, `tension` |
 | `night_studio/*.ipynb` | Kaggle / Colab notebooks (free GPU). After editing any source file run `python night_studio/sync_notebooks.py` |
+| `docs/OMNIROUTE.md` | Optional OmniRoute gateway (MIT) as script LLM: `--llm omniroute`, env `OMNIROUTE_BASE_URL` / `OMNIROUTE_API_KEY`, falls back to GitHub Models |
 | `studio_agent/muse_provider.py` | Optional Meta Muse clips via self-hosted muse2api (unofficial: secondary account only) |
 | `projects/<name>/` | One folder per photo-to-video project: `photos/`, `prompts.txt`, `labels.txt`, `music.mp3`, caption. See `projects/README.md` |
 | `pipelines/` | Hand-made animated videos (canvas + Playwright renderers) from earlier chats, reusable as references |

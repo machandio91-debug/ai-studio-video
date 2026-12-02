@@ -348,7 +348,8 @@ def main():
     r.add_argument('--remember', action='store_true', help='with --dry-run: still save the topic in memory')
     r.add_argument('--force', action='store_true', help='upload even if the channel is not due today')
     r.add_argument('--out', default=os.path.join(ROOT, 'agent_output'))
-    r.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'github'))
+    r.add_argument('--llm', default=os.environ.get('LLM_BACKEND') or ('omniroute' if os.environ.get('OMNIROUTE_BASE_URL') else 'github'),
+                   help='omniroute (self-hosted OmniRoute gateway, falls back to github) | github | ollama')
     r.add_argument('--model', default='qwen2.5:7b', help='Ollama model, only used when --llm ollama')
     r.add_argument('--models', default=os.path.expanduser('~/.cache/kokoro'), help='Kokoro voice model folder')
     a = ap.parse_args()

@@ -202,12 +202,52 @@ def muse_tests(tmp):
     check('muse channel renders missing shots with fallback engine', agent.render_engine({'engine': 'muse'}) == 'anim2d' and agent.render_engine({'engine': 'anim2d'}) == 'anim2d')
 
 
+class MockOmni(http.server.BaseHTTPRequestHandler):
+    seen = {}
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        MockOmni.seen = {'path': self.path, 'auth': self.headers.get('Authorization'), 'model': body.get('model')}
+        if self.headers.get('Authorization') != 'Bearer ok':
+            self.send_response(401); self.end_headers(); return
+        out = json.dumps({'choices': [{'message': {'content': 'Sure! ```json\n{"title": "T"}\n```'}}]}).encode()
+        self.send_response(200); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(out)
+
+    def log_message(self, *a):
+        pass
+
+
+def omniroute_tests():
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'night_studio'))
+    import script_writer as sw
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), MockOmni)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    old = {k: os.environ.get(k) for k in ('OMNIROUTE_BASE_URL', 'OMNIROUTE_API_KEY')}
+    os.environ['OMNIROUTE_BASE_URL'] = f'http://127.0.0.1:{srv.server_port}'
+    os.environ['OMNIROUTE_API_KEY'] = 'ok'
+    try:
+        out = sw.llm('hi', 'x', 'omniroute')
+        check('OmniRoute: JSON pulled out of prose/fences', json.loads(out) == {'title': 'T'})
+        check('OmniRoute: /v1/chat/completions, bearer key, model auto',
+              MockOmni.seen == {'path': '/v1/chat/completions', 'auth': 'Bearer ok', 'model': 'auto'})
+        os.environ['OMNIROUTE_API_KEY'] = 'bad'
+        try:
+            sw.openai_compat('hi'); check('OmniRoute: wrong key reported', False)
+        except RuntimeError as e:
+            check('OmniRoute: wrong key reported', '401' in str(e))
+    finally:
+        for k, v in old.items():
+            os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
+        srv.shutdown()
+
+
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
     start_mock()
     unit_tests(tmp)
     upload_tests(tmp)
     muse_tests(tmp)
+    omniroute_tests()
     if '--render' in sys.argv:
         models = sys.argv[sys.argv.index('--render') + 1] if len(sys.argv) > sys.argv.index('--render') + 1 else os.path.expanduser('~/.cache/kokoro')
         render_test(tmp, models)

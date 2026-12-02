@@ -64,8 +64,38 @@ def github_llm(prompt, model=None, temperature=0.8, timeout=180):
             raise RuntimeError(f'GitHub Models HTTP {e.code}: {e.read()[:200]!r}')
     raise RuntimeError('GitHub Models: rate limit not cleared')
 
+def openai_compat(prompt, temperature=0.8, timeout=240):
+    """Any OpenAI-compatible gateway, e.g. a self-hosted OmniRoute (https://github.com/cheaper-inference/OmniRoute, MIT).
+    Env: OMNIROUTE_BASE_URL (e.g. http://localhost:20128/v1), OMNIROUTE_API_KEY, OMNIROUTE_MODEL (default 'auto')."""
+    base = os.environ.get('OMNIROUTE_BASE_URL', '').strip().rstrip('/')
+    key = os.environ.get('OMNIROUTE_API_KEY', '').strip()
+    if not base:
+        raise RuntimeError('OMNIROUTE_BASE_URL not set')
+    if not base.endswith('/v1'):
+        base += '/v1'
+    body = json.dumps({'model': os.environ.get('OMNIROUTE_MODEL', 'auto'), 'temperature': temperature, 'max_tokens': 4000,
+                       'response_format': {'type': 'json_object'},
+                       'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
+    req = urllib.request.Request(base + '/chat/completions', data=body,
+                                 headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {key}'})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'OmniRoute HTTP {e.code}: {e.read()[:200]!r}')
+    text = data['choices'][0]['message']['content'] or ''
+    m = re.search(r'\{.*\}', text, re.S)          # some free models wrap JSON in prose or ``` fences
+    return m.group(0) if m else text
+
+
 def llm(prompt, model, backend):
-    """backend: 'github' (falls back to Ollama on failure) or 'ollama'."""
+    """backend: 'omniroute' (falls back to GitHub Models, then Ollama), 'github' (falls back to Ollama) or 'ollama'."""
+    if backend == 'omniroute':
+        try:
+            return openai_compat(prompt)
+        except Exception as e:
+            print(f'  OmniRoute failed ({str(e)[:120]}); falling back to GitHub Models', flush=True)
+        backend = 'github'
     if backend == 'github':
         try:
             return github_llm(prompt)
@@ -113,7 +143,7 @@ def main():
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--out', default='projects')
     ap.add_argument('--engine', default='hybrid'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--aspect', default='16:9')
-    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='ollama | github')
+    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='omniroute | github | ollama')
     ap.add_argument('--style', default='photorealistic documentary footage, natural lighting, highly detailed, smooth camera motion')
     a = ap.parse_args()
     p = write_project(a.topic, a.minutes, a.model, a.style, a.engine, a.voice, a.aspect, backend=a.llm)

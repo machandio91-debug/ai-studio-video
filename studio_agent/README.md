@@ -165,3 +165,6 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
 | `get_refresh_token.py` | PC par token nikalne ka helper |
 | `test_agent.py` | tests: `python studio_agent/test_agent.py` |
 | `../.github/workflows/studio-agent.yml` | roz chalane wala schedule |
+
+## OmniRoute (optional, free AI gateway)
+Script likhne ke liye apna OmniRoute server jor sakte hain: secrets `OMNIROUTE_BASE_URL` aur `OMNIROUTE_API_KEY`. Tareeqa: `docs/OMNIROUTE.md`. Na ho to GitHub Models chalta rahega.
