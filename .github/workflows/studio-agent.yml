@@ -59,6 +59,16 @@ jobs:
       - name: Status
         run: python studio_agent/agent.py status
 
+      - name: Check free AI (GitHub Models)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          B='{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"Say hi"}],"max_tokens":5}'
+          for u in https://models.github.ai/inference/chat/completions; do
+            echo "== $u"; curl -sS -D - -o body.txt -X POST "$u" -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/json" -d "$B" | grep -iE "^HTTP|^location|^content-type|^x-ratelimit|^server" || true
+            head -c 300 body.txt; echo
+          done
+
       - name: Run agent
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
