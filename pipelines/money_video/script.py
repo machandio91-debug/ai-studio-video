@@ -1,0 +1,14 @@
+SCENES = [
+("hook", "The Thief in Your Account",
+"Right now, someone is taking money from your bank account. Every single day. You didn't authorize it, you won't get a receipt, and it's completely legal. Most people never notice, because the number on the screen never goes down. But the number in your life does. Let me show you how it works, using one ordinary person and fifty thousand dollars."),
+("maya", "Meet Maya",
+"Maya was thirty-two when she got her first real bonus. Fifty thousand dollars. She did the responsible thing. She put it in a high street savings account, the kind with a friendly bank logo and a balance that never drops. Her plan was simple: keep it safe, and buy a home one day. For ten years, she checked the balance now and then. It always looked the same. Fifty thousand. Safe. Or so she believed."),
+("thief", "The Quiet Thief",
+"Here's what the balance didn't show. While the number stayed still, prices kept climbing. Groceries, rent, bus fares, a haircut. This slow climb is called inflation. Imagine inflation averages just three percent a year. That sounds harmless. But after ten years, the same fifty thousand dollars buys about thirty-seven thousand dollars worth of stuff. Maya didn't lose a single dollar in her account. She lost about a quarter of what it could buy."),
+("reveal", "The Interest That Wasn't Enough",
+"And it gets worse. Her savings account paid almost no interest, maybe half a percent a year. So her money grew by about two hundred fifty dollars a year, while prices grew by about fifteen hundred. The gap between those two numbers is where her wealth quietly disappeared. The bank was happy to hold her money. The bank earned far more from it than it paid her. Maya was the only one in the arrangement who wasn't growing."),
+("choice", "The Other Path",
+"Now imagine the same fifty thousand, in a simple, diversified index fund, the kind that holds a slice of hundreds of companies. Over the long run, such funds have historically returned something in the range of seven percent a year, though no return is guaranteed, and the value can fall a lot in bad years. Ten years later, at seven percent, that money could be near ninety-eight thousand dollars. Adjust that for three percent inflation, and it still buys about seventy-three thousand dollars worth of stuff, well above where it started. Same person. Same money. Different choice."),
+("lesson", "Your Move",
+"Maya's story isn't about a bad decision made in anger. It's about a safe-looking decision that cost her quietly. The lesson is simple. Keeping money in cash feels like doing nothing, but over time, doing nothing has a price. Before you move a single dollar, ask two questions. What is my money earning after inflation? And what is it really worth in ten years? If the answer makes you uncomfortable, you've just found your next step. Follow for more money stories that show what's happening behind the numbers."),
+]

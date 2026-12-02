@@ -1,0 +1,2 @@
+# Your own topic ideas for @explainerwithmr, one per line. The agent uses these FIRST.
+# Lines starting with # are ignored; used topics get marked "# done".

@@ -1,0 +1,48 @@
+# Open-source repos: kaunse system mein lage, kaunse nahi, aur kyun
+
+Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Sirf wohi lagaye jo commercial (paise wale) istemal ki ijazat dete hain.
+⭐ = GitHub stars (December 2026).
+
+## ✅ System mein lag gaye
+
+| Repo | License | Kya kaam | Kahan |
+|---|---|---|---|
+| [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) ⭐10k | MIT | 1,400+ flat vector icons. 2D videos mein topic ke hisaab se khud chune jate hain (volcano, rocket, credit card…) aur pop/float/glow animation ke saath aate hain | `night_studio/anim2d/icons.py`, scene `icons` |
+| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) ⭐11.5k | Apache-2.0 | Realistic AI video, text se aur **aapki tasveer se**. Free Kaggle T4 par chalta hai | engine `ltx`, `animate_images.py --engine ltx` |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) ⭐19k | Apache-2.0 | Naya, zyada sharp 720p video model (TI2V-5B): text-to-video aur image-to-video | engine `wan22`, `animate_images.py --engine wan22` |
+| [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) ⭐17.5k | Apache-2.0 | Halka 1.3B model | engine `wan` |
+| [hexgrad/kokoro](https://github.com/hexgrad/kokoro) ⭐10.5k | Apache-2.0 | Free narrator aawaz | sab videos |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐91k | MIT | Free AI gateway: ek hi OpenAI jaisa endpoint, peeche bohat se free/paid LLM providers. Script likhne ke liye `--llm omniroute`; fail ho to khud GitHub Models par chala jata hai | `night_studio/script_writer.py`, `docs/OMNIROUTE.md` |
+| [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
+
+**Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.
+
+## 🖼️ Naya tool: apni tasveerein asli video banayein
+`night_studio/animate_images.py`: photos + har tasveer ki harkat ka prompt → 5 second clips → labels aur music ke saath ek video.
+Kaggle/Colab notebooks mein "🖼️ Animate my photos" ka hissa jud gaya hai (`sync_notebooks.py` se notebooks hamesha code ke mutabiq rehti hain).
+
+## 🔜 Achhe hain, baad mein lag sakte hain
+
+| Repo | License | Kyun abhi nahi |
+|---|---|---|
+| [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack) ⭐17k | Apache-2.0 | 6 GB GPU par lambi image-to-video. Lekin yeh ek app (Gradio) hai, library nahi; alag se Kaggle par chal sakta hai |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) ⭐43k | MIT | Charts, graphs, math aur diagram animation. LaTeX/Cairo setup bhaari hai |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) ⭐20k | MIT | Code se animation (TypeScript). Hamara canvas engine yahi kaam karta hai |
+| [black-forest-labs/flux](https://github.com/black-forest-labs/flux) ⭐26k | Apache-2.0 (sirf FLUX.1 **schnell**) | Illustrations/keyframes banana. FLUX.1 **dev** non-commercial hai, woh mat lena |
+| [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) ⭐8k | MIT | Wan/Flux ko kam taqat wale computer par chalana |
+| [zai-org/CogVideo](https://github.com/zai-org/CogVideo) ⭐13k | code Apache-2.0 | Model weights ka license alag hai, commercial se pehle padhna zaroori |
+| [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) ⭐10k | code Apache-2.0 | Aawaz + video ek saath. Weights ka license aur GPU zaroorat check karni hai |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ⭐77k | Special | Akele creator ya 3 logon tak ki company ke liye free, bari company ke liye paid |
+
+## ❌ Jaan boojh kar nahi lagaye
+
+| Repo | Wajah |
+|---|---|
+| [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) ⭐3.7k | Behtareen explainer tool, lekin license **PolyForm Noncommercial**. Monetized channel par author ki ijazat ke baghair mana |
+| [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) (MusicGen) | Code MIT, lekin model weights **CC-BY-NC** (non-commercial). Music hum khud code se banate hain |
+| [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) | CC BY-SA (share-alike) shart. Is ki jagah MIT wala Fluent Emoji liya |
+| Tencent HunyuanVideo | Apna license, kuch mulkon par pabandi, aur 45 GB+ GPU chahiye |
+| "kurzgesagt-animation-studio" jaise repos | Koi license nahi (yani istemal ki ijazat nahi), aur ek khaas channel ka style naqal karte hain |
+
+## Kurzgesagt jaisa look
+Hum **genre** banate hain: flat vector, gehre rang aur glow, space/science, simple shapes. Kisi channel ke characters (jaise unke birds), logo ya exact style copy nahi karte. Pichhle channels spam/copy ki wajah se band hue the, isliye yeh hadd zaroori hai.

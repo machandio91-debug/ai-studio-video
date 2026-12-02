@@ -1,0 +1,254 @@
+"""
+Offline tests for Studio Agent (no Google account, no LLM needed).
+
+  python studio_agent/test_agent.py            # fast unit + mock-upload tests
+  python studio_agent/test_agent.py --render   # also renders a short real video and 'uploads' it to the mock server
+"""
+import datetime as dt, http.server, json, os, shutil, subprocess, sys, tempfile, threading
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+UPLOADED = {}
+
+
+class MockYT(http.server.BaseHTTPRequestHandler):
+    channel = {'id': 'UCtest123', 'snippet': {'title': 'Explainer With MR', 'customUrl': '@explainerwithmr'}}
+
+    def _send(self, code, body=b'', headers=None):
+        self.send_response(code)
+        for k, v in (headers or {}).items():
+            self.send_header(k, v)
+        self.send_header('Content-Length', str(len(body))); self.end_headers(); self.wfile.write(body)
+
+    def do_POST(self):
+        n = int(self.headers.get('Content-Length') or 0); body = self.rfile.read(n)
+        if self.path.startswith('/token'):
+            ok = b'refresh_token=good' in body
+            return self._send(200 if ok else 400, json.dumps({'access_token': 'AT'} if ok else {'error': 'invalid_grant'}).encode())
+        if self.path.startswith('/upload/videos'):
+            UPLOADED['meta'] = json.loads(body); UPLOADED['bytes'] = b''
+            return self._send(200, b'', {'Location': f'http://127.0.0.1:{self.server.server_port}/session'})
+        if self.path.startswith('/upload/thumbnails'):
+            UPLOADED['thumb'] = len(body); return self._send(200, b'{}')
+        self._send(404)
+
+    def do_PUT(self):
+        n = int(self.headers.get('Content-Length') or 0); UPLOADED['bytes'] += self.rfile.read(n)
+        total = int(self.headers['Content-Range'].split('/')[1])
+        if len(UPLOADED['bytes']) < total:
+            return self._send(308, b'', {'Range': f'bytes=0-{len(UPLOADED["bytes"]) - 1}'})
+        self._send(200, json.dumps({'id': 'VID123'}).encode())
+
+    def do_GET(self):
+        if self.path.startswith('/api/channels'):
+            assert self.headers['Authorization'] == 'Bearer AT'
+            return self._send(200, json.dumps({'items': [self.channel]}).encode())
+        self._send(404)
+
+    def log_message(self, *a):
+        pass
+
+
+def start_mock():
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), MockYT)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    port = srv.server_port
+    os.environ.update(YT_TOKEN_URL=f'http://127.0.0.1:{port}/token', YT_API_BASE=f'http://127.0.0.1:{port}/api',
+                      YT_UPLOAD_BASE=f'http://127.0.0.1:{port}/upload')
+    return srv
+
+
+def check(name, cond):
+    print(('PASS ' if cond else 'FAIL ') + name)
+    if not cond:
+        raise SystemExit(1)
+
+
+def unit_tests(tmp):
+    import agent
+    agent.STATE = os.path.join(tmp, 'state'); agent.QUEUE = os.path.join(tmp, 'queue'); os.makedirs(agent.QUEUE)
+    cfg = agent.load_config()
+    ch = cfg['channels']['explainerwithmr']
+    tue = dt.date(2026, 12, 1)                       # a Tuesday (upload day 1)
+    check('due on an upload day with no history', agent.due_reason('explainerwithmr', ch, tue) is None)
+    check('not due on a non-upload day', agent.due_reason('explainerwithmr', ch, tue + dt.timedelta(days=1)) is not None)
+    agent.save_state('explainerwithmr', {'videos': [{'date': '2026-11-30', 'status': 'uploaded', 'topic': 'What if the Moon vanished', 'title': 'x'}]})
+    check('gap rule blocks a too-recent upload', 'too recent' in (agent.due_reason('explainerwithmr', ch, tue) or ''))
+    check('similar topic is detected across channels', agent.too_similar('What if the Moon disappeared?', agent.all_used_topics(cfg)))
+    check('different topic passes', not agent.too_similar('Why is the ocean salty', agent.all_used_topics(cfg)))
+    open(os.path.join(agent.QUEUE, 'scalescope.txt'), 'w').write('# x\nWhat if the moon vanished\nWhy rent keeps rising\n')
+    check('queue skips used topic and returns the next', agent.pop_queue('scalescope', agent.all_used_topics(cfg)) == 'Why rent keeps rising')
+    check('queue marks topic done', '# done' in open(os.path.join(agent.QUEUE, 'scalescope.txt')).read())
+    p = {'title': 'SHOCKING: You Won\'t Believe This!!!', 'youtube_title_options': ['Why Rent Keeps Rising Faster Than Pay'],
+         'description': 'See https://spam.example now', 'hashtags': ['#Money', 'Rent'],
+         'scenes': [{'title': 'A', 'narration': 'word ' * 700}, {'title': 'B', 'narration': 'end.'}]}
+    ok, notes = agent.quality_check(p, cfg['channels']['scalescope'])
+    check('clickbait title rejected, honest option chosen', ok and p['title'] == 'Why Rent Keeps Rising Faster Than Pay')
+    check('links removed from description', 'http' not in p['description'])
+    check('finance disclaimer added', agent.DISCLAIMER in p['scenes'][-1]['narration'])
+    d = agent.build_description(p, cfg['channels']['scalescope'], [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
+    check('description has chapters + disclaimer', '0:00 A' in d and '1:15 B' in d and agent.DISCLAIMER in d)
+
+
+def upload_tests(tmp):
+    import importlib, youtube
+    importlib.reload(youtube)
+    vid = os.path.join(tmp, 'v.mp4'); open(vid, 'wb').write(os.urandom(int(youtube.CHUNK * 2.5)))
+    yt = youtube.YouTube('cid', 'sec', 'good', log=lambda *a: None)
+    me = yt.verify_channel('', '@ExplainerWithMR')
+    check('channel verified by handle (case-insensitive)', me['id'] == 'UCtest123')
+    try:
+        yt.verify_channel('', '@ScaleScope-l3g'); check('wrong channel blocked', False)
+    except youtube.YouTubeError as e:
+        check('wrong channel blocked', 'WRONG CHANNEL' in str(e))
+    v = yt.upload(vid, 'T', 'D', ['a'], '28', 'private')
+    check('resumable upload in 3 chunks completes', v == 'VID123' and len(UPLOADED['bytes']) == os.path.getsize(vid))
+    check('uploaded as private with AI disclosure', UPLOADED['meta']['status'] == {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True})
+    try:
+        youtube.YouTube('cid', 'sec', 'bad', log=lambda *a: None).my_channel(); check('bad token reported', False)
+    except youtube.YouTubeError as e:
+        check('bad token reported clearly', 'token refresh failed' in str(e))
+
+
+def render_test(tmp, models):
+    proj = {'title': 'Why The Sky Is Blue Test', 'topic': 'Why is the sky blue', 'description': 'Test video.',
+            'hashtags': ['#Science'], 'youtube_title_options': ['Why The Sky Is Blue Test'],
+            'scenes': [{'title': 'Hook', 'narration': 'Look up on a clear day and the sky is blue. But sunlight is white. So where does the blue come from?',
+                        'shots': ['sky'], 'visuals': [{'scene': 'sun', 'label': 'WHY BLUE?'}]},
+                       {'title': 'Scattering', 'narration': 'Sunlight hits tiny air molecules. Blue light scatters much more than red light, so blue reaches your eyes from every direction.',
+                        'shots': ['air'], 'visuals': [{'scene': 'atom', 'label': 'SCATTERING'}]},
+                       {'title': 'Sunset', 'narration': 'At sunset light travels through more air, so the blue is scattered away and reds remain. Follow for more science.',
+                        'shots': ['sunset'], 'visuals': [{'scene': 'nature', 'label': 'SUNSET'}]}],
+            'engine': 'anim2d', 'aspect': '16:9', 'voice': 'am_michael', 'speed': 1.0, 'lang': 'en-us', 'music': 'auto'}
+    pp = os.path.join(tmp, 'p.json'); json.dump(proj, open(pp, 'w'))
+    env = dict(os.environ, YT_CLIENT_ID='cid', YT_CLIENT_SECRET='sec', YT_REFRESH_TOKEN_EXPLAINERWITHMR='good')
+    cfgdir = os.path.join(tmp, 'cfg'); out = os.path.join(tmp, 'out')
+    # minutes=0.2 so the short test script passes the length check
+    code = ("import sys,agent,json;agent.STATE=sys.argv[1];c=agent.load_config();c['channels']['explainerwithmr']['minutes']=0.2;"
+            "agent.load_config=lambda *a:c;sys.argv=['agent','run','--channel','explainerwithmr','--force','--project',sys.argv[2],'--out',sys.argv[3],'--models',sys.argv[4]];agent.main()")
+    r = subprocess.run([sys.executable, '-c', code, os.path.join(cfgdir, 'state'), pp, out, models], cwd=HERE, env=env)
+    check('end-to-end run exits OK', r.returncode == 0)
+    st = json.load(open(os.path.join(cfgdir, 'state', 'explainerwithmr.json')))
+    check('memory saved with video id', st['videos'][-1]['video_id'] == 'VID123' and st['videos'][-1]['status'] == 'uploaded')
+    check('thumbnail uploaded', UPLOADED.get('thumb', 0) > 10000)
+    mp4s = [os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f.endswith('.mp4') and '_work' not in dp]
+    check('final mp4 exists', bool(mp4s))
+    os.makedirs(os.path.join(HERE, '..', 'agent_output'), exist_ok=True)
+    shutil.copy(mp4s[0], os.path.join(HERE, '..', 'agent_output', 'agent_test_video.mp4'))
+    shutil.copy([os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f == 'thumbnail.jpg'][0], os.path.join(HERE, '..', 'agent_output', 'agent_test_thumbnail.jpg'))
+
+
+class MockMuse(http.server.BaseHTTPRequestHandler):
+    clip = b''
+    tasks = {}
+
+    def _send(self, code, body=b'', ctype='application/json'):
+        self.send_response(code); self.send_header('Content-Type', ctype)
+        self.send_header('Content-Length', str(len(body))); self.end_headers(); self.wfile.write(body)
+
+    def do_GET(self):
+        if self.headers.get('Authorization') != 'Bearer mk':
+            return self._send(401, b'{}')
+        if self.path == '/readyz':
+            return self._send(200, json.dumps({'status': 'ok', 'accounts': 1, 'browser_running': True}).encode())
+        if self.path.startswith('/v1/videos/'):
+            tid = self.path.rsplit('/', 1)[1]; n = self.tasks[tid] = self.tasks[tid] + 1
+            if 'refuse' in tid:
+                return self._send(200, json.dumps({'status': 'failed', 'error': 'x 仅返回文本: sorry'}).encode())
+            body = {'status': 'running'} if n < 2 else {'status': 'completed', 'video': {'url': f'/v1/media/{tid}.mp4'}}
+            return self._send(200, json.dumps(body).encode())
+        if self.path.startswith('/v1/media/'):
+            return self._send(200, self.clip, 'video/mp4')
+        self._send(404)
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        assert body['aspect_ratio'] == '16:9' and 'no on-screen text' in body['prompt']
+        tid = f'task{len(self.tasks)}' + ('refuse' if 'REFUSE' in body['prompt'] else '')
+        self.tasks[tid] = 0
+        self._send(200, json.dumps({'task_id': tid}).encode())
+
+    def log_message(self, *a):
+        pass
+
+
+def muse_tests(tmp):
+    import muse_provider
+    muse_provider.POLL = 0.01
+    clip = os.path.join(tmp, 'c.mp4')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'testsrc=size=320x180:rate=24', '-t', '2', clip], check=True)
+    MockMuse.clip = open(clip, 'rb').read()
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), MockMuse)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f'http://127.0.0.1:{srv.server_port}'
+    proj = {'scenes': [{'title': f'S{i}', 'shots': ['a', 'b']} for i in range(3)]}
+    ch = {'aspect': '16:9', 'muse_max_clips': 3}
+    work = os.path.join(tmp, 'muse_work')
+    m = muse_provider.Muse(base, 'mk', log=lambda *a: None)
+    n = muse_provider.make_clips(proj, work, ch, log=lambda *a: None, muse=m)
+    files = sorted(os.listdir(os.path.join(work, 'clips')))
+    check('Muse makes only muse_max_clips new clips', n == 3)
+    check('every shot gets a clip (rest reuse Muse clips)', len(files) == 6)
+    check('first shot of each scene came from Muse first', all(os.path.getsize(os.path.join(work, 'clips', f's{i:02d}_00.mp4')) > 1000 for i in range(3)))
+    down = muse_provider.Muse('http://127.0.0.1:9', 'mk', log=lambda *a: None)
+    check('Muse unreachable -> 0 clips, normal engine used', muse_provider.make_clips(proj, os.path.join(tmp, 'w2'), ch, log=lambda *a: None, muse=down) == 0)
+    check('wrong Muse key -> not healthy', not muse_provider.Muse(base, 'bad', log=lambda *a: None).healthy())
+    try:
+        m.video('REFUSE ' + muse_provider.shot_prompt('x', 't', ch, 0), os.path.join(tmp, 'r.mp4')); check('Muse refusal reported', False)
+    except muse_provider.MuseError as e:
+        check('Muse refusal reported', 'refused' in str(e))
+    import agent
+    check('muse channel renders missing shots with fallback engine', agent.render_engine({'engine': 'muse'}) == 'anim2d' and agent.render_engine({'engine': 'anim2d'}) == 'anim2d')
+
+
+class MockOmni(http.server.BaseHTTPRequestHandler):
+    seen = {}
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        MockOmni.seen = {'path': self.path, 'auth': self.headers.get('Authorization'), 'model': body.get('model')}
+        if self.headers.get('Authorization') != 'Bearer ok':
+            self.send_response(401); self.end_headers(); return
+        out = json.dumps({'choices': [{'message': {'content': 'Sure! ```json\n{"title": "T"}\n```'}}]}).encode()
+        self.send_response(200); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(out)
+
+    def log_message(self, *a):
+        pass
+
+
+def omniroute_tests():
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'night_studio'))
+    import script_writer as sw
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), MockOmni)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    old = {k: os.environ.get(k) for k in ('OMNIROUTE_BASE_URL', 'OMNIROUTE_API_KEY')}
+    os.environ['OMNIROUTE_BASE_URL'] = f'http://127.0.0.1:{srv.server_port}'
+    os.environ['OMNIROUTE_API_KEY'] = 'ok'
+    try:
+        out = sw.llm('hi', 'x', 'omniroute')
+        check('OmniRoute: JSON pulled out of prose/fences', json.loads(out) == {'title': 'T'})
+        check('OmniRoute: /v1/chat/completions, bearer key, model auto',
+              MockOmni.seen == {'path': '/v1/chat/completions', 'auth': 'Bearer ok', 'model': 'auto'})
+        os.environ['OMNIROUTE_API_KEY'] = 'bad'
+        try:
+            sw.openai_compat('hi'); check('OmniRoute: wrong key reported', False)
+        except RuntimeError as e:
+            check('OmniRoute: wrong key reported', '401' in str(e))
+    finally:
+        for k, v in old.items():
+            os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
+        srv.shutdown()
+
+
+if __name__ == '__main__':
+    tmp = tempfile.mkdtemp()
+    start_mock()
+    unit_tests(tmp)
+    upload_tests(tmp)
+    muse_tests(tmp)
+    omniroute_tests()
+    if '--render' in sys.argv:
+        models = sys.argv[sys.argv.index('--render') + 1] if len(sys.argv) > sys.argv.index('--render') + 1 else os.path.expanduser('~/.cache/kokoro')
+        render_test(tmp, models)
+    print('ALL TESTS PASSED')

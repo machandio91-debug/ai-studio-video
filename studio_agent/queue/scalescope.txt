@@ -1,0 +1,2 @@
+# Your own topic ideas for @ScaleScope-l3g, one per line. The agent uses these FIRST.
+# Lines starting with # are ignored; used topics get marked "# done".
