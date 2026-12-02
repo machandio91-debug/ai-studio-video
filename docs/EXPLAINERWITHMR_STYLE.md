@@ -31,3 +31,23 @@ Never copy their birds, characters, logo, script, music or exact look.
 - Upload: put the video in `ready/<name>/` on its own branch (`video.mp4` under 100 MB, `info.json`, `thumbnail.jpg`) → Actions →
   **Upload Ready Video**. It always uploads as **private**. AI disclosure is off for code animation. Turn it on if realistic AI clips are used.
 - Ask the user for the topic before making a video. Never start a video without their go-ahead.
+
+## YouTube algorithm checklist (do this for EVERY video, without being asked)
+The goal is high click-through rate (CTR) and long watch time. Packaging and retention matter more than tags.
+- **Topic:** pick one that people already search for or click on (check vidIQ keyword / outliers if credits allow). Use the channel keywords:
+  science, universe, space, black hole, planets, what if, life, evolution, biology, virus, climate, history.
+- **Title:** under 60 characters, main keyword near the start, curiosity + clear promise ("What If You Fell Into Venus?"). No clickbait the video doesn't deliver.
+- **Thumbnail:** 2-3 words only, and they must NOT repeat the title. One focus object, high contrast, readable on a phone.
+- **First 30 s:** the hook pays off the title right away. No long intro and no "welcome back".
+- **Retention:** a new question or reveal every 30-60 s, a shot change every 3-6 s, and a hint at what comes next ("but the strangest part is below the clouds").
+- **Description:**
+  - The first 2 lines hold the main keyword and the promise.
+  - Then chapters (0:00 ...), sources, and 3 hashtags at most.
+- **Tags:** 8-15, and only ones that match THIS video (main keyword, variations, related terms). Never the full channel keyword list on every video: that is misleading and against the spam policy.
+- **After upload (tell the user):**
+  - End screen pointing to a related video.
+  - A pinned comment with a question.
+  - Add the video to a playlist.
+  - Custom thumbnail (the channel must be phone-verified).
+- **Shorts:** a 30-50 s vertical cut of the best moment, linking to the full video.
+- Uploads stay **private**. The user reviews and publishes, at a regular time, 2 per week.
