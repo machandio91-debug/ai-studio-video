@@ -618,4 +618,6 @@ Type: Poll
 - **Description:** Every night your body is switched off, and you never notice. Here's why. 😴 / New science question every day 👉 @explainerwithmr / #shorts #science #sleep
 - **Pinned comment:** Do you remember your dreams? 👇
 - **Tags:** why do we dream, REM sleep, sleep paralysis, dreams explained, brain facts, human body facts, science shorts, explainer with mr
-- **Poll:** How often do you remember your dreams? 😴 — Almost every night / Sometimes / Rarely / Never
+- **Poll (3 options):** How often do you remember your dreams? 😴 — Almost every night / Sometimes / Rarely or never
+
+**Faisla (2 Dec 2026):** Community polls me **3 options** honge (bina picture).
