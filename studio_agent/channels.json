@@ -15,12 +15,24 @@
       "voice": "am_michael",
       "engine": "anim2d",
       "category_id": "28",
-      "base_tags": ["science", "explained", "what if", "animation", "education"],
-      "upload_days": [1, 4],
+      "base_tags": [
+        "science",
+        "explained",
+        "what if",
+        "animation",
+        "education"
+      ],
+      "upload_days": [
+        1,
+        4
+      ],
       "max_per_week": 2,
       "min_days_between": 2,
       "privacy": "private",
-      "finance_disclaimer": false
+      "finance_disclaimer": false,
+      "fallback_engine": "anim2d",
+      "muse_max_clips": 24,
+      "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale"
     },
     "scalescope": {
       "enabled": true,
@@ -35,12 +47,25 @@
       "voice": "bm_george",
       "engine": "anim2d",
       "category_id": "27",
-      "base_tags": ["economics", "personal finance", "money", "explained", "education"],
-      "upload_days": [2, 5],
+      "base_tags": [
+        "economics",
+        "personal finance",
+        "money",
+        "explained",
+        "education"
+      ],
+      "upload_days": [
+        2,
+        5
+      ],
       "max_per_week": 2,
       "min_days_between": 2,
       "privacy": "private",
-      "finance_disclaimer": true
+      "finance_disclaimer": true,
+      "fallback_engine": "anim2d",
+      "muse_max_clips": 24,
+      "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance"
     }
-  }
+  },
+  "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."
 }

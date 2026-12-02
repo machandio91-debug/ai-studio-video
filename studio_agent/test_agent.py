@@ -138,11 +138,75 @@ def render_test(tmp, models):
     shutil.copy([os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs if f == 'thumbnail.jpg'][0], os.path.join(HERE, '..', 'agent_test_thumbnail.jpg'))
 
 
+class MockMuse(http.server.BaseHTTPRequestHandler):
+    clip = b''
+    tasks = {}
+
+    def _send(self, code, body=b'', ctype='application/json'):
+        self.send_response(code); self.send_header('Content-Type', ctype)
+        self.send_header('Content-Length', str(len(body))); self.end_headers(); self.wfile.write(body)
+
+    def do_GET(self):
+        if self.headers.get('Authorization') != 'Bearer mk':
+            return self._send(401, b'{}')
+        if self.path == '/readyz':
+            return self._send(200, json.dumps({'status': 'ok', 'accounts': 1, 'browser_running': True}).encode())
+        if self.path.startswith('/v1/videos/'):
+            tid = self.path.rsplit('/', 1)[1]; n = self.tasks[tid] = self.tasks[tid] + 1
+            if 'refuse' in tid:
+                return self._send(200, json.dumps({'status': 'failed', 'error': 'x 仅返回文本: sorry'}).encode())
+            body = {'status': 'running'} if n < 2 else {'status': 'completed', 'video': {'url': f'/v1/media/{tid}.mp4'}}
+            return self._send(200, json.dumps(body).encode())
+        if self.path.startswith('/v1/media/'):
+            return self._send(200, self.clip, 'video/mp4')
+        self._send(404)
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        assert body['aspect_ratio'] == '16:9' and 'no on-screen text' in body['prompt']
+        tid = f'task{len(self.tasks)}' + ('refuse' if 'REFUSE' in body['prompt'] else '')
+        self.tasks[tid] = 0
+        self._send(200, json.dumps({'task_id': tid}).encode())
+
+    def log_message(self, *a):
+        pass
+
+
+def muse_tests(tmp):
+    import muse_provider
+    muse_provider.POLL = 0.01
+    clip = os.path.join(tmp, 'c.mp4')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'testsrc=size=320x180:rate=24', '-t', '2', clip], check=True)
+    MockMuse.clip = open(clip, 'rb').read()
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), MockMuse)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f'http://127.0.0.1:{srv.server_port}'
+    proj = {'scenes': [{'title': f'S{i}', 'shots': ['a', 'b']} for i in range(3)]}
+    ch = {'aspect': '16:9', 'muse_max_clips': 3}
+    work = os.path.join(tmp, 'muse_work')
+    m = muse_provider.Muse(base, 'mk', log=lambda *a: None)
+    n = muse_provider.make_clips(proj, work, ch, log=lambda *a: None, muse=m)
+    files = sorted(os.listdir(os.path.join(work, 'clips')))
+    check('Muse makes only muse_max_clips new clips', n == 3)
+    check('every shot gets a clip (rest reuse Muse clips)', len(files) == 6)
+    check('first shot of each scene came from Muse first', all(os.path.getsize(os.path.join(work, 'clips', f's{i:02d}_00.mp4')) > 1000 for i in range(3)))
+    down = muse_provider.Muse('http://127.0.0.1:9', 'mk', log=lambda *a: None)
+    check('Muse unreachable -> 0 clips, normal engine used', muse_provider.make_clips(proj, os.path.join(tmp, 'w2'), ch, log=lambda *a: None, muse=down) == 0)
+    check('wrong Muse key -> not healthy', not muse_provider.Muse(base, 'bad', log=lambda *a: None).healthy())
+    try:
+        m.video('REFUSE ' + muse_provider.shot_prompt('x', 't', ch, 0), os.path.join(tmp, 'r.mp4')); check('Muse refusal reported', False)
+    except muse_provider.MuseError as e:
+        check('Muse refusal reported', 'refused' in str(e))
+    import agent
+    check('muse channel renders missing shots with fallback engine', agent.render_engine({'engine': 'muse'}) == 'anim2d' and agent.render_engine({'engine': 'anim2d'}) == 'anim2d')
+
+
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
     start_mock()
     unit_tests(tmp)
     upload_tests(tmp)
+    muse_tests(tmp)
     if '--render' in sys.argv:
         models = sys.argv[sys.argv.index('--render') + 1] if len(sys.argv) > sys.argv.index('--render') + 1 else os.path.expanduser('~/.cache/kokoro')
         render_test(tmp, models)

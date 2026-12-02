@@ -88,6 +88,40 @@ Yeh secrets kabhi chat ya kisi file mein paste na karein, sirf GitHub Secrets me
 
 ---
 
+## Optional: Meta Muse clips (muse.ai jaisi asli chalti video)
+
+Agent default mein free 2D animation banata hai. Chahein to har shot ke liye **Meta Muse** se ~10 second ke asli clips bhi le sakta hai. Yeh GitHub ke open-source **muse2api** bridge se hota hai (https://github.com/bynne2602/muse2api, MIT).
+
+### Pehle khatre samajh lein
+- **Meta ki koi official Muse video API nahi hai.** muse2api muse.ai website ko aapke account ke browser session se chalata hai. Meta isay apne qawaneen ke khilaf samajh sakta hai aur account limit ya band kar sakta hai.
+- Isliye **sirf alag (doosra) Meta/muse.ai account** use karein, apna asli Facebook account kabhi nahi.
+- Muse clips mein chehra har clip mein ek jaisa nahi rehta, aur kuch mulkon mein Muse video band hai ("video_not_available"). Pehle muse.ai app mein khud ek video bana kar check karein ke Pakistan mein chalti hai.
+- Har video ~24 clips leti hai (1-3 min per clip). Agar Muse ki rozana had khatam ho jaye, to baaqi shots pehle bane Muse clips dobara use karte hain, taake poori video ek jaisi lage.
+
+### Setup (computer chahiye)
+muse2api ko ek computer par chalna hota hai jahan Muse ka login ho. GitHub ka computer har dafa naya hota hai, wahan login nahi tik sakta.
+
+1. Apne PC par Docker install karein, phir:
+   ```
+   git clone https://github.com/bynne2602/muse2api.git
+   cd muse2api
+   cp .env.example .env        # .env mein MUSE2API_KEY = koi lamba random password
+   docker compose up -d --build
+   ```
+2. Browser mein `http://localhost:18610/admin?key=AAPKA_KEY` kholein aur **doosre Meta account** se Muse mein login karein.
+3. GitHub tak pahunchane ke liye free **Cloudflare Tunnel**:
+   `cloudflared tunnel --url http://localhost:18610`. Jo `https://....trycloudflare.com` link mile, woh copy karein.
+4. GitHub Secrets mein 2 naye secrets:
+   - `MUSE2API_BASE_URL` = tunnel ka https link
+   - `MUSE2API_KEY` = .env wala key
+5. `channels.json` mein jis channel ke liye chahiye, `"engine": "muse"` kar dein.
+6. Jab agent chalta hai (5:23 PM), us waqt PC aur tunnel on hone chahiye. PC band ho to agent khud 2D animation (`fallback_engine`) par chala jata hai, video phir bhi banti hai.
+
+Settings: `muse_max_clips` (ek video mein kitne naye Muse clips), `muse_style` (clips ka look).
+Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse ke realistic clips ke liye yeh zaroori hai.
+
+---
+
 ## Roz ka istemal
 
 - **Schedule** (`channels.json` mein badal sakte hain):
@@ -123,6 +157,7 @@ Yeh secrets kabhi chat ya kisi file mein paste na karein, sirf GitHub Secrets me
 |---|---|
 | `agent.py` | dimagh: schedule, topic, script, checks, render, upload, yaad |
 | `youtube.py` | YouTube upload + sahi channel check |
+| `muse_provider.py` | optional Meta Muse clips (muse2api) |
 | `thumbnail.py` | thumbnail banata hai |
 | `channels.json` | dono channels ki settings |
 | `queue/*.txt` | aapke topics |

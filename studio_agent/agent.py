@@ -150,7 +150,8 @@ def write_script(topic, ch, backend, model):
              "Title rules: honest, under 70 characters, must match what the video really shows, no ALL CAPS words.")
     if ch.get('finance_disclaimer'):
         guide += f'\nInclude the sentence "{DISCLAIMER}" once near the end.'
-    p = sw.write_project(guide, ch['minutes'], model, 'flat 2D vector animation', ch.get('engine', 'anim2d'),
+    style = 'cinematic documentary footage, natural light' if ch.get('engine') == 'muse' else 'flat 2D vector animation'
+    p = sw.write_project(guide, ch['minutes'], model, style, render_engine(ch),
                          ch['voice'], ch.get('aspect', '16:9'), backend=backend)
     p['topic'] = topic
     return p
@@ -214,6 +215,18 @@ def build_tags(p, ch):
 
 
 # ---------------------------------------------------------------- render
+def render_engine(ch):
+    """Engine Night Studio renders with. 'muse' clips are made by the agent first; any shot
+    still missing a clip is drawn by the fallback engine."""
+    return ch.get('fallback_engine', 'anim2d') if ch.get('engine') == 'muse' else ch.get('engine', 'anim2d')
+
+
+def muse_clips(p, out, ch):
+    import muse_provider
+    name = re.sub(r'[^A-Za-z0-9]+', '_', p.get('title', 'video')).strip('_') or 'video'
+    return muse_provider.make_clips(p, os.path.join(out, name + '_work'), ch, log=log)
+
+
 def render(project_path, out_dir, engine, models_dir):
     pipe = os.path.join(NS, 'pipeline.py')
     r = subprocess.run([sys.executable, pipe, project_path, '--out', out_dir, '--engine', engine, '--models', models_dir])
@@ -296,7 +309,10 @@ def cmd_run(cfg, a):
     ppath = os.path.join(out, 'project.json')
     json.dump(p, open(ppath, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
 
-    final, timeline = render(ppath, out, ch.get('engine', 'anim2d'), a.models)
+    used_muse = muse_clips(p, out, ch) if ch.get('engine') == 'muse' else 0
+    if used_muse:
+        notes.append(f'{used_muse} Meta Muse clips')
+    final, timeline = render(ppath, out, render_engine(ch), a.models)
     import thumbnail
     thumb = thumbnail.make(final, p['title'], os.path.join(out, 'thumbnail.jpg'))
     desc = build_description(p, ch, timeline)

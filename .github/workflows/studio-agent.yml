@@ -65,6 +65,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          MUSE2API_BASE_URL: ${{ secrets.MUSE2API_BASE_URL }}   # optional: Meta Muse clips (engine: muse)
+          MUSE2API_KEY: ${{ secrets.MUSE2API_KEY }}
           CHANNEL: ${{ inputs.channel || 'auto' }}
           TOPIC: ${{ inputs.topic || '' }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
