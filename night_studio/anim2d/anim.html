@@ -152,6 +152,26 @@ const T = {
       if (i % 3 === 0) circ(0, 0, r, c); else if (i % 3 === 1) rr(-r, -r, 2 * r, 2 * r, r * 0.3, c); else { ctx.beginPath(); ctx.moveTo(0, -r); ctx.lineTo(r, r); ctx.lineTo(-r, r); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); } ctx.restore(); }
   },
 };
+// ---- icon scene: 1-3 flat icons from the Fluent Emoji library (MIT), chosen by keyword in Python ----
+let ICONS = [];
+function setIcons(urls) {
+  ICONS = (urls || []).map(u => { const im = new Image(); im.src = u; return im; });
+  return Promise.all(ICONS.map(im => im.decode().catch(() => null))).then(() => ICONS.length);
+}
+T.icons = (t, sd) => {
+  bg(); stars(t, 90, sd); const n = Math.max(1, Math.min(3, ICONS.length));
+  const rn = rng(sd + 21);
+  for (let i = 0; i < 26; i++) { const a = rn() * TAU + t * (0.15 + rn() * 0.2), d = (300 + rn() * 520) * S; circ(CX + Math.cos(a) * d, CY + 40 * S + Math.sin(a) * d * 0.55, (3 + rn() * 7) * S, hexA(P.a[i % 5], 0.7)); }
+  const slots = n === 1 ? [[0, 0, 1]] : n === 2 ? [[-330, 0, 0.82], [330, 0, 0.82]] : [[-430, 60, 0.7], [0, -40, 0.82], [430, 60, 0.7]];
+  slots.forEach(([dx, dy, k], i) => {
+    const im = ICONS[i]; if (!im || !im.complete) return;
+    const a = eob(clamp((t - 0.25 - i * 0.35) / 0.55)); if (a <= 0) return;
+    const x = CX + dx * S, y = CY + 60 * S + dy * S + Math.sin(t * 1.6 + i) * 14 * S, size = 470 * S * k * a;
+    glow(x, y, size * 0.95, P.a[(i + 1) % 5], 0.45);
+    ell(x, y + size * 0.55, size * 0.38, size * 0.07, 'rgba(0,0,0,0.28)');
+    ctx.save(); ctx.translate(x, y); ctx.rotate(Math.sin(t * 1.1 + i * 2) * 0.05); ctx.drawImage(im, -size / 2, -size / 2, size, size); ctx.restore();
+  });
+};
 T.chart_up = (t, sd) => T.chart(t, sd, 1);
 T.chart_down = (t, sd) => T.chart(t, sd, -1);
 

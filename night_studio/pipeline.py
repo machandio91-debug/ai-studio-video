@@ -97,6 +97,8 @@ ENGINE_DEFAULTS = {
     'ltx': dict(model='Lightricks/LTX-Video', width=768, height=448, num_frames=121, fps=24, steps=40, guidance=3.0),
     # Wan 2.1 1.3B: better realism, slower. Best on Colab L4/A100. frames = 4k+1
     'wan': dict(model='Wan-AI/Wan2.1-T2V-1.3B-Diffusers', width=832, height=480, num_frames=81, fps=16, steps=30, guidance=5.0),
+    # Wan 2.2 TI2V-5B (Apache-2.0): newer, sharper 720p. Needs a 24 GB GPU for speed; on a free 16 GB T4 it runs with offload, slowly.
+    'wan22': dict(model='Wan-AI/Wan2.2-TI2V-5B-Diffusers', width=1280, height=704, num_frames=121, fps=24, steps=40, guidance=5.0),
     'dummy': dict(width=768, height=448, num_frames=121, fps=24),
     # 2D flat-vector animation from original templates (no GPU). One 5 s clip per shot.
     'anim2d': dict(width=1920, height=1080, fps=30, seconds=5),
@@ -295,7 +297,7 @@ def assemble(project, work, timeline, clip_dir, out_dir, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project'); ap.add_argument('--out', default='output')
-    ap.add_argument('--engine', default=None, help='anim2d | stock | hybrid | ltx | wan | dummy (overrides project)')
+    ap.add_argument('--engine', default=None, help='anim2d | stock | hybrid | ltx | wan | wan22 | dummy (overrides project)')
     ap.add_argument('--models', default=os.path.expanduser('~/.cache/kokoro'))
     a = ap.parse_args()
     project = json.load(open(a.project))

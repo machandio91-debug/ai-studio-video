@@ -48,11 +48,13 @@ jobs:
           pip install -q -r studio_agent/requirements.txt
           python -m playwright install --with-deps chromium
 
-      - name: Cache voice model
+      - name: Cache voice model + icon library
         uses: actions/cache@v4
         with:
-          path: ~/.cache/kokoro
-          key: kokoro-v1.0
+          path: |
+            ~/.cache/kokoro
+            ~/.cache/night_studio
+          key: kokoro-v1.0-fluent-emoji-1
 
       - name: Status
         run: python studio_agent/agent.py status

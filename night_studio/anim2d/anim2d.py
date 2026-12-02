@@ -9,7 +9,7 @@ import os, re, subprocess, base64, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_URL = 'https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf'
 SCENES = ['space', 'sun', 'cell', 'body', 'city', 'nature', 'ocean', 'chart_up', 'chart_down', 'money',
-          'globe', 'atom', 'clock', 'character', 'warning', 'brain', 'abstract']
+          'globe', 'atom', 'clock', 'character', 'warning', 'brain', 'abstract', 'icons']
 ROUTES = [  # keyword -> scene, checked in order
     (r'\b(planet|space|galax|star|orbit|moon|astronaut|universe|cosmos|asteroid|comet)', 'space'),
     (r'\b(sun|sunlight|solar|sunrise|sunset|heat wave)', 'sun'),
@@ -59,6 +59,21 @@ class Anim2D:
     def render(self, out_path, scene=None, label='', text_for_route='', seed=1, context=''):
         self._start()
         scene = scene if scene in SCENES else route(text_for_route, context)
+        found = []
+        if os.environ.get('ANIM2D_ICONS', '1') != '0':
+            try:
+                import icons as icon_lib
+                found = icon_lib.find(text_for_route, n=3, log=self.log) or icon_lib.find(f'{label} {context[:200]}', n=2, log=self.log)
+            except Exception as e:
+                self.log(f'   icons skipped: {e}')
+        # icons make abstract/generic shots concrete, and give variety to every 3rd shot
+        if found and (scene in ('abstract', 'character', 'icons') or seed % 3 == 0):
+            scene = 'icons'
+        elif scene == 'icons':
+            scene = route(text_for_route, context)
+        if scene == 'icons':
+            urls = ['data:image/svg+xml;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in found]
+            self.page.evaluate('u => setIcons(u)', urls)
         tmp = out_path + '.tmp.mp4'
         ff = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', str(self.fps), '-c:v', 'mjpeg',
                                '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
