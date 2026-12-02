@@ -74,7 +74,9 @@ jobs:
           CHANNEL: ${{ inputs.channel || 'auto' }}
           TOPIC: ${{ inputs.topic || '' }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: python studio_agent/agent.py run --channel "$CHANNEL" --topic "$TOPIC" $DRY
+          # a manual run for one named channel means "make it now", even on a non-upload day
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'auto' && '--force' || '' }}
+        run: python studio_agent/agent.py run --channel "$CHANNEL" --topic "$TOPIC" $DRY $FORCE
 
       - name: Keep the video for 7 days (download from this run's page)
         if: always()
