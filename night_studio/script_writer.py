@@ -44,25 +44,52 @@ def ollama(prompt, model, temperature=0.8, timeout=600):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())['response']
 
+GH_FALLBACK = [('https://models.inference.ai.azure.com/chat/completions', 'gpt-4o-mini')]   # older GitHub Models endpoint, same free token
+
+
+def _json_only(text):
+    """Pull the JSON object out of a reply that may be wrapped in prose or ``` fences."""
+    text = text or ''
+    m = re.search(r'\{.*\}', text, re.S)
+    return m.group(0) if m else text
+
+
 def github_llm(prompt, model=None, temperature=0.8, timeout=180):
-    """GitHub Models (OpenAI-compatible). Needs env GITHUB_TOKEN with 'Models: read' permission."""
+    """GitHub Models (OpenAI-compatible). Needs env GITHUB_TOKEN with 'Models: read' permission.
+    Tries the current endpoint, then the older one; retries rate limits and empty/garbled replies."""
     token = os.environ.get('GITHUB_TOKEN', '').strip()
     if not token:
         raise RuntimeError('GITHUB_TOKEN not set')
-    body = json.dumps({'model': model or GH_MODEL, 'temperature': temperature, 'max_tokens': 4000,
-                       'response_format': {'type': 'json_object'},
-                       'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
-    for attempt in range(4):
-        req = urllib.request.Request(GH_URL, data=body, headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {token}'})
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                data = json.loads(r.read())
-            return data['choices'][0]['message']['content']
-        except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 3:   # free-tier rate limit: wait and retry
-                wait = int(e.headers.get('retry-after') or 30 * (attempt + 1)); print(f'  GitHub Models rate limit, waiting {wait}s', flush=True); time.sleep(min(wait, 300)); continue
-            raise RuntimeError(f'GitHub Models HTTP {e.code}: {e.read()[:200]!r}')
-    raise RuntimeError('GitHub Models: rate limit not cleared')
+    errors = []
+    for url, mdl in [(GH_URL, model or GH_MODEL)] + GH_FALLBACK:
+        body = json.dumps({'model': mdl, 'temperature': temperature, 'max_tokens': 4000,
+                           'response_format': {'type': 'json_object'},
+                           'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
+        for attempt in range(4):
+            req = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json', 'Accept': 'application/json',
+                                                                  'Authorization': f'Bearer {token}'})
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    raw = r.read()
+                try:
+                    data = json.loads(raw)
+                    content = data['choices'][0]['message']['content']
+                except (ValueError, KeyError, IndexError, TypeError):
+                    raise RuntimeError(f'unexpected reply from {url}: {raw[:300]!r}')
+                if not (content or '').strip():
+                    raise RuntimeError(f'empty answer from {url}')
+                return _json_only(content)
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 3:   # free-tier rate limit: wait and retry
+                    wait = int(e.headers.get('retry-after') or 30 * (attempt + 1)); print(f'  GitHub Models rate limit, waiting {wait}s', flush=True); time.sleep(min(wait, 300)); continue
+                errors.append(f'{url} HTTP {e.code}: {e.read()[:200]!r}'); break
+            except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
+                print(f'  GitHub Models: {str(e)[:300]}', flush=True)
+                if attempt < 2:
+                    time.sleep(10 * (attempt + 1)); continue
+                errors.append(str(e)[:300]); break
+    raise RuntimeError('GitHub Models failed: ' + ' | '.join(errors))
+
 
 def openai_compat(prompt, temperature=0.8, timeout=240):
     """Any OpenAI-compatible gateway, e.g. a self-hosted OmniRoute (https://github.com/cheaper-inference/OmniRoute, MIT).
@@ -83,9 +110,7 @@ def openai_compat(prompt, temperature=0.8, timeout=240):
             data = json.loads(r.read())
     except urllib.error.HTTPError as e:
         raise RuntimeError(f'OmniRoute HTTP {e.code}: {e.read()[:200]!r}')
-    text = data['choices'][0]['message']['content'] or ''
-    m = re.search(r'\{.*\}', text, re.S)          # some free models wrap JSON in prose or ``` fences
-    return m.group(0) if m else text
+    return _json_only(data['choices'][0]['message']['content'])
 
 
 def llm(prompt, model, backend):
@@ -96,12 +121,19 @@ def llm(prompt, model, backend):
         except Exception as e:
             print(f'  OmniRoute failed ({str(e)[:120]}); falling back to GitHub Models', flush=True)
         backend = 'github'
+    gh_err = None
     if backend == 'github':
         try:
             return github_llm(prompt)
         except Exception as e:
-            print(f'  GitHub Models failed ({str(e)[:120]}); falling back to Ollama', flush=True)
-    return ollama(prompt, model)
+            gh_err = str(e)[:600]
+            print(f'  GitHub Models failed ({gh_err}); trying Ollama', flush=True)
+    try:
+        return ollama(prompt, model)
+    except urllib.error.URLError as e:
+        if gh_err:
+            raise RuntimeError(f'No AI available. GitHub Models: {gh_err}. Ollama: not running ({e.reason})') from None
+        raise
 
 def valid(p, min_words):
     if not isinstance(p, dict) or not p.get('title') or not isinstance(p.get('scenes'), list) or len(p['scenes']) < 3:

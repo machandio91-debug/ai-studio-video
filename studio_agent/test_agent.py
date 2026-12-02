@@ -207,6 +207,8 @@ class MockOmni(http.server.BaseHTTPRequestHandler):
 
     def do_POST(self):
         body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        if self.path == '/garbled':          # what GitHub Models sent in run #1: 200 with a non-JSON body
+            self.send_response(200); self.end_headers(); self.wfile.write(b'OK'); return
         MockOmni.seen = {'path': self.path, 'auth': self.headers.get('Authorization'), 'model': body.get('model')}
         if self.headers.get('Authorization') != 'Bearer ok':
             self.send_response(401); self.end_headers(); return
@@ -235,6 +237,24 @@ def omniroute_tests():
             sw.openai_compat('hi'); check('OmniRoute: wrong key reported', False)
         except RuntimeError as e:
             check('OmniRoute: wrong key reported', '401' in str(e))
+        os.environ['OMNIROUTE_BASE_URL'] = ''
+        old_gh = (sw.GH_URL, sw.GH_FALLBACK, os.environ.get('GITHUB_TOKEN'))
+        sw.GH_URL = f'http://127.0.0.1:{srv.server_port}/garbled'
+        sw.GH_FALLBACK = [(f'http://127.0.0.1:{srv.server_port}/v1/chat/completions', 'm')]
+        os.environ['GITHUB_TOKEN'] = 'ok'
+        sleep, sw.time.sleep = sw.time.sleep, lambda s: None
+        try:
+            check('GitHub Models: garbled reply -> retries, then older endpoint works', json.loads(sw.llm('hi', 'x', 'github')) == {'title': 'T'})
+            sw.GH_FALLBACK = []
+            sw.OLLAMA = 'http://127.0.0.1:9'
+            try:
+                sw.llm('hi', 'x', 'github'); check('no AI at all -> clear error', False)
+            except RuntimeError as e:
+                check('no AI at all -> clear error', 'No AI available' in str(e) and 'unexpected reply' in str(e))
+        finally:
+            sw.time.sleep = sleep
+            sw.GH_URL, sw.GH_FALLBACK = old_gh[0], old_gh[1]
+            os.environ.pop('GITHUB_TOKEN', None) if old_gh[2] is None else os.environ.__setitem__('GITHUB_TOKEN', old_gh[2])
     finally:
         for k, v in old.items():
             os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
