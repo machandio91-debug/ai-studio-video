@@ -621,3 +621,9 @@ Type: Poll
 - **Poll (3 options):** How often do you remember your dreams? 😴 — Almost every night / Sometimes / Rarely or never
 
 **Faisla (2 Dec 2026):** Community polls me **3 options** honge (bina picture).
+
+## Music (2 Dec 2026)
+- User ki OPEN_SOURCE_REPOS list se seekha: copyright-wala music nahi, music **khud code se** banta hai.
+- Tool: `tools/ambient_music.py` (original, calm ambient pad + shimmer, moods: space / mystery / warm). Voice ke neeche ~13 dB halka (`volume=0.16`), phir poore mix ka loudnorm -14.
+- Jin videos me yeh music laga hai un me YouTube "Add sound" **mat** lagayein (double music ho jaayega).
+- Aage ke liye idea: microsoft/fluentui-emoji (MIT) vector icons – bade emoji dhundle nahi honge.
