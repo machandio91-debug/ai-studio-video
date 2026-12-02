@@ -207,7 +207,7 @@ class MockOmni(http.server.BaseHTTPRequestHandler):
 
     def do_POST(self):
         body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
-        if self.path == '/garbled':          # what GitHub Models sent in run #1: 200 with a non-JSON body
+        if self.path.startswith('/garbled'):   # what retired GitHub Models sends: 200 with a plain "OK"
             self.send_response(200); self.end_headers(); self.wfile.write(b'OK'); return
         MockOmni.seen = {'path': self.path, 'auth': self.headers.get('Authorization'), 'model': body.get('model')}
         if self.headers.get('Authorization') != 'Bearer ok':
@@ -238,23 +238,31 @@ def omniroute_tests():
         except RuntimeError as e:
             check('OmniRoute: wrong key reported', '401' in str(e))
         os.environ['OMNIROUTE_BASE_URL'] = ''
-        old_gh = (sw.GH_URL, sw.GH_FALLBACK, os.environ.get('GITHUB_TOKEN'))
-        sw.GH_URL = f'http://127.0.0.1:{srv.server_port}/garbled'
-        sw.GH_FALLBACK = [(f'http://127.0.0.1:{srv.server_port}/v1/chat/completions', 'm')]
-        os.environ['GITHUB_TOKEN'] = 'ok'
+        keys = ('GEMINI_API_KEY', 'GEMINI_BASE_URL', 'GROQ_API_KEY', 'GROQ_BASE_URL', 'GEMINI_MODEL')
+        saved = {k: os.environ.pop(k, None) for k in keys}
         sleep, sw.time.sleep = sw.time.sleep, lambda s: None
+        sw.OLLAMA = 'http://127.0.0.1:9'
         try:
-            check('GitHub Models: garbled reply -> retries, then older endpoint works', json.loads(sw.llm('hi', 'x', 'github')) == {'title': 'T'})
-            sw.GH_FALLBACK = []
-            sw.OLLAMA = 'http://127.0.0.1:9'
+            port = srv.server_port
+            os.environ.update({'GEMINI_API_KEY': 'ok', 'GEMINI_BASE_URL': f'http://127.0.0.1:{port}/garbled-base',
+                               'GROQ_API_KEY': 'ok', 'GROQ_BASE_URL': f'http://127.0.0.1:{port}/v1'})
+            check('auto order: Gemini first, Groq backup', sw.available() == ['gemini', 'groq'])
+            check('Gemini down -> Groq answers', json.loads(sw.llm('hi', 'x', 'auto')) == {'title': 'T'})
+            check('Groq default model sent', MockOmni.seen['model'] == 'llama-3.3-70b-versatile')
+            check("old 'github' setting still works (= auto)", json.loads(sw.llm('hi', 'x', 'github')) == {'title': 'T'})
+            os.environ['GEMINI_BASE_URL'] = f'http://127.0.0.1:{port}/v1'; os.environ['GEMINI_MODEL'] = 'g-test'
+            sw.llm('hi', 'x', 'auto')
+            check('Gemini used when it works, GEMINI_MODEL respected', MockOmni.seen['model'] == 'g-test')
+            for k in keys:
+                os.environ.pop(k, None)
             try:
-                sw.llm('hi', 'x', 'github'); check('no AI at all -> clear error', False)
+                sw.llm('hi', 'x', 'auto'); check('no AI key -> clear error', False)
             except RuntimeError as e:
-                check('no AI at all -> clear error', 'No AI available' in str(e) and 'unexpected reply' in str(e))
+                check('no AI key -> clear error', 'GEMINI_API_KEY' in str(e))
         finally:
             sw.time.sleep = sleep
-            sw.GH_URL, sw.GH_FALLBACK = old_gh[0], old_gh[1]
-            os.environ.pop('GITHUB_TOKEN', None) if old_gh[2] is None else os.environ.__setitem__('GITHUB_TOKEN', old_gh[2])
+            for k, v in saved.items():
+                os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
     finally:
         for k, v in old.items():
             os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)

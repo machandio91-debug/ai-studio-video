@@ -4,7 +4,7 @@ Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** au
 
 ```
 roz 5:23 PM (PK)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
-   -> original script (free GitHub Models AI)  ->  quality + safety check
+   -> original script (free Google Gemini AI)  ->  quality + safety check
    -> aawaz (Kokoro) + 2D animation + music + captions  ->  thumbnail, title, description, chapters, tags
    -> sahi channel check  ->  YouTube par PRIVATE upload  ->  yaad rakhta hai (state/)
 ```
@@ -18,7 +18,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 | Cheez | Free had |
 |---|---|
 | GitHub Actions (private repo) | 2,000 minute/mahina. Ek 7-min video ~40-60 min leti hai, hafte mein 4 videos ~1,000 min |
-| GitHub Models (AI script) | Free, GitHub ke apne token se, koi API key nahi |
+| Google Gemini (AI script) | Free key (aistudio.google.com), card nahi chahiye. Backup: Groq free key |
 | YouTube Data API | Free, 10,000 units/din. Ek upload = 1,600, yani 6 uploads/din tak |
 | Kokoro aawaz, animation, music | Open source, free |
 
@@ -69,7 +69,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 (PC hai to: `python studio_agent/get_refresh_token.py --client-id ... --client-secret ...` bhi chalta hai.)
 
 ### Step 5: GitHub Secrets
-Repo → **Settings → Secrets and variables → Actions → New repository secret**, yeh 4 banayein:
+Repo → **Settings → Secrets and variables → Actions → New repository secret**, yeh 5 banayein:
 
 | Name | Value |
 |---|---|
@@ -77,6 +77,8 @@ Repo → **Settings → Secrets and variables → Actions → New repository sec
 | `YT_CLIENT_SECRET` | Step 4 ka Client secret |
 | `YT_REFRESH_TOKEN_EXPLAINERWITHMR` | explainerwithmr ka refresh token |
 | `YT_REFRESH_TOKEN_SCALESCOPE` | ScaleScope ka refresh token |
+| `GEMINI_API_KEY` | https://aistudio.google.com/apikey → Create API key (script likhne wala free AI) |
+| `GROQ_API_KEY` (optional backup) | https://console.groq.com/keys → Create API Key |
 
 Yeh secrets kabhi chat ya kisi file mein paste na karein, sirf GitHub Secrets mein.
 
@@ -149,7 +151,8 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
 | `WRONG CHANNEL` | Us channel ka token ghalat Gmail/channel se bana. Step 4B dobara, sahi channel chun kar |
 | `thumbnail not set` | Channel phone verify karein. Video theek upload ho chuki hai |
 | `No channel is due today` | Normal baat hai. Aaj kisi channel ka din nahi |
-| GitHub Models rate limit | Agent khud intezaar kar ke dobara try karta hai |
+| `No AI available` | `GEMINI_API_KEY` secret laga hai? Key sahi copy hui? Free hadd khatam ho to agle din chalega, ya `GROQ_API_KEY` backup lagayein |
+| AI rate limit | Agent khud intezaar kar ke dobara try karta hai |
 
 ## Files
 
@@ -167,4 +170,4 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
 | `../.github/workflows/studio-agent.yml` | roz chalane wala schedule |
 
 ## OmniRoute (optional, free AI gateway)
-Script likhne ke liye apna OmniRoute server jor sakte hain: secrets `OMNIROUTE_BASE_URL` aur `OMNIROUTE_API_KEY`. Tareeqa: `docs/OMNIROUTE.md`. Na ho to GitHub Models chalta rahega.
+Script likhne ke liye apna OmniRoute server jor sakte hain: secrets `OMNIROUTE_BASE_URL` aur `OMNIROUTE_API_KEY`. Tareeqa: `docs/OMNIROUTE.md`. Na ho to Gemini/Groq chalte rahenge.

@@ -6,7 +6,7 @@ Repo: https://github.com/cheaper-inference/OmniRoute (MIT, commercial use theek 
 ek hi OpenAI jaisa endpoint deta hai. Ek provider ki limit khatam ho to `auto` model doosre par chala jata hai.
 Hamara system isay sirf **script likhne** ke liye use karta hai (video/aawaz nahi).
 
-**Zaroori nahi hai.** Bina iske system GitHub Models (free) se chalta hai. OmniRoute fail ho to bhi khud GitHub Models par aa jata hai.
+**Zaroori nahi hai.** Bina iske system Google Gemini (free key) se chalta hai. OmniRoute fail ho to khud Gemini/Groq par aa jata hai.
 
 ## 1. OmniRoute chalayein (PC par, phone par nahi)
 ```bash
@@ -34,7 +34,7 @@ Phir repo → Settings → Secrets and variables → Actions → New secret:
 - `OMNIROUTE_BASE_URL` = `https://<aapka-url>/v1`
 - `OMNIROUTE_API_KEY` = dashboard wali key
 
-Secret lagate hi workflow khud `omniroute` use karega; PC band ho to GitHub Models par chala jayega.
+Secret lagate hi workflow khud `omniroute` use karega; PC band ho to Gemini/Groq par chala jayega.
 
 ## Settings
 | Env | Default | Kaam |
@@ -42,4 +42,4 @@ Secret lagate hi workflow khud `omniroute` use karega; PC band ho to GitHub Mode
 | `OMNIROUTE_BASE_URL` | (khali = band) | server ka pata, `/v1` ke saath ya baghair |
 | `OMNIROUTE_API_KEY` | | dashboard ki key |
 | `OMNIROUTE_MODEL` | `auto` | koi khaas model, misal `gemini/gemini-2.5-flash` |
-| `LLM_BACKEND` | omniroute agar URL ho, warna github | `omniroute` / `github` / `ollama` |
+| `LLM_BACKEND` | `auto` (OmniRoute → Gemini → Groq → Ollama, jis ki key ho) | `auto` / `omniroute` / `gemini` / `groq` / `ollama` |

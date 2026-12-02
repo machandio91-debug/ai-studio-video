@@ -4,7 +4,7 @@ Shaam ko topics daalein → raat bhar khud: **script (free LLM) → awaaz → re
 
 | Hissa | Tool (free) |
 |---|---|
-| Script + shot prompts | **GitHub Models** free API (default) ya Ollama + Qwen 2.5 7B apni GPU par |
+| Script + shot prompts | **Google Gemini** free API (default), Groq backup, ya Ollama + Qwen 2.5 7B apni GPU par |
 | Voice | Kokoro TTS |
 | Asli (real) stock videos | **Pexels + Pixabay** free API (license YouTube par istemal ki ijazat deta hai) |
 | Realistic AI clips | LTX-Video (tez) ya Wan 2.1 1.3B (behtar) |
@@ -58,8 +58,9 @@ Why sunlight on your face is eight minutes old | 1 | 9:16
 - LLM har shot ke liye `visuals: {scene, label}` chunta hai; na de to keywords (aur scene ki narration) se scene khud chuna jata hai.
 - Har video ka rang ka palette title se badalta hai (4 palettes), taake videos ek jaisi na lagein.
 
-## GitHub Models (free LLM API) — `LLM_BACKEND = "github"`
-1. github.com/settings/personal-access-tokens/new → Fine-grained token → **Account permissions → Models → Read-only** → Generate.
-2. Kaggle: *Add-ons → Secrets* me `GITHUB_TOKEN` naam se daalein (Colab: 🔑 Secrets). Token chat ya code me kabhi paste na karein.
-3. Default model `openai/gpt-4o-mini` (env `GITHUB_MODELS_MODEL` se badal sakte hain).
-4. Free hadd (rate limit) par ye khud intezaar karke dobara koshish karta hai; token galat ho ya hadd khatam ho to **khud Ollama par chala jata hai**.
+## Free AI for scripts: Google Gemini (default) — `LLM_BACKEND = "auto"`
+GitHub Models ko GitHub ne 30 July 2026 ko band kar diya, is liye ab Gemini use hota hai.
+1. https://aistudio.google.com/apikey → apni Gmail se login → **Create API key** (free, card nahi chahiye).
+2. Kaggle: *Add-ons → Secrets* me `GEMINI_API_KEY` naam se daalein (Colab: 🔑 Secrets). Key chat ya code me kabhi paste na karein.
+3. Model khud chuna jata hai (Google se poochh kar naya free "flash" model); badalna ho to env `GEMINI_MODEL`.
+4. Backup: `GROQ_API_KEY` (console.groq.com, free). Free hadd par khud intezaar karke dobara koshish karta hai, phir agla AI, phir Ollama.

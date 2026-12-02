@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """
-Turn a topic into a project.json (script + shot prompts) with a FREE local LLM via Ollama.
+Turn a topic into a project.json (script + shot prompts) with a FREE AI:
+Google Gemini (GEMINI_API_KEY), Groq (GROQ_API_KEY), a self-hosted OmniRoute, or local Ollama.
 
   python script_writer.py "Why your savings lose value" --minutes 6 --out projects/
-Requires: an Ollama server running (ollama serve) with a model pulled (default qwen2.5:7b).
+Local option: an Ollama server running (ollama serve) with a model pulled (default qwen2.5:7b).
 """
 import argparse, json, os, re, sys, time, urllib.error, urllib.request
 
 OLLAMA = os.environ.get('OLLAMA_URL', 'http://127.0.0.1:11434')
-GH_URL = os.environ.get('GITHUB_MODELS_URL', 'https://models.github.ai/inference/chat/completions')
-GH_MODEL = os.environ.get('GITHUB_MODELS_MODEL', 'openai/gpt-4o-mini')
 
 SYSTEM = """You are a professional YouTube scriptwriter. You write ORIGINAL scripts only.
 Rules:
@@ -44,9 +43,6 @@ def ollama(prompt, model, temperature=0.8, timeout=600):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())['response']
 
-GH_FALLBACK = [('https://models.inference.ai.azure.com/chat/completions', 'gpt-4o-mini')]   # older GitHub Models endpoint, same free token
-
-
 def _json_only(text):
     """Pull the JSON object out of a reply that may be wrapped in prose or ``` fences."""
     text = text or ''
@@ -54,86 +50,125 @@ def _json_only(text):
     return m.group(0) if m else text
 
 
-def github_llm(prompt, model=None, temperature=0.8, timeout=180):
-    """GitHub Models (OpenAI-compatible). Needs env GITHUB_TOKEN with 'Models: read' permission.
-    Tries the current endpoint, then the older one; retries rate limits and empty/garbled replies."""
-    token = os.environ.get('GITHUB_TOKEN', '').strip()
-    if not token:
-        raise RuntimeError('GITHUB_TOKEN not set')
+# Free OpenAI-compatible AI providers, tried in this order when their key is set.
+# (GitHub Models was retired by GitHub on 30 July 2026, so it is no longer used.)
+PROVIDERS = [
+    # name, env with the base URL (or default), env with the key, env with the model, default models to try
+    ('omniroute', 'OMNIROUTE_BASE_URL', None, 'OMNIROUTE_API_KEY', 'OMNIROUTE_MODEL', ['auto']),
+    ('gemini', 'GEMINI_BASE_URL', 'https://generativelanguage.googleapis.com/v1beta/openai', 'GEMINI_API_KEY', 'GEMINI_MODEL',
+     ['gemini-flash-latest', 'gemini-flash-lite-latest']),
+    ('groq', 'GROQ_BASE_URL', 'https://api.groq.com/openai/v1', 'GROQ_API_KEY', 'GROQ_MODEL',
+     ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b']),
+]
+
+
+def _provider(name):
+    for p in PROVIDERS:
+        if p[0] == name:
+            return p
+    raise ValueError(f'unknown AI provider {name}')
+
+
+def _discover(base, key, name):
+    """Ask the provider which models it offers now (names change often). Gemini: newest text 'flash' models first."""
+    if name != 'gemini':
+        return []
+    try:
+        req = urllib.request.Request(base + '/models', headers={'Authorization': f'Bearer {key}', 'User-Agent': 'studio-agent'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ids = [m.get('id', '').split('/')[-1] for m in json.loads(r.read()).get('data', [])]
+    except Exception:
+        return []
+    bad = ('image', 'tts', 'audio', 'live', 'embed', 'vision', 'thinking', 'exp', 'preview', 'robotics', 'computer')
+    flash = [i for i in ids if 'flash' in i and not any(b in i for b in bad)]
+    ver = lambda i: [float(x) for x in re.findall(r'(\d+(?:\.\d+)?)', i)[:1]] or [0]
+    return sorted(flash, key=lambda i: (ver(i), 'lite' not in i), reverse=True)[:4]
+
+
+def chat(name, prompt, temperature=0.8, timeout=240):
+    """One provider: try its models, retry rate limits and empty/garbled replies. Returns JSON text."""
+    _, base_env, base_default, key_env, model_env, models = _provider(name)
+    base = (os.environ.get(base_env) or base_default or '').strip().rstrip('/')
+    key = os.environ.get(key_env, '').strip()
+    if not base:
+        raise RuntimeError(f'{base_env} not set')
+    if name != 'omniroute' and not key:
+        raise RuntimeError(f'{key_env} not set')
+    if name == 'omniroute' and not base.endswith('/v1'):
+        base += '/v1'
+    if os.environ.get(model_env):
+        models = [os.environ[model_env]]
+    else:
+        models = list(dict.fromkeys(models[:1] + _discover(base, key, name) + models[1:]))
     errors = []
-    for url, mdl in [(GH_URL, model or GH_MODEL)] + GH_FALLBACK:
-        body = json.dumps({'model': mdl, 'temperature': temperature, 'max_tokens': 4000,
-                           'response_format': {'type': 'json_object'},
+    for mdl in models:
+        body = json.dumps({'model': mdl, 'temperature': temperature, 'max_tokens': 8000,
                            'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
         for attempt in range(4):
-            req = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json', 'Accept': 'application/json',
-                                                                  'Authorization': f'Bearer {token}'})
+            req = urllib.request.Request(base + '/chat/completions', data=body,
+                                         headers={'Content-Type': 'application/json', 'Accept': 'application/json',
+                                                  'Authorization': f'Bearer {key}', 'User-Agent': 'studio-agent'})
             try:
                 with urllib.request.urlopen(req, timeout=timeout) as r:
                     raw = r.read()
                 try:
-                    data = json.loads(raw)
-                    content = data['choices'][0]['message']['content']
+                    content = json.loads(raw)['choices'][0]['message']['content']
                 except (ValueError, KeyError, IndexError, TypeError):
-                    raise RuntimeError(f'unexpected reply from {url}: {raw[:300]!r}')
+                    raise RuntimeError(f'unexpected reply: {raw[:300]!r}')
                 if not (content or '').strip():
-                    raise RuntimeError(f'empty answer from {url}')
+                    raise RuntimeError('empty answer')
                 return _json_only(content)
             except urllib.error.HTTPError as e:
-                if e.code == 429 and attempt < 3:   # free-tier rate limit: wait and retry
-                    wait = int(e.headers.get('retry-after') or 30 * (attempt + 1)); print(f'  GitHub Models rate limit, waiting {wait}s', flush=True); time.sleep(min(wait, 300)); continue
-                errors.append(f'{url} HTTP {e.code}: {e.read()[:200]!r}'); break
+                msg = e.read()[:300]
+                if e.code in (429, 500, 502, 503) and attempt < 3:   # free-tier limit or busy: wait and retry
+                    wait = int(e.headers.get('retry-after') or 20 * (attempt + 1))
+                    print(f'  {name} {mdl}: HTTP {e.code}, waiting {wait}s', flush=True); time.sleep(min(wait, 120)); continue
+                errors.append(f'{mdl} HTTP {e.code}: {msg!r}'); break
             except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
-                print(f'  GitHub Models: {str(e)[:300]}', flush=True)
+                print(f'  {name} {mdl}: {str(e)[:200]}', flush=True)
                 if attempt < 2:
                     time.sleep(10 * (attempt + 1)); continue
-                errors.append(str(e)[:300]); break
-    raise RuntimeError('GitHub Models failed: ' + ' | '.join(errors))
+                errors.append(f'{mdl}: {str(e)[:200]}'); break
+    raise RuntimeError(f'{name} failed: ' + ' | '.join(errors))
 
 
 def openai_compat(prompt, temperature=0.8, timeout=240):
-    """Any OpenAI-compatible gateway, e.g. a self-hosted OmniRoute (https://github.com/cheaper-inference/OmniRoute, MIT).
-    Env: OMNIROUTE_BASE_URL (e.g. http://localhost:20128/v1), OMNIROUTE_API_KEY, OMNIROUTE_MODEL (default 'auto')."""
-    base = os.environ.get('OMNIROUTE_BASE_URL', '').strip().rstrip('/')
-    key = os.environ.get('OMNIROUTE_API_KEY', '').strip()
-    if not base:
-        raise RuntimeError('OMNIROUTE_BASE_URL not set')
-    if not base.endswith('/v1'):
-        base += '/v1'
-    body = json.dumps({'model': os.environ.get('OMNIROUTE_MODEL', 'auto'), 'temperature': temperature, 'max_tokens': 4000,
-                       'response_format': {'type': 'json_object'},
-                       'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
-    req = urllib.request.Request(base + '/chat/completions', data=body,
-                                 headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {key}'})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            data = json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f'OmniRoute HTTP {e.code}: {e.read()[:200]!r}')
-    return _json_only(data['choices'][0]['message']['content'])
+    """Self-hosted OmniRoute gateway (https://github.com/cheaper-inference/OmniRoute, MIT)."""
+    return chat('omniroute', prompt, temperature, timeout)
 
 
-def llm(prompt, model, backend):
-    """backend: 'omniroute' (falls back to GitHub Models, then Ollama), 'github' (falls back to Ollama) or 'ollama'."""
-    if backend == 'omniroute':
+def available():
+    """Providers whose base URL / key is set, in order."""
+    out = []
+    for name, base_env, base_default, key_env, *_ in PROVIDERS:
+        if name == 'omniroute' and os.environ.get(base_env):
+            out.append(name)
+        elif name != 'omniroute' and os.environ.get(key_env):
+            out.append(name)
+    return out
+
+
+def llm(prompt, model, backend='auto'):
+    """backend: 'auto' (every provider with a key: OmniRoute, Gemini, Groq; then local Ollama),
+    one provider name ('gemini', 'groq', 'omniroute'; falls back to the others), or 'ollama'.
+    'github' is accepted as 'auto' (GitHub Models was retired in July 2026)."""
+    order = [] if backend == 'ollama' else available()
+    if backend in ('gemini', 'groq', 'omniroute') and backend in order:
+        order.remove(backend); order.insert(0, backend)
+    errors = []
+    for name in order:
         try:
-            return openai_compat(prompt)
+            return chat(name, prompt)
         except Exception as e:
-            print(f'  OmniRoute failed ({str(e)[:120]}); falling back to GitHub Models', flush=True)
-        backend = 'github'
-    gh_err = None
-    if backend == 'github':
-        try:
-            return github_llm(prompt)
-        except Exception as e:
-            gh_err = str(e)[:600]
-            print(f'  GitHub Models failed ({gh_err}); trying Ollama', flush=True)
+            errors.append(str(e)[:400])
+            print(f'  {str(e)[:400]}; trying next AI', flush=True)
     try:
         return ollama(prompt, model)
     except urllib.error.URLError as e:
-        if gh_err:
-            raise RuntimeError(f'No AI available. GitHub Models: {gh_err}. Ollama: not running ({e.reason})') from None
-        raise
+        if backend == 'ollama':
+            raise
+        why = ' | '.join(errors) or 'no AI key set (add GEMINI_API_KEY or GROQ_API_KEY)'
+        raise RuntimeError(f'No AI available. {why}. Ollama: not running ({e.reason})') from None
 
 def valid(p, min_words):
     if not isinstance(p, dict) or not p.get('title') or not isinstance(p.get('scenes'), list) or len(p['scenes']) < 3:
@@ -175,7 +210,7 @@ def main():
     ap.add_argument('--model', default='qwen2.5:7b'); ap.add_argument('--out', default='projects')
     ap.add_argument('--engine', default='hybrid'); ap.add_argument('--voice', default='am_michael')
     ap.add_argument('--aspect', default='16:9')
-    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='omniroute | github | ollama')
+    ap.add_argument('--llm', default=os.environ.get('LLM_BACKEND', 'ollama'), help='auto | gemini | groq | omniroute | ollama')
     ap.add_argument('--style', default='photorealistic documentary footage, natural lighting, highly detailed, smooth camera motion')
     a = ap.parse_args()
     p = write_project(a.topic, a.minutes, a.model, a.style, a.engine, a.voice, a.aspect, backend=a.llm)

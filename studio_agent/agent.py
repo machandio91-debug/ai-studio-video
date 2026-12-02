@@ -6,7 +6,7 @@ Every run it:
   1. decides which channel is due today (upload days, weekly cap, gap between uploads)
   2. picks a fresh topic (your queue file first, otherwise asks the free LLM for ideas
      and rejects anything too close to a topic either channel already used)
-  3. writes an original script (Night Studio script_writer, GitHub Models)
+  3. writes an original script (Night Studio script_writer: free Gemini / Groq / OmniRoute)
   4. runs quality and safety checks (title, clickbait words, links, disclaimers)
   5. renders the video (Kokoro voice + anim2d animation + music + captions)
   6. makes a thumbnail, title, description with chapters, tags
@@ -348,8 +348,8 @@ def main():
     r.add_argument('--remember', action='store_true', help='with --dry-run: still save the topic in memory')
     r.add_argument('--force', action='store_true', help='upload even if the channel is not due today')
     r.add_argument('--out', default=os.path.join(ROOT, 'agent_output'))
-    r.add_argument('--llm', default=os.environ.get('LLM_BACKEND') or ('omniroute' if os.environ.get('OMNIROUTE_BASE_URL') else 'github'),
-                   help='omniroute (self-hosted OmniRoute gateway, falls back to github) | github | ollama')
+    r.add_argument('--llm', default=os.environ.get('LLM_BACKEND') or 'auto',
+                   help='auto (every AI with a key: OmniRoute, Gemini, Groq) | gemini | groq | omniroute | ollama')
     r.add_argument('--model', default='qwen2.5:7b', help='Ollama model, only used when --llm ollama')
     r.add_argument('--models', default=os.path.expanduser('~/.cache/kokoro'), help='Kokoro voice model folder')
     a = ap.parse_args()
