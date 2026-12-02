@@ -653,3 +653,13 @@ Type: Poll
 10. Why Do We Age? (biology)
 11. What If the Ocean Disappeared? (climate/earth)
 12. How Did Life Start on Earth? (evolution)
+
+## Gumroad books – har description me (2 Dec 2026 se)
+Store: https://maccreativebooks.gumroad.com (abhi 1 published product). Har video ki description me hashtags se **pehle** yeh block:
+```
+📚 Books by MAC Creative Books:
+• My First Alphabet & Coloring Workbook (Ages 3–6) 👉 https://maccreativebooks.gumroad.com/l/aqynu
+More books 👉 https://maccreativebooks.gumroad.com
+```
+- Har baar Gumroad `list_products` se taaza list lo (naye published books add karo, unpublished hatao). Tool na mile to yahi list.
+- Note: Shorts ki description me links clickable nahi hote (YouTube rule); long videos aur channel "Links" me clickable hote hain.
