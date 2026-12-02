@@ -82,7 +82,7 @@ def _discover(base, key, name):
     bad = ('image', 'tts', 'audio', 'live', 'embed', 'vision', 'thinking', 'exp', 'preview', 'robotics', 'computer')
     flash = [i for i in ids if 'flash' in i and not any(b in i for b in bad)]
     ver = lambda i: [float(x) for x in re.findall(r'(\d+(?:\.\d+)?)', i)[:1]] or [0]
-    return sorted(flash, key=lambda i: (ver(i), 'lite' not in i), reverse=True)[:4]
+    return sorted(flash, key=lambda i: (ver(i), 'lite' not in i), reverse=True)[:6]
 
 
 def chat(name, prompt, temperature=0.8, timeout=240):
@@ -101,10 +101,10 @@ def chat(name, prompt, temperature=0.8, timeout=240):
     else:
         models = list(dict.fromkeys(models[:1] + _discover(base, key, name) + models[1:]))
     errors = []
-    for mdl in models:
-        body = json.dumps({'model': mdl, 'temperature': temperature, 'max_tokens': 8000,
-                           'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
-        for attempt in range(4):
+    for rnd in range(2):                 # busy (503) / quota (429): move to the next model fast, then one more round
+        for mdl in models:
+            body = json.dumps({'model': mdl, 'temperature': temperature, 'max_tokens': 8000,
+                               'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}).encode()
             req = urllib.request.Request(base + '/chat/completions', data=body,
                                          headers={'Content-Type': 'application/json', 'Accept': 'application/json',
                                                   'Authorization': f'Bearer {key}', 'User-Agent': 'studio-agent'})
@@ -117,18 +117,21 @@ def chat(name, prompt, temperature=0.8, timeout=240):
                     raise RuntimeError(f'unexpected reply: {raw[:300]!r}')
                 if not (content or '').strip():
                     raise RuntimeError('empty answer')
+                print(f'  AI: {name} {mdl}', flush=True)
                 return _json_only(content)
             except urllib.error.HTTPError as e:
-                msg = e.read()[:300]
-                if e.code in (429, 500, 502, 503) and attempt < 3:   # free-tier limit or busy: wait and retry
-                    wait = int(e.headers.get('retry-after') or 20 * (attempt + 1))
-                    print(f'  {name} {mdl}: HTTP {e.code}, waiting {wait}s', flush=True); time.sleep(min(wait, 120)); continue
-                errors.append(f'{mdl} HTTP {e.code}: {msg!r}'); break
+                msg = e.read()[:200]
+                print(f'  {name} {mdl}: HTTP {e.code}', flush=True)
+                errors.append(f'{mdl} HTTP {e.code}: {msg!r}')
+                if e.code in (401, 403):
+                    raise RuntimeError(f'{name} key rejected (HTTP {e.code}): {msg!r}')
+                if e.code in (429, 500, 502, 503, 504):
+                    time.sleep(5); continue
             except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
                 print(f'  {name} {mdl}: {str(e)[:200]}', flush=True)
-                if attempt < 2:
-                    time.sleep(10 * (attempt + 1)); continue
-                errors.append(f'{mdl}: {str(e)[:200]}'); break
+                errors.append(f'{mdl}: {str(e)[:200]}')
+        if rnd == 0:
+            print(f'  {name}: all models busy, waiting 60s', flush=True); time.sleep(60)
     raise RuntimeError(f'{name} failed: ' + ' | '.join(errors))
 
 
