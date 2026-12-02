@@ -610,3 +610,12 @@ Type: Poll
 - Long video: chapters, thumbnail 1280×720, .srt subtitles, end screen
 
 **Note (1 Dec 2026):** Long Video #2 – Why Do We Yawn? – **uploaded**. Aage se har video QA checklist (awaaz -14/-16 LUFS, kata text, size, facts) poori karke hi user ko di jaayegi.
+
+### Video #4 – Your Brain Paralyzes You Every Night (Life, 35 sec) – 2 Dec 2026
+- Video: `videos/dream_paralysis_final.mp4` (QA: 1080×1920, 35.1s, -15.7 LUFS, text check ✅)
+- Script: Every night, your brain paralyzes your body… (REM atonia, ~4–6 dream periods/night, most dreams forgotten within minutes, dreams may help memory + emotion processing) → loop
+- **Title:** Your Brain Paralyzes You Every Night 😴
+- **Description:** Every night your body is switched off, and you never notice. Here's why. 😴 / New science question every day 👉 @explainerwithmr / #shorts #science #sleep
+- **Pinned comment:** Do you remember your dreams? 👇
+- **Tags:** why do we dream, REM sleep, sleep paralysis, dreams explained, brain facts, human body facts, science shorts, explainer with mr
+- **Poll:** How often do you remember your dreams? 😴 — Almost every night / Sometimes / Rarely / Never
