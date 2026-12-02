@@ -15,7 +15,7 @@ projects/<naam>/
 1. Kaggle par `night_studio/Night_Studio_Kaggle.ipynb` kholein.
    Settings: **Accelerator → GPU T4 x2**, **Internet → On**.
 2. **Add-ons → Secrets** mein `GITHUB_TOKEN` hona chahiye, jis mein is repo ki **Contents: read** ijazat ho
-   (wahi token jo GitHub Models ke liye hai; github.com → Settings → Developer settings → Fine-grained tokens → us token mein repo + Contents: Read add karein).
+   (github.com → Settings → Developer settings → Fine-grained tokens → us token mein repo + Contents: Read add karein).
 3. Upar se cells chalayein: GPU check → 🔑 secrets → install → saare `%%writefile` cells.
 4. Neeche **🖼️ Animate my photos** cell:
    - `PROJECT = candle_diy`

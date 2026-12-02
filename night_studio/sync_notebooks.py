@@ -83,6 +83,23 @@ def sync(nb_name, base):
         s = ''.join(c['source'])
         if 'ENGINE = "' in s and '"wan22"' not in s:
             c['source'] = s.replace('"ltx", "wan"]', '"ltx", "wan", "wan22"]').splitlines(True)
+    swaps = [   # GitHub Models was retired (July 2026): scripts now use a free Gemini key
+        ('LLM_BACKEND = "github"  #@param ["github", "ollama"]', 'LLM_BACKEND = "auto"  #@param ["auto", "ollama"]'),
+        ('# github = GitHub Models free API (GITHUB_TOKEN secret chahiye; fail ho to khud Ollama) | ollama = LLM apni GPU par',
+         '# auto = free Gemini (GEMINI_API_KEY secret) ya Groq (GROQ_API_KEY); na ho to Ollama | ollama = LLM apni GPU par'),
+        ('Free keys: stock videos + GitHub Models', 'Free keys: stock videos + Gemini AI'),
+        ('GITHUB_TOKEN (Models: read) add karein', 'GEMINI_API_KEY (aistudio.google.com/apikey) add karein; GITHUB_TOKEN sirf private repo projects ke liye'),
+        ('["PEXELS_API_KEY", "PIXABAY_API_KEY", "GITHUB_TOKEN"]', '["PEXELS_API_KEY", "PIXABAY_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "GITHUB_TOKEN"]'),
+    ]
+    for c in cells:
+        s = ''.join(c['source'])
+        if s.startswith('%%writefile'):
+            continue
+        t = s
+        for a, b in swaps:
+            t = t.replace(a, b)
+        if t != s:
+            c['source'] = t.splitlines(True)
     cells[:] = [c for c in cells if PHOTO_MARK not in ''.join(c['source']) and 'Apni tasveerein asli video' not in ''.join(c['source'])]
     cells.extend(photo_cells(base))
     json.dump(nb, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

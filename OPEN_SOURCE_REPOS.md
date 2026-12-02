@@ -12,7 +12,7 @@ Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Si
 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) ⭐19k | Apache-2.0 | Naya, zyada sharp 720p video model (TI2V-5B): text-to-video aur image-to-video | engine `wan22`, `animate_images.py --engine wan22` |
 | [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) ⭐17.5k | Apache-2.0 | Halka 1.3B model | engine `wan` |
 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) ⭐10.5k | Apache-2.0 | Free narrator aawaz | sab videos |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐91k | MIT | Free AI gateway: ek hi OpenAI jaisa endpoint, peeche bohat se free/paid LLM providers. Script likhne ke liye `--llm omniroute`; fail ho to khud GitHub Models par chala jata hai | `night_studio/script_writer.py`, `docs/OMNIROUTE.md` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐91k | MIT | Free AI gateway: ek hi OpenAI jaisa endpoint, peeche bohat se free/paid LLM providers. Script likhne ke liye `--llm omniroute`; fail ho to khud Gemini/Groq par chala jata hai | `night_studio/script_writer.py`, `docs/OMNIROUTE.md` |
 | [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
 
 **Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.
