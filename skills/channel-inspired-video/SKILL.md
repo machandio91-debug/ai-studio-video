@@ -24,6 +24,10 @@ The user runs YouTube channels and often points at a successful channel and asks
 
 If the user insists on copying, explain briefly (copyright / impersonation / YouTube reused-content policy can hurt their channel) and offer the original version instead.
 
+## Channel house styles (already decided)
+
+- **@explainerwithmr:** follow `docs/EXPLAINERWITHMR_STYLE.md` and start from `pipelines/venus_video/`. Do not invent a new look for this channel.
+
 ## Workflow
 
 1. **Study the reference** (link, screenshot, transcript, or vidIQ data if connected). Write 3–5 bullets for the user: format, genre, hook pattern, packaging pattern you will borrow.

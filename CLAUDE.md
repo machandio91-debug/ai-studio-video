@@ -35,6 +35,9 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 
 ## Common tasks
+- **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
+  (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
+  Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.
 - **New photo-to-video project:** make `projects/<name>/` like `projects/candle_diy/` (photos 01.jpg…, one prompt and one label per photo,
   `python night_studio/make_music.py projects/<name>/music.mp3 --seconds <5*photos+2> --style upbeat`), push, then the user runs the
   Kaggle notebook cell "🖼️ Animate my photos" with `PROJECT=<name>`. No-GPU preview here:
