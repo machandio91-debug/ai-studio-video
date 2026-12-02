@@ -634,3 +634,22 @@ Type: Poll
 - Style kit: `assets/kurz_style.css` (bg-night/violet/teal/ember/forest, .icon, .chip, .ring, caption pill)
 - Example: `tools/templates/short_flat_vector_example.html` + `render_short_example.js`; voice: `tools/tts_short.py`
 - Video #4 (dream) isi style me dobara bani.
+
+## Style reference: "Kurzgesagt – In a Nutshell" jaisa genre (user ki yaad-dehani, 2 Dec 2026)
+**Lena hai (genre ke aam usool):** flat vector shapes bina outline ke · gehre, chamakdar rang + glow · har scene me ek saaf "hero" object · halki shading aur lambi parchhaiyan · parallax layers (aage/peeche) · dheema camera zoom/pan · bohat chhote chalte particles (taare, cells, dust) · bade sawal ko chhote, aasan steps me samjhana · thora humor.
+**Nahi lena:** un ke characters (birds), logo, intro/outro, music, exact color palette, video titles ya script ki naqal, aur tags/hashtags/description me un ka naam (pehle yeh galti ho chuki – metadata policy).
+**Topics:** unhi jaise "bade sawal" (space, body, life, future, universe) – lekin apna angle, apni research, apna title.
+
+### Isi genre ke 12 original topic ideas
+1. What If You Swallowed a Tiny Black Hole? (black hole)
+2. Your Immune System Fights a War Every Day (life/biology)
+3. What Happens to Your Body in Space? (space/life)
+4. How Long Until the Sun Dies? (space)
+5. Why Is the Universe Mostly Empty? (universe)
+6. What If Bacteria Disappeared Tomorrow? (virus/biology)
+7. How Big Is the Biggest Star? (space)
+8. What Happens When You Die? The Science (life – carefully, respectful)
+9. Could We Live on Mars? (space)
+10. Why Do We Age? (biology)
+11. What If the Ocean Disappeared? (climate/earth)
+12. How Did Life Start on Earth? (evolution)
