@@ -1,0 +1,109 @@
+{
+  "title": "Desert Mulberry Realistic",
+  "engine": "ltx",
+  "aspect": "16:9",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "lang": "en-us",
+  "style": "photorealistic documentary footage, natural lighting, highly detailed, sharp focus, smooth camera motion, 4k",
+  "music": "auto",
+  "music_volume": 0.45,
+  "burn_captions": false,
+  "scenes": [
+    {
+      "title": "Nobody Saw This Coming",
+      "narration": "Out here, the summer sun can push the temperature past forty five degrees. The ground is mostly sand. Rain might fall a few times a year, if it falls at all. It's the last place you'd expect to find a fruit orchard. And yet, rows of green trees stretch across the sand, their branches heavy with soft, pale berries. These are white mulberries, and growing them here takes old wisdom, careful planning, and a lot of very precise watering. Let's follow the whole journey, from bare sand to harvest day.",
+      "shots": [
+        "Aerial drone shot slowly flying over endless golden sand dunes under a harsh midday sun, heat haze shimmering on the horizon",
+        "Close-up of wind blowing fine sand across rippled dunes, grains drifting in bright sunlight",
+        "Wide shot of a cracked dry desert plain under a pale cloudless sky, heat haze, no plants",
+        "Slow drone reveal rising over a sand dune to show long green rows of fruit trees growing in the desert, drip irrigation lines on the sand",
+        "Macro close-up of ripe white mulberries hanging on a leafy branch, soft sunlight, shallow depth of field"
+      ]
+    },
+    {
+      "title": "The Toughest Fruit Tree",
+      "narration": "Why this tree? Because few fruit trees are this stubborn. The white mulberry originally comes from China, where it has been grown for thousands of years, mostly for its leaves, the favorite food of silkworms. Over time it spread across Central Asia, the Middle East, and beyond, and people fell in love with the fruit too. Once its roots are established, the tree handles heat, wind, and long dry spells far better than most orchard crops. It grows fast, it tolerates poor soil, and some trees start fruiting within just a few years. The berries are white to pale pink, very sweet, and low in acid, almost like honey. The catch? They're extremely delicate. But we'll get to that.",
+      "shots": [
+        "A single green mulberry tree standing alone in the desert, leaves moving in hot wind, wide shot",
+        "Macro shot of white silkworms eating fresh green mulberry leaves on a wooden tray",
+        "Slow pan across a mature mulberry tree with thick trunk and dense green canopy in a sunny dry landscape",
+        "Time-lapse style shot of a young mulberry sapling growing taller in sandy soil",
+        "Close-up of a hand gently holding a few pale white and light pink mulberries, very soft fruit"
+      ]
+    },
+    {
+      "title": "Turning Sand Into Soil",
+      "narration": "Before a single tree goes in, the ground needs work. Desert sand lets water drain away almost instantly, and it holds very few nutrients. So the planting rows are dug out and mixed with compost and aged manure, which act like a sponge, holding water and feeding the roots. The soil is also checked for salt. In many dry regions, salt builds up near the surface, and young roots hate it. Then comes protection from the wind. Hot desert winds dry out leaves and blast young trees with sand, so windbreaks go up along the edges of the field. Fences, nets, or rows of hardier trees slow the wind down before it reaches the orchard.",
+      "shots": [
+        "A farmer in a wide straw hat digging a planting trench in sandy desert soil with a shovel, morning light",
+        "Close-up of water poured onto dry sand disappearing instantly into the ground",
+        "Wheelbarrow tipping dark compost and aged manure into a sandy planting row, farmer mixing it in with a rake",
+        "Close-up of white salt crust on the surface of dry desert soil, cracked texture",
+        "Green shade-net windbreak fence along the edge of a young desert orchard, sand blowing in the wind"
+      ]
+    },
+    {
+      "title": "Planting the First Trees",
+      "narration": "Planting usually happens in the cooler part of the year, giving young trees time to settle in before summer arrives. Each sapling goes into its own prepared pit, the soil is pressed gently around the roots, and it's watered right away. Then comes a simple trick you'll see in many hot orchards: the trunks are painted white. It looks strange, but the white coating reflects sunlight and helps protect the thin young bark from sunscald. Some farms also stretch shade cloth over the youngest trees during their first summer. Think of it as sunscreen and an umbrella, for a tree that hasn't grown its own shade yet.",
+      "shots": [
+        "Farmer kneeling and planting a young mulberry sapling in a prepared hole in sandy soil, cool morning light",
+        "Close-up of hands pressing soil around the roots of a sapling, then water soaking in from a hose",
+        "Farmer painting the trunk of a young fruit tree with white paint using a brush, bright sun",
+        "Row of young fruit trees with white painted trunks under green shade cloth in a desert field"
+      ]
+    },
+    {
+      "title": "Every Drop Counts",
+      "narration": "In the desert, water is everything, and wasting it is not an option. Instead of flooding the field, the orchard uses drip irrigation: thin pipes running along each row, with small emitters that release water slowly, right next to each tree. The water soaks straight down to the roots, instead of spreading across the surface and evaporating. Timing matters too. Watering in the early morning or at night means less water is lost to the scorching midday sun. And as the trees grow, the watering changes with them. Young trees get small, frequent drinks. Older trees get deeper watering less often, which encourages their roots to reach down, where the soil stays cooler and moister.",
+      "shots": [
+        "Low angle shot along a black drip irrigation pipe running beside a row of young fruit trees on sand",
+        "Macro close-up of a drip emitter releasing slow water drops onto sand, wet dark circle spreading",
+        "Early morning golden light over an orchard in the desert while drip irrigation waters the trees",
+        "Night shot of a desert orchard under moonlight, irrigation pipes glistening with water",
+        "Close-up of dark moist soil around the base of a fruit tree trunk in a dry sandy field"
+      ]
+    },
+    {
+      "title": "Surviving the Summer",
+      "narration": "Summer is the real test. A thick layer of mulch, like straw, wood chips, or pruned branches, is spread around each tree. It shades the soil, keeps the roots cooler, and slows down evaporation. Farmers keep a close eye on the leaves. Curling or yellowing can mean too little water, or a buildup of salt. Every so often, a deeper watering helps flush that salt down, past the roots. Pruning shapes the trees as well. Keeping them low and open lets light and air move through the branches, and later, it makes the fruit much easier to reach.",
+      "shots": [
+        "Harsh midday sun over a desert orchard, heat haze rising from the sand between rows of green trees",
+        "Farmer spreading straw mulch around the base of a fruit tree in sandy soil",
+        "Close-up of a farmer's hand inspecting green mulberry leaves on a branch",
+        "Farmer pruning branches of a mulberry tree with pruning shears, open canopy, sunlight through leaves"
+      ]
+    },
+    {
+      "title": "From Flower to Fruit",
+      "narration": "In spring, tiny green flower clusters appear along the branches. They don't look like much, but each one is about to become a berry. Slowly, the clusters swell into small, bumpy green fruits. Then, over a few weeks, they change color, from green, to creamy white, sometimes with a soft pink blush. When they're fully ripe, they're so soft they can drop from the branch on their own. And the farmers aren't the only ones waiting. Birds love these berries, so some orchards cover their trees with netting to protect the crop.",
+      "shots": [
+        "Macro shot of tiny green mulberry flower clusters on a branch in spring sunlight",
+        "Macro shot of small green unripe mulberries on a branch, slight breeze",
+        "Macro shot of white mulberries ripening on a branch, some with a soft pink blush, shallow depth of field",
+        "Birds flying around a fruit tree; a fine white protective net draped over a mulberry tree in an orchard"
+      ]
+    },
+    {
+      "title": "Harvest Day",
+      "narration": "Picking these berries one by one would take forever. So here's the classic method. A large, clean sheet is spread under the tree. Then the branches are gently shaken. Ripe berries rain down onto the sheet, while unripe ones stay on the tree for another day. The fruit is collected into shallow crates, never piled too deep, because the berries can crush under their own weight. They're sorted quickly, leaves and damaged fruit removed, and moved into the shade or cold storage as fast as possible. Fresh white mulberries only last a few days, so speed is everything.",
+      "shots": [
+        "Farmers walking between rows of mulberry trees heavy with white fruit in the morning",
+        "Two farmers spreading a large clean white sheet on the ground under a mulberry tree",
+        "Farmer shaking a branch of a mulberry tree, white berries raining down onto a white sheet below, slow motion",
+        "White mulberries being gently poured into shallow wooden crates",
+        "Hands sorting fresh white mulberries on a table, removing leaves, in the shade"
+      ]
+    },
+    {
+      "title": "The Desert's Secret Weapon",
+      "narration": "And this is where the desert turns from enemy into ally. Many of the berries are spread out on clean racks and dried in the sun. The same heat that makes farming here so hard now does the work for free, slowly turning the berries into chewy, golden dried fruit that can last for months. Sand, sun, and very little water. Not exactly a dream farm. But with good soil, smart watering, and a tree tough enough to take the heat, the desert can grow something surprisingly sweet. If you enjoyed this journey, subscribe for more desert farming, from first seed to final harvest.",
+      "shots": [
+        "White mulberries spread out on clean mesh drying racks under the bright desert sun",
+        "Close-up of sun-dried golden mulberries on a drying rack",
+        "Wide drone shot of a green orchard in the middle of golden desert dunes at sunset",
+        "Slow aerial pull-back from a desert mulberry orchard at golden hour, long shadows, cinematic"
+      ]
+    }
+  ]
+}

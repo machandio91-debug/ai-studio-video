@@ -1,0 +1,30 @@
+{
+  "title": "Pipeline Test",
+  "engine": "ltx",
+  "aspect": "16:9",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "lang": "en-us",
+  "style": "photorealistic documentary footage, natural lighting, highly detailed, sharp focus, smooth camera motion, 4k",
+  "music": "auto",
+  "music_volume": 0.45,
+  "burn_captions": true,
+  "scenes": [
+    {
+      "title": "Nobody Saw This Coming",
+      "narration": "Out here, the summer sun is brutal. The ground is mostly sand.",
+      "shots": [
+        "Aerial drone shot slowly flying over endless golden sand dunes under a harsh midday sun, heat haze shimmering on the horizon",
+        "Close-up of wind blowing fine sand across rippled dunes, grains drifting in bright sunlight"
+      ]
+    },
+    {
+      "title": "The Toughest Fruit Tree",
+      "narration": "And yet, fruit trees grow here.",
+      "shots": [
+        "A single green mulberry tree standing alone in the desert, leaves moving in hot wind, wide shot",
+        "Macro shot of white silkworms eating fresh green mulberry leaves on a wooden tray"
+      ]
+    }
+  ]
+}
