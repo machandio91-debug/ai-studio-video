@@ -58,7 +58,7 @@ Subscribe and see how small (or big) everything really is.
 |---|---|---|
 | 1 | 🌍☀️ Earth vs the biggest stars (nested zoom out) | ✅ Video bani (30 Nov, 29s), `tools/ss_stars.py` |
 | 2 | 🐆 Fastest animals race → falcon dive → bars | ✅ Video + post bani (1 Dec), upload **2 Dec**. `tools/ss_race.py` |
-| 3 | 🌊 How deep is the ocean really? (Titanic, submarine, Mariana Trench) | Idea |
+| 3 | 🌊 How deep is the ocean? (scroll-down dive + Everest twist) | ✅ Video + post bani (2 Dec), upload **3 Dec**. `tools/ss_depth.py` |
 | 4 | 🏙️ Tallest buildings race 1900 → 2026 | Idea |
 | 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea. Dinosaur sizes ke saath "~ estimated" likhna hai |
 | 6 | 🪐 All planets size comparison (Mercury → Jupiter, then the Sun) | Idea |
@@ -77,6 +77,8 @@ Subscribe and see how small (or big) everything really is.
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
 **#2 Fastest animals** (km/h): Human 44.7 (Usain Bolt peak, Berlin 2009, Wikipedia "Footspeed"), Horse 70.8 (Guinness: Winning Brew, 2008), Greyhound ~72 (Britannica ~45 mph), Pronghorn ~88 (~55 mph, Britannica/Wikipedia), Cheetah ~100 (measured 93–104 km/h, Wikipedia), Peregrine falcon dive ~389 (Wikipedia/National Geographic). Falcon/cheetah = 3.9 ("almost 4x"), falcon/human = 8.7 ("almost 9x"). Sailfish jaan boojh kar nahi liya (speed disputed). Note: video mein falcon ke liye 🦅 emoji hai, jo asal mein eagle hai.
+
+**#3 Ocean depth** (m | ft): Recreational scuba limit 40 m | 130 ft (PADI). Sunlight zone ends 200 m | 656 ft (NOAA). Deepest scuba dive record 332 m | 1,090 ft (Guinness, 2014). Midnight zone/total darkness 1,000 m | 3,281 ft (NOAA). Sperm whale dives ~2,250 m | ~7,400 ft (Wikipedia). Average ocean depth ~3,700 m | ~12,100 ft (NOAA). Titanic wreck ~3,800 m | ~12,500 ft (NOAA). Challenger Deep ~10,935 m | ~35,876 ft (NOAA; estimates 10,902–10,994 m). Everest 8,849 m | 29,032 ft, so ~2,086 m (1.3 mi) to spare.
 
 ## 5. QA checklist
 
@@ -97,6 +99,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 2 Dec 2026 (subah) | Auto-run: #3 Ocean depth video + post bani (upload 3 Dec). QA mein do fix: rays ki transparency, aur har marker par 0.9s hold taake label sahi gehrai par dikhe |
 | 1 Dec 2026 | Final: poll mein 3 options (4 nahi) |
 | 1 Dec 2026 | Poll 4 options ka kiya. Kal subah ke run se pehle poora pipeline smoke test pass hua |
 | 1 Dec 2026 | Posts ab bina picture ke: sirf text + 3-option poll |
