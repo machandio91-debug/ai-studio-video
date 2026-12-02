@@ -23,12 +23,17 @@ def icon(name, size, style="flat"):
     path = os.path.join(CACHE, f"{slug}_{style}_{size}.png")
     if not os.path.exists(path):
         folder = urllib.parse.quote(name)
+        def get(kind, ext):
+            try:  # plain icons
+                return _fetch(f"{BASE}/{folder}/{kind}/{slug}_{kind.lower()}.{ext}")
+            except Exception:  # skin-tone icons live under Default/
+                return _fetch(f"{BASE}/{folder}/Default/{kind}/{slug}_{kind.lower()}_default.{ext}")
         if style == "3d":
-            data = _fetch(f"{BASE}/{folder}/3D/{slug}_3d.png")
+            data = get("3D", "png")
             im = Image.open(io.BytesIO(data)).convert("RGBA")
         else:
             import cairosvg
-            data = _fetch(f"{BASE}/{folder}/Flat/{slug}_flat.svg")
+            data = get("Flat", "svg")
             im = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=data, output_width=size, output_height=size))).convert("RGBA")
         im = im.crop(im.getbbox())
         s = size / max(im.size)

@@ -29,11 +29,15 @@ COLS = [(0, "#5cc8ff"), (200, "#0b4aa8"), (1000, "#04163a"), (4000, "#01040e"), 
 SNOW = [(random.uniform(0, W), random.uniform(0, H), random.uniform(0.4, 1.0)) for _ in range(160)]
 
 
+FLUENT = {"🏃": "Person running", "🐎": "Horse", "🐕": "Dog", "🦌": "Deer", "🐆": "Leopard", "🦅": "Eagle",
+          "🌊": "Water wave", "🤿": "Diving mask", "☀️": "Sun", "🏆": "Trophy", "🌑": "New moon", "🐋": "Whale",
+          "🌍": "Globe showing americas", "🚢": "Ship", "🕳️": "Hole", "🏔️": "Mountain"}
+
+
 def emoji(ch, size):
-    im = Image.new("RGBA", (180, 180), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((20, 20), ch, font=EF, embedded_color=True)
-    im = im.crop(im.getbbox()); s = size / max(im.size)
-    return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+    """Microsoft Fluent Emoji (MIT) icon for this emoji character."""
+    from fluent import icon
+    return icon(FLUENT[ch], size)
 
 
 EMO = {m[2]: emoji(m[2], 250) for m in MARKS}

@@ -44,7 +44,26 @@ Subscribe and see how small (or big) everything really is.
 **Keywords:**
 `scale comparison, size comparison, comparison, how big, how fast, how deep, universe size comparison, animal speed comparison, ocean depth, tallest buildings, biggest animals, data visualization, scalescope`
 
-## 2b. Visuals aur music ki guidance (owner ne 2 Dec ko di)
+## 2a. Viral playbook (comparison niche, 2 Dec se poora setup)
+
+Har video in rules par banegi:
+1. **Pehla frame = sawal + chhoti cheez.** Jaise "HOW BIG IS THE BIGGEST STAR?" aur saath mein Earth. Intro bilkul nahi. Viewer ko pehle second mein pata ho ke aage kya milega.
+2. **Escalation:** har step pichhle se bada ya tez ho, aur har step 1.5–3 second ka. Aakhir ki taraf raftaar badhe.
+3. **Twist 70–80% par:** ek unexpected cheez, jaise falcon, "Everest fits inside" ya "reaches past Saturn". Music ka drop yahin par ho.
+4. **Seamless loop:** aakhri frame pehle frame jaisa ho, taake replay aur average view % 100% se upar jaye.
+5. **Length 20–30 second.** Lambi video ki % retention girti hai.
+6. **Bade numbers dual units mein:** "242 mph | 389 km/h", "35,876 ft". Text 1 second mein parha ja sake.
+7. **USA reference objects:** jahan ho sake football field, school bus, Statue of Liberty, Empire State Building jaise scale istemal karo. Americans inhe foran samajh lete hain.
+8. **Title formula (60 characters se kam):** "<A> vs <B>", "How Big Is X Really?", ya "<Sawal>? The Answer Isn't <Obvious>". Title mein jo wada ho, woh video mein poora ho. Jhooti clickbait nahi.
+9. **Series feel:** har video ka cover ek jaisa style ka ho, peela/kaala ScaleScope look.
+10. **Comments se topics:** pinned comment hamesha "What should we compare next?" ho. Viewers ke maange topics ideas bank mein upar aayenge, kyunke maangi hui video zyada chalti hai.
+11. **Winners ke sequels:** jo video baaki videos se 2x chale, us ka Part 2 ya ulta version banao (jaise "smallest" vs "biggest").
+12. **Roz post karna:** consistency algorithm ke liye zaroori hai. Ek din chhorna theek hai, lekin lagatar gap nahi hona chahiye.
+13. **~20 Shorts ke baad:** 8–10 minute ki long compilation ("Every Comparison You Need To See") banao, watch time aur mid-roll ads ke liye.
+14. **Analytics loop:** owner jab Studio ka data de, to "Viewed vs swiped away" (target 70% se zyada viewed) aur average view % (target 90% se zyada) dekh kar agle topic aur hook badlo.
+15. **Har video original animation ho**, taake "reused/repetitive content" na lage.
+
+ (owner ne 2 Dec ko di)
 
 Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference channel se **sirf visuals aur music ke ideas** lene hain:
 - **Look:** flat vector, gehre rang aur glow, simple shapes, space/science feel. Ye sirf genre hai. Kisi channel ke characters, logo ya exact style copy nahi karne (pichhle channels copy/spam ki wajah se band hue the).
@@ -80,6 +99,16 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 13 | ~~🗺️ Biggest countries by area~~ | ❌ Cancel: naqshon/sarhadon (jaise Kashmir) par controversy aur reports ka risk hai. Naqshe wale topics nahi banane |
 | 14 | 🐋 Smallest to biggest: virus → cell → ant → human → blue whale | Idea |
 | 15 | ✈️ Biggest aircraft ever built | Idea. An-225 2022 mein tabah ho gaya tha, video mein sahi likhna hai |
+| 16 | 🌕 What if planets replaced the Moon? (sky view, sizes from NASA) | Idea, bohot viral format |
+| 17 | 🕳️ How big is a black hole? (Earth → Sun → TON 618, estimated) | Idea. Black hole sizes ke saath "~ estimated" |
+| 18 | ⚛️ How small is an atom? (zoom IN: hair → cell → virus → DNA → atom) | Idea. #14 ka ulta version |
+| 19 | 🔊 Speed of everything (walk → car → sound → bullet → light) | Idea |
+| 20 | 🐍 Biggest snakes ever (anaconda, python, Titanoboa ~estimated) | Idea |
+| 21 | 🏈 How long is a football field compared to... (ships, planes, whales) | Idea, USA reference |
+| 22 | 🌍 Earth's layers: how deep to the core? (crust → mantle → core) | Idea |
+| 23 | ⏳ Age of everything (universe → Earth → dinosaurs → humans), 1 year timeline | Idea |
+| 24 | 🦒 Tallest animals vs a school bus | Idea, USA reference |
+| 25 | ☄️ Biggest asteroids vs US states size (sirf area, naqsha nahi) | Idea |
 
 ## 4b. Data sources
 
@@ -108,6 +137,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 2 Dec 2026 | Poora viral setup: playbook (section 2a), 10 naye viral ideas (#16–25), aur #2/#3 videos Fluent icons ke saath dobara bani |
 | 2 Dec 2026 | Visual/music guidance add ki. Fluent Emoji (MIT) helper `tools/fluent.py` banaya aur test kiya |
 | 2 Dec 2026 (subah) | Auto-run: #3 Ocean depth video + post bani (upload 3 Dec). QA mein do fix: rays ki transparency, aur har marker par 0.9s hold taake label sahi gehrai par dikhe |
 | 1 Dec 2026 | Final: poll mein 3 options (4 nahi) |

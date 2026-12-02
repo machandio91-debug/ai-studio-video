@@ -18,7 +18,7 @@ When the owner asks for a video:
 - Commit the updated plan after each session so the next chat continues from it.
 
 Video tools (shared helpers, renderers, audio mixer) live in `channels/ExplainX-T7P/tools/`.
-Visual style: flat vector, deep colours with glow (a genre, never a copy of any channel). Use Microsoft Fluent Emoji icons via `tools/fluent.py` (MIT). See the plan's section 2b for visual and music guidance.
+Visual style: flat vector, deep colours with glow (a genre, never a copy of any channel). Use Microsoft Fluent Emoji icons via `tools/fluent.py` (MIT). See the plan's section 2a (viral playbook) and 2b (visual and music guidance); every video follows them.
 
 ## Archive: ExplainX - T7P
 

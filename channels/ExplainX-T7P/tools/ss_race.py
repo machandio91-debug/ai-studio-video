@@ -20,14 +20,16 @@ LANE_Y0, LANE_DY = 600, 165
 T_WIN, T_WAIT, T_DIVE, T_BARS, T_LOOP = 8.6, 10.4, 12.0, 19.6, 25.2
 
 
+FLUENT = {"🏃": "Person running", "🐎": "Horse", "🐕": "Dog", "🦌": "Deer", "🐆": "Leopard", "🦅": "Eagle",
+          "🌊": "Water wave", "🤿": "Diving mask", "☀️": "Sun", "🏆": "Trophy", "🌑": "New moon", "🐋": "Whale",
+          "🌍": "Globe showing americas", "🚢": "Ship", "🕳️": "Hole", "🏔️": "Mountain"}
+
+
 def emoji(ch, size, flip=True):
-    im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((10, 10), ch, font=EMOJI_FONT, embedded_color=True)
-    im = im.crop(im.getbbox())
-    if flip:
-        im = im.transpose(Image.FLIP_LEFT_RIGHT)
-    s = size / max(im.size)
-    return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+    """Microsoft Fluent Emoji (MIT) icon for this emoji character."""
+    from fluent import icon
+    im = icon(FLUENT[ch], size)
+    return im.transpose(Image.FLIP_LEFT_RIGHT) if flip else im
 
 
 EMO = {n: emoji(e, 104) for n, e, _ in RACERS}
