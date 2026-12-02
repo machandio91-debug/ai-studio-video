@@ -627,3 +627,10 @@ Type: Poll
 - Tool: `tools/ambient_music.py` (original, calm ambient pad + shimmer, moods: space / mystery / warm). Voice ke neeche ~13 dB halka (`volume=0.16`), phir poore mix ka loudnorm -14.
 - Jin videos me yeh music laga hai un me YouTube "Add sound" **mat** lagayein (double music ho jaayega).
 - Aage ke liye idea: microsoft/fluentui-emoji (MIT) vector icons – bade emoji dhundle nahi honge.
+
+## Naya visual style (2 Dec 2026) – flat vector science explainer
+- Genre-inspired (flat vector, gehre gradient rang, glow, taare, saaf icons, pop animation) – **kisi channel ki copy nahi**: Kurzgesagt ke characters (birds), logo ya exact style use nahi karna.
+- Icons: `assets/fluent/*.svg` – microsoft/fluentui-emoji (MIT, license file saath hai). Naye icons: `https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/<Name>/Flat/<name>_flat.svg`
+- Style kit: `assets/kurz_style.css` (bg-night/violet/teal/ember/forest, .icon, .chip, .ring, caption pill)
+- Example: `tools/templates/short_flat_vector_example.html` + `render_short_example.js`; voice: `tools/tts_short.py`
+- Video #4 (dream) isi style me dobara bani.
