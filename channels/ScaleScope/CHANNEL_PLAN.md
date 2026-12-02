@@ -63,7 +63,7 @@ Har video in rules par banegi:
 14. **Analytics loop:** owner jab Studio ka data de, to "Viewed vs swiped away" (target 70% se zyada viewed) aur average view % (target 90% se zyada) dekh kar agle topic aur hook badlo.
 15. **Har video original animation ho**, taake "reused/repetitive content" na lage.
 
- (owner ne 2 Dec ko di)
+## 2b. Visuals aur music ki guidance (owner ne 2 Dec ko di)
 
 Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference channel se **sirf visuals aur music ke ideas** lene hain:
 - **Look:** flat vector, gehre rang aur glow, simple shapes, space/science feel. Ye sirf genre hai. Kisi channel ke characters, logo ya exact style copy nahi karne (pichhle channels copy/spam ki wajah se band hue the).
@@ -82,7 +82,21 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 - **Roz ek Community Post bhi hoti hai:** sirf English text aur **exactly 3 options wala poll** (owner ne 1 Dec ko pakka kaha), bina picture ke (owner ne 1 Dec ko kaha). Sawal aaj ki video ke topic par hota hai, jawab video mein. Post 7 PM PKT, video 10 PM PKT. (`tools/ss_post.py` picture bana sakta hai, lekin abhi use nahi karna.)
 - **Schedule ek din aage hai:** subah jo video/post banti hai, woh AGLE din upload hoti hai. 1 Dec: Stars video + Stars post. 2 Dec: Fastest Animals (1 Dec subah banegi). Isi tarah aage.
 - **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
-- Long videos: abhi nahi. Jab Shorts chalne lagein, tab compilations (5–8 minute) par sochna hai
+- Long videos: abhi nahi. ~20 Shorts ke baad 8–10 minute ki compilation (playbook rule 13)
+
+## 3b. Upload checklist (har video ke liye same)
+
+| Setting | Kya rakhna hai |
+|---|---|
+| Category | **Education** |
+| Audience | **No, it's not made for kids** |
+| Video language | English |
+| Altered or synthetic content | **No** (2D animation hai, realistic AI footage nahi) |
+| Title | Playbook ka formula, 60 characters se kam, aakhir mein `#shorts` |
+| Description | Hashtags ke saath. Books/Gumroad links NAHI |
+| Pinned comment | "What should we compare next?" wala |
+| Playlist | "Size Comparisons" (sab Shorts ek playlist mein) |
+| Schedule | Post 7 PM PKT, video 10 PM PKT (agle din, kyunke schedule ek din aage hai) |
 
 ## 4. Ideas bank
 
@@ -141,6 +155,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 2 Dec 2026 | Poora setup review: 2b heading theek ki, compilation length ek ki, upload checklist (section 3b) add ki |
 | 2 Dec 2026 | Gumroad links wala rule hataya: owner ne mana kiya |
 | 2 Dec 2026 | Gumroad books ka footer har description mein (section 2c) |
 | 2 Dec 2026 | Poora viral setup: playbook (section 2a), 10 naye viral ideas (#16–25), aur #2/#3 videos Fluent icons ke saath dobara bani |
