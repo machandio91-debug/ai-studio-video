@@ -30,9 +30,14 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `studio_agent/muse_provider.py` | Optional Meta Muse clips via self-hosted muse2api (unofficial: secondary account only) |
 | `projects/<name>/` | One folder per photo-to-video project: `photos/`, `prompts.txt`, `labels.txt`, `music.mp3`, caption. See `projects/README.md` |
 | `pipelines/` | Hand-made animated videos (canvas + Playwright renderers) from earlier chats, reusable as references |
+| `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
+| `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 
 ## Common tasks
+- **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
+  (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
+  Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.
 - **New photo-to-video project:** make `projects/<name>/` like `projects/candle_diy/` (photos 01.jpg…, one prompt and one label per photo,
   `python night_studio/make_music.py projects/<name>/music.mp3 --seconds <5*photos+2> --style upbeat`), push, then the user runs the
   Kaggle notebook cell "🖼️ Animate my photos" with `PROJECT=<name>`. No-GPU preview here:

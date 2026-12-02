@@ -1,0 +1,39 @@
+name: Upload Ready Video
+
+# Uploads a hand-made video from ready/<folder>/ to its channel as PRIVATE.
+# Run it from the branch that holds the video (Actions -> Upload Ready Video -> Run workflow -> pick branch).
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: 'Folder name inside ready/ (e.g. venus)'
+        type: string
+        required: true
+      dry_run:
+        description: 'Only check, do NOT upload'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Upload (private)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          FOLDER: ${{ inputs.folder }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/upload_ready.py "ready/$FOLDER" $DRY
