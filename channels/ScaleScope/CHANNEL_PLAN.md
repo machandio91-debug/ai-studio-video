@@ -44,6 +44,15 @@ Subscribe and see how small (or big) everything really is.
 **Keywords:**
 `scale comparison, size comparison, comparison, how big, how fast, how deep, universe size comparison, animal speed comparison, ocean depth, tallest buildings, biggest animals, data visualization, scalescope`
 
+## 2b. Visuals aur music ki guidance (owner ne 2 Dec ko di)
+
+Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference channel se **sirf visuals aur music ke ideas** lene hain:
+- **Look:** flat vector, gehre rang aur glow, simple shapes, space/science feel. Ye sirf genre hai. Kisi channel ke characters, logo ya exact style copy nahi karne (pichhle channels copy/spam ki wajah se band hue the).
+- **Icons:** Microsoft Fluent Emoji (MIT license, monetized channel ke liye theek). `tools/fluent.py` mein `icon("Rocket", 300)` flat style deta hai, aur `icon(name, size, "3d")` 3D style. Noto emoji ke bajaye inhe use karna hai. Flat SVG ke liye `pip install -q cairosvg` chahiye.
+- **Animation:** icons pop, float aur glow ke saath aayein. Harkat mein smooth easing ho.
+- **Music:** khud code se (`tools/music.py`), mood topic ke hisaab se. Non-commercial models (jaise MusicGen weights) use nahi karne.
+- **Mana:** PolyForm Noncommercial, CC-BY-NC, ya bina license wale repos/assets.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -99,6 +108,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 2 Dec 2026 | Visual/music guidance add ki. Fluent Emoji (MIT) helper `tools/fluent.py` banaya aur test kiya |
 | 2 Dec 2026 (subah) | Auto-run: #3 Ocean depth video + post bani (upload 3 Dec). QA mein do fix: rays ki transparency, aur har marker par 0.9s hold taake label sahi gehrai par dikhe |
 | 1 Dec 2026 | Final: poll mein 3 options (4 nahi) |
 | 1 Dec 2026 | Poll 4 options ka kiya. Kal subah ke run se pehle poora pipeline smoke test pass hua |
