@@ -155,6 +155,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 
 ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) yahan bhi lagti hai, saath mein ye:
 - Har number ka source likha ho
+- Feet/miles ke numbers official source se lo (meter se khud calculate karne par 1 ft ka rounding farq aa sakta hai; #4 mein Woolworth 791 vs official 792 ft aur Chrysler 1,047 vs 1,046 ft aaya tha, owner ne jaisa hai waisa rehne diya)
 - Text bada ho aur 1 second mein parha ja sake (bina voice ke yehi sab kuch hai)
 - Har 2–3 second mein kuch naya dikhe: naya object, zoom ya number
 - Pehle frame mein sawal ho ("How big is the biggest star?")
