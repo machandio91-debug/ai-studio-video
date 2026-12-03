@@ -35,11 +35,11 @@
       "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale"
     },
     "scalescope": {
-      "enabled": true,
+      "enabled": false,
       "handle": "@ScaleScope-l3g",
       "expected_channel_id": "",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
-      "niche": "money, economics and business explained: how prices, credit, housing, markets, wages and everyday financial systems really work",
+      "niche": "comparison / scale Shorts ('The world, compared'). NOT finance. This daily agent does NOT make or upload ScaleScope videos: they are built by the ScaleScope chat and uploaded via ready/ + upload-ready.yml",
       "audience": "adults 18-45 who want to understand money without jargon",
       "style_rules": "Open with a surprising money fact or question, then 'who really pays?'. Break the system into 3 clear parts, give real numbers with their source in words, end with practical takeaways. No hype, no get-rich-quick claims.",
       "minutes": 7,
@@ -48,23 +48,20 @@
       "engine": "anim2d",
       "category_id": "27",
       "base_tags": [
-        "economics",
-        "personal finance",
-        "money",
-        "explained",
-        "education"
+        "comparison",
+        "size comparison",
+        "scale",
+        "shorts"
       ],
-      "upload_days": [
-        2,
-        5
-      ],
+      "upload_days": [],
       "max_per_week": 2,
       "min_days_between": 2,
       "privacy": "private",
-      "finance_disclaimer": true,
+      "finance_disclaimer": false,
       "fallback_engine": "anim2d",
       "muse_max_clips": 24,
-      "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance"
+      "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance",
+      "_note": "Disabled 3 Dec 2026 on owner's request: ScaleScope is not a finance channel. The token is still used by upload-ready.yml for hand-made Shorts."
     }
   },
   "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."

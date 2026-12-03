@@ -1,7 +1,7 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: money & economics explained)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: comparison / scale Shorts, NOT finance)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
@@ -58,10 +58,9 @@ style, short and clear, with exact steps (they mostly use a phone).
 
 ## ScaleScope Shorts plan (from the ScaleScope chat, 30 Nov – 3 Dec 2026)
 
-> ⚠ **Niche conflict, owner to decide:** `studio_agent/channels.json` describes @ScaleScope-l3g as *money & economics*
-> (7-min 16:9 videos, auto-uploaded Wed/Sat). In the ScaleScope chat the owner chose *comparison / scale Shorts*
-> ("The world, compared") and a daily scheduled task builds those every morning. Until the owner decides, keep
-> both as they are and do not change the other one.
+> ✅ **Decided 3 Dec 2026:** ScaleScope is comparison Shorts only, **not finance**. The Studio Agent no longer makes or
+> uploads ScaleScope videos (`enabled: false` in `studio_agent/channels.json`). ScaleScope Shorts are built by the daily
+> ScaleScope task and uploaded private with `ready/<name>/` + `.github/workflows/upload-ready.yml`.
 
 The comparison-Shorts plan is in `channels/ScaleScope/CHANNEL_PLAN.md`. Read it before any ScaleScope Short.
 

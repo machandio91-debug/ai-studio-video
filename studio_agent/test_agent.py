@@ -83,11 +83,12 @@ def unit_tests(tmp):
     p = {'title': 'SHOCKING: You Won\'t Believe This!!!', 'youtube_title_options': ['Why Rent Keeps Rising Faster Than Pay'],
          'description': 'See https://spam.example now', 'hashtags': ['#Money', 'Rent'],
          'scenes': [{'title': 'A', 'narration': 'word ' * 700}, {'title': 'B', 'narration': 'end.'}]}
-    ok, notes = agent.quality_check(p, cfg['channels']['scalescope'])
+    fin = dict(cfg['channels']['scalescope'], finance_disclaimer=True)  # sample finance channel (ScaleScope itself is no longer finance)
+    ok, notes = agent.quality_check(p, fin)
     check('clickbait title rejected, honest option chosen', ok and p['title'] == 'Why Rent Keeps Rising Faster Than Pay')
     check('links removed from description', 'http' not in p['description'])
     check('finance disclaimer added', agent.DISCLAIMER in p['scenes'][-1]['narration'])
-    d = agent.build_description(p, cfg['channels']['scalescope'], [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
+    d = agent.build_description(p, fin, [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
     check('description has chapters + disclaimer', '0:00 A' in d and '1:15 B' in d and agent.DISCLAIMER in d)
 
 

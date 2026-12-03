@@ -1,6 +1,6 @@
 # Studio Agent: do YouTube channels, bilkul free, khud-ba-khud
 
-Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScope-l3g** dono ko sambhalta hai.
+Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** ko sambhalta hai. (**@ScaleScope-l3g** 3 Dec 2026 se is agent mein band hai: woh comparison Shorts ka channel hai, finance nahi. Us ke Shorts `ready/` + Upload Ready Video workflow se jaate hain.)
 
 ```
 roz 5:23 PM (PK)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
@@ -128,7 +128,7 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
 
 - **Schedule** (`channels.json` mein badal sakte hain):
   - explainerwithmr: Tuesday + Friday
-  - ScaleScope: Wednesday + Saturday
+  - ScaleScope: band (agent upload nahi karta)
   - har channel max 2 videos/hafta, 2 din ka gap
 - **Apne topics:** `queue/explainerwithmr.txt` ya `queue/scalescope.txt` mein ek line ek topic. Agent pehle inhein use karta hai, warna khud naye topic dhoondta hai.
 - **Kisi din apna topic:** Actions → Run workflow → topic box mein likh dein.
