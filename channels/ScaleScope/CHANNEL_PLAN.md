@@ -164,6 +164,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 3 Dec 2026 | Ocean upload duplicate tha (owner ne pehle hi upload kiya tha, meri copy delete ki). #4 Tallest Buildings Private upload: https://studio.youtube.com/video/QNd8ro9wWoI/edit. Poll images (poori + 3 option) bhi bani |
 | 3 Dec 2026 | ✅ Naya ScaleScope token laga. Ocean Short Private upload hua: https://studio.youtube.com/video/thutlZ--sxg/edit (Upload Ready Video workflow, channel verify: Scale Scope @scalescope-l3g) |
 | 3 Dec 2026 | Studio Agent se upload try kiya: ScaleScope ka token ghalat channel ka nikla, kuch upload nahi hua. ScaleScope ko Studio Agent mein band kiya (finance nahi) |
 | 3 Dec 2026 (subah) | Auto-run: #4 Tallest buildings video + post bani (upload 4 Dec). QA fixes: statue clipping, 1 km tower overlap, aur year counter/footnote safe zone ke andar |
