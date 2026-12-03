@@ -680,3 +680,6 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 - Video: `videos/magnetic_shield_short.mp4` (1080×1920, 50 s, -14.5 LUFS, stills QA ✅)
 - Related full video: Studio Agent "What If Earth Lost Its Magnetic Field for a Day?" (https://youtu.be/t2qB5TiihcY, private)
 - Facts: geodynamo (liquid iron outer core); solar wind deflection; magnetoreception in sea turtles; atmosphere loss would take very long; last reversal ~780,000 yrs ago (Brunhes–Matuyama)
+- **Uploaded (3 Dec):** https://studio.youtube.com/video/FGaS9ExHCn4/edit – private, scheduled publish 8 PM PKT (15:00 UTC) via Upload Ready Video workflow.
+
+**Faisla (3 Dec 2026):** Roz ka Short main khud banaunga aur `ready/<folder>/` + Upload Ready Video workflow se upload karunga, `publish_at` = 8 PM PKT (scheduled). User sirf pinned comment aur poll lagata hai.
