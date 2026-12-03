@@ -7,6 +7,16 @@ for v in KAGGLE_USERNAME KAGGLE_KEY KAGGLE_API_TOKEN; do
   if [ -n "$val" ]; then export "$v=$val"; else unset "$v"; fi
 done
 : "${KAGGLE_USERNAME:?KAGGLE_USERNAME secret missing}"
+# shape check only (never prints the secret)
+if [ -n "$KAGGLE_API_TOKEN" ]; then
+  t="$KAGGLE_API_TOKEN"
+  echo "token check: length=${#t} starts_KGAT=$([[ $t == KGAT_* ]] && echo yes || echo no) looks_json=$([[ $t == *'{'* ]] && echo yes || echo no) has_quotes=$([[ $t == *'"'* ]] && echo yes || echo no)"
+  # a whole kaggle.json pasted by mistake: pull username/key out of it
+  if [[ $t == *'"key"'* ]]; then
+    export KAGGLE_KEY=$(printf %s "$t" | python3 -c 'import json,sys;print(json.load(sys.stdin)["key"])'); unset KAGGLE_API_TOKEN
+    echo "token secret holds kaggle.json: using its key"
+  fi
+fi
 python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME"
 K="$KAGGLE_USERNAME/desert-daily-clips"
 kaggle kernels push -p work/kernel
