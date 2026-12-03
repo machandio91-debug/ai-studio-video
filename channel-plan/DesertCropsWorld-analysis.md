@@ -4,6 +4,27 @@ _Analysis ki tareekh: 28 Nov 2026 (vidIQ public data)_
 
 > Jab bhi nayi video banani ho, isi file se idea uthao. Banne ke baad "Video Log" mein tick laga do.
 
+## 0. Naya setup (3 Dec 2026 se, sirf yehi use karo)
+
+Purana tareeqa (Studio Agent ka khud-ba-khud video, ya photo zoom) is channel ke liye **band** hai.
+`channels.json` mein `desertcropsworld` = `enabled: false`, yaani agent is channel par kuch nahi banata.
+
+**Banana (har Short):**
+1. Idea: neeche calendar (6b) se agla.
+2. Script: `channel-plan/scripts/NN-naam.md`, 7 lines, ~35 sec, 3 hisse × 12 sec.
+3. Awaaz: Kokoro `am_michael`, speed 0.95 → `videos/NN-naam/vo/line1-7.wav`.
+4. Asli harkat wale clips: Canva create-video (engine h3max, 9:16, 12 sec × 3). Wohi fictional kisan har dafa: grey turban, safed daarhi, beige kurta.
+   Limit khatam ho jaye to: Kling / Meta AI app ke clips user bhejta hai.
+5. Jorna: ffmpeg (clips + VO + text + asli ambience, loudnorm -14) → `videos/NN-naam/final.mp4`.
+6. Frames check karo, phir `ready/desert-NN-naam/` mein `video.mp4` + `info.json` (`channel: desertcropsworld`, `ai_disclosure: true`).
+
+**Upload (private):**
+- GitHub → Actions → **Upload Ready Video** → folder = `desert-NN-naam` → pehle dry run, phir asal.
+- Ye secret chahiye: `YT_REFRESH_TOKEN_DESERTCROPSWORLD`. Channel ID `UCEUVs65OLNVwxOvy8XppXbA` se match na ho to upload khud ruk jata hai.
+- Optional: `info.json` mein `"publish_at": "2026-12-04T15:00:00Z"` (8 PM PKT). Video private rehti hai aur YouTube khud us waqt publish kar deta hai.
+  Default: bina publish_at, user khud dekh kar publish karta hai.
+- Upload ke baad YouTube Studio mein "Altered or synthetic content" = Yes check karo.
+
 ---
 
 ## 1. Channel ki halat (28 Nov 2026)
