@@ -35,7 +35,7 @@
       "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale"
     },
     "scalescope": {
-      "enabled": true,
+      "enabled": false,
       "handle": "@ScaleScope-l3g",
       "expected_channel_id": "",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
