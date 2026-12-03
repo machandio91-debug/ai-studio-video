@@ -102,7 +102,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 
 - Video `ready/<name>/video.mp4` + `info.json` (`"channel": "scalescope"`, title, description, tags, `"skip_base_tags": true`) branch par push karo, phir GitHub Actions → **Upload Ready Video** (folder = `<name>`) chalao. Ye channel verify karke **Private** upload karta hai.
 - vidIQ ka upload raasta owner ne mana kiya (3 Dec).
-- ⚠ 3 Dec: `YT_REFRESH_TOKEN_SCALESCOPE` secret asal mein @explainerwithmr ka token tha, is liye safety check ne upload rok diya. Owner ko OAuth Playground se ScaleScope ka naya token bana kar secret update karna hai. Uske baad `ready/scalescope_ocean` dobara chalana hai.
+- ✅ 3 Dec: token theek ho gaya, upload kaam kar raha hai. (Pehle `YT_REFRESH_TOKEN_SCALESCOPE` secret asal mein @explainerwithmr ka token tha, is liye safety check ne upload rok diya. Owner ko OAuth Playground se ScaleScope ka naya token bana kar secret update karna hai. Ab theek hai.)
 - Studio Agent mein ScaleScope **band** hai (`enabled: false`): ScaleScope finance channel nahi hai (owner ne 3 Dec ko kaha). Ye badlav main branch par merge hone ke baad hi schedule par lagu hoga.
 
 ## 4. Ideas bank
@@ -164,6 +164,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 3 Dec 2026 | ✅ Naya ScaleScope token laga. Ocean Short Private upload hua: https://studio.youtube.com/video/thutlZ--sxg/edit (Upload Ready Video workflow, channel verify: Scale Scope @scalescope-l3g) |
 | 3 Dec 2026 | Studio Agent se upload try kiya: ScaleScope ka token ghalat channel ka nikla, kuch upload nahi hua. ScaleScope ko Studio Agent mein band kiya (finance nahi) |
 | 3 Dec 2026 (subah) | Auto-run: #4 Tallest buildings video + post bani (upload 4 Dec). QA fixes: statue clipping, 1 km tower overlap, aur year counter/footnote safe zone ke andar |
 | 2 Dec 2026 | Poora setup review: 2b heading theek ki, compilation length ek ki, upload checklist (section 3b) add ki |
