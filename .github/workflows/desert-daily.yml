@@ -30,6 +30,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
+      - name: Start date check (daily runs begin 5 Dec 2026)
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          if [[ "$(TZ=Asia/Karachi date +%F)" < "2026-12-05" ]]; then echo "Not started yet"; exit 1; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
