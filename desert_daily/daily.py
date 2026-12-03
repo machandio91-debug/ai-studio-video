@@ -72,13 +72,16 @@ KERNEL = r'''
 import json, os, subprocess, time
 subprocess.run("pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg", shell=True, check=True)
 import torch
+from torch.nn.attention import sdpa_kernel, SDPBackend
 from diffusers import AutoencoderKLWan, WanPipeline
 from diffusers.utils import export_to_video
 JOB = json.loads(%(job)r)
 MODEL = JOB.get("model", "Wan-AI/Wan2.1-T2V-1.3B-Diffusers")
 t0 = time.time()
 vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
-dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+# T4 (sm75) has no fast bf16 attention: SDPA falls back to the "math" kernel and needs ~48 GB. Use fp16 there.
+dtype = torch.bfloat16 if torch.cuda.get_device_capability()[0] >= 8 else torch.float16
+print("gpu", torch.cuda.get_device_name(0), "dtype", dtype, flush=True)
 pipe = WanPipeline.from_pretrained(MODEL, vae=vae, torch_dtype=dtype)
 pipe.enable_model_cpu_offload()
 try:
@@ -89,8 +92,12 @@ print("model loaded", round(time.time() - t0), "s", flush=True)
 for i, p in enumerate(JOB["prompts"], 1):
     out = f"/kaggle/working/clip{i}.mp4"
     g = torch.Generator(device="cpu").manual_seed(1000 + i)
-    frames = pipe(prompt=p + ", " + JOB["style"], negative_prompt=JOB["negative"], width=480, height=832,
-                  num_frames=81, num_inference_steps=JOB.get("steps", 30), guidance_scale=5.0, generator=g).frames[0]
+    with sdpa_kernel([SDPBackend.FLASH_ATTENTION, SDPBackend.EFFICIENT_ATTENTION]):
+      frames = pipe(prompt=p + ", " + JOB["style"], negative_prompt=JOB["negative"], width=480, height=832,
+                    num_frames=81, num_inference_steps=JOB.get("steps", 30), guidance_scale=5.0, generator=g).frames[0]
+    import numpy as np
+    m = float(np.nan_to_num(np.asarray(frames[len(frames) // 2], dtype="float32")).mean())
+    print("clip", i, "mid-frame brightness", round(m, 3), flush=True)
     export_to_video(frames, out, fps=16)
     print("clip", i, "done", round(time.time() - t0), "s", flush=True)
 '''
