@@ -1,6 +1,11 @@
 #!/bin/bash
 # Push the clip-making notebook to Kaggle (free T4 GPU), wait for it, download clip1..7.mp4 into work/clips.
 set -e
+# secrets pasted from a phone often carry a trailing newline/space: strip it
+for v in KAGGLE_USERNAME KAGGLE_KEY KAGGLE_API_TOKEN; do
+  val=$(printf %s "${!v}" | tr -d '[:space:]')
+  if [ -n "$val" ]; then export "$v=$val"; else unset "$v"; fi
+done
 : "${KAGGLE_USERNAME:?KAGGLE_USERNAME secret missing}"
 python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME"
 K="$KAGGLE_USERNAME/desert-daily-clips"
