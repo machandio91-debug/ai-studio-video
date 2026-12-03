@@ -39,7 +39,8 @@ def main(argv=None):
                  os.environ.get(ch['token_secret']))
     got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
     print(f"verified channel: {got['title']} {got['handle']}")
-    vid = yt.upload(video, info['title'], info['description'], info.get('tags', []) + ch.get('base_tags', []),
+    tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
+    vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
                     ai_disclosure=bool(info.get('ai_disclosure', False)))
     if os.path.exists(thumb):
