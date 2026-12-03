@@ -201,4 +201,5 @@ Note: Some videos use AI-generated visuals to illustrate desert farming.
 
 | Tareekh | Idea # | Title | Views (48 ghante) | Note |
 |---|---|---|---|---|
-| | | | | |
+| 3 Dec | 1 | How Do Farmers Harvest Dates in the Desert? 🌴 | | Private upload: studio.youtube.com/video/651JUpcfcEI |
+| 3 Dec | 2 | Cutting Open a Desert Cactus Fruit 🌵 | | Private upload: studio.youtube.com/video/nJCczcFc4Dk |
