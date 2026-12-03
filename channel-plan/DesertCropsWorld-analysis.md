@@ -126,7 +126,7 @@ Have you ever tasted <fruit>? Comment below 👇
 | Tareekh | Video | Status |
 |---|---|---|
 | 30 Nov | #1 Dates Harvest | ✅ Bani hui (final-v3) |
-| 1 Dec | #2 Cutting Open a Desert Cactus Fruit | ⬜ |
+| 1 Dec | #2 Cutting Open a Desert Cactus Fruit | ✅ Bani hui (3 Dec) |
 | 2 Dec | #3 Watermelon Growing in Pure Sand | ⬜ |
 | 3 Dec | #4 Why Desert Farms Look Like Circles | ⬜ |
 | 4 Dec | #5 Pomegranate Harvest in 50°C Heat | ⬜ |

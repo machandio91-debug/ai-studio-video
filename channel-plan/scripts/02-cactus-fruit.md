@@ -2,7 +2,7 @@
 
 - **Length:** ~36 sec (3 AI clips × 12 sec)
 - **Voice-over:** Kokoro `am_michael` (bani hui: `videos/02-cactus-fruit/vo/`)
-- **Status:** Voice-over ✅ · Canva clips ⬜ (Canva AI limit khatam, 1 Dec 00:00 UTC ko reset)
+- **Status:** ✅ Ban gayi (`videos/02-cactus-fruit/final.mp4`, 37.8s) · `ready/desert-02-cactus`
 
 ## Clips
 
