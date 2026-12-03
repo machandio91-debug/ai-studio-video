@@ -40,8 +40,8 @@
       "expected_channel_id": "",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
       "niche": "comparison / scale Shorts ('The world, compared'). NOT finance. This daily agent does NOT make or upload ScaleScope videos: they are built by the ScaleScope chat and uploaded via ready/ + upload-ready.yml",
-      "audience": "adults 18-45 who want to understand money without jargon",
-      "style_rules": "Open with a surprising money fact or question, then 'who really pays?'. Break the system into 3 clear parts, give real numbers with their source in words, end with practical takeaways. No hype, no get-rich-quick claims.",
+      "audience": "USA + worldwide viewers who love size, speed and scale comparisons",
+      "style_rules": "Comparison / scale Shorts only (made by the ScaleScope chat, not by this agent). NOT finance.",
       "minutes": 7,
       "aspect": "16:9",
       "voice": "bm_george",
@@ -60,7 +60,7 @@
       "finance_disclaimer": false,
       "fallback_engine": "anim2d",
       "muse_max_clips": 24,
-      "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance",
+      "muse_style": "flat vector comparison animation, deep colours with glow",
       "_note": "Disabled 3 Dec 2026 on owner's request: ScaleScope is not a finance channel. The token is still used by upload-ready.yml for hand-made Shorts."
     }
   },
