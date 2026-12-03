@@ -1,0 +1,71 @@
+{
+  "_help": "One entry per YouTube channel. upload_days: 0=Mon ... 6=Sun (Pakistan time). privacy: private = you review and publish yourself (recommended).",
+  "timezone_offset_hours": 5,
+  "channels": {
+    "explainerwithmr": {
+      "enabled": true,
+      "handle": "@explainerwithmr",
+      "expected_channel_id": "",
+      "token_secret": "YT_REFRESH_TOKEN_EXPLAINERWITHMR",
+      "niche": "science and 'what if' explainers: space, planet Earth, nature, the human body, strange physics and big thought experiments",
+      "audience": "curious viewers aged 13+ who like clear, surprising science stories",
+      "style_rules": "Open with a bold 'what if' or surprising question. Build up the stakes, then reveal the real science with a twist. Compare every big number to something familiar. Light humour, short sentences. When the topic allows, use the 'What If / Journey Down' shape: 'Imagine you...' hook, 5-6 chapters (one place or layer each), say clearly what is solid science and what is still a mystery, end with two possible answers and 'which should we try next?'.",
+      "minutes": 7,
+      "aspect": "16:9",
+      "voice": "am_michael",
+      "engine": "anim2d",
+      "category_id": "28",
+      "base_tags": [
+        "science",
+        "explained",
+        "what if",
+        "animation",
+        "education"
+      ],
+      "upload_days": [
+        1,
+        4
+      ],
+      "max_per_week": 2,
+      "min_days_between": 2,
+      "privacy": "private",
+      "finance_disclaimer": false,
+      "fallback_engine": "anim2d",
+      "muse_max_clips": 24,
+      "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale"
+    },
+    "scalescope": {
+      "enabled": true,
+      "handle": "@ScaleScope-l3g",
+      "expected_channel_id": "",
+      "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
+      "niche": "money, economics and business explained: how prices, credit, housing, markets, wages and everyday financial systems really work",
+      "audience": "adults 18-45 who want to understand money without jargon",
+      "style_rules": "Open with a surprising money fact or question, then 'who really pays?'. Break the system into 3 clear parts, give real numbers with their source in words, end with practical takeaways. No hype, no get-rich-quick claims.",
+      "minutes": 7,
+      "aspect": "16:9",
+      "voice": "bm_george",
+      "engine": "anim2d",
+      "category_id": "27",
+      "base_tags": [
+        "economics",
+        "personal finance",
+        "money",
+        "explained",
+        "education"
+      ],
+      "upload_days": [
+        2,
+        5
+      ],
+      "max_per_week": 2,
+      "min_days_between": 2,
+      "privacy": "private",
+      "finance_disclaimer": true,
+      "fallback_engine": "anim2d",
+      "muse_max_clips": 24,
+      "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance"
+    }
+  },
+  "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."
+}

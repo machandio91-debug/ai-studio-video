@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Montserrat;src:url(fonts/Montserrat.ttf);font-weight:100 900}body{margin:0}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="lib.js"></script><script>
+function draw(){ ctx=document.getElementById('c').getContext('2d');
+ bg('#0a1330','#1b2d5e');
+ // cold glow
+ glow(1450,520,520,'rgb(76,201,240)',0.35);
+ phone(1420,540,1.7,0.2);
+ thermometer(1040,560,1.2,0.12);
+ txt('DEAD IN',80,260,170,{align:'left',col:'#fff'});
+ txt('THE COLD?',80,440,170,{align:'left',col:'#ffd166'});
+ tag('IT STILL HAS CHARGE',420,640,58,1,'#06d6a0','#101418');
+}
+function phone(x,y,s,pct){save();ctx.translate(x,y);ctx.scale(s,s);
+ ctx.beginPath();ctx.roundRect(-150,-290,300,580,46);ctx.fillStyle='#1b2236';ctx.fill();
+ ctx.beginPath();ctx.roundRect(-136,-276,272,552,34);ctx.fillStyle='#0d1424';ctx.fill();
+ txt('20%',0,-150,90,{col:'#ef476f',shadow:false});
+ ctx.beginPath();ctx.roundRect(-70,-90,140,60,12);ctx.strokeStyle='#fff';ctx.lineWidth=6;ctx.stroke();
+ ctx.fillStyle='#ef476f';ctx.fillRect(-62,-82,124*pct,44);restore();}
+function thermometer(x,y,s,lvl){save();ctx.translate(x,y);ctx.scale(s,s);
+ ctx.beginPath();ctx.roundRect(-30,-260,60,340,30);ctx.fillStyle='#1b2236';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=8;ctx.stroke();
+ ctx.beginPath();ctx.arc(0,120,70,0,TAU);ctx.fillStyle='#4cc9f0';ctx.fill();ctx.stroke();
+ ctx.fillStyle='#4cc9f0';ctx.fillRect(-16,120-330*lvl,32,330*lvl);restore();}
+</script></body></html>

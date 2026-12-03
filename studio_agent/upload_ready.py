@@ -1,0 +1,54 @@
+"""
+Upload a video that was made by hand (not by the daily agent) to the right channel, PRIVATE.
+
+Folder layout (ready/<name>/):
+  video.mp4        the finished video
+  thumbnail.jpg    optional custom thumbnail
+  info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
+                    "tags": [...], "ai_disclosure": false}
+
+Run by .github/workflows/upload-ready.yml, or locally:
+  python studio_agent/upload_ready.py ready/<name> [--dry-run]
+"""
+import argparse, json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from youtube import YouTube, YouTubeError
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('folder')
+    ap.add_argument('--dry-run', action='store_true')
+    a = ap.parse_args(argv)
+    info = json.load(open(os.path.join(a.folder, 'info.json'), encoding='utf-8'))
+    video = os.path.join(a.folder, 'video.mp4')
+    thumb = os.path.join(a.folder, 'thumbnail.jpg')
+    cfg = json.load(open(os.path.join(HERE, 'channels.json'), encoding='utf-8'))['channels']
+    name = info['channel']
+    if name not in cfg:
+        raise SystemExit(f'unknown channel {name!r}; choose one of {sorted(cfg)}')
+    ch = cfg[name]
+    if not os.path.exists(video):
+        raise SystemExit(f'missing {video}')
+    print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
+    if a.dry_run:
+        print('dry run: nothing uploaded'); return
+    yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
+                 os.environ.get(ch['token_secret']))
+    got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
+    print(f"verified channel: {got['title']} {got['handle']}")
+    vid = yt.upload(video, info['title'], info['description'], info.get('tags', []) + ch.get('base_tags', []),
+                    category_id=ch.get('category_id', '28'), privacy='private',
+                    ai_disclosure=bool(info.get('ai_disclosure', False)))
+    if os.path.exists(thumb):
+        yt.set_thumbnail(vid, thumb)
+    print(f'DONE (private): https://studio.youtube.com/video/{vid}/edit')
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except YouTubeError as e:
+        raise SystemExit(f'YouTube error: {e}')

@@ -1,0 +1,29 @@
+TITLE OPTIONS (pick one, max 100 characters)
+1. Why Your Phone Dies in Winter (It Still Has Charge)
+2. Your Phone Says 20% in the Cold. Here's What's Really Happening.
+3. The Real Reason Your Battery Dies in Freezing Weather
+
+THUMBNAIL TEXT
+"DEAD IN THE COLD?"
+
+DESCRIPTION
+Your phone says 20% in the freezing cold, and it shuts off. Ten minutes ago it had half its charge. Is the battery broken? Usually, no.
+
+In this short explainer we look inside a lithium-ion battery: how ions move between the anode and cathode, why cold makes the electrolyte thicker, and how a sudden voltage drop can trick your phone into shutting down even when charge is still there. We also cover simple ways to protect your battery in winter.
+
+CHAPTERS
+0:00 Battery Down
+0:18 What's Inside
+0:43 Cold Means Slow
+1:09 The Fake Drop
+1:37 How To Protect It
+
+Tips in this video: keep your phone close to your body, avoid freezing cars, and warm it up if it shuts off before you panic.
+
+This video is for general education only.
+
+HASHTAGS (paste at the very end of the description)
+#Science #Battery #Physics #Explained #Winter
+
+TAGS
+why phone dies in cold, phone battery cold weather, lithium ion battery explained, battery internal resistance, phone battery winter, battery science, why battery drains in winter, how batteries work, phone battery tips, voltage drop battery

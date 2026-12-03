@@ -1,0 +1,135 @@
+"""
+Minimal YouTube Data API v3 client (standard library only).
+
+- refreshes an OAuth access token from a stored refresh token
+- checks WHICH channel the token belongs to (so a video never goes to the wrong channel)
+- resumable video upload + custom thumbnail
+
+All endpoints can be pointed at a mock server for tests with the env vars
+YT_TOKEN_URL, YT_API_BASE and YT_UPLOAD_BASE.
+"""
+import json, os, time, urllib.error, urllib.parse, urllib.request
+
+TOKEN_URL = os.environ.get('YT_TOKEN_URL', 'https://oauth2.googleapis.com/token')
+API = os.environ.get('YT_API_BASE', 'https://www.googleapis.com/youtube/v3')
+UPLOAD = os.environ.get('YT_UPLOAD_BASE', 'https://www.googleapis.com/upload/youtube/v3')
+CHUNK = 8 * 1024 * 1024
+
+
+class YouTubeError(RuntimeError):
+    pass
+
+
+def _req(method, url, data=None, headers=None, timeout=120):
+    req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, dict(r.headers), r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, dict(e.headers), e.read()
+
+
+class YouTube:
+    def __init__(self, client_id, client_secret, refresh_token, log=print):
+        if not (client_id and client_secret and refresh_token):
+            raise YouTubeError('missing YT_CLIENT_ID / YT_CLIENT_SECRET / refresh token')
+        self.cid, self.secret, self.refresh = client_id, client_secret, refresh_token
+        self.token = None
+        self.log = log
+
+    # ------------------------------------------------------------------ auth
+    def access_token(self):
+        if self.token:
+            return self.token
+        body = urllib.parse.urlencode({'client_id': self.cid, 'client_secret': self.secret,
+                                       'refresh_token': self.refresh, 'grant_type': 'refresh_token'}).encode()
+        code, _, raw = _req('POST', TOKEN_URL, body, {'Content-Type': 'application/x-www-form-urlencoded'})
+        if code != 200:
+            raise YouTubeError(f'token refresh failed (HTTP {code}): {raw[:300]!r}. '
+                               'If this keeps happening, make a new refresh token (see README step 4).')
+        self.token = json.loads(raw)['access_token']
+        return self.token
+
+    def _auth(self, extra=None):
+        h = {'Authorization': f'Bearer {self.access_token()}'}
+        h.update(extra or {})
+        return h
+
+    # --------------------------------------------------------------- channel
+    def my_channel(self):
+        code, _, raw = _req('GET', f'{API}/channels?part=snippet&mine=true', headers=self._auth())
+        if code != 200:
+            raise YouTubeError(f'could not read channel (HTTP {code}): {raw[:300]!r}')
+        items = json.loads(raw).get('items') or []
+        if not items:
+            raise YouTubeError('this Google account has no YouTube channel')
+        it = items[0]
+        return {'id': it['id'], 'title': it['snippet'].get('title', ''),
+                'handle': it['snippet'].get('customUrl', '')}
+
+    def verify_channel(self, expected_id='', expected_handle=''):
+        ch = self.my_channel()
+        ok_id = not expected_id or ch['id'] == expected_id
+        h = (ch['handle'] or '').lstrip('@').lower()
+        ok_handle = not expected_handle or h == expected_handle.lstrip('@').lower()
+        if not (ok_id and ok_handle):
+            raise YouTubeError(f"WRONG CHANNEL: token belongs to {ch['title']} ({ch['handle']}, {ch['id']}), "
+                               f"expected {expected_handle or ''} {expected_id or ''}. Nothing was uploaded.")
+        return ch
+
+    # ---------------------------------------------------------------- upload
+    def upload(self, path, title, description, tags, category_id='27', privacy='private',
+               made_for_kids=False, ai_disclosure=True, publish_at=None, language='en'):
+        size = os.path.getsize(path)
+        status = {'privacyStatus': privacy, 'selfDeclaredMadeForKids': bool(made_for_kids)}
+        if ai_disclosure:
+            status['containsSyntheticMedia'] = True
+        if publish_at:                       # YouTube only schedules private videos
+            status['privacyStatus'] = 'private'; status['publishAt'] = publish_at
+        meta = {'snippet': {'title': title[:100], 'description': description[:4900],
+                            'tags': tags[:30], 'categoryId': str(category_id),
+                            'defaultLanguage': language, 'defaultAudioLanguage': language},
+                'status': status}
+        url = f'{UPLOAD}/videos?uploadType=resumable&part=snippet,status'
+        hdr = self._auth({'Content-Type': 'application/json; charset=UTF-8',
+                          'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(size)})
+        code, headers, raw = _req('POST', url, json.dumps(meta).encode(), hdr)
+        if code == 400 and ai_disclosure and b'containsSyntheticMedia' in raw:
+            self.log('  note: API rejected the AI-disclosure field; retrying without it. Tick it in YouTube Studio.')
+            return self.upload(path, title, description, tags, category_id, privacy, made_for_kids, False, publish_at, language)
+        if code != 200:
+            raise YouTubeError(f'upload start failed (HTTP {code}): {raw[:400]!r}')
+        session = headers.get('Location') or headers.get('location')
+        if not session:
+            raise YouTubeError('upload start returned no session URL')
+        sent = 0; tries = 0
+        with open(path, 'rb') as f:
+            while True:
+                f.seek(sent)
+                chunk = f.read(CHUNK)
+                end = sent + len(chunk) - 1
+                h = self._auth({'Content-Length': str(len(chunk)), 'Content-Type': 'video/mp4',
+                                'Content-Range': f'bytes {sent}-{end}/{size}'})
+                code, headers, raw = _req('PUT', session, chunk, h, timeout=600)
+                if code in (200, 201):
+                    vid = json.loads(raw)['id']
+                    self.log(f'  uploaded 100%  video id {vid}')
+                    return vid
+                if code == 308:
+                    rng = headers.get('Range') or headers.get('range')
+                    sent = int(rng.split('-')[1]) + 1 if rng else 0
+                    self.log(f'  uploaded {100 * sent // size}%'); tries = 0
+                    continue
+                if code >= 500 and tries < 5:
+                    tries += 1; time.sleep(2 ** tries); continue
+                raise YouTubeError(f'upload failed (HTTP {code}): {raw[:400]!r}')
+
+    def set_thumbnail(self, video_id, jpg_path):
+        data = open(jpg_path, 'rb').read()
+        code, _, raw = _req('POST', f'{UPLOAD}/thumbnails/set?videoId={video_id}&uploadType=media', data,
+                            self._auth({'Content-Type': 'image/jpeg', 'Content-Length': str(len(data))}))
+        if code != 200:
+            # Custom thumbnails need a phone-verified channel; the video is still fine without it.
+            self.log(f'  thumbnail not set (HTTP {code}). Verify the channel by phone in YouTube Studio to allow custom thumbnails.')
+            return False
+        return True

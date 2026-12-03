@@ -1,4 +1,7 @@
+__pycache__/
+*.pyc
+agent_output/
+night_studio/anim2d/Montserrat.ttf
 
 # Fluent Emoji download cache
 channels/ExplainX-T7P/tools/.fluent_cache/
-__pycache__/

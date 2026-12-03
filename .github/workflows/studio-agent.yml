@@ -1,0 +1,100 @@
+name: Studio Agent
+
+on:
+  schedule:
+    - cron: '23 12 * * *'      # every day 17:23 Pakistan time; the agent decides which channel is due
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: 'Which channel'
+        type: choice
+        options: [auto, explainerwithmr, scalescope]
+        default: auto
+      topic:
+        description: 'Optional: your own topic (leave empty = agent chooses)'
+        type: string
+        default: ''
+      dry_run:
+        description: 'Make the video but do NOT upload'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write     # save the agent's memory (studio_agent/state)
+
+concurrency:
+  group: studio-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: studio_agent/requirements.txt
+
+      - name: System packages
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+
+      - name: Python packages + browser for 2D animation
+        run: |
+          pip install -q -r studio_agent/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Cache voice model + icon library
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/kokoro
+            ~/.cache/night_studio
+          key: kokoro-v1.0-fluent-emoji-1
+
+      - name: Status
+        run: python studio_agent/agent.py status
+
+      - name: Run agent
+        env:
+          LLM_BACKEND: auto
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}       # free key from aistudio.google.com (main AI for scripts)
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}           # optional backup: free key from console.groq.com
+          OMNIROUTE_BASE_URL: ${{ secrets.OMNIROUTE_BASE_URL }}   # optional: your OmniRoute server, e.g. https://xyz.trycloudflare.com/v1
+          OMNIROUTE_API_KEY: ${{ secrets.OMNIROUTE_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          MUSE2API_BASE_URL: ${{ secrets.MUSE2API_BASE_URL }}   # optional: Meta Muse clips (engine: muse)
+          MUSE2API_KEY: ${{ secrets.MUSE2API_KEY }}
+          CHANNEL: ${{ inputs.channel || 'auto' }}
+          TOPIC: ${{ inputs.topic || '' }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+          # a manual run for one named channel means "make it now", even on a non-upload day
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'auto' && '--force' || '' }}
+        run: python studio_agent/agent.py run --channel "$CHANNEL" --topic "$TOPIC" $DRY $FORCE
+
+      - name: Keep the video for 7 days (download from this run's page)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: studio-agent-output
+          path: |
+            agent_output/**/*.mp4
+            agent_output/**/thumbnail.jpg
+            agent_output/**/youtube_info.txt
+            agent_output/**/project.json
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Save agent memory
+        if: always()
+        run: |
+          git config user.name "studio-agent"
+          git config user.email "studio-agent@users.noreply.github.com"
+          git add studio_agent/state studio_agent/queue
+          git diff --cached --quiet || (git commit -m "Studio Agent: update memory" && git push)

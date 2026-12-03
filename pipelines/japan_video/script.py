@@ -1,0 +1,14 @@
+SCENES = [
+("hook", "The Boring Bond",
+"The biggest threat to the world's money system probably isn't a tech stock or a politician. It's a boring government bond, issued in Japan. You've probably never heard of it. But if mortgage rates feel stuck, and markets suddenly swing for no clear reason, this quiet corner of finance may be part of the story. Let's trace the thread from Tokyo to your own bank."),
+("lost", "Japan's Lost Decades",
+"In the early nineteen nineties, Japan's asset bubble burst. Property and stock prices collapsed, and the economy spent years barely growing. To fight this, the Bank of Japan cut interest rates close to zero, and kept them there for a very long time. For savers and pension funds, that meant domestic government bonds paid almost nothing. So they had to look elsewhere for returns."),
+("carry", "The Yen Carry Trade",
+"Here's how many investors used that. Imagine a trader named Bob. He borrows money in yen, where interest rates are almost zero. He converts it into dollars, and buys US government bonds that pay around four percent. After paying the cost of protecting against currency moves, he keeps the difference. Multiply Bob by thousands of traders, and you get the yen carry trade: a huge flow of cheap Japanese money into foreign assets, from US bonds to tech stocks."),
+("unwind", "When The Math Flips",
+"The trade depends on one assumption: that Japanese rates stay near zero. In 2024, the Bank of Japan raised rates for the first time in seventeen years, and then raised them again. Borrowing in yen became more expensive, and the currency moved sharply. Some traders had to close their positions quickly. In August 2024, Japan's main stock index had its worst single day since 1987, and markets around the world wobbled. When the cheap money starts flowing back home, that's called repatriation."),
+("yields", "Who Really Sets Long-Term Rates?",
+"Now here's the key idea. Central banks control short-term rates, like the overnight rate. But long-term government bond yields, like the ten-year, are set largely by supply and demand. If a major buyer steps back, yields may have to rise to attract new buyers. That ten-year yield is a reference point for many things: mortgage rates, corporate borrowing, and the valuation models analysts use for stocks. So even if the central bank cuts short-term rates, long-term borrowing costs can stay high."),
+("wrap", "Why It Matters To You",
+"Put it together, and the chain looks like this. Lower returns at home push Japanese savers abroad. Their buying supported global borrowing for decades. If that buying fades, long-term yields can stay elevated. Mortgages stay expensive, companies borrow less, and markets can feel unstable even when the headlines look calm. The lesson isn't to panic. It's to watch the long end of the yield curve, not just the headlines about the next central bank meeting. If you found this useful, follow for more money explained clearly."),
+]
