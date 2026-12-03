@@ -1,0 +1,113 @@
+[
+ {
+  "key": "hook",
+  "title": "INVISIBLE SHIELD",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Earth has an invisible shield.",
+    "start": 0.15,
+    "end": 2.155
+   },
+   {
+    "text": "And today, it just switched off.",
+    "start": 2.455,
+    "end": 4.567
+   }
+  ],
+  "dur": 5.217
+ },
+ {
+  "key": "core",
+  "title": "THE CORE",
+  "start": 5.2173333333333325,
+  "sents": [
+   {
+    "text": "Deep below your feet, swirling liquid iron in Earth's outer core creates a giant magnetic field.",
+    "start": 0.15,
+    "end": 7.211
+   }
+  ],
+  "dur": 7.861
+ },
+ {
+  "key": "wind",
+  "title": "SOLAR WIND",
+  "start": 13.078666666666667,
+  "sents": [
+   {
+    "text": "Every second, that field pushes away the solar wind, a stream of charged particles from the Sun.",
+    "start": 0.15,
+    "end": 6.891
+   }
+  ],
+  "dur": 7.541
+ },
+ {
+  "key": "lost",
+  "title": "LOST",
+  "start": 20.62,
+  "sents": [
+   {
+    "text": "Without it for a day, compasses would point nowhere, and animals like sea turtles could lose their way.",
+    "start": 0.15,
+    "end": 6.785
+   }
+  ],
+  "dur": 7.435
+ },
+ {
+  "key": "rad",
+  "title": "RADIATION",
+  "start": 28.05466666666667,
+  "sents": [
+   {
+    "text": "Satellites and astronauts would take extra radiation.",
+    "start": 0.15,
+    "end": 3.734
+   },
+   {
+    "text": "But down here, our thick atmosphere still protects us.",
+    "start": 4.034,
+    "end": 7.618
+   }
+  ],
+  "dur": 8.268
+ },
+ {
+  "key": "flip",
+  "title": "IT HAPPENED BEFORE",
+  "start": 36.32266666666667,
+  "sents": [
+   {
+    "text": "And relax.",
+    "start": 0.15,
+    "end": 1.387
+   },
+   {
+    "text": "The field has flipped many times.",
+    "start": 1.687,
+    "end": 3.863
+   },
+   {
+    "text": "The last flip was about 780,000 years ago.",
+    "start": 4.163,
+    "end": 8.387
+   }
+  ],
+  "dur": 9.037
+ },
+ {
+  "key": "end",
+  "title": "SHIELD ON",
+  "start": 45.35999999999999,
+  "sents": [
+   {
+    "text": "So be thankful for Earth's invisible shield.",
+    "start": 0.15,
+    "end": 2.966
+   }
+  ],
+  "dur": 3.616
+ }
+]

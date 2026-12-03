@@ -674,3 +674,9 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 4. Template: `pipelines/venus_video/` (long 16:9) – Shorts ke liye isi look me 1080x1920, 30–50 s
 - Long videos: **Studio Agent** (GitHub Actions) Tue + Fri 17:23 PKT khud bana kar **private** upload karta hai (`studio_agent/channels.json`). Hand-made video: `ready/<name>/` → Actions → Upload Ready Video (private).
 - Mera pehle wala kurz_style.css / Fluent icons sirf madad ke liye; look house style ka hoga.
+
+### Video #5 – What If Earth Lost Its Magnetic Field? (Short, 50 s) – 3 Dec 2026
+- House style (diver mascot, dark space, glowing object) – template `pipelines/magnetic_short/`
+- Video: `videos/magnetic_shield_short.mp4` (1080×1920, 50 s, -14.5 LUFS, stills QA ✅)
+- Related full video: Studio Agent "What If Earth Lost Its Magnetic Field for a Day?" (https://youtu.be/t2qB5TiihcY, private)
+- Facts: geodynamo (liquid iron outer core); solar wind deflection; magnetoreception in sea turtles; atmosphere loss would take very long; last reversal ~780,000 yrs ago (Brunhes–Matuyama)
