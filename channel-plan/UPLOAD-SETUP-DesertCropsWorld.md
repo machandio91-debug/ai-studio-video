@@ -75,3 +75,24 @@ Chat mein sirf **"laga diya"** likhen. Claude ye karega:
 | `invalid_grant` | Hissa C step 4 se dobara karen, aur **Exchange** foran dabayen |
 | Refresh token khaali | ⚙️ mein Access type = **Offline** karen, phir Hissa C dobara karen |
 | Upload par `WRONG CHANNEL` | Login mein ghalat channel chuna gaya. Hissa C incognito (Ctrl+Shift+N) mein dobara karen |
+
+---
+
+## Roz wali khud-kaar video: Kaggle jorna (ek dafa)
+
+Workflow: `.github/workflows/desert-daily.yml`. Ye roz 5:43 AM PKT chalta hai, 5 Dec 2026 se.
+Scripts `desert_daily/jobs.json` se aate hain.
+
+**K1:** https://www.kaggle.com → Sign in with Google.
+Phir https://www.kaggle.com/settings → **Phone Verification** → Verify. Iske baghair free GPU nahi milta.
+
+**K2:** Wahi settings page → **API** hissa:
+- **Create New Token** dabayen. Is se ek token (`KGAT_...`) milega.
+- Ya **Create Legacy API Key** dabayen. Is se `kaggle.json` download hogi.
+
+**K3:** GitHub Secrets mein daalen: https://github.com/machandio91-debug/ai-studio-video/settings/secrets/actions/new
+- `KAGGLE_USERNAME` = aap ka Kaggle username (profile URL mein likha hota hai)
+- Naya token mila ho: `KAGGLE_API_TOKEN` = `KGAT_...` wala token
+- Legacy key mili ho: `KAGGLE_KEY` = `kaggle.json` ke andar `"key"` wali value
+
+**K4:** Claude ko "kaggle laga diya" likhen. Claude ek test video bana kar dikhayega (dry run, upload nahi hogi).
