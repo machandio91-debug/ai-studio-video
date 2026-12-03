@@ -79,9 +79,9 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
-- **Roz ek Community Post bhi hoti hai:** sirf English text aur **exactly 3 options wala poll** (owner ne 1 Dec ko pakka kaha), bina picture ke (owner ne 1 Dec ko kaha). Sawal aaj ki video ke topic par hota hai, jawab video mein. Post 7 PM PKT, video 10 PM PKT. (`tools/ss_post.py` picture bana sakta hai, lekin abhi use nahi karna.)
+- **Roz ek Community Post (poll) hoti hai:** English text + **exactly 3 options**. 3 Dec se poll ki **images bhi** banti hain: ek poori image (`tools/ss_post.py`) aur 3 alag option images (Image poll ke liye). Post 7 PM PKT, video 10 PM PKT.
 - **Schedule ek din aage hai:** subah jo video/post banti hai, woh AGLE din upload hoti hai. 1 Dec: Stars video + Stars post. 2 Dec: Fastest Animals (1 Dec subah banegi). Isi tarah aage.
-- **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai** (owner ne 30 Nov ko kaha). Video, cover, title, description, tags aur pinned comment chat mein bheje jate hain, aur notification jata hai. Upload owner khud karta hai.
+- **Roz subah ~8:41 AM (Pakistan time) agli video khud banti hai aur khud PRIVATE upload hoti hai** (section 3c ka raasta, 3 Dec se). Owner Studio mein check karke schedule ya public karta hai. Video, cover, poll images aur saari tafseel chat mein aati hain, aur notification jata hai.
 - Long videos: abhi nahi. ~20 Shorts ke baad 8–10 minute ki compilation (playbook rule 13)
 
 ## 3b. Upload checklist (har video ke liye same)
@@ -164,6 +164,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 3 Dec 2026 | Owner ne kaha: roz subah wali video khud Private upload ho + poll images bhi banen. Scheduled task update kiya |
 | 3 Dec 2026 | Ocean upload duplicate tha (owner ne pehle hi upload kiya tha, meri copy delete ki). #4 Tallest Buildings Private upload: https://studio.youtube.com/video/QNd8ro9wWoI/edit. Poll images (poori + 3 option) bhi bani |
 | 3 Dec 2026 | ✅ Naya ScaleScope token laga. Ocean Short Private upload hua: https://studio.youtube.com/video/thutlZ--sxg/edit (Upload Ready Video workflow, channel verify: Scale Scope @scalescope-l3g) |
 | 3 Dec 2026 | Studio Agent se upload try kiya: ScaleScope ka token ghalat channel ka nikla, kuch upload nahi hua. ScaleScope ko Studio Agent mein band kiya (finance nahi) |
