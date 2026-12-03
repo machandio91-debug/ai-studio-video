@@ -41,7 +41,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
-          pip install -q kokoro-onnx soundfile kaggle
+          pip install -q kokoro-onnx soundfile kaggle six
       - name: Pick today's script
         id: job
         run: echo "id=$(python desert_daily/daily.py next)" >> "$GITHUB_OUTPUT"
