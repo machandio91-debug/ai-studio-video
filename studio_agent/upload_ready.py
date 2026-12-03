@@ -5,7 +5,8 @@ Folder layout (ready/<name>/):
   video.mp4        the finished video
   thumbnail.jpg    optional custom thumbnail
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
-                    "tags": [...], "ai_disclosure": false}
+                    "tags": [...], "ai_disclosure": false,
+                    "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
 
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
@@ -41,10 +42,12 @@ def main(argv=None):
     print(f"verified channel: {got['title']} {got['handle']}")
     vid = yt.upload(video, info['title'], info['description'], info.get('tags', []) + ch.get('base_tags', []),
                     category_id=ch.get('category_id', '28'), privacy='private',
-                    ai_disclosure=bool(info.get('ai_disclosure', False)))
+                    ai_disclosure=bool(info.get('ai_disclosure', False)),
+                    publish_at=info.get('publish_at') or None)
     if os.path.exists(thumb):
         yt.set_thumbnail(vid, thumb)
-    print(f'DONE (private): https://studio.youtube.com/video/{vid}/edit')
+    when = f" (scheduled to publish {info['publish_at']})" if info.get('publish_at') else ''
+    print(f'DONE (private){when}: https://studio.youtube.com/video/{vid}/edit')
 
 
 if __name__ == '__main__':
