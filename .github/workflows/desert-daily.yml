@@ -29,6 +29,10 @@ on:
         description: 'Make the daily Short too'
         type: boolean
         default: true
+      reuse:
+        description: 'Reuse the last Kaggle shots (no GPU, only rebuild voice/music)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -150,6 +154,7 @@ jobs:
           KSLUG: desert-long-shots
           KOUT: work/shots
           KWAIT: '250'
+          KREUSE: ${{ inputs.reuse && '1' || '0' }}
         run: bash desert_daily/kaggle_run.sh
       - name: Test shots (dummy)
         if: ${{ steps.due.outputs.due == 'yes' && inputs.dummy }}
