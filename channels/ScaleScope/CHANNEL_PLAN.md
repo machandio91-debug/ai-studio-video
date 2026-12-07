@@ -135,7 +135,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 24 | 🦒 Tallest animals vs a school bus | Idea, USA reference |
 | 25 | ☄️ Biggest asteroids vs US states size (sirf area, naqsha nahi) | Idea |
 | 26 | ⏳ Who lives the longest? (hamster → dog → human → tortoise → bowhead → Greenland shark → clam 507 yrs) | ✅ Video + post bani (7 Dec), upload **8 Dec**, Private: https://studio.youtube.com/video/sC_MlK8ZGW0/edit. `tools/ss_lifespan.py` |
-| 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**. `tools/ss_wingspan.py` (silhouettes khud banaye) |
+| 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
 | 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | Idea, animals series |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
 | 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | Idea, animals series |
