@@ -5,16 +5,32 @@ Folder layout (ready/<name>/):
   video.mp4        the finished video
   thumbnail.jpg    optional custom thumbnail
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
-                    "tags": [...], "ai_disclosure": false}
+                    "tags": [...], "ai_disclosure": false,
+                    "publish_at": "2026-12-10T22:00:00+05:00"}   # optional: schedule (stays private until then)
 
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
 """
-import argparse, json, os, sys
+import argparse, datetime as dt, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from youtube import YouTube, YouTubeError
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+PKT = dt.timezone(dt.timedelta(hours=5))
+
+
+def publish_time(value, now=None):
+    """info.json "publish_at" (ISO 8601 with a timezone) -> UTC string for the API, or None.
+    Refuses times without a timezone or in the past (YouTube would publish at once)."""
+    if not value:
+        return None
+    t = dt.datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if t.tzinfo is None:
+        raise SystemExit(f'publish_at needs a timezone, e.g. 2026-12-10T22:00:00+05:00 (got {value!r})')
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if t <= now + dt.timedelta(minutes=15):
+        raise SystemExit(f'publish_at {value} is in the past or too soon; fix the date')
+    return t.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
 def main(argv=None):
@@ -33,6 +49,10 @@ def main(argv=None):
     if not os.path.exists(video):
         raise SystemExit(f'missing {video}')
     print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
+    when = publish_time(info.get('publish_at'))
+    if when:
+        pk = dt.datetime.fromisoformat(when.replace('Z', '+00:00')).astimezone(PKT)
+        print(f"scheduled: {pk:%a %d %b %Y, %I:%M %p} PKT ({when})")
     if a.dry_run:
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
@@ -42,10 +62,11 @@ def main(argv=None):
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
-                    ai_disclosure=bool(info.get('ai_disclosure', False)))
+                    ai_disclosure=bool(info.get('ai_disclosure', False)), publish_at=when)
     if os.path.exists(thumb):
         yt.set_thumbnail(vid, thumb)
-    print(f'DONE (private): https://studio.youtube.com/video/{vid}/edit')
+    state = f'scheduled for {when}' if when else 'private'
+    print(f'DONE ({state}): https://studio.youtube.com/video/{vid}/edit')
 
 
 if __name__ == '__main__':

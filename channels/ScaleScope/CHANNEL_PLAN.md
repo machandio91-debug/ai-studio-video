@@ -102,6 +102,9 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 
 - Video `ready/<name>/video.mp4` + `info.json` (`"channel": "scalescope"`, title, description, tags, `"skip_base_tags": true`) branch par push karo, phir GitHub Actions → **Upload Ready Video** (folder = `<name>`) chalao. Ye channel verify karke **Private** upload karta hai.
 - vidIQ ka upload raasta owner ne mana kiya (3 Dec).
+- **7 Dec se video khud SCHEDULE hoti hai** (owner: "schedule bhi kar diya karo"): info.json mein `"publish_at": "<upload date>T22:00:00+05:00"` (10 PM PKT). Video tab tak Private rehti hai, phir khud Public ho jati hai. Owner Studio mein pehle check kar sakta hai.
+- Pehle se upload hui videos ka schedule API se nahi badal sakta (token sirf upload + readonly scope ka hai), wo owner Studio mein khud schedule karta hai.
+- Community post (poll) ka YouTube API nahi hai: post owner khud Studio mein 7 PM ke liye schedule karta hai.
 - ✅ 3 Dec: token theek ho gaya, upload kaam kar raha hai. (Pehle `YT_REFRESH_TOKEN_SCALESCOPE` secret asal mein @explainerwithmr ka token tha, is liye safety check ne upload rok diya. Owner ko OAuth Playground se ScaleScope ka naya token bana kar secret update karna hai. Ab theek hai.)
 - Studio Agent mein ScaleScope **band** hai (`enabled: false`): ScaleScope finance channel nahi hai (owner ne 3 Dec ko kaha). Ye badlav main branch par merge hone ke baad hi schedule par lagu hoga.
 
@@ -179,6 +182,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 7 Dec 2026 | Owner: "schedule bhi kar diya karo" → upload_ready.py mein `publish_at` (10 PM PKT). 8 Dec se aage ki naye uploads khud schedule hongi. 7/8/9 Dec wali 3 videos owner Studio mein khud schedule kare |
 | 7 Dec 2026 (subah, auto-run) | #27 Wingspans Short bani, upload 9 Dec (8 Dec ki slot Lifespan se bhar chuki thi) |
 | 7 Dec 2026 | Owner: "naye ideas le kar isi topic par shorts" → animals series. Ideas 26–31 add kiye. #26 Lifespan Short bani (upload 8 Dec, Private) |
 | 7 Dec 2026 (subah) | 4, 5, 6 Dec ke subah wale task worker restart ki wajah se nahi chale (koi video nahi bani). Aaj #5 Biggest animals bani (aaj 7 Dec ki upload ke liye). Naya tool ss_poll_options.py (sirf 3 option images), fluent.py mein hyphen wale icon naam (T-rex) theek |
