@@ -694,7 +694,7 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact asal source se dobara verify karo, hedge karo.
 | Din (Short) | Topic / hook | News |
 |---|---|---|
-| 8 Dec | What If You Lived on Mercury? ☿ – "A day there lasts longer than a year." | BepiColombo Mercury orbit me |
+| ✅ 8 Dec | What If You Lived on Mercury? ☿ – "A day there lasts longer than a year." | BepiColombo Mercury orbit me |
 | 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
 | 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
 | 11 Dec | A Star System That Shouldn't Exist ⭐⭐⭐ – just 28 light-years away | Ajeeb triple-star system |
@@ -711,3 +711,9 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 - Kabhi "Kurzgesagt jaisa / style" kisi title, description, tag, post ya promo me nahi.
 - Un ke birds/characters, un ki shading, unka exact palette nahi – hamari pehchan: **bubble-diver mascot**, hamara yellow caption style, Montserrat.
 - Har video me asli insani kaam: apni research, fact-check, sources, apna script – "inauthentic / mass-produced content" policy se bachne ke liye. Har video ka format thora alag (Journey Down, comparison, myth vs fact).
+
+### Video #7 – Mercury: Where One Day Lasts Two Years (Short, 52 s) – bana 7 Dec, publish 8 Dec 8 PM
+- Template `pipelines/mercury_short/` · Video `videos/mercury_short.mp4` (1080×1920, 52.4 s, -14.3 LUFS, stills QA ✅)
+- Facts (NASA): solar day ~176 Earth days, year ~88; day ~430 °C, night ~−180 °C; polar crater ice (MESSENGER); big iron core; Mercury shrank as it cooled; BepiColombo (ESA/JAXA) reached Mercury.
+
+**Faisla (7 Dec 2026):** Roz subah ka Short banane se pehle `ready/*/info.json` me dekho ke aaj ki tareekh (publish_at) ka Short pehle se upload/scheduled to nahi. Agar hai, to agle din ke liye banao (publish_at = kal) – ek din me ek hi Short publish ho.

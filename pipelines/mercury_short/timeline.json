@@ -1,0 +1,98 @@
+[
+ {
+  "key": "hook",
+  "title": "MERCURY",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "On Mercury, a single day lasts longer than two of its years.",
+    "start": 0.15,
+    "end": 4.203
+   }
+  ],
+  "dur": 4.853
+ },
+ {
+  "key": "spin",
+  "title": "A SLOW DAY",
+  "start": 4.8533333333333335,
+  "sents": [
+   {
+    "text": "It spins so slowly that one sunrise to the next takes 176 Earth days, while one trip around the Sun takes just 88.",
+    "start": 0.15,
+    "end": 10.347
+   }
+  ],
+  "dur": 10.997
+ },
+ {
+  "key": "temp",
+  "title": "FIRE AND ICE",
+  "start": 15.850666666666667,
+  "sents": [
+   {
+    "text": "With almost no air to hold heat, days reach about 430 degrees Celsius, and nights drop to around minus 180.",
+    "start": 0.15,
+    "end": 9.899
+   }
+  ],
+  "dur": 10.549
+ },
+ {
+  "key": "ice",
+  "title": "HIDDEN ICE",
+  "start": 26.400000000000002,
+  "sents": [
+   {
+    "text": "Yet in craters near its poles, where sunlight never reaches, there is ice.",
+    "start": 0.15,
+    "end": 4.993
+   }
+  ],
+  "dur": 5.643
+ },
+ {
+  "key": "core",
+  "title": "IRON HEART",
+  "start": 32.04266666666667,
+  "sents": [
+   {
+    "text": "Inside, a giant iron core fills most of the planet.",
+    "start": 0.15,
+    "end": 4.033
+   },
+   {
+    "text": "And as it cooled, Mercury actually shrank.",
+    "start": 4.333,
+    "end": 7.234
+   }
+  ],
+  "dur": 7.884
+ },
+ {
+  "key": "bepi",
+  "title": "NEW MISSION",
+  "start": 39.92666666666666,
+  "sents": [
+   {
+    "text": "Now a spacecraft called BepiColombo has reached Mercury to uncover its secrets.",
+    "start": 0.15,
+    "end": 6.145
+   }
+  ],
+  "dur": 6.795
+ },
+ {
+  "key": "end",
+  "title": "MERCURY",
+  "start": 46.72133333333333,
+  "sents": [
+   {
+    "text": "Because on Mercury, one day lasts longer than two years.",
+    "start": 0.15,
+    "end": 3.969
+   }
+  ],
+  "dur": 4.619
+ }
+]
