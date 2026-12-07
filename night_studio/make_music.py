@@ -11,6 +11,7 @@ Styles:
   ambient  calm pads and gentle arpeggio for science / documentary (70 BPM)
   tension  dark pulsing synth for suspense or reveal moments (96 BPM)
   desert   cinematic documentary: strings, piano, flute hook, frame drum, song form (84 BPM)
+  piano    calm, emotional: soft piano + warm strings only, no drums (72 BPM)
 Different --seed values give different chord progressions and melodies.
 """
 import argparse, os, subprocess, wave
@@ -21,7 +22,7 @@ PROGS = [[[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]],      # C Am F
          [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]],      # Am F C G
          [[62, 65, 69], [58, 62, 65], [53, 57, 60], [60, 64, 67]],      # Dm Bb F C
          [[55, 59, 62], [52, 55, 59], [48, 52, 55], [50, 54, 57]]]      # G Em C D
-STYLE = {'upbeat': 112, 'lofi': 78, 'ambient': 70, 'tension': 96, 'desert': 84}
+STYLE = {'upbeat': 112, 'lofi': 78, 'ambient': 70, 'tension': 96, 'desert': 84, 'piano': 72}
 
 
 def note(m):
@@ -138,9 +139,9 @@ def _flute(f, d, rng):
     return (s + breath) * env
 
 
-def make_desert(seconds, seed=1):
+def make_desert(seconds, seed=1, drums=True, flute=True, bpm=84):
     rng = np.random.default_rng(seed)
-    bpm = 84; beat = 60 / bpm; bar = 4 * beat
+    beat = 60 / bpm; bar = 4 * beat
     prog = D_PROGS[seed % len(D_PROGS)]
     n = int(seconds * SR); L = n + SR * 4
     dry = np.zeros((2, L)); wet = np.zeros((2, L))
@@ -193,13 +194,13 @@ def make_desert(seconds, seed=1):
         if part in ('verse', 'chorus', 'outro'):
             tt = T(bar * 0.98); add(t0, np.sin(2 * np.pi * note(ch[0] - 12) * tt) * _env(len(tt), 0.02, 0.6), 0.12, rev=0)
         # frame drum groove (dum . tek dum . tek tek .) + shaker
-        if part in ('verse', 'chorus'):
+        if drums and part in ('verse', 'chorus'):
             for b, low in ((0, 1), (1, 0), (1.5, 1), (2.5, 0), (3, 0)):
                 add(t0 + b * beat, drum(low), 0.22 if low else 0.10, pan=0 if low else 0.2, rev=0.15)
             for j in range(8):
                 add(t0 + j * beat / 2 + (0.02 if j % 2 else 0), shaker(), 0.035 + 0.02 * (j % 2), pan=-0.4, rev=0.1)
         # flute hook in the chorus (and a soft echo of it in the outro)
-        if part in ('chorus', 'outro') and k % 2 == 0:
+        if flute and part in ('chorus', 'outro') and k % 2 == 0:
             hook = HOOKS[(k // 2 + seed) % len(HOOKS)]
             for b, st, dl in hook:
                 b2 = b * beat
@@ -231,5 +232,10 @@ if __name__ == '__main__':
     ap.add_argument('out'); ap.add_argument('--seconds', type=float, default=60)
     ap.add_argument('--style', default='upbeat', choices=list(STYLE)); ap.add_argument('--seed', type=int, default=1)
     a = ap.parse_args()
-    sig = make_desert(a.seconds, a.seed) if a.style == 'desert' else make(a.seconds, a.style, a.seed)
+    if a.style == 'desert':
+        sig = make_desert(a.seconds, a.seed)
+    elif a.style == 'piano':
+        sig = make_desert(a.seconds, a.seed, drums=False, flute=False, bpm=72)
+    else:
+        sig = make(a.seconds, a.style, a.seed)
     print('saved', save(sig, a.out))
