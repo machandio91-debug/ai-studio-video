@@ -714,6 +714,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 
 ### Video #7 – Mercury: Where One Day Lasts Two Years (Short, 52 s) – bana 7 Dec, publish 8 Dec 8 PM
 - Template `pipelines/mercury_short/` · Video `videos/mercury_short.mp4` (1080×1920, 52.4 s, -14.3 LUFS, stills QA ✅)
+- **Uploaded:** https://studio.youtube.com/video/eDRRtZrA2R0/edit (private, publish 8 Dec 8 PM PKT)
 - Facts (NASA): solar day ~176 Earth days, year ~88; day ~430 °C, night ~−180 °C; polar crater ice (MESSENGER); big iron core; Mercury shrank as it cooled; BepiColombo (ESA/JAXA) reached Mercury.
 
 **Faisla (7 Dec 2026):** Roz subah ka Short banane se pehle `ready/*/info.json` me dekho ke aaj ki tareekh (publish_at) ka Short pehle se upload/scheduled to nahi. Agar hai, to agle din ke liye banao (publish_at = kal) – ek din me ek hi Short publish ho.
