@@ -687,4 +687,5 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 ### Video #6 – Why Is the Universe Mostly Empty? (Short, 44 s) – 7 Dec 2026
 - Template `pipelines/empty_short/` · Video `videos/empty_universe_short.mp4` (1080×1920, 43.7 s, -14.3 LUFS, stills QA ✅)
 - Facts: intergalactic space ~1 atom/m³; Sun→grain of sand (1 mm) ⇒ Proxima ~29 km; nucleus ~1/100,000 of atom (stadium→marble); all humans' nuclei ≈ 2 cm³ (sugar cube).
+- **Uploaded:** https://studio.youtube.com/video/FOYDUnXTeXQ/edit (private, publish 7 Dec 8 PM PKT)
 - Note: 4–6 Dec ke Shorts nahi bane (session band tha, reminders 7 Dec ko pahunche).
