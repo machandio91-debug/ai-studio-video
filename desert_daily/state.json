@@ -1,1 +1,15 @@
-{"done": ["01-dates", "02-cactus"], "log": []}
+{
+  "done": [
+    "01-dates",
+    "02-cactus",
+    "03-watermelon"
+  ],
+  "log": [
+    {
+      "date": "2026-12-07",
+      "id": "03-watermelon",
+      "title": "How Is Watermelon Growing in Pure Sand? 🍉",
+      "video": "https://studio.youtube.com/video/egL23KJN100/edit"
+    }
+  ]
+}
