@@ -17,7 +17,9 @@ if [ -n "$KAGGLE_API_TOKEN" ]; then
     echo "token secret holds kaggle.json: using its key"
   fi
 fi
-K="$KAGGLE_USERNAME/desert-daily-clips"
+# defaults = the daily Short; the long video sets KSCRIPT=desert_daily/long.py KSLUG=desert-long-shots KOUT=work/shots
+SCRIPT=${KSCRIPT:-desert_daily/daily.py}; SLUG=${KSLUG:-desert-daily-clips}; OUT=${KOUT:-work/clips}; KD=work/kernel-$SLUG
+K="$KAGGLE_USERNAME/$SLUG"
 # wait for the notebook; returns 0 = finished, 2 = never got a GPU (still queued after $2 minutes)
 wait_kernel() {
   local max=$1 qmax=$2 seen_running=0
@@ -41,17 +43,17 @@ wait_kernel() {
   echo "Kaggle did not finish in time"; exit 1
 }
 # try T4 first; if Kaggle keeps it in the queue for 45 min, push again letting Kaggle pick any free GPU
-python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME" NvidiaTeslaT4
-kaggle kernels push -p work/kernel
-rc=0; wait_kernel 200 45 || rc=$?
+python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" NvidiaTeslaT4
+kaggle kernels push -p "$KD"
+rc=0; wait_kernel ${KWAIT:-200} 45 || rc=$?
 if [ $rc = 2 ]; then
   echo "T4 queue too long: retrying on any Kaggle GPU"
-  rm -rf work/kernel; python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME" ""
-  kaggle kernels push -p work/kernel
-  rc=0; wait_kernel 200 60 || rc=$?
+  rm -rf "$KD"; python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" ""
+  kaggle kernels push -p "$KD"
+  rc=0; wait_kernel ${KWAIT:-200} 60 || rc=$?
   if [ $rc = 2 ]; then echo "NO KAGGLE GPU: still queued. Check GPU quota at https://www.kaggle.com/settings"; exit 1; fi
 fi
-mkdir -p work/clips
-kaggle kernels output "$K" -p work/clips
-ls -la work/clips
-for n in 1 2 3 4 5 6 7; do test -s "work/clips/clip$n.mp4" || { echo "clip$n.mp4 missing"; exit 1; }; done
+mkdir -p "$OUT"
+kaggle kernels output "$K" -p "$OUT"
+ls "$OUT" | head -100
+python "$SCRIPT" check "$OUT"

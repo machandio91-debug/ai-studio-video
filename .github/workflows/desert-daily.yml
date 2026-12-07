@@ -20,6 +20,15 @@ on:
         description: 'Skip Kaggle, use coloured test clips (test only)'
         type: boolean
         default: false
+      long:
+        description: 'Long video (8-10 min): auto = only on its day (every 3rd day), force = make it now, skip = no'
+        type: choice
+        options: [auto, force, skip]
+        default: auto
+      short:
+        description: 'Make the daily Short too'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -30,6 +39,7 @@ concurrency:
 
 jobs:
   short:
+    if: ${{ github.event_name == 'schedule' || inputs.short }}
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
@@ -94,4 +104,85 @@ jobs:
           git config user.email "desert-daily-bot@users.noreply.github.com"
           git add desert_daily/state.json
           git commit -m "Desert daily: ${{ steps.job.outputs.id }} uploaded" || exit 0
+          git pull -q --rebase origin main && git push
+
+  # every 3rd day (start_date / every_days in desert_daily/long_jobs.json): one 8-10 min video, after the Short
+  long:
+    needs: short
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is a long video due today?
+        id: due
+        run: |
+          git pull -q --ff-only origin main || true
+          DAY=$(TZ=Asia/Karachi date +%F)
+          MODE="${{ inputs.long || 'auto' }}"
+          DUE=$(python desert_daily/long.py due "$DAY")
+          if [ "$MODE" = skip ]; then DUE=no; fi
+          if [ "$MODE" = force ]; then DUE=yes; fi
+          if [ "$DUE" = yes ] && [ "$MODE" != force ] && grep -q "\"day\": \"$DAY\"" desert_daily/state.json; then
+            echo "Today's long video is already uploaded"; DUE=no
+          fi
+          echo "due=$DUE" >> "$GITHUB_OUTPUT"; echo "long video due: $DUE"
+      - uses: actions/setup-python@v5
+        if: ${{ steps.due.outputs.due == 'yes' }}
+        with:
+          python-version: '3.11'
+      - name: Install tools
+        if: ${{ steps.due.outputs.due == 'yes' }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+          pip install -q kokoro-onnx soundfile kaggle six numpy
+      - name: Pick the long script
+        id: job
+        if: ${{ steps.due.outputs.due == 'yes' }}
+        run: echo "id=$(python desert_daily/long.py next)" >> "$GITHUB_OUTPUT"
+      - name: Make AI shots on Kaggle GPU
+        if: ${{ steps.due.outputs.due == 'yes' && !inputs.dummy }}
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KSCRIPT: desert_daily/long.py
+          KSLUG: desert-long-shots
+          KOUT: work/shots
+          KWAIT: '250'
+        run: bash desert_daily/kaggle_run.sh
+      - name: Test shots (dummy)
+        if: ${{ steps.due.outputs.due == 'yes' && inputs.dummy }}
+        run: python desert_daily/long.py dummy-shots work/shots
+      - name: Build the long video (voice + chapters + music)
+        if: ${{ steps.due.outputs.due == 'yes' }}
+        run: |
+          python desert_daily/long.py build work/shots work/long.mp4
+          python desert_daily/long.py thumb work/shots work/thumbnail.jpg
+      - name: Keep the video as an artifact
+        if: ${{ steps.due.outputs.due == 'yes' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: desert-long-${{ steps.job.outputs.id }}
+          path: |
+            work/long.mp4
+            work/thumbnail.jpg
+          retention-days: 14
+      - name: Upload to @DesertCropsWorld (private, publishes 6 PM PKT)
+        if: ${{ steps.due.outputs.due == 'yes' && !inputs.dry_run && !inputs.dummy }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+        run: |
+          DAY=$(TZ=Asia/Karachi date +%F)
+          python desert_daily/long.py ready work/long.mp4 "$DAY" work/shots
+          python studio_agent/upload_ready.py "ready/desert-${{ steps.job.outputs.id }}" | tee work/upload.log
+          URL=$(grep -o 'https://studio.youtube.com/video/[^ ]*' work/upload.log | head -1)
+          git pull -q --ff-only origin main || true
+          python desert_daily/long.py done "$DAY" "$URL"
+          git config user.name "desert-daily-bot"
+          git config user.email "desert-daily-bot@users.noreply.github.com"
+          git add desert_daily/state.json
+          git commit -m "Desert long: ${{ steps.job.outputs.id }} uploaded" || exit 0
           git pull -q --rebase origin main && git push

@@ -126,6 +126,14 @@ def cmd_dummy(out_dir):
              os.path.join(out_dir, f'clip{i}.mp4')])
 
 
+def cmd_check(clip_dir):
+    miss = [n for n in range(1, 8) if not os.path.getsize(os.path.join(clip_dir, f'clip{n}.mp4'))
+            ] if all(os.path.exists(os.path.join(clip_dir, f'clip{n}.mp4')) for n in range(1, 8)) else ['some']
+    if miss:
+        sys.exit(f'clips missing in {clip_dir}')
+    print('all clips present')
+
+
 # ------------------------------------------------------------------ build
 def kokoro_paths():
     for d in [os.environ.get('KOKORO_DIR', ''), '/opt/kokoro', os.path.expanduser('~/.cache/kokoro')]:
@@ -230,4 +238,4 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2], *(a[3:4])), 'dummy-clips': lambda: cmd_dummy(a[1]),
      'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2]),
-     'done': lambda: cmd_done(*(a[1:3]))}[a[0]]()
+     'done': lambda: cmd_done(*(a[1:3])), 'check': lambda: cmd_check(a[1])}[a[0]]()
