@@ -1,0 +1,225 @@
+"""Desert Crops World: one Short a day, fully free.
+
+  python desert_daily/daily.py next                       -> writes work/job.json (first job not done), prints its id
+  python desert_daily/daily.py kernel work/kernel <user>  -> writes a Kaggle GPU notebook that makes the AI clips (Wan)
+  python desert_daily/daily.py dummy-clips work/clips     -> coloured test clips (no GPU), to test the edit
+  python desert_daily/daily.py build work/clips work/final.mp4   -> Kokoro voice + clips + text + ambience
+  python desert_daily/daily.py ready work/final.mp4 YYYY-MM-DD   -> ready/desert-<id>/ (video.mp4 + info.json, publish 8 PM PKT)
+  python desert_daily/daily.py done                       -> marks the job done in state.json
+"""
+import json, os, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+WORK = os.path.join(ROOT, 'work')
+FONT_CANDIDATES = ['/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',
+                   '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']
+KOKORO_URLS = {
+    'kokoro-v1.0.onnx': 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx',
+    'voices-v1.0.bin': 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin',
+}
+W, H, FPS = 1080, 1920, 30
+
+
+def run(cmd):
+    print('+', ' '.join(cmd) if len(' '.join(cmd)) < 300 else cmd[0] + ' ...', flush=True)
+    subprocess.run(cmd, check=True)
+
+
+def load(p, default=None):
+    if not os.path.exists(p):
+        return default
+    with open(p, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def save(p, data):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def jobs():
+    return load(os.path.join(HERE, 'jobs.json'))
+
+
+def state():
+    return load(os.path.join(HERE, 'state.json'), {'done': [], 'log': []})
+
+
+def current_job():
+    j = load(os.path.join(WORK, 'job.json'))
+    if not j:
+        sys.exit('no work/job.json: run "next" first')
+    return j
+
+
+# ------------------------------------------------------------------ next
+def cmd_next():
+    all_jobs, st = jobs(), state()
+    for j in all_jobs['jobs']:
+        if j['id'] not in st['done']:
+            j = dict(j, style=all_jobs['style'], negative=all_jobs['negative'])
+            assert len(j['lines']) == len(j['prompts']) == 7, j['id']
+            save(os.path.join(WORK, 'job.json'), j)
+            print(j['id'])
+            return
+    sys.exit('QUEUE EMPTY: add new jobs to desert_daily/jobs.json')
+
+
+# ------------------------------------------------------------------ kaggle kernel
+KERNEL = r'''
+import json, os, subprocess, time
+subprocess.run("pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg", shell=True, check=True)
+import torch
+from torch.nn.attention import sdpa_kernel, SDPBackend
+from diffusers import AutoencoderKLWan, WanPipeline
+from diffusers.utils import export_to_video
+JOB = json.loads(%(job)r)
+MODEL = JOB.get("model", "Wan-AI/Wan2.1-T2V-1.3B-Diffusers")
+t0 = time.time()
+vae = AutoencoderKLWan.from_pretrained(MODEL, subfolder="vae", torch_dtype=torch.float32)
+# T4 (sm75) has no fast bf16 attention: SDPA falls back to the "math" kernel and needs ~48 GB. Use fp16 there.
+dtype = torch.bfloat16 if torch.cuda.get_device_capability()[0] >= 8 else torch.float16
+print("gpu", torch.cuda.get_device_name(0), "dtype", dtype, flush=True)
+pipe = WanPipeline.from_pretrained(MODEL, vae=vae, torch_dtype=dtype)
+pipe.enable_model_cpu_offload()
+try:
+    pipe.vae.enable_tiling()
+except Exception:
+    pass
+print("model loaded", round(time.time() - t0), "s", flush=True)
+for i, p in enumerate(JOB["prompts"], 1):
+    out = f"/kaggle/working/clip{i}.mp4"
+    g = torch.Generator(device="cpu").manual_seed(1000 + i)
+    with sdpa_kernel([SDPBackend.FLASH_ATTENTION, SDPBackend.EFFICIENT_ATTENTION]):
+      frames = pipe(prompt=p + ", " + JOB["style"], negative_prompt=JOB["negative"], width=480, height=832,
+                    num_frames=81, num_inference_steps=JOB.get("steps", 30), guidance_scale=5.0, generator=g).frames[0]
+    import numpy as np
+    m = float(np.nan_to_num(np.asarray(frames[len(frames) // 2], dtype="float32")).mean())
+    print("clip", i, "mid-frame brightness", round(m, 3), flush=True)
+    export_to_video(frames, out, fps=16)
+    print("clip", i, "done", round(time.time() - t0), "s", flush=True)
+'''
+
+
+def cmd_kernel(out_dir, user):
+    j = current_job()
+    payload = {k: j[k] for k in ('prompts', 'style', 'negative')}
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, 'clips.py'), 'w') as f:
+        f.write(KERNEL % {'job': json.dumps(payload)})
+    save(os.path.join(out_dir, 'kernel-metadata.json'), {
+        'id': f'{user}/desert-daily-clips', 'title': 'desert-daily-clips', 'code_file': 'clips.py',
+        'language': 'python', 'kernel_type': 'script', 'is_private': True,
+        'enable_gpu': True, 'enable_internet': True, 'machine_shape': 'NvidiaTeslaT4',
+        'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []})
+    print('kernel written:', out_dir)
+
+
+def cmd_dummy(out_dir):
+    os.makedirs(out_dir, exist_ok=True)
+    cols = ['0x6b8e4e', '0xc9a46b', '0x4f7ea8', '0x8a5a3b', '0xd9b97a', '0x7a4b8e', '0x3b8a7a']
+    for i, c in enumerate(cols, 1):
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'lavfi', '-i', f'color=c={c}:s=480x832:r=16:d=5.06',
+             '-vf', "drawbox=x='mod(t*90,480)':y=300:w=60:h=60:color=white@0.8:t=fill", '-pix_fmt', 'yuv420p',
+             os.path.join(out_dir, f'clip{i}.mp4')])
+
+
+# ------------------------------------------------------------------ build
+def kokoro_paths():
+    for d in [os.environ.get('KOKORO_DIR', ''), '/opt/kokoro', os.path.expanduser('~/.cache/kokoro')]:
+        if d and all(os.path.exists(os.path.join(d, n)) for n in KOKORO_URLS):
+            return [os.path.join(d, n) for n in KOKORO_URLS]
+    d = os.path.expanduser('~/.cache/kokoro'); os.makedirs(d, exist_ok=True)
+    for n, u in KOKORO_URLS.items():
+        run(['curl', '-sSfL', '--retry', '3', '-o', os.path.join(d, n), u])
+    return [os.path.join(d, n) for n in KOKORO_URLS]
+
+
+def dur(p):
+    return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                          '-of', 'csv=p=0', p]).strip())
+
+
+def esc(t):
+    return t.replace('\\', '\\\\').replace("'", "’").replace(':', '\\:').replace('%', '\\%')
+
+
+def cmd_build(clip_dir, out):
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    j = current_job()
+    tmp = os.path.join(WORK, 'build'); os.makedirs(tmp, exist_ok=True)
+    k = Kokoro(*kokoro_paths())
+    lines = []
+    for i, t in enumerate(j['lines']):
+        a, sr = k.create(t, voice=j.get('voice', 'am_michael'), speed=0.95, lang='en-us')
+        p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
+    font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
+    # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
+    segs, t = [], 0.0
+    for i, (p, d) in enumerate(lines):
+        seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
+        segs.append((t, seg)); t += seg
+    total = t
+    inputs, vf = [], []
+    for i in range(len(lines)):
+        c = os.path.join(clip_dir, f'clip{i + 1}.mp4'); cd = dur(c); seg = segs[i][1]
+        f = seg / cd if seg > cd else 1.0
+        inputs += ['-i', c]
+        vf.append(f'[{i}:v]setpts={f:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
+                  f'crop={W}:{H},setsar=1,trim=duration={seg:.3f},setpts=PTS-STARTPTS[v{i}]')
+    n = len(lines)
+    vf.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[vc]')
+    draws = []
+    for idx, txt in j.get('texts', {}).items():
+        s, seg = segs[int(idx)]
+        draws.append(f"drawtext=fontfile={font}:text='{esc(txt)}':fontsize=58:fontcolor=white:borderw=6:"
+                     f"bordercolor=black@0.85:x=(w-text_w)/2:y=h*0.16:enable='between(t,{s + 0.2:.2f},{s + seg:.2f})':"
+                     f"alpha='if(lt(t-{s + 0.2:.2f},0.35),(t-{s + 0.2:.2f})/0.35,1)'")
+    vf.append('[vc]' + (','.join(draws) + ',' if draws else '') + 'format=yuv420p[v]')
+    ai = []
+    for i, (p, d) in enumerate(lines):
+        inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
+        ai.append(f'[{n + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
+    ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
+    ai.append(f"anoisesrc=color=brown:amplitude=0.6:duration={total:.2f}:sample_rate=44100,lowpass=f=500,highpass=f=60,"
+              f"volume='0.07+0.03*sin(2*PI*t/6)':eval=frame,afade=t=in:d=1.2,afade=t=out:st={total - 1.2:.2f}:d=1.2[wind]")
+    ai.append('[vo][wind]amix=inputs=2:duration=shortest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
+              'aformat=channel_layouts=stereo[a]')
+    run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + inputs +
+        ['-filter_complex', ';'.join(vf + ai), '-map', '[v]', '-map', '[a]', '-t', f'{total:.2f}',
+         '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
+         '-movflags', '+faststart', out])
+    print(f'built {out} ({total:.1f}s)')
+
+
+# ------------------------------------------------------------------ ready / done
+def cmd_ready(video, date):
+    import shutil
+    j = current_job()
+    folder = os.path.join(ROOT, 'ready', f'desert-{j["id"]}')
+    os.makedirs(folder, exist_ok=True)
+    shutil.copy(video, os.path.join(folder, 'video.mp4'))
+    save(os.path.join(folder, 'info.json'), {
+        'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
+        'tags': j['tags'], 'ai_disclosure': True,
+        'publish_at': f'{date}T15:00:00Z'})          # 8 PM Pakistan time; stays private until then
+    print(f'ready/desert-{j["id"]}')
+
+
+def cmd_done(date='', video_url=''):
+    j = current_job(); st = state()
+    if j['id'] not in st['done']:
+        st['done'].append(j['id'])
+    st['log'].append({'date': date, 'id': j['id'], 'title': j['title'], 'video': video_url})
+    save(os.path.join(HERE, 'state.json'), st)
+    print('marked done:', j['id'])
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2]), 'dummy-clips': lambda: cmd_dummy(a[1]),
+     'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2]),
+     'done': lambda: cmd_done(*(a[1:3]))}[a[0]]()

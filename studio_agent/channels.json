@@ -65,6 +65,36 @@
       "fallback_engine": "anim2d",
       "muse_max_clips": 24,
       "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance"
+    },
+    "desertcropsworld": {
+      "enabled": false,
+      "_note": "Hand-made Shorts only (uploaded via ready/ + Upload Ready Video). Not used by the daily agent.",
+      "handle": "@DesertCropsWorld",
+      "expected_channel_id": "UCEUVs65OLNVwxOvy8XppXbA",
+      "token_secret": "YT_REFRESH_TOKEN_DESERTCROPSWORLD",
+      "niche": "desert farming: how fruits and crops are grown and harvested in deserts",
+      "audience": "curious viewers who like farming, food and satisfying harvest videos",
+      "style_rules": "Realistic 20-40 second Shorts, real harvest process, one true fact per shot, question at the end.",
+      "minutes": 0.6,
+      "aspect": "9:16",
+      "voice": "am_michael",
+      "engine": "anim2d",
+      "category_id": "27",
+      "base_tags": [
+        "desert farming",
+        "agriculture",
+        "harvesting",
+        "farming",
+        "shorts"
+      ],
+      "upload_days": [],
+      "max_per_week": 7,
+      "min_days_between": 1,
+      "privacy": "private",
+      "finance_disclaimer": false,
+      "fallback_engine": "anim2d",
+      "muse_max_clips": 0,
+      "muse_style": ""
     }
   },
   "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."

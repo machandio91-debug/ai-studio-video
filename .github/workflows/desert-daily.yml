@@ -1,0 +1,85 @@
+name: Desert Daily Short
+
+# @DesertCropsWorld: one Short every day, fully free.
+# Kaggle free GPU makes 7 AI clips (Wan) -> Kokoro voice + text + ambience -> PRIVATE upload,
+# scheduled by YouTube to go public at 8 PM Pakistan time the same day.
+# Scripts come from desert_daily/jobs.json (first job not in desert_daily/state.json).
+on:
+  schedule:
+    - cron: '43 0 * * *'     # 5:43 AM Pakistan time; clips take ~1-2 h, upload before ~8 AM
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Make the video but do NOT upload'
+        type: boolean
+        default: false
+      dummy:
+        description: 'Skip Kaggle, use coloured test clips (test only)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desert-daily
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Start date check (daily runs begin 5 Dec 2026)
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          if [[ "$(TZ=Asia/Karachi date +%F)" < "2026-12-05" ]]; then echo "Not started yet"; exit 1; fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+          pip install -q kokoro-onnx soundfile kaggle six
+      - name: Pick today's script
+        id: job
+        run: echo "id=$(python desert_daily/daily.py next)" >> "$GITHUB_OUTPUT"
+      - name: Make AI clips on Kaggle GPU
+        if: ${{ !inputs.dummy }}
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: bash desert_daily/kaggle_run.sh
+      - name: Test clips (dummy)
+        if: ${{ inputs.dummy }}
+        run: python desert_daily/daily.py dummy-clips work/clips
+      - name: Build the Short (Kokoro voice + text)
+        run: python desert_daily/daily.py build work/clips work/final.mp4
+      - name: Keep the video as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: desert-${{ steps.job.outputs.id }}
+          path: work/final.mp4
+          retention-days: 14
+      - name: Upload to @DesertCropsWorld (private, publishes 8 PM PKT)
+        if: ${{ !inputs.dry_run && !inputs.dummy }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+        run: |
+          DAY=$(TZ=Asia/Karachi date +%F)
+          python desert_daily/daily.py ready work/final.mp4 "$DAY"
+          python studio_agent/upload_ready.py "ready/desert-${{ steps.job.outputs.id }}" | tee work/upload.log
+          URL=$(grep -o 'https://studio.youtube.com/video/[^ ]*' work/upload.log | head -1)
+          python desert_daily/daily.py done "$DAY" "$URL"
+      - name: Save progress
+        if: ${{ !inputs.dry_run && !inputs.dummy }}
+        run: |
+          git config user.name "desert-daily-bot"
+          git config user.email "desert-daily-bot@users.noreply.github.com"
+          git add desert_daily/state.json
+          git commit -m "Desert daily: ${{ steps.job.outputs.id }} uploaded" || exit 0
+          git push
