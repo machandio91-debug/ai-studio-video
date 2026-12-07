@@ -683,3 +683,8 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 - **Uploaded (3 Dec):** https://studio.youtube.com/video/FGaS9ExHCn4/edit – private, scheduled publish 8 PM PKT (15:00 UTC) via Upload Ready Video workflow.
 
 **Faisla (3 Dec 2026):** Roz ka Short main khud banaunga aur `ready/<folder>/` + Upload Ready Video workflow se upload karunga, `publish_at` = 8 PM PKT (scheduled). User sirf pinned comment aur poll lagata hai.
+
+### Video #6 – Why Is the Universe Mostly Empty? (Short, 44 s) – 7 Dec 2026
+- Template `pipelines/empty_short/` · Video `videos/empty_universe_short.mp4` (1080×1920, 43.7 s, -14.3 LUFS, stills QA ✅)
+- Facts: intergalactic space ~1 atom/m³; Sun→grain of sand (1 mm) ⇒ Proxima ~29 km; nucleus ~1/100,000 of atom (stadium→marble); all humans' nuclei ≈ 2 cm³ (sugar cube).
+- Note: 4–6 Dec ke Shorts nahi bane (session band tha, reminders 7 Dec ko pahunche).
