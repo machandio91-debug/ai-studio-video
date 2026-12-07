@@ -94,7 +94,7 @@ for i, p in enumerate(JOB["prompts"], 1):
     g = torch.Generator(device="cpu").manual_seed(1000 + i)
     with sdpa_kernel([SDPBackend.FLASH_ATTENTION, SDPBackend.EFFICIENT_ATTENTION]):
       frames = pipe(prompt=p + ", " + JOB["style"], negative_prompt=JOB["negative"], width=480, height=832,
-                    num_frames=81, num_inference_steps=JOB.get("steps", 30), guidance_scale=5.0, generator=g).frames[0]
+                    num_frames=JOB.get("frames", 49), num_inference_steps=JOB.get("steps", 20), guidance_scale=5.0, generator=g).frames[0]
     import numpy as np
     m = float(np.nan_to_num(np.asarray(frames[len(frames) // 2], dtype="float32")).mean())
     print("clip", i, "mid-frame brightness", round(m, 3), flush=True)
@@ -103,7 +103,7 @@ for i, p in enumerate(JOB["prompts"], 1):
 '''
 
 
-def cmd_kernel(out_dir, user):
+def cmd_kernel(out_dir, user, shape='NvidiaTeslaT4'):
     j = current_job()
     payload = {k: j[k] for k in ('prompts', 'style', 'negative')}
     os.makedirs(out_dir, exist_ok=True)
@@ -112,7 +112,7 @@ def cmd_kernel(out_dir, user):
     save(os.path.join(out_dir, 'kernel-metadata.json'), {
         'id': f'{user}/desert-daily-clips', 'title': 'desert-daily-clips', 'code_file': 'clips.py',
         'language': 'python', 'kernel_type': 'script', 'is_private': True,
-        'enable_gpu': True, 'enable_internet': True, 'machine_shape': 'NvidiaTeslaT4',
+        'enable_gpu': True, 'enable_internet': True, **({'machine_shape': shape} if shape else {}),
         'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []})
     print('kernel written:', out_dir)
 
@@ -196,6 +196,14 @@ def cmd_build(clip_dir, out):
 
 
 # ------------------------------------------------------------------ ready / done
+def publish_time(date):
+    """8 PM PKT that day; if the run finished later than that, 30 minutes from now (YouTube needs a future time)."""
+    import datetime as dt
+    want = dt.datetime.fromisoformat(f'{date}T15:00:00+00:00')
+    soon = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30)
+    return max(want, soon).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
 def cmd_ready(video, date):
     import shutil
     j = current_job()
@@ -205,7 +213,7 @@ def cmd_ready(video, date):
     save(os.path.join(folder, 'info.json'), {
         'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
         'tags': j['tags'], 'ai_disclosure': True,
-        'publish_at': f'{date}T15:00:00Z'})          # 8 PM Pakistan time; stays private until then
+        'publish_at': publish_time(date)})          # 8 PM Pakistan time; stays private until then
     print(f'ready/desert-{j["id"]}')
 
 
@@ -220,6 +228,6 @@ def cmd_done(date='', video_url=''):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2]), 'dummy-clips': lambda: cmd_dummy(a[1]),
+    {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2], *(a[3:4])), 'dummy-clips': lambda: cmd_dummy(a[1]),
      'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2]),
      'done': lambda: cmd_done(*(a[1:3]))}[a[0]]()

@@ -17,25 +17,40 @@ if [ -n "$KAGGLE_API_TOKEN" ]; then
     echo "token secret holds kaggle.json: using its key"
   fi
 fi
-python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME"
 K="$KAGGLE_USERNAME/desert-daily-clips"
+# wait for the notebook; returns 0 = finished, 2 = never got a GPU (still queued after $2 minutes)
+wait_kernel() {
+  local max=$1 qmax=$2 seen_running=0
+  for i in $(seq 1 "$max"); do
+    sleep 60
+    s=$(kaggle kernels status "$K" 2>&1 || true)
+    echo "[$i min] $s"
+    case "$s" in
+      *RUNNING*|*running*) seen_running=1 ;;
+      *QUEUED*|*queued*)
+        if [ $seen_running = 0 ] && [ "$i" -ge "$qmax" ]; then return 2; fi ;;
+      *COMPLETE*|*complete*)
+        # right after a push the old version can still read "complete": wait until the new one has started
+        if [ $seen_running = 1 ] || [ "$i" -ge 6 ]; then return 0; fi ;;
+      *ERROR*|*error*|*CANCEL*|*cancel*)
+        mkdir -p work/klog; kaggle kernels output "$K" -p work/klog || true
+        tail -50 work/klog/*.log 2>/dev/null || true
+        exit 1 ;;
+    esac
+  done
+  echo "Kaggle did not finish in time"; exit 1
+}
+# try T4 first; if Kaggle keeps it in the queue for 45 min, push again letting Kaggle pick any free GPU
+python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME" NvidiaTeslaT4
 kaggle kernels push -p work/kernel
-seen_running=0
-for i in $(seq 1 280); do                     # up to ~4.7 hours
-  sleep 60
-  s=$(kaggle kernels status "$K" 2>&1 || true)
-  echo "[$i min] $s"
-  case "$s" in
-    *RUNNING*|*running*|*QUEUED*|*queued*) seen_running=1 ;;
-    *COMPLETE*|*complete*)
-      # right after a push the old version can still read "complete": wait until the new one has started
-      if [ $seen_running = 1 ] || [ $i -ge 6 ]; then break; fi ;;
-    *ERROR*|*error*|*CANCEL*|*cancel*)
-      mkdir -p work/klog; kaggle kernels output "$K" -p work/klog || true
-      tail -50 work/klog/*.log 2>/dev/null || true
-      exit 1 ;;
-  esac
-done
+rc=0; wait_kernel 200 45 || rc=$?
+if [ $rc = 2 ]; then
+  echo "T4 queue too long: retrying on any Kaggle GPU"
+  rm -rf work/kernel; python desert_daily/daily.py kernel work/kernel "$KAGGLE_USERNAME" ""
+  kaggle kernels push -p work/kernel
+  rc=0; wait_kernel 200 60 || rc=$?
+  if [ $rc = 2 ]; then echo "NO KAGGLE GPU: still queued. Check GPU quota at https://www.kaggle.com/settings"; exit 1; fi
+fi
 mkdir -p work/clips
 kaggle kernels output "$K" -p work/clips
 ls -la work/clips
