@@ -6,7 +6,10 @@ name: Desert Daily Short
 # Scripts come from desert_daily/jobs.json (first job not in desert_daily/state.json).
 on:
   schedule:
-    - cron: '43 0 * * *'     # 5:43 AM Pakistan time; clips take ~1-2 h, upload before ~8 AM
+    # GitHub often starts scheduled runs hours late, so try early and again later;
+    # whichever runs second sees today's video is done and skips.
+    - cron: '13 21 * * *'    # 2:13 AM Pakistan time
+    - cron: '13 0 * * *'     # 5:13 AM Pakistan time (backup)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -44,27 +47,36 @@ jobs:
           pip install -q kokoro-onnx soundfile kaggle six
       - name: Pick today's script
         id: job
-        run: echo "id=$(python desert_daily/daily.py next)" >> "$GITHUB_OUTPUT"
+        run: |
+          git pull -q --ff-only origin main || true      # latest state.json (another run may have finished)
+          DAY=$(TZ=Asia/Karachi date +%F)
+          if [ "${{ github.event_name }}" = schedule ] && grep -q "\"date\": \"$DAY\"" desert_daily/state.json; then
+            echo "Today's video is already uploaded: skipping"; echo "id=SKIP" >> "$GITHUB_OUTPUT"
+          else
+            echo "id=$(python desert_daily/daily.py next)" >> "$GITHUB_OUTPUT"
+          fi
       - name: Make AI clips on Kaggle GPU
-        if: ${{ !inputs.dummy }}
+        if: ${{ steps.job.outputs.id != 'SKIP' && !inputs.dummy }}
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: bash desert_daily/kaggle_run.sh
       - name: Test clips (dummy)
-        if: ${{ inputs.dummy }}
+        if: ${{ steps.job.outputs.id != 'SKIP' && inputs.dummy }}
         run: python desert_daily/daily.py dummy-clips work/clips
       - name: Build the Short (Kokoro voice + text)
+        if: ${{ steps.job.outputs.id != 'SKIP' }}
         run: python desert_daily/daily.py build work/clips work/final.mp4
       - name: Keep the video as an artifact
+        if: ${{ steps.job.outputs.id != 'SKIP' }}
         uses: actions/upload-artifact@v4
         with:
           name: desert-${{ steps.job.outputs.id }}
           path: work/final.mp4
           retention-days: 14
       - name: Upload to @DesertCropsWorld (private, publishes 8 PM PKT)
-        if: ${{ !inputs.dry_run && !inputs.dummy }}
+        if: ${{ steps.job.outputs.id != 'SKIP' && !inputs.dry_run && !inputs.dummy }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -76,10 +88,10 @@ jobs:
           URL=$(grep -o 'https://studio.youtube.com/video/[^ ]*' work/upload.log | head -1)
           python desert_daily/daily.py done "$DAY" "$URL"
       - name: Save progress
-        if: ${{ !inputs.dry_run && !inputs.dummy }}
+        if: ${{ steps.job.outputs.id != 'SKIP' && !inputs.dry_run && !inputs.dummy }}
         run: |
           git config user.name "desert-daily-bot"
           git config user.email "desert-daily-bot@users.noreply.github.com"
           git add desert_daily/state.json
           git commit -m "Desert daily: ${{ steps.job.outputs.id }} uploaded" || exit 0
-          git push
+          git pull -q --rebase origin main && git push
