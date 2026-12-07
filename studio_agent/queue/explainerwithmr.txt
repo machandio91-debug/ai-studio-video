@@ -1,2 +1,4 @@
 # Your own topic ideas for @explainerwithmr, one per line. The agent uses these FIRST.
 # Lines starting with # are ignored; used topics get marked "# done".
+What If You Fell Into Mercury? (Journey Down: sunlit side, night side, the iron core)
+What If You Swam in Europa's Hidden Ocean? (Journey Down: ice shell, ocean, seafloor)

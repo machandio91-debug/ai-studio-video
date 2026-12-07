@@ -689,3 +689,25 @@ Har kaam se pehle yeh padhna hai (yeh is file ke purane style notes se upar hain
 - Facts: intergalactic space ~1 atom/m³; Sun→grain of sand (1 mm) ⇒ Proxima ~29 km; nucleus ~1/100,000 of atom (stadium→marble); all humans' nuclei ≈ 2 cm³ (sugar cube).
 - **Uploaded:** https://studio.youtube.com/video/FOYDUnXTeXQ/edit (private, publish 7 Dec 8 PM PKT)
 - Note: 4–6 Dec ke Shorts nahi bane (session band tha, reminders 7 Dec ko pahunche).
+
+## 🌍 Trending topics bank (7 Dec 2026) – duniya bhar ki science news se
+Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact asal source se dobara verify karo, hedge karo.
+| Din (Short) | Topic / hook | News |
+|---|---|---|
+| 8 Dec | What If You Lived on Mercury? ☿ – "A day there lasts longer than a year." | BepiColombo Mercury orbit me |
+| 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
+| 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
+| 11 Dec | A Star System That Shouldn't Exist ⭐⭐⭐ – just 28 light-years away | Ajeeb triple-star system |
+| 12 Dec | Why Do Shooting Stars Come Every December? 🌠 – Geminids, rocky asteroid 3200 Phaethon se | Geminids peak 13/14 Dec |
+| 13 Dec | Can 10 Minutes of Exercise Replace a Nap? 🏃 – memory after a sleepless night | Nayi sleep/memory study |
+| 14 Dec | Scorpions Are Older Than Dinosaurs 🦂 | 310 million saal purana scorpion-ancestor fossil |
+| 15 Dec | The Mysterious Red Dots of the Early Universe 🔴 | JWST "little red dots" |
+| 16 Dec | Is There an Ocean on Europa? 🌊 | Europa Clipper ka Earth flyby (3 Dec) |
+| 22 Dec | Why Does the Moon Look Bigger Sometimes? 🌕 | Supermoon 23 Dec |
+Long video (Studio Agent queue): "What If You Fell Into Mercury?" aur "What If You Swam in Europa's Hidden Ocean?" (Journey Down).
+
+## ⚠️ Kurzgesagt ki 3 Dec wali video "This AI Company Is Ripping Us Off" (user ne 7 Dec ko dikhayi)
+Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare liye aur sakht rule:
+- Kabhi "Kurzgesagt jaisa / style" kisi title, description, tag, post ya promo me nahi.
+- Un ke birds/characters, un ki shading, unka exact palette nahi – hamari pehchan: **bubble-diver mascot**, hamara yellow caption style, Montserrat.
+- Har video me asli insani kaam: apni research, fact-check, sources, apna script – "inauthentic / mass-produced content" policy se bachne ke liye. Har video ka format thora alag (Journey Down, comparison, myth vs fact).
