@@ -113,7 +113,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 2 | 🐆 Fastest animals race → falcon dive → bars | ✅ Video + post bani (1 Dec), upload **2 Dec**. `tools/ss_race.py` |
 | 3 | 🌊 How deep is the ocean? (scroll-down dive + Everest twist) | ✅ Video + post bani (2 Dec), upload **3 Dec**. `tools/ss_depth.py` |
 | 4 | 🏙️ Tallest buildings over time (skyline race + year counter) | ✅ Video + post bani (3 Dec), upload **4 Dec**. `tools/ss_buildings.py` |
-| 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | ✅ Video + post bani (7 Dec), upload **7 Dec** (4–6 Dec ke subah wale run worker restart ki wajah se nahi chale). `tools/ss_animals.py` |
+| 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | ✅ Video + post bani (7 Dec), upload **7 Dec**, Private: https://studio.youtube.com/video/r2k2PKAJzDU/edit (4–6 Dec ke subah wale run worker restart ki wajah se nahi chale). `tools/ss_animals.py` |
 | 6 | 🪐 All planets size comparison (Mercury → Jupiter, then the Sun) | Idea |
 | 7 | 🏔️ Tallest mountains: Everest vs Mauna Kea vs Olympus Mons (Mars) | Idea |
 | 8 | 🌳 Tallest trees vs Statue of Liberty vs Big Ben | Idea |
