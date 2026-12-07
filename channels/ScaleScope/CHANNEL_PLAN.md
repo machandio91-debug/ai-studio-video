@@ -134,6 +134,14 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 23 | ⏳ Age of everything (universe → Earth → dinosaurs → humans), 1 year timeline | Idea |
 | 24 | 🦒 Tallest animals vs a school bus | Idea, USA reference |
 | 25 | ☄️ Biggest asteroids vs US states size (sirf area, naqsha nahi) | Idea |
+| 26 | ⏳ Who lives the longest? (hamster → dog → human → tortoise → bowhead → Greenland shark → clam 507 yrs) | ✅ Video + post bani (7 Dec), upload **8 Dec**. `tools/ss_lifespan.py` |
+| 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | Idea, animals series. Albatross/pterosaur icon nahi: shape khud banana |
+| 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | Idea, animals series |
+| 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
+| 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | Idea, animals series |
+| 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
+
+> **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
 
 ## 4b. Data sources
 
@@ -142,6 +150,8 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 **#2 Fastest animals** (km/h): Human 44.7 (Usain Bolt peak, Berlin 2009, Wikipedia "Footspeed"), Horse 70.8 (Guinness: Winning Brew, 2008), Greyhound ~72 (Britannica ~45 mph), Pronghorn ~88 (~55 mph, Britannica/Wikipedia), Cheetah ~100 (measured 93–104 km/h, Wikipedia), Peregrine falcon dive ~389 (Wikipedia/National Geographic). Falcon/cheetah = 3.9 ("almost 4x"), falcon/human = 8.7 ("almost 9x"). Sailfish jaan boojh kar nahi liya (speed disputed). Note: video mein falcon ke liye 🦅 emoji hai, jo asal mein eagle hai.
 
 **#3 Ocean depth** (m | ft): Recreational scuba limit 40 m | 130 ft (PADI). Sunlight zone ends 200 m | 656 ft (NOAA). Deepest scuba dive record 332 m | 1,090 ft (Guinness, 2014). Midnight zone/total darkness 1,000 m | 3,281 ft (NOAA). Sperm whale dives ~2,250 m | ~7,400 ft (Wikipedia). Average ocean depth ~3,700 m | ~12,100 ft (NOAA). Titanic wreck ~3,800 m | ~12,500 ft (NOAA). Challenger Deep ~10,935 m | ~35,876 ft (NOAA; estimates 10,902–10,994 m). Everest 8,849 m | 29,032 ft, so ~2,086 m (1.3 mi) to spare.
+
+**#26 Lifespans:** Hamster ~2–3 yrs (Britannica). Dog ~10–13 yrs (average). Human ~73 yrs (world life expectancy, UN/WHO ~2023). Giant tortoise: Jonathan (Guinness, oldest living land animal), ~190+ yrs (estimate). Bowhead whale ~211 yrs (estimate, 2000 study). Greenland shark ~392 yrs (estimate ±120, Science 2016). Ocean quahog "Ming" 507 yrs, shell rings counted (Bangor University 2013), born ~1499, dredged off Iceland 2006. Mayfly hata diya (Fluent icon nahi tha).
 
 **#5 Biggest animals** (lengths, record/max): Human ~6 ft (1.8 m, sirf reference). Great white shark up to ~6.1 m | 20 ft (Wikipedia/Britannica). African bush elephant ~7 m | ~23 ft nose (trunk) to tail (Wikipedia: 6–7.5 m). T. rex ~12.3 m | ~40 ft (est., Sue/Wikipedia). Blue whale 29.9 m | 98 ft longest measured, mass up to 199 t | ~440,000 lb (Wikipedia/NOAA). Argentinosaurus 30–35 m | ~100–115 ft (est.), mass ~65–80 t, video mein "~70 t (est.)" (Wikipedia). 199/70 = 2.8, is liye "~3x heavier". Elephant ~6 t | ~13,000 lb. Perucetus wala daawa (2023) jaan boojh kar nahi liya (disputed). Description mein "estimates vary" likha hai.
 
@@ -167,6 +177,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 7 Dec 2026 | Owner: "naye ideas le kar isi topic par shorts" → animals series. Ideas 26–31 add kiye. #26 Lifespan Short bani (upload 8 Dec, Private) |
 | 7 Dec 2026 (subah) | 4, 5, 6 Dec ke subah wale task worker restart ki wajah se nahi chale (koi video nahi bani). Aaj #5 Biggest animals bani (aaj 7 Dec ki upload ke liye). Naya tool ss_poll_options.py (sirf 3 option images), fluent.py mein hyphen wale icon naam (T-rex) theek |
 | 3 Dec 2026 | Owner: poll ki pictures sirf 3 (har option ki ek), poori poll image band. Subah wala task bhi update kiya. Main branch par ScaleScope Studio Agent owner ne khud band kiya (enabled false) |
 | 3 Dec 2026 | Owner ne kaha: roz subah wali video khud Private upload ho + poll images bhi banen. Scheduled task update kiya |
