@@ -1,0 +1,474 @@
+{
+  "style": "realistic documentary footage, natural bright sunlight, wide cinematic landscape shot, sharp detail, real textures, no text",
+  "negative": "worst quality, low quality, blurry, distorted, deformed, watermark, text, logo, subtitles, cartoon, illustration, 3d render, extra limbs, bad hands, extra fingers, morphing",
+  "start_date": "2026-12-09",
+  "every_days": 3,
+  "jobs": [
+    {
+      "id": "L1-desert-to-farm",
+      "title": "How Deserts Are Turned Into Farms (6 Real Methods) 🌵➡️🌾",
+      "thumb_text": "SAND TO FARM",
+      "thumb_shot": 1,
+      "tags": [
+        "desert farming",
+        "farming in the desert",
+        "drip irrigation",
+        "center pivot irrigation",
+        "desert agriculture",
+        "Thal desert",
+        "Cholistan",
+        "greenhouse farming",
+        "date palm farming",
+        "agriculture documentary"
+      ],
+      "description": "How do farmers grow food where it almost never rains? In this video we look at 6 real methods used to turn sand into farmland: drip irrigation, center pivot circles, greenhouses, shade and windbreaks, crops that love heat, and Pakistan's own Thal desert, where chickpeas grow on rain and stored soil moisture.\n\nChapters are shown in the video.\n\nWhich method do you think is best? Tell me in the comments 👇\n\nSources:\n- NASA Earth Observatory, Wadi As-Sirhan pivot fields: https://earthobservatory.nasa.gov/images/145975/desert-crops-thrive-as-the-aquifer-shrinks\n- USGS, Saudi wheat and fossil water: https://www.usgs.gov/news/earthview-saudi-wheat-experiment-relied-fossil-water\n- Simcha Blass and Netafim (founded 1965): https://en.wikipedia.org/wiki/Simcha_Blass\n- Thal desert and chickpeas: https://www.dawn.com/news/1623034\n- Gram output in Punjab: https://www.thenews.com.pk/print/1186793-gram-chickpea-output-slumps-for-third-year-on-climate-change\n- Cholistan desert: https://en.wikipedia.org/wiki/Cholistan_Desert\n\nVisuals are AI-generated to show the methods, they are not footage of the exact places named. Voice: Kokoro TTS. Music: original, made with code.\n\n#desertfarming #agriculture #dripirrigation #farming",
+      "sections": [
+        {
+          "title": "Sand to farm",
+          "lines": [
+            [
+              "Look at this land. Sand, wind, and a sun that burns all day.",
+              "endless golden sand dunes under a hard blue sky, heat haze, slow aerial drone move",
+              "clip"
+            ],
+            [
+              "Almost no rain falls here. And yet, people grow food in places like this.",
+              "a single green farm field surrounded by bare desert sand, aerial view",
+              "img"
+            ],
+            [
+              "Watermelons, dates, wheat, vegetables, all coming out of sand.",
+              "a pile of fresh watermelons and dates on a wooden table at the edge of a desert farm",
+              "img"
+            ],
+            [
+              "So how do you turn a desert into a farm?",
+              "a farmer in a cloth turban standing at the border between green crops and bare sand, looking at the horizon",
+              "img"
+            ],
+            [
+              "There is no single trick. There are several, and farmers often use them together.",
+              "green crop rows running straight into the sand dunes, sunset light",
+              "img"
+            ],
+            [
+              "Each one solves a different problem. Heat, wind, poor soil, and above all, too little water.",
+              "a dry riverbed crossing a sandy plain under strong sunlight",
+              "img"
+            ],
+            [
+              "In this video we will look at six real methods, one by one.",
+              "wide shot of a desert farm with water pipes, greenhouses and palm trees",
+              "img"
+            ],
+            [
+              "And at the end, we will travel to the Thal desert in Pakistan, where a tough little seed feeds millions.",
+              "golden sandy fields with small green chickpea plants, Punjab countryside, morning light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "1. Drip irrigation",
+          "lines": [
+            [
+              "The first method is the most important one. Drip irrigation.",
+              "close-up of a black drip pipe on sand with a water drop forming at the emitter",
+              "clip"
+            ],
+            [
+              "In normal farming, water floods the whole field. In a desert, a lot of that water is lost.",
+              "a flooded farm field shining under the hot sun, water evaporating",
+              "img"
+            ],
+            [
+              "The sun heats the surface, and much of the water simply rises back into the air.",
+              "cracked dry earth after water has evaporated, harsh sunlight",
+              "img"
+            ],
+            [
+              "Sand also lets water sink fast, deeper than the roots can reach.",
+              "cross-section of sandy soil with water draining down past young plant roots",
+              "img"
+            ],
+            [
+              "So farmers lay thin plastic pipes along every row of plants.",
+              "a farmer unrolling a thin black drip pipe along a row of young plants in sandy soil",
+              "img"
+            ],
+            [
+              "Every few centimetres there is a tiny hole, called an emitter.",
+              "macro shot of a drip emitter on a black pipe releasing a small drop of water",
+              "img"
+            ],
+            [
+              "Water comes out drop by drop, right next to the roots, where the plant needs it.",
+              "wet circle of dark sand around the base of a young green plant, drip pipe beside it",
+              "img"
+            ],
+            [
+              "Modern drip systems were developed in Israel by an engineer named Simcha Blass.",
+              "an old workshop with coils of irrigation tubing and hand tools on a wooden bench",
+              "img"
+            ],
+            [
+              "The company built on his work, Netafim, was founded in 1965.",
+              "rows of black irrigation tubes in a desert farm in the 1960s style, vintage photo look",
+              "img"
+            ],
+            [
+              "Today drip irrigation is used on farms in many countries.",
+              "a huge farm with hundreds of parallel drip lines across sandy rows, aerial view",
+              "img"
+            ],
+            [
+              "It can save a lot of water compared to flooding a field, and fertiliser can be added to the same water.",
+              "a small fertiliser tank connected to irrigation pipes at the edge of a sandy field",
+              "img"
+            ],
+            [
+              "Because the water goes only where it is needed, fewer weeds grow between the rows.",
+              "clean dry sand between rows of green plants with drip lines",
+              "img"
+            ],
+            [
+              "The leaves also stay dry, which can mean fewer plant diseases.",
+              "close-up of dry healthy green leaves above a drip line",
+              "img"
+            ],
+            [
+              "Many systems now use timers or sensors, so water flows only at the right time.",
+              "a small irrigation controller box with a timer on a pole in a farm",
+              "img"
+            ],
+            [
+              "It does cost money to set up, and the pipes must be kept clean, or the tiny holes get blocked.",
+              "a farmer flushing a drip pipe with water at the end of a row",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "2. Center pivot circles",
+          "lines": [
+            [
+              "Now look at the desert from above. Sometimes you see giant green circles.",
+              "aerial view of many perfect green circular fields in a brown desert",
+              "clip"
+            ],
+            [
+              "These are center pivot farms. A long metal arm turns slowly around a central point.",
+              "a long metal center pivot irrigation arm on wheels spraying water over a green field in the desert",
+              "img"
+            ],
+            [
+              "As it turns, it sprays water over the crops, drawing a perfect circle.",
+              "water sprinklers hanging from a pivot irrigation arm, droplets shining in the sun",
+              "img"
+            ],
+            [
+              "In Saudi Arabia, in a valley called Wadi As-Sirhan, many of these fields are about one kilometre across.",
+              "rows of green circular pivot fields next to each other in a rocky desert valley, aerial",
+              "img"
+            ],
+            [
+              "But here is the hard truth. Much of that water came from deep underground.",
+              "a deep water well pump in the desert with a pipe going into the ground",
+              "img"
+            ],
+            [
+              "Scientists say some of it is fossil water, tens of thousands of years old, and it does not refill.",
+              "a dim underground rock cavern with still water, light from above",
+              "img"
+            ],
+            [
+              "Saudi Arabia once grew huge amounts of wheat this way, then decided to phase it out to protect its water.",
+              "a golden wheat field in a desert circle, with dry abandoned circles nearby",
+              "img"
+            ],
+            [
+              "So green circles can feed people, but only if the water is used carefully.",
+              "half green and half brown pivot circles in the desert, aerial view",
+              "img"
+            ],
+            [
+              "Some farmers have also switched from wheat to crops that need less water, or to drip systems.",
+              "a farmer standing in a pivot field looking at young plants",
+              "img"
+            ],
+            [
+              "From space, these circles are one of the clearest signs of people farming the desert.",
+              "satellite style view of green circles in a desert, seen from very high above",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "3. Greenhouses",
+          "lines": [
+            [
+              "The third method is to build a protected room for the plants. A greenhouse.",
+              "rows of white greenhouses stretching across a desert plain, aerial",
+              "clip"
+            ],
+            [
+              "Inside, the plants are shaded from the hardest sun and protected from wind and sand.",
+              "inside a greenhouse with tall tomato plants, soft diffused light",
+              "img"
+            ],
+            [
+              "Less water is lost to the air, because the air inside stays more humid.",
+              "water droplets on green leaves inside a greenhouse",
+              "img"
+            ],
+            [
+              "Many desert greenhouses grow tomatoes, cucumbers and peppers.",
+              "a worker picking red tomatoes inside a greenhouse",
+              "img"
+            ],
+            [
+              "Some use special nets instead of glass, which let in light but block some of the heat.",
+              "a shade net house with green vegetables under it in sandy land",
+              "img"
+            ],
+            [
+              "The catch is cost. Greenhouses and cooling need money and energy.",
+              "a farmer checking a small fan and cooling pad system on a greenhouse wall",
+              "img"
+            ],
+            [
+              "That is why many farmers now pair them with solar panels.",
+              "solar panels standing next to a row of greenhouses in the desert",
+              "img"
+            ],
+            [
+              "Some desert greenhouses even catch the water that plants breathe out, and use it again.",
+              "condensation dripping into a collection gutter inside a greenhouse",
+              "img"
+            ],
+            [
+              "A small greenhouse can grow much more food per square metre than an open field.",
+              "a dense greenhouse full of cucumber vines climbing strings",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "4. Shade and windbreaks",
+          "lines": [
+            [
+              "In the desert, wind is a big enemy. It carries sand that can bury and cut young plants.",
+              "wind blowing sand across a field of young plants, dust in the air",
+              "clip"
+            ],
+            [
+              "So farmers plant lines of tough trees around their fields. These are called windbreaks.",
+              "a line of tall trees protecting a green field from the desert, aerial",
+              "img"
+            ],
+            [
+              "The trees slow the wind, keep the sand in place, and give a little shade.",
+              "palm trees and shrubs shading crops in a sandy farm",
+              "img"
+            ],
+            [
+              "Some farmers also cover the soil with straw or plastic, called mulch.",
+              "dry straw mulch spread around vegetable plants in sandy soil",
+              "img"
+            ],
+            [
+              "Mulch keeps the soil cooler and stops water from escaping so fast.",
+              "close-up of a hand lifting straw mulch to show damp soil underneath",
+              "img"
+            ],
+            [
+              "Small things like this can make a big difference in a hot, dry place.",
+              "a healthy green vegetable patch surrounded by bare sand",
+              "img"
+            ],
+            [
+              "In some deserts, people also build simple fences of dry palm leaves to stop moving sand.",
+              "a fence made of dry palm leaves standing in sand dunes",
+              "img"
+            ],
+            [
+              "Over time, the sand behind the fence becomes calmer, and plants can take hold.",
+              "small green shrubs growing behind a palm leaf sand fence",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "5. Crops that love heat",
+          "lines": [
+            [
+              "The fifth method is simple. Grow plants that already like the desert.",
+              "tall date palm trees heavy with fruit in a sandy oasis",
+              "clip"
+            ],
+            [
+              "The date palm is the classic. It handles strong heat and can grow in sandy soil.",
+              "bunches of orange and brown dates hanging from a palm tree",
+              "img"
+            ],
+            [
+              "People have grown dates in desert oases for thousands of years.",
+              "an old desert oasis with mud houses and palm trees",
+              "img"
+            ],
+            [
+              "Pomegranates and figs can also do well in hot, dry places once they are established.",
+              "pomegranates and figs on branches in a sunny dry orchard",
+              "img"
+            ],
+            [
+              "Watermelons and melons love the heat too, if their roots get steady water.",
+              "watermelons growing on vines in sandy rows with drip pipes",
+              "img"
+            ],
+            [
+              "And cactus fruit, also called prickly pear, grows where many other crops would fail.",
+              "prickly pear cactus with red fruits growing in dry rocky land",
+              "img"
+            ],
+            [
+              "Choosing the right crop is often cheaper than fighting the desert.",
+              "a farmer holding a basket of dates and pomegranates, smiling, desert farm behind",
+              "img"
+            ],
+            [
+              "Olives are another old desert friend. Their small leaves lose less water.",
+              "an old olive tree with silver green leaves in dry rocky land",
+              "img"
+            ],
+            [
+              "And jojoba, a desert shrub, gives seeds full of a liquid wax used in skin care.",
+              "a jojoba shrub with green seed pods in a dry sandy field",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "6. Pakistan's Thal desert",
+          "lines": [
+            [
+              "Now let's go to Pakistan. Between the Indus and Jhelum rivers lies the Thal desert.",
+              "sandy plains with low dunes and scattered shrubs in Punjab, Pakistan, aerial",
+              "clip"
+            ],
+            [
+              "It is sandy land in Punjab, with districts like Bhakkar and Layyah.",
+              "a small village road through sandy fields in rural Punjab",
+              "img"
+            ],
+            [
+              "For a long time, much of it was too dry for most crops.",
+              "dry sandy land with thorny bushes under a pale sky",
+              "img"
+            ],
+            [
+              "Canals were built here in the last century, and some areas turned green.",
+              "an irrigation canal running between green fields and sandy land",
+              "img"
+            ],
+            [
+              "But in many parts of Thal, farmers still depend on rain and moisture stored in the soil.",
+              "a farmer kneeling and holding a handful of sandy soil, looking at the sky",
+              "img"
+            ],
+            [
+              "And the crop that suits this sand best is the chickpea, called chana or gram.",
+              "green chickpea plants with small pods growing in sandy soil",
+              "img"
+            ],
+            [
+              "Reports say most of Pakistan's chickpeas come from Thal.",
+              "a heap of dried chickpeas in a market sack",
+              "img"
+            ],
+            [
+              "Chickpeas need little water, and their roots help add nitrogen to poor soil.",
+              "close-up of chickpea plant roots pulled from sandy soil",
+              "img"
+            ],
+            [
+              "But they depend on the weather. In some recent years, too little rain or untimely rain has hurt the harvest.",
+              "dark rain clouds over a sandy chickpea field",
+              "img"
+            ],
+            [
+              "So the government has been testing solar-powered sprinklers to help farmers through dry spells.",
+              "a solar panel powering a sprinkler over a sandy field",
+              "img"
+            ],
+            [
+              "Most farmers here work small plots, and a good year can change a family's whole income.",
+              "a farmer family sitting near a pile of harvested chickpea plants",
+              "img"
+            ],
+            [
+              "That is why water, roads and fair prices matter as much as seeds.",
+              "a tractor trolley loaded with sacks on a sandy village road",
+              "img"
+            ],
+            [
+              "Further south, in the Cholistan desert, big new farming plans have been announced.",
+              "wide sandy desert with a few new green fields near the horizon",
+              "img"
+            ],
+            [
+              "They are debated, mostly because of one big question: where will the water come from?",
+              "a dry canal bed running through the desert",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "The real secret",
+          "lines": [
+            [
+              "So what is the real secret of desert farming?",
+              "a farmer walking between green rows at sunset in the desert",
+              "clip"
+            ],
+            [
+              "It is not magic. It is water, used carefully, drop by drop.",
+              "a single drop of water falling onto sand next to a green sprout, macro",
+              "img"
+            ],
+            [
+              "Drip pipes, shade, tough crops, and farmers who know their land.",
+              "a family of farmers working together in a sandy green field",
+              "img"
+            ],
+            [
+              "The desert can grow food. But it never forgives waste.",
+              "golden dunes meeting a green farm at sunset, wide shot",
+              "img"
+            ],
+            [
+              "Every one of these methods is a way of making each drop of water count.",
+              "water droplets on a green leaf with desert dunes blurred behind",
+              "img"
+            ],
+            [
+              "And the best farms usually mix several of them together.",
+              "a desert farm with drip lines, a windbreak of trees and a greenhouse in one wide shot",
+              "img"
+            ],
+            [
+              "Which method do you think is the best? Tell me in the comments.",
+              "a smiling farmer holding fresh produce at the edge of a desert farm",
+              "img"
+            ],
+            [
+              "And subscribe for more stories of crops that grow where they shouldn't.",
+              "aerial view of a green farm in the middle of the desert at golden hour",
+              "img"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
