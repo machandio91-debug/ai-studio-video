@@ -23,7 +23,13 @@ def icon(name, size, style="flat"):
     path = os.path.join(CACHE, f"{slug}_{style}_{size}.png")
     if not os.path.exists(path):
         folder = urllib.parse.quote(name)
+        url_slug = name.lower().replace(" ", "_")  # file names keep hyphens, e.g. "T-rex" -> t-rex_flat.svg
         def get(kind, ext):
+            for sl in dict.fromkeys([url_slug, slug]):
+                try:
+                    return _fetch(f"{BASE}/{folder}/{kind}/{sl}_{kind.lower()}.{ext}")
+                except Exception:
+                    pass
             try:  # plain icons
                 return _fetch(f"{BASE}/{folder}/{kind}/{slug}_{kind.lower()}.{ext}")
             except Exception:  # skin-tone icons live under Default/

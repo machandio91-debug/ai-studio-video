@@ -113,7 +113,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 2 | 🐆 Fastest animals race → falcon dive → bars | ✅ Video + post bani (1 Dec), upload **2 Dec**. `tools/ss_race.py` |
 | 3 | 🌊 How deep is the ocean? (scroll-down dive + Everest twist) | ✅ Video + post bani (2 Dec), upload **3 Dec**. `tools/ss_depth.py` |
 | 4 | 🏙️ Tallest buildings over time (skyline race + year counter) | ✅ Video + post bani (3 Dec), upload **4 Dec**. `tools/ss_buildings.py` |
-| 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | Idea. Dinosaur sizes ke saath "~ estimated" likhna hai |
+| 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | ✅ Video + post bani (7 Dec), upload **7 Dec** (4–6 Dec ke subah wale run worker restart ki wajah se nahi chale). `tools/ss_animals.py` |
 | 6 | 🪐 All planets size comparison (Mercury → Jupiter, then the Sun) | Idea |
 | 7 | 🏔️ Tallest mountains: Everest vs Mauna Kea vs Olympus Mons (Mars) | Idea |
 | 8 | 🌳 Tallest trees vs Statue of Liberty vs Big Ben | Idea |
@@ -143,6 +143,8 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 
 **#3 Ocean depth** (m | ft): Recreational scuba limit 40 m | 130 ft (PADI). Sunlight zone ends 200 m | 656 ft (NOAA). Deepest scuba dive record 332 m | 1,090 ft (Guinness, 2014). Midnight zone/total darkness 1,000 m | 3,281 ft (NOAA). Sperm whale dives ~2,250 m | ~7,400 ft (Wikipedia). Average ocean depth ~3,700 m | ~12,100 ft (NOAA). Titanic wreck ~3,800 m | ~12,500 ft (NOAA). Challenger Deep ~10,935 m | ~35,876 ft (NOAA; estimates 10,902–10,994 m). Everest 8,849 m | 29,032 ft, so ~2,086 m (1.3 mi) to spare.
 
+**#5 Biggest animals** (lengths, record/max): Human ~6 ft (1.8 m, sirf reference). Great white shark up to ~6.1 m | 20 ft (Wikipedia/Britannica). African bush elephant ~7 m | ~23 ft nose (trunk) to tail (Wikipedia: 6–7.5 m). T. rex ~12.3 m | ~40 ft (est., Sue/Wikipedia). Blue whale 29.9 m | 98 ft longest measured, mass up to 199 t | ~440,000 lb (Wikipedia/NOAA). Argentinosaurus 30–35 m | ~100–115 ft (est.), mass ~65–80 t, video mein "~70 t (est.)" (Wikipedia). 199/70 = 2.8, is liye "~3x heavier". Elephant ~6 t | ~13,000 lb. Perucetus wala daawa (2023) jaan boojh kar nahi liya (disputed). Description mein "estimates vary" likha hai.
+
 **#4 Tallest buildings** (architectural height, CTBUH/Wikipedia "List of tallest buildings" record holders): Philadelphia City Hall 1901, 167 m | 548 ft. Woolworth Building 1913, 241 m | 791 ft. Chrysler Building 1930, 319 m | 1,046 ft. Empire State Building 1931, 381 m | 1,250 ft. Willis Tower 1974, 442 m | 1,450 ft. Petronas Towers 1998, 452 m | 1,483 ft. Taipei 101 2004, 508 m | 1,667 ft. Burj Khalifa 2010, 828 m | 2,717 ft. Jeddah Tower planned 1,000+ m | 3,281+ ft (under construction). Statue of Liberty 93 m | 305 ft (with pedestal). **Jaan boojh kar chhore gaye:** 40 Wall Street (1930, sirf kuch mahine) aur World Trade Center (1972–74, 9/11 ki wajah se sensitive). Is liye video mein "Selected record-holders" likha hai.
 
 ## 5. QA checklist
@@ -165,6 +167,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 7 Dec 2026 (subah) | 4, 5, 6 Dec ke subah wale task worker restart ki wajah se nahi chale (koi video nahi bani). Aaj #5 Biggest animals bani (aaj 7 Dec ki upload ke liye). Naya tool ss_poll_options.py (sirf 3 option images), fluent.py mein hyphen wale icon naam (T-rex) theek |
 | 3 Dec 2026 | Owner: poll ki pictures sirf 3 (har option ki ek), poori poll image band. Subah wala task bhi update kiya. Main branch par ScaleScope Studio Agent owner ne khud band kiya (enabled false) |
 | 3 Dec 2026 | Owner ne kaha: roz subah wali video khud Private upload ho + poll images bhi banen. Scheduled task update kiya |
 | 3 Dec 2026 | Ocean upload duplicate tha (owner ne pehle hi upload kiya tha, meri copy delete ki). #4 Tallest Buildings Private upload: https://studio.youtube.com/video/QNd8ro9wWoI/edit. Poll images (poori + 3 option) bhi bani |
