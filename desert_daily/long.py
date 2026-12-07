@@ -189,9 +189,13 @@ def cmd_build(shot_dir, out):
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', joined])
     music = os.path.join(tmp, 'music.mp3')
     run([sys.executable, os.path.join(ROOT, 'night_studio', 'make_music.py'), music, '--seconds', f'{total + 2:.0f}',
-         '--style', 'ambient', '--seed', str(sum(map(ord, j['id'])) % 9 + 1)])
+         '--style', j.get('music', 'desert'), '--seed', str(sum(map(ord, j['id'])) % 9 + 1)])
+    # music sits under the voice and swells back up in the pauses / chapter cards (sidechain ducking)
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', joined, '-i', music, '-filter_complex',
-         f'[1:a]volume=0.13,afade=t=out:st={total - 3:.2f}:d=3[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,'
+         '[0:a]asplit=2[v][key];'
+         f'[1:a]highpass=f=45,volume=0.30,afade=t=out:st={total - 4:.2f}:d=4[m0];'
+         '[m0][key]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=600:makeup=1[m];'
+         '[v][m]amix=inputs=2:duration=first:normalize=0,'
          'loudnorm=I=-14:TP=-1.5:LRA=11[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
          '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', out])
     print(f'built {out} ({total / 60:.1f} min)')
