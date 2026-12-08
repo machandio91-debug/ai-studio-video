@@ -695,7 +695,7 @@ Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact 
 | Din (Short) | Topic / hook | News |
 |---|---|---|
 | ✅ 8 Dec | What If You Lived on Mercury? ☿ – "A day there lasts longer than a year." | BepiColombo Mercury orbit me |
-| 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
+| ✅ 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
 | 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
 | 11 Dec | A Star System That Shouldn't Exist ⭐⭐⭐ – just 28 light-years away | Ajeeb triple-star system |
 | 12 Dec | Why Do Shooting Stars Come Every December? 🌠 – Geminids, rocky asteroid 3200 Phaethon se | Geminids peak 13/14 Dec |
@@ -718,3 +718,8 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 - Facts (NASA): solar day ~176 Earth days, year ~88; day ~430 °C, night ~−180 °C; polar crater ice (MESSENGER); big iron core; Mercury shrank as it cooled; BepiColombo (ESA/JAXA) reached Mercury.
 
 **Faisla (7 Dec 2026):** Roz subah ka Short banane se pehle `ready/*/info.json` me dekho ke aaj ki tareekh (publish_at) ka Short pehle se upload/scheduled to nahi. Agar hai, to agle din ke liye banao (publish_at = kal) – ek din me ek hi Short publish ho.
+
+### Video #8 – The Star That Exploded in 1181 (Short, 47 s) – bana 8 Dec, publish 9 Dec 8 PM
+- Template `pipelines/sn1181_short/` · Video `videos/sn1181_short.mp4` (1080×1920, 46.9 s, -14.5 LUFS, stills QA ✅)
+- Facts: SN 1181 seen ~185 days by Chinese & Japanese astronomers; remnant Pa 30 identified 2021; rare Type Iax, white dwarf partly survived ("zombie star"), very hot central star, firework-like filaments.
+- Note: Studio Agent ne 8 Dec ko nayi long video upload ki: "What If Earth's Atmospheric Pressure Doubled?" (private) – publish ke baad us ka Short ban sakta hai.
