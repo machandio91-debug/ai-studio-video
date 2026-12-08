@@ -748,3 +748,10 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #7 Mercury | navy/purple + orange | space | flat shapes |
 | #8 SN 1181 | navy/purple + coral | space + pavilion | flat shapes |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
+
+**⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
+| Kya | Kaam shuru | Publish (PKT) | publish_at (UTC) |
+|---|---|---|---|
+| Short (roz) | subah ~7:57 | **raat 8 PM** | T15:00:00Z |
+| Long video (ROZ) | subah ~8:07 | **raat 10 PM** | T17:00:00Z |
+Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek long.
