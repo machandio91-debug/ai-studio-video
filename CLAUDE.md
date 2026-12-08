@@ -19,8 +19,8 @@ style, short and clear, with exact steps (they mostly use a phone).
 ## Map of the repo
 | Path | What it is |
 |---|---|
-| `studio_agent/` | Daily agent on GitHub Actions: picks a topic, writes, renders, uploads to the right channel (private). Setup in `studio_agent/README.md`. Config `channels.json`, topic queues `queue/*.txt`, memory `state/*.json`. Tests: `python studio_agent/test_agent.py` |
-| `.github/workflows/studio-agent.yml` | Runs the agent every day 17:23 PKT, or manually (channel / topic / dry run) |
+| `studio_agent/` | Daily agent on GitHub Actions: picks a topic, writes, renders, uploads to the right channel (private). @explainerwithmr also gets a daily Short (`explainerwithmr_shorts`, queue `queue/explainerwithmr_shorts.txt`). Setup in `studio_agent/README.md`. Config `channels.json`, topic queues `queue/*.txt`, memory `state/*.json`. Tests: `python studio_agent/test_agent.py` |
+| `.github/workflows/studio-agent.yml` | Runs the agent every day ~9 AM PKT (cron 03:53 UTC), or manually (channel / topic / dry run) |
 | `night_studio/` | The video engine: `script_writer.py` (free LLM: Gemini `GEMINI_API_KEY`, Groq `GROQ_API_KEY`, OmniRoute, or Ollama; GitHub Models was retired July 2026), `pipeline.py` (Kokoro voice → clips → edit → music → captions), engines `anim2d` (2D, no GPU), `ltx` / `wan` / `wan22` (AI video, GPU), `stock` (Pexels/Pixabay) |
 | `night_studio/anim2d/` | 2D flat-vector templates (`anim.html`) + `icons.py` (Fluent Emoji, MIT, auto-downloaded) |
 | `night_studio/animate_images.py` | User photos + motion prompts → real AI clips (LTX / Wan 2.2) → one labeled video with music |
