@@ -721,5 +721,6 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 
 ### Video #8 – The Star That Exploded in 1181 (Short, 47 s) – bana 8 Dec, publish 9 Dec 8 PM
 - Template `pipelines/sn1181_short/` · Video `videos/sn1181_short.mp4` (1080×1920, 46.9 s, -14.5 LUFS, stills QA ✅)
+- **Uploaded:** https://studio.youtube.com/video/N8u495sylfg/edit (private, publish 9 Dec 8 PM PKT)
 - Facts: SN 1181 seen ~185 days by Chinese & Japanese astronomers; remnant Pa 30 identified 2021; rare Type Iax, white dwarf partly survived ("zombie star"), very hot central star, firework-like filaments.
 - Note: Studio Agent ne 8 Dec ko nayi long video upload ki: "What If Earth's Atmospheric Pressure Doubled?" (private) – publish ke baad us ka Short ban sakta hai.
