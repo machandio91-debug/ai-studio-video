@@ -34,6 +34,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_CYBERSAFE: ${{ secrets.YT_REFRESH_TOKEN_CYBERSAFE }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
           FOLDER: ${{ inputs.folder }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}

@@ -14,7 +14,7 @@ Goal: reach YouTube monetization as fast as is honestly possible. There is no gu
 | Money per 1,000 views | High (this niche ~$12-28, estimate) | Very low |
 | Job | Watch hours + money | New viewers + subscribers |
 
-**Plan:** **2 long videos + 4-5 Shorts every week.** Every Short is cut from a long video and links to it
+**Plan (user's choice): 1 long video every day + Shorts cut from them.** Daily is fine only while every video stays original and fact-checked. If quality drops, go to 4 per week. Every Short is cut from a long video and links to it
 (the "related video" link in the Shorts editor). The Shorts bring people in; the long videos earn the hours.
 
 YouTube Partner Program (main tier): **1,000 subscribers + 4,000 public watch hours in the last 12 months**

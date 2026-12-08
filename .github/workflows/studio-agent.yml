@@ -8,7 +8,7 @@ on:
       channel:
         description: 'Which channel'
         type: choice
-        options: [auto, explainerwithmr, explainerwithmr_shorts, scalescope]
+        options: [auto, explainerwithmr, explainerwithmr_shorts, scalescope, cybersafe]
         default: auto
       topic:
         description: 'Optional: your own topic (leave empty = agent chooses)'
@@ -69,6 +69,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_CYBERSAFE: ${{ secrets.YT_REFRESH_TOKEN_CYBERSAFE }}
           MUSE2API_BASE_URL: ${{ secrets.MUSE2API_BASE_URL }}   # optional: Meta Muse clips (engine: muse)
           MUSE2API_KEY: ${{ secrets.MUSE2API_KEY }}
           CHANNEL: ${{ inputs.channel || 'auto' }}

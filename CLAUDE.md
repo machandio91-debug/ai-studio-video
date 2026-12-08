@@ -35,6 +35,8 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 
 ## Common tasks
+- **New cyber safety channel (`cybersafe`):** start with `docs/CYBER_CHANNEL_START.md` (setup steps), plan in `docs/CYBER_CHANNEL_PLAN.md`,
+  brand/mascot Shieldy in `pipelines/cyber_brand/`, topics `studio_agent/queue/cybersafe.txt`. 1 long video per day, private.
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
   (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
   Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.

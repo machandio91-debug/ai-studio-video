@@ -36,6 +36,8 @@ def main(argv=None):
     print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
     if a.dry_run:
         print('dry run: nothing uploaded'); return
+    if not (ch.get('handle') or ch.get('expected_channel_id')):
+        raise SystemExit(f'{name} has no handle in channels.json yet: fill it in first so the video cannot go to a wrong channel')
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
                  os.environ.get(ch['token_secret']))
     got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
