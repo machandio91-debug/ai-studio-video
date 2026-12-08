@@ -726,3 +726,25 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 - Note: Studio Agent ne 8 Dec ko nayi long video upload ki: "What If Earth's Atmospheric Pressure Doubled?" (private) – publish ke baad us ka Short ban sakta hai.
 
 **Faisla (8 Dec 2026):** Long video **har teesre din** main khud banaunga aur upload karunga (house style, venus_video template, ~5–7 min), **6 PM PKT** publish. Studio Agent bhi Tue/Fri apni long videos banata rahega (dono chalein). Shorts roz 8 PM.
+
+## 🎨 Visual uniqueness rule (8 Dec 2026 – user ka hukm)
+**Niche, topics, format, voice, schedule, upload – sab SAME. Sirf VISUALS har video me UNIQUE.**
+- **Same rehne wali brand cheezein (pehchan ke liye):** caption style (Montserrat, word-by-word, yellow keywords), "EXPLAINER WITH MR" label, bubble-diver mascot sirf chhote cameo me (har baar nayi jagah/kaam).
+- **Har video me naya (pichhli 5 videos se repeat NAHI):**
+  1. **Color palette** – har video ka apna (jaise: teal+coral ocean, rust+gold desert, ice blue+violet, emerald+lime jungle, crimson+black, pastel dawn). Har baar dark-navy-starry-sky nahi.
+  2. **Background/world** – space ke ilawa: andar ka cross-section, microscope view, blueprint/graph paper, paper-cut layers, neon line-art, isometric city, underwater, desert, lab.
+  3. **Art technique** – flat shapes / thick line-art / isometric 3D-look / paper-cutout shadows / pixel-ish / gradient blobs / silhouette.
+  4. **Hero objects** – har video ke apne naye drawn objects (purane functions copy karke same mat dikhao).
+  5. **Motion** – transitions badlo (wipe, zoom-through, iris, slide, morph, split-screen), camera (push, pan, orbit, dolly-zoom).
+  6. **Data visuals** – har baar alag (dial, bar race, timeline, scale comparison, map, pie, thermometer).
+- **Visual log** neeche update karo; naya video banane se pehle check karo ke palette + world + technique pichhli 5 se alag ho.
+- Kisi aur channel ka look/characters copy nahi (copycat rules upar).
+
+### Visual log
+| Video | Palette | World | Technique |
+|---|---|---|---|
+| #5 Magnetic | navy/purple + cyan | space | flat shapes |
+| #6 Empty universe | navy/purple + yellow | space | flat shapes |
+| #7 Mercury | navy/purple + orange | space | flat shapes |
+| #8 SN 1181 | navy/purple + coral | space + pavilion | flat shapes |
+→ Agli videos me navy/purple space se HATKAR palette aur world chuno.
