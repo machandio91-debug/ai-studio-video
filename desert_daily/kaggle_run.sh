@@ -42,22 +42,31 @@ wait_kernel() {
   done
   echo "Kaggle did not finish in time"; exit 1
 }
-# KREUSE=1: do not run Kaggle again, just download the last finished output (rebuild with new music/text)
-if [ "${KREUSE:-0}" = 1 ]; then
-  st=$(kaggle kernels status "$K" 2>&1 || true); echo "$st"
-  case "$st" in *COMPLETE*|*complete*) ;; *) echo "Notebook not finished yet"; exit 1 ;; esac
-  # make sure the finished notebook was made for THIS job (another run may have pushed a different one)
-  rm -rf work/kpull work/knew; kaggle kernels pull "$K" -p work/kpull
+# was the last finished notebook made for THIS job? (another run may have pushed a different one)
+same_job() {
+  rm -rf work/kpull work/knew; kaggle kernels pull "$K" -p work/kpull >/dev/null 2>&1 || return 1
   python "$SCRIPT" kernel work/knew "$KAGGLE_USERNAME" NvidiaTeslaT4 >/dev/null
-  python - <<'PY' || { echo "The finished Kaggle notebook was made for a different video: not reusing it"; exit 1; }
+  python - <<'PY'
 import glob, sys
 new = open(glob.glob('work/knew/*.py')[0]).read()
 old = ''.join(open(f).read() for f in glob.glob('work/kpull/*') if f.endswith(('.py', '.ipynb')))
 keys = [l.strip() for l in new.splitlines() if 'prompts' in l]
 sys.exit(0 if keys and all(k in old for k in keys) else 1)
 PY
-  mkdir -p "$OUT"; kaggle kernels output "$K" -p "$OUT"; python "$SCRIPT" check "$OUT"; exit 0
+}
+use_output() { mkdir -p "$OUT"; kaggle kernels output "$K" -p "$OUT"; python "$SCRIPT" check "$OUT"; }
+st=$(kaggle kernels status "$K" 2>&1 || true); echo "last notebook: $st"
+# KREUSE=1: do not run Kaggle again, just download the last finished output (rebuild with new music/text)
+if [ "${KREUSE:-0}" = 1 ]; then
+  case "$st" in *COMPLETE*|*complete*) ;; *) echo "Notebook not finished yet"; exit 1 ;; esac
+  same_job || { echo "The finished Kaggle notebook was made for a different video: not reusing it"; exit 1; }
+  use_output; exit 0
 fi
+# saves GPU time: the same job already finished on Kaggle (e.g. a cancelled run) -> just use it
+case "$st" in *COMPLETE*|*complete*)
+  if same_job && use_output; then echo "Reused the finished Kaggle output for this job"; exit 0; fi
+  rm -rf "$OUT" ;;
+esac
 # push once and wait: pushing again sends the notebook to the back of Kaggle's GPU queue.
 # KQMAX = minutes we accept waiting in the queue (busy days on Kaggle can take hours)
 python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" NvidiaTeslaT4
