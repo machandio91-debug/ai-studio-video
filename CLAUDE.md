@@ -33,6 +33,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
+| `skills/youtube-video-packager/` | Claude skill (for sale on Capafy): topic/script → titles, thumbnail concepts, hook, description + chapters, relevant tags, fact & policy check. `scripts/check_package.py` validates |
 
 ## Common tasks
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
