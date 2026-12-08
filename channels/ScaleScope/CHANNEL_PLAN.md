@@ -76,6 +76,53 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 
 ❌ **Books ke links kisi description mein NAHI lagane** (owner ne 2 Dec ko mana kiya).
 
+## 2d. Har video ka visual UNIQUE (owner ka rule, 8 Dec 2026)
+
+> **Owner:** "Niche wohi rahe, per har video mein visual unique ho."
+> Niche nahi badlega: comparison / scale Shorts ("The world, compared"), bina voice ke, 20–30s, loop. Sirf **visual format aur look** har video mein naya hoga.
+
+**Har nayi video se pehle ye 4 cheezen check karo** (neeche wali "used" table se):
+1. **Format** (scene ka dhancha) pehle kisi video mein use NA hua ho.
+2. **Rang / theme** pichhli 3 videos se alag ho (background palette, glow ka rang).
+3. **Twist ka andaaz** pichhli video jaisa na ho (jaise har baar "BUT MILLIONS OF YEARS AGO" nahi).
+4. Kam az kam **ek nayi cheez khud banao** (shape, object ya transition), sirf icons line mein lagana kaafi nahi.
+Video ke baad is table mein nayi row zaroor add karo.
+
+**Ab tak use ho chuke (dobara nahi):**
+
+| # | Video | Format | Theme / rang | Twist |
+|---|---|---|---|---|
+| 1 | Stars | Nested zoom-out (gole ke andar gola) | Gehra space, star glow | Betelgeuse ke saamne Sun ek dot |
+| 2 | Fastest animals | Race track → dive → bar chart | Dark + golden | Falcon ka dive |
+| 3 | Ocean depth | Vertical scroll dive, rang gehra hota jaye | Blue gradient → kaala | Everest pani mein |
+| 4 | Tallest buildings | Skyline race + year counter | Raat ka shehar, purple | Naya building sab se upar |
+| 5 | Biggest animals | Line-up on a ruler + weight bars | Dark teal + yellow ruler | Blue whale weight |
+| 26 | Lifespan | Card grid + year counter, cards grey | Dark purple, cards | Winner: clam |
+| 27 | Wingspans | Nested top-view silhouettes | Din ka aasmaan, badal | Small plane jitne wings |
+| 28 | Heaviest | Balance scale (taraazu) + crowd | Purple + orange glow | Scale toot gaya, ~700 log |
+
+**Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
+- 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
+- 📦 **Stack tower:** cheezen ek doosre ke upar girti hain aur tower banta hai (height / count).
+- 🧪 **Fill the container:** tank ya glass bharta hai, level lines ke saath (volume, weight).
+- 🔬 **Zoom IN / microscope lens:** gol lens ke andar har step chhota (#14, #18).
+- 🥊 **Versus duel / bracket:** split screen 1-vs-1, winner aage jata hai, aakhri final.
+- 🕰️ **Clock / 24-hour timeline:** ek din ya ek ghanta mein sab kuch (#23 age of everything).
+- 🏁 **Speedometer / gauge:** sui ghoomti hai, har speed par object (#9, #19).
+- 🟩 **Waffle / dot grid:** 100 ya 1,000 dots, hissa rang badalta hai (percent / count).
+- 🌑 **Shadow reveal:** pehle sirf kaala saaya, phir reveal (andaza lagao kaun hai).
+- 🧊 **Isometric blocks:** 3D-jaise blocks / boxes, size ya volume.
+- 🎢 **Side-scroll walk:** ek kirdaar chalta hai aur raste mein cheezen aati hain.
+- 🃏 **Card flip / leaderboard countdown:** #5 se #1 tak cards palat-te hain.
+
+**Themes (look) ka bank:** blueprint (neela grid + safed lines), chalkboard, neon sign, paper cut-out (halka background, saaye), retro pixel, sunset gradient, underwater, desert / savanna, ice / snow. Ek theme lagatar do videos mein nahi.
+
+**Agle ideas ke liye suggested format (badal sakte ho, par table se alag ho):**
+- #30 Tallest animals vs school bus → 🛗 Elevator, **blueprint** theme
+- #29 Biggest eyes → 🔬 Lens / zoom-in, **paper cut-out** theme
+- #31 Strongest for their size → 📦 Stack tower (weights), **chalkboard / gym** theme
+- #20 Biggest snakes → 🎢 Side-scroll (lambaai), **jungle green** theme. Disputed numbers par "~ est."
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -184,6 +231,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 8 Dec 2026 | Owner: "niche wohi rahe, per har video mein visual unique ho" → section 2d banaya (used formats table, naye formats/themes bank). Subah wala task bhi update kiya |
 | 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled (s1Coj-Tt88k). 3 poll images (Hippo / White Rhino / African Elephant) |
 | 7 Dec 2026 | Owner: "schedule bhi kar diya karo" → upload_ready.py mein `publish_at` (10 PM PKT). 8 Dec se aage ki naye uploads khud schedule hongi. 7/8/9 Dec wali 3 videos owner Studio mein khud schedule kare |
 | 7 Dec 2026 (subah, auto-run) | #27 Wingspans Short bani, upload 9 Dec (8 Dec ki slot Lifespan se bhar chuki thi) |
