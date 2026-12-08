@@ -44,19 +44,16 @@ wait_kernel() {
 }
 # KREUSE=1: do not run Kaggle again, just download the last finished output (rebuild with new music/text)
 if [ "${KREUSE:-0}" = 1 ]; then
+  st=$(kaggle kernels status "$K" 2>&1 || true); echo "$st"
+  case "$st" in *COMPLETE*|*complete*) ;; *) echo "Notebook not finished yet"; exit 1 ;; esac
   mkdir -p "$OUT"; kaggle kernels output "$K" -p "$OUT"; python "$SCRIPT" check "$OUT"; exit 0
 fi
-# try T4 first; if Kaggle keeps it in the queue for 45 min, push again letting Kaggle pick any free GPU
+# push once and wait: pushing again sends the notebook to the back of Kaggle's GPU queue.
+# KQMAX = minutes we accept waiting in the queue (busy days on Kaggle can take hours)
 python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" NvidiaTeslaT4
 kaggle kernels push -p "$KD"
-rc=0; wait_kernel ${KWAIT:-200} 45 || rc=$?
-if [ $rc = 2 ]; then
-  echo "T4 queue too long: retrying on any Kaggle GPU"
-  rm -rf "$KD"; python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" ""
-  kaggle kernels push -p "$KD"
-  rc=0; wait_kernel ${KWAIT:-200} 60 || rc=$?
-  if [ $rc = 2 ]; then echo "NO KAGGLE GPU: still queued. Check GPU quota at https://www.kaggle.com/settings"; exit 1; fi
-fi
+rc=0; wait_kernel ${KWAIT:-200} ${KQMAX:-60} || rc=$?
+if [ $rc = 2 ]; then echo "NO KAGGLE GPU: still queued after ${KQMAX:-60} min (Kaggle busy). The notebook stays queued: re-run later with reuse=true once it has finished."; exit 1; fi
 mkdir -p "$OUT"
 kaggle kernels output "$K" -p "$OUT"
 ls "$OUT" | head -100
