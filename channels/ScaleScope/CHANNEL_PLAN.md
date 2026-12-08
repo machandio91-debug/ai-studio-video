@@ -139,7 +139,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 25 | ☄️ Biggest asteroids vs US states size (sirf area, naqsha nahi) | Idea |
 | 26 | ⏳ Who lives the longest? (hamster → dog → human → tortoise → bowhead → Greenland shark → clam 507 yrs) | ✅ Video + post bani (7 Dec), upload **8 Dec**, Private: https://studio.youtube.com/video/sC_MlK8ZGW0/edit. `tools/ss_lifespan.py` |
 | 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
-| 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT (link neeche progress log mein). `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
+| 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/s1Coj-Tt88k/edit. `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
 | 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | Idea, animals series |
 | 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
@@ -184,7 +184,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
-| 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled. 3 poll images (Hippo / White Rhino / African Elephant) |
+| 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled (s1Coj-Tt88k). 3 poll images (Hippo / White Rhino / African Elephant) |
 | 7 Dec 2026 | Owner: "schedule bhi kar diya karo" → upload_ready.py mein `publish_at` (10 PM PKT). 8 Dec se aage ki naye uploads khud schedule hongi. 7/8/9 Dec wali 3 videos owner Studio mein khud schedule kare |
 | 7 Dec 2026 (subah, auto-run) | #27 Wingspans Short bani, upload 9 Dec (8 Dec ki slot Lifespan se bhar chuki thi) |
 | 7 Dec 2026 | Owner: "naye ideas le kar isi topic par shorts" → animals series. Ideas 26–31 add kiye. #26 Lifespan Short bani (upload 8 Dec, Private) |
