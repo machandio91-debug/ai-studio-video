@@ -5,7 +5,7 @@
   python desert_daily/long.py kernel work/lkernel <user> [shape]  -> Kaggle GPU script: Wan clips + Wan stills for every line
   python desert_daily/long.py dummy-shots work/shots   -> test shots (no GPU)
   python desert_daily/long.py build work/shots work/long.mp4      -> Kokoro voice + Ken Burns + chapters + music
-  python desert_daily/long.py ready work/long.mp4 YYYY-MM-DD      -> ready/desert-<id>/ (video, info, thumbnail), publish 6 PM PKT
+  python desert_daily/long.py ready work/long.mp4 YYYY-MM-DD      -> ready/desert-<id>/ (video, info, thumbnail), publish 10 PM PKT
   python desert_daily/long.py done [date] [url]        -> marks it done in state.json
 """
 import datetime as dt, json, os, subprocess, sys
@@ -45,6 +45,9 @@ def current():
 def cmd_due(date):
     lj = jobs()
     d0 = dt.date.fromisoformat(lj['start_date']); d = dt.date.fromisoformat(date)
+    waiting = [j for j in lj['jobs'] if j['id'] not in daily.state().get('long_done', [])]
+    if not waiting:
+        print('no'); print('LONG QUEUE EMPTY: add long jobs to desert_daily/long_jobs.json', file=sys.stderr); return
     print('yes' if d >= d0 and (d - d0).days % lj['every_days'] == 0 else 'no')
 
 
@@ -272,7 +275,7 @@ def cmd_ready(video, date, shot_dir=None):
     shutil.copy(video, os.path.join(folder, 'video.mp4'))
     if shot_dir:
         cmd_thumb(shot_dir, os.path.join(folder, 'thumbnail.jpg'))
-    want = dt.datetime.fromisoformat(f'{date}T13:00:00+00:00')          # 6 PM Pakistan time
+    want = dt.datetime.fromisoformat(f'{date}T17:00:00+00:00')          # 10 PM Pakistan time
     soon = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30)
     daily.save(os.path.join(folder, 'info.json'), {
         'channel': 'desertcropsworld', 'title': j['title'],
