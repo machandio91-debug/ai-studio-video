@@ -3,8 +3,7 @@
     "01-dates",
     "02-cactus",
     "03-watermelon",
-    "04-circle-farms",
-    "05-pomegranate"
+    "04-circle-farms"
   ],
   "log": [
     {
@@ -18,12 +17,6 @@
       "id": "04-circle-farms",
       "title": "Why Do Desert Farms Look Like Circles?",
       "video": "https://studio.youtube.com/video/miuCO1r01mQ/edit"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "05-pomegranate",
-      "title": "What's Inside a Desert Pomegranate?",
-      "video": "https://studio.youtube.com/video/OYhgiMC-13I/edit"
     }
   ],
   "long_done": [
