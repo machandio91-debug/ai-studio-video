@@ -724,3 +724,5 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 - **Uploaded:** https://studio.youtube.com/video/N8u495sylfg/edit (private, publish 9 Dec 8 PM PKT)
 - Facts: SN 1181 seen ~185 days by Chinese & Japanese astronomers; remnant Pa 30 identified 2021; rare Type Iax, white dwarf partly survived ("zombie star"), very hot central star, firework-like filaments.
 - Note: Studio Agent ne 8 Dec ko nayi long video upload ki: "What If Earth's Atmospheric Pressure Doubled?" (private) – publish ke baad us ka Short ban sakta hai.
+
+**Faisla (8 Dec 2026):** Long video **har teesre din** main khud banaunga aur upload karunga (house style, venus_video template, ~5–7 min), **6 PM PKT** publish. Studio Agent bhi Tue/Fri apni long videos banata rahega (dono chalein). Shorts roz 8 PM.
