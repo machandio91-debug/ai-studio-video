@@ -131,6 +131,7 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
   - ScaleScope: Wednesday + Saturday
   - har channel max 2 videos/hafta, 2 din ka gap
 - **Apne topics:** `queue/explainerwithmr.txt` ya `queue/scalescope.txt` mein ek line ek topic. Agent pehle inhein use karta hai, warna khud naye topic dhoondta hai.
+- **Shorts (@explainerwithmr):** `explainerwithmr_shorts` roz ek vertical Short (~45 sec, `#Shorts`) banata hai, usi channel token se. Topics `queue/explainerwithmr_shorts.txt` mein. Har run mein jo bhi due ho sab banta hai: pehle Short, phir long video (Tue/Fri). Short band karna ho to `channels.json` mein `explainerwithmr_shorts.enabled: false`.
 - **Kisi din apna topic:** Actions → Run workflow → topic box mein likh dein.
 - **Har video ke baad:** YouTube Studio mein dekhein → facts check karein → Public karein.
 - **Status:** har run ke page par "Status" table dikhta hai: kaunsa channel due hai aur last video kya thi.

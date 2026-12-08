@@ -14,7 +14,7 @@ Every run it:
   8. remembers everything in state/<channel>.json and writes a report
 
   python studio_agent/agent.py status
-  python studio_agent/agent.py run                      # automatic: the channel that is due
+  python studio_agent/agent.py run                      # automatic: every channel that is due (Shorts first)
   python studio_agent/agent.py run --channel scalescope --topic "Why rent keeps rising" --dry-run
 """
 import argparse, datetime as dt, difflib, json, os, re, subprocess, sys, time
@@ -61,9 +61,17 @@ def save_state(key, st):
     json.dump(st, open(state_path(key), 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
 
 
-def all_used_topics(cfg):
+def is_short(ch):
+    return ch.get('format') == 'short'
+
+
+def all_used_topics(cfg, fmt=None):
+    """Topics used by every channel of the same format (long videos and Shorts are checked
+    separately, so a Short may cover the same subject as a long video)."""
     out = []
-    for k in cfg['channels']:
+    for k, c in cfg['channels'].items():
+        if fmt is not None and is_short(c) != (fmt == 'short'):
+            continue
         for v in load_state(k)['videos']:
             out += [v.get('topic', ''), v.get('title', '')]
     return [t for t in out if t]
@@ -127,13 +135,13 @@ def idea_topics(ch, used, backend, model):
 
 
 def choose_topic(key, ch, cfg, backend, model, forced=None):
-    used = all_used_topics(cfg)
+    used = all_used_topics(cfg, ch.get('format', 'long'))
     if forced:
         hit = too_similar(forced, used)
         if hit:
             raise SystemExit(f'topic too close to an earlier video: "{hit}". Pick another topic.')
         return forced, 'given'
-    q = pop_queue(key, used)
+    q = pop_queue(ch.get('queue', key), used)
     if q:
         return q, 'queue'
     for attempt in range(3):
@@ -171,6 +179,8 @@ def quality_check(p, ch):
     if not good:
         return False, ['no honest title under 70 characters']
     p['title'] = good[0]
+    if is_short(ch) and '#shorts' not in p['title'].lower():
+        p['title'] += ' #Shorts'
     desc = re.sub(r'https?://\S+', '', p.get('description', '')).strip()
     if desc != p.get('description', ''):
         notes.append('removed links from description')
@@ -188,7 +198,7 @@ def quality_check(p, ch):
 
 def build_description(p, ch, timeline):
     lines = [p['description'], '']
-    if timeline:
+    if timeline and not is_short(ch):
         lines.append('Chapters:')
         for sc in timeline:
             s = int(sc['start']); lines.append(f"{s // 60}:{s % 60:02d} {sc.get('title') or 'Part'}")
@@ -197,6 +207,8 @@ def build_description(p, ch, timeline):
     if ch.get('finance_disclaimer'):
         lines.append(DISCLAIMER)
     tags = [h if h.startswith('#') else '#' + h for h in p.get('hashtags', [])][:3]
+    if is_short(ch):
+        tags = ['#Shorts'] + [t for t in tags if t.lower() != '#shorts'][:2]
     if tags:
         lines += ['', ' '.join(t.replace(' ', '') for t in tags)]
     return '\n'.join(lines)
@@ -256,7 +268,7 @@ def cmd_status(cfg, a):
         vids = load_state(k)['videos']
         last = vids[-1]['title'] + ' (' + vids[-1]['date'] + ')' if vids else '-'
         why = due_reason(k, ch, today)
-        rows.append(f"| {ch.get('handle', k)} | {'YES' if why is None else 'no: ' + why} | {len(vids)} | {last} |")
+        rows.append(f"| {ch.get('handle', k)} {'Shorts' if is_short(ch) else 'long'} | {'YES' if why is None else 'no: ' + why} | {len(vids)} | {last} |")
     report(rows)
 
 
@@ -266,14 +278,27 @@ def cmd_run(cfg, a):
     if a.channel and a.channel != 'auto':
         if a.channel not in cfg['channels']:
             raise SystemExit(f'unknown channel {a.channel}; choose from {keys}')
-        key = a.channel
-    else:
-        due = [k for k in keys if due_reason(k, cfg['channels'][k], today) is None]
-        if not due:
-            report(['## Studio Agent', '', 'No channel is due today. Nothing to do.'] +
-                   [f"- {cfg['channels'][k].get('handle', k)}: {due_reason(k, cfg['channels'][k], today)}" for k in keys])
-            return
-        key = due[0]
+        return run_one(cfg, a, a.channel, today)
+    due = [k for k in keys if due_reason(k, cfg['channels'][k], today) is None]
+    if not due:
+        report(['## Studio Agent', '', 'No channel is due today. Nothing to do.'] +
+               [f"- {cfg['channels'][k].get('handle', k)}: {due_reason(k, cfg['channels'][k], today)}" for k in keys])
+        return
+    # Shorts first: they are quick, so a slow long render can never cost the day's Short
+    due.sort(key=lambda k: not is_short(cfg['channels'][k]))
+    failed = []
+    for key in due:
+        try:
+            run_one(cfg, argparse.Namespace(**vars(a)), key, today)
+        except (Exception, SystemExit) as e:
+            log(f'{key} FAILED: {e}')
+            report([f"## Studio Agent: {cfg['channels'][key].get('handle', key)} ({key})", '', f'- FAILED: {e}'])
+            failed.append(key)
+    if failed:
+        raise SystemExit('failed: ' + ', '.join(failed))
+
+
+def run_one(cfg, a, key, today):
     ch = cfg['channels'][key]
     if not a.force and a.channel not in (None, 'auto'):
         why = due_reason(key, ch, today)
@@ -281,7 +306,7 @@ def cmd_run(cfg, a):
             raise SystemExit(f'{key} is not due ({why}). Use --force to upload anyway.')
     out = os.path.join(a.out, key, today.isoformat())
     os.makedirs(out, exist_ok=True)
-    log(f'channel: {ch.get("handle", key)}')
+    log(f'channel: {ch.get("handle", key)} ({key}, {ch.get("format", "long")})')
 
     # credentials first, so we fail fast before spending an hour rendering
     yt = None
@@ -324,12 +349,13 @@ def cmd_run(cfg, a):
              'file': os.path.relpath(final, ROOT), 'status': 'made'}
     if not a.dry_run:
         vid = yt.upload(final, p['title'], desc, tags, ch.get('category_id', '27'), ch.get('privacy', 'private'))
-        yt.set_thumbnail(vid, thumb)
+        if not is_short(ch):            # Shorts show a frame of the video, not a custom thumbnail
+            yt.set_thumbnail(vid, thumb)
         entry.update(status='uploaded', video_id=vid, privacy=ch.get('privacy', 'private'),
                      url=f'https://youtu.be/{vid}')
     if not a.dry_run or a.remember:
         st = load_state(key); st['videos'].append(entry); save_state(key, st)
-    report([f"## Studio Agent: {ch.get('handle', key)}", '',
+    report([f"## Studio Agent: {ch.get('handle', key)} ({key})", '',
             f"- topic ({src}): {topic}", f"- title: {p['title']}", f"- checks: {'; '.join(notes)}",
             f"- video: {entry['file']}",
             f"- status: {entry['status']}" + (f" ({entry.get('privacy')}) {entry.get('url')}" if entry.get('url') else ' (dry run, not uploaded)'),
