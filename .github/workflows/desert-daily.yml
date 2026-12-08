@@ -10,6 +10,8 @@ on:
     # whichever runs second sees today's video is done and skips.
     - cron: '13 21 * * *'    # 2:13 AM Pakistan time
     - cron: '13 0 * * *'     # 5:13 AM Pakistan time (backup)
+    - cron: '13 3 * * *'     # 8:13 AM Pakistan time (backup, GitHub sometimes drops runs)
+    - cron: '13 6 * * *'     # 11:13 AM Pakistan time (last backup)
   workflow_dispatch:
     inputs:
       dry_run:
