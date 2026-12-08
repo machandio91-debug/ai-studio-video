@@ -702,7 +702,7 @@ Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact 
 | 13 Dec | Can 10 Minutes of Exercise Replace a Nap? 🏃 – memory after a sleepless night | Nayi sleep/memory study |
 | 14 Dec | Scorpions Are Older Than Dinosaurs 🦂 | 310 million saal purana scorpion-ancestor fossil |
 | 15 Dec | The Mysterious Red Dots of the Early Universe 🔴 | JWST "little red dots" |
-| 16 Dec | Is There an Ocean on Europa? 🌊 | Europa Clipper ka Earth flyby (3 Dec) |
+| ✅ (long, 8 Dec) | Is There an Ocean on Europa? 🌊 | Europa Clipper ka Earth flyby (3 Dec) |
 | 22 Dec | Why Does the Moon Look Bigger Sometimes? 🌕 | Supermoon 23 Dec |
 Long video (Studio Agent queue): "What If You Fell Into Mercury?" aur "What If You Swam in Europa's Hidden Ocean?" (Journey Down).
 
@@ -747,6 +747,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #6 Empty universe | navy/purple + yellow | space | flat shapes |
 | #7 Mercury | navy/purple + orange | space | flat shapes |
 | #8 SN 1181 | navy/purple + coral | space + pavilion | flat shapes |
+| Long #3 Europa | ice blue + violet + aqua + coral | ice / underwater / seafloor | paper-cut layers, iris transitions |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -755,3 +756,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Short (roz) | subah ~7:57 | **raat 8 PM** | T15:00:00Z |
 | Long video (ROZ) | subah ~8:07 | **raat 10 PM** | T17:00:00Z |
 Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek long.
+
+### Long Video #3 – What If You Swam in Europa's Hidden Ocean? (4:42) – publish 8 Dec 10 PM
+- Template `pipelines/europa_long/` · `videos/europa_long.mp4` (1920×1080, 281.6 s, -14.3 LUFS, stills QA ✅) + thumbnail + `europa_long_subtitles_en.srt`
+- Visual: ice blue + violet + aqua + coral, paper-cut layers, iris/slide transitions, depth gauge, split-screen Version 1/2 – pehli video jo space-only nahi (ice, underwater, seafloor).

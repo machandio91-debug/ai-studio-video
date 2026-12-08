@@ -1,0 +1,308 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Imagine you land on a frozen moon of Jupiter and start digging.",
+    "start": 0.6,
+    "end": 5.037
+   },
+   {
+    "text": "Beneath your feet is a shell of ice many kilometers thick.",
+    "start": 5.487,
+    "end": 9.562
+   },
+   {
+    "text": "And beneath that ice is an ocean that may hold about twice as much water as all of Earth's oceans combined.",
+    "start": 10.012,
+    "end": 17.671
+   },
+   {
+    "text": "No sunlight has ever reached it.",
+    "start": 18.121,
+    "end": 20.318
+   },
+   {
+    "text": "Yet it might be one of the best places in our solar system to look for life.",
+    "start": 20.768,
+    "end": 25.333
+   },
+   {
+    "text": "Let's travel down through Europa, layer by layer.",
+    "start": 25.783,
+    "end": 29.261
+   },
+   {
+    "text": "Some of what we'll see is solid science, and some of it is still a mystery.",
+    "start": 29.711,
+    "end": 34.425
+   },
+   {
+    "text": "We'll tell you which is which.",
+    "start": 34.875,
+    "end": 36.689
+   }
+  ],
+  "dur": 38.539
+ },
+ {
+  "key": "surface",
+  "title": "The Frozen Surface",
+  "start": 38.538666666666664,
+  "sents": [
+   {
+    "text": "Europa is a little smaller than our own Moon.",
+    "start": 0.6,
+    "end": 3.757
+   },
+   {
+    "text": "Its surface is bright, cracked ice, crossed by long reddish brown lines.",
+    "start": 4.207,
+    "end": 9.285
+   },
+   {
+    "text": "At the equator it never gets warmer than about minus one hundred and sixty degrees Celsius.",
+    "start": 9.735,
+    "end": 15.708
+   },
+   {
+    "text": "Jupiter hangs huge in the black sky.",
+    "start": 16.158,
+    "end": 18.633
+   },
+   {
+    "text": "But the real danger is invisible.",
+    "start": 19.083,
+    "end": 21.557
+   },
+   {
+    "text": "Jupiter traps charged particles in a powerful radiation belt, and Europa orbits right inside it.",
+    "start": 22.007,
+    "end": 29.154
+   },
+   {
+    "text": "Standing on the surface without protection, you would get a deadly dose of radiation in about a day.",
+    "start": 29.604,
+    "end": 36.132
+   },
+   {
+    "text": "So, let's not stay long.",
+    "start": 36.582,
+    "end": 38.438
+   },
+   {
+    "text": "Let's dig.",
+    "start": 38.888,
+    "end": 40.019
+   }
+  ],
+  "dur": 41.869
+ },
+ {
+  "key": "ice",
+  "title": "The Ice Shell",
+  "start": 80.40733333333337,
+  "sents": [
+   {
+    "text": "The ice shell is probably somewhere between fifteen and twenty five kilometers thick.",
+    "start": 0.6,
+    "end": 6.083
+   },
+   {
+    "text": "That's deeper than Mount Everest is tall, two times over.",
+    "start": 6.533,
+    "end": 10.33
+   },
+   {
+    "text": "As you go down, the ice slowly gets warmer.",
+    "start": 10.78,
+    "end": 13.788
+   },
+   {
+    "text": "Scientists think there may be pockets of salty water trapped inside the shell, like bubbles in a frozen lake.",
+    "start": 14.238,
+    "end": 21.107
+   },
+   {
+    "text": "Some of those cracks on the surface may be places where warmer ice or water pushed up from below.",
+    "start": 21.557,
+    "end": 28.448
+   }
+  ],
+  "dur": 30.298
+ },
+ {
+  "key": "ocean",
+  "title": "The Hidden Ocean",
+  "start": 110.70533333333337,
+  "sents": [
+   {
+    "text": "And then, you break through.",
+    "start": 0.6,
+    "end": 2.307
+   },
+   {
+    "text": "You are floating in a dark, salty ocean that could be sixty to one hundred and fifty kilometers deep.",
+    "start": 2.757,
+    "end": 9.711
+   },
+   {
+    "text": "On Earth, the deepest ocean trench is about eleven kilometers.",
+    "start": 10.161,
+    "end": 14.599
+   },
+   {
+    "text": "But how can water stay liquid this far from the Sun?",
+    "start": 15.049,
+    "end": 18.313
+   },
+   {
+    "text": "Jupiter.",
+    "start": 18.763,
+    "end": 19.765
+   },
+   {
+    "text": "As Europa orbits, Jupiter's huge gravity squeezes and stretches it, again and again.",
+    "start": 20.215,
+    "end": 26.637
+   },
+   {
+    "text": "That constant flexing creates heat inside the moon.",
+    "start": 27.087,
+    "end": 30.436
+   },
+   {
+    "text": "And how do we even know this ocean is here?",
+    "start": 30.886,
+    "end": 33.574
+   },
+   {
+    "text": "Around the year 2000, measurements from NASA's Galileo spacecraft showed Europa's magnetic field changing in a way that fits a salty, electrically conducting ocean beneath the ice.",
+    "start": 34.024,
+    "end": 47.549
+   }
+  ],
+  "dur": 49.399
+ },
+ {
+  "key": "floor",
+  "title": "The Seafloor",
+  "start": 160.10466666666662,
+  "sents": [
+   {
+    "text": "Keep sinking, and you reach the rocky seafloor, in total darkness.",
+    "start": 0.6,
+    "end": 4.995
+   },
+   {
+    "text": "Here is the exciting part.",
+    "start": 5.445,
+    "end": 7.45
+   },
+   {
+    "text": "In 1977, scientists on Earth discovered hot springs on the deep seafloor, called hydrothermal vents.",
+    "start": 7.9,
+    "end": 16.391
+   },
+   {
+    "text": "Around them lived crabs, tube worms and huge colonies of microbes, all living without any sunlight, feeding on chemicals from the rock.",
+    "start": 16.841,
+    "end": 26.803
+   },
+   {
+    "text": "If Europa's seafloor has vents like these, its ocean could have the energy and chemistry that life needs.",
+    "start": 27.253,
+    "end": 34.592
+   }
+  ],
+  "dur": 36.442
+ },
+ {
+  "key": "question",
+  "title": "The Big Question",
+  "start": 196.54666666666657,
+  "sents": [
+   {
+    "text": "So, is anything alive down there?",
+    "start": 0.6,
+    "end": 2.712
+   },
+   {
+    "text": "Here are the two main ideas.",
+    "start": 3.162,
+    "end": 5.061
+   },
+   {
+    "text": "Version one: Europa's rocky seafloor is active, with warm vents pumping out chemical energy, just like Earth's deep sea.",
+    "start": 5.511,
+    "end": 14.577
+   },
+   {
+    "text": "An ocean like that could support simple life.",
+    "start": 15.027,
+    "end": 17.929
+   },
+   {
+    "text": "Version two: the seafloor is quiet.",
+    "start": 18.379,
+    "end": 20.917
+   },
+   {
+    "text": "Europa may not have enough internal heat to keep vents running, and the ocean could be too poor in energy for life to get started.",
+    "start": 21.367,
+    "end": 30.114
+   },
+   {
+    "text": "Right now, we don't know which one is true.",
+    "start": 30.564,
+    "end": 33.231
+   },
+   {
+    "text": "That's why NASA launched the Europa Clipper spacecraft in 2024.",
+    "start": 33.681,
+    "end": 38.993
+   },
+   {
+    "text": "It is expected to reach Jupiter around 2030 and fly past Europa dozens of times, studying its ice, its ocean, and whether this moon could support life.",
+    "start": 39.443,
+    "end": 51.731
+   }
+  ],
+  "dur": 53.581
+ },
+ {
+  "key": "end",
+  "title": "Why It Matters",
+  "start": 250.12733333333313,
+  "sents": [
+   {
+    "text": "If life exists in a dark ocean under the ice, it would mean life does not need a warm planet like Earth.",
+    "start": 0.6,
+    "end": 8.003
+   },
+   {
+    "text": "It could be hiding in frozen moons all across the universe.",
+    "start": 8.453,
+    "end": 12.335
+   },
+   {
+    "text": "Now it's your turn.",
+    "start": 12.785,
+    "end": 14.385
+   },
+   {
+    "text": "Which hidden ocean should we dive into next, Saturn's moon Enceladus or Jupiter's moon Ganymede?",
+    "start": 14.835,
+    "end": 21.747
+   },
+   {
+    "text": "Tell us in the comments, and subscribe to Explainer With MR for more journeys into the unknown.",
+    "start": 22.197,
+    "end": 28.576
+   }
+  ],
+  "dur": 30.426
+ }
+]
