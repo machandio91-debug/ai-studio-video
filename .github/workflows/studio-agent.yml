@@ -2,7 +2,7 @@ name: Studio Agent
 
 on:
   schedule:
-    - cron: '23 12 * * *'      # every day 17:23 Pakistan time; the agent runs every channel that is due (daily Short + long on upload days)
+    - cron: '53 3 * * *'       # every day 8:53 AM Pakistan time (GitHub often starts a few min late, so ~9 AM); the agent runs every channel that is due (daily Short + long on upload days)
   workflow_dispatch:
     inputs:
       channel:
