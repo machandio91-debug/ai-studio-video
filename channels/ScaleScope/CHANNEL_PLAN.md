@@ -139,7 +139,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 | 25 | ☄️ Biggest asteroids vs US states size (sirf area, naqsha nahi) | Idea |
 | 26 | ⏳ Who lives the longest? (hamster → dog → human → tortoise → bowhead → Greenland shark → clam 507 yrs) | ✅ Video + post bani (7 Dec), upload **8 Dec**, Private: https://studio.youtube.com/video/sC_MlK8ZGW0/edit. `tools/ss_lifespan.py` |
 | 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
-| 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | Idea, animals series |
+| 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT (link neeche progress log mein). `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
 | 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | Idea, animals series |
 | 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
@@ -155,6 +155,8 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 **#3 Ocean depth** (m | ft): Recreational scuba limit 40 m | 130 ft (PADI). Sunlight zone ends 200 m | 656 ft (NOAA). Deepest scuba dive record 332 m | 1,090 ft (Guinness, 2014). Midnight zone/total darkness 1,000 m | 3,281 ft (NOAA). Sperm whale dives ~2,250 m | ~7,400 ft (Wikipedia). Average ocean depth ~3,700 m | ~12,100 ft (NOAA). Titanic wreck ~3,800 m | ~12,500 ft (NOAA). Challenger Deep ~10,935 m | ~35,876 ft (NOAA; estimates 10,902–10,994 m). Everest 8,849 m | 29,032 ft, so ~2,086 m (1.3 mi) to spare.
 
 **#27 Wingspans:** Human arm span ≈ height, ~6 ft | 1.8 m. Bald eagle up to ~2.3 m | ~7.5 ft (Wikipedia 1.8–2.3 m). Andean condor up to ~3.3 m | ~10.8 ft (Wikipedia). Wandering albatross up to ~3.5 m | ~11.5 ft, sab se bade living wings (Wikipedia; AMNH ~3 m average). Quetzalcoatlus ~10–11 m | ~33–36 ft (est., Britannica/Wikipedia; kuch nayi studies kam batati hain, is liye "est." aur description mein "estimates vary"). Small plane: Cessna 172 wingspan 36 ft 1 in ≈ 11 m (AOPA), video mein brand nahi likha.
+
+**#28 Heaviest:** Person = ~80 kg | ~175 lb (round number, video mein likha). Hippo male avg ~1,500 kg | ~3,300 lb (Wikipedia ~1,480 kg bulls; SDZWA ~1,546 kg) → ~19 log. White rhino male ~2,300 kg | ~5,000 lb (Save the Rhino 1,800–2,500 kg; IFAW 2,000–2,400) → ~29 log. African bush elephant male ~6,000 kg | ~13,000 lb (Britannica/Wikipedia avg; record ~10.4 t) → ~75 log. Patagotitan ~57 t | ~125,000 lb (est.; NHM London 57,000 kg, range 42–71 t, Otero & Carballido 2020) → ~700 log, ~9–10 elephants. Sab "~" ke saath.
 
 **#26 Lifespans:** Hamster ~2–3 yrs (Britannica). Dog ~10–13 yrs (average). Human ~73 yrs (world life expectancy, UN/WHO ~2023). Giant tortoise: Jonathan (Guinness, oldest living land animal), ~190+ yrs (estimate). Bowhead whale ~211 yrs (estimate, 2000 study). Greenland shark ~392 yrs (estimate ±120, Science 2016). Ocean quahog "Ming" 507 yrs, shell rings counted (Bangor University 2013), born ~1499, dredged off Iceland 2006. Mayfly hata diya (Fluent icon nahi tha).
 
@@ -182,6 +184,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled. 3 poll images (Hippo / White Rhino / African Elephant) |
 | 7 Dec 2026 | Owner: "schedule bhi kar diya karo" → upload_ready.py mein `publish_at` (10 PM PKT). 8 Dec se aage ki naye uploads khud schedule hongi. 7/8/9 Dec wali 3 videos owner Studio mein khud schedule kare |
 | 7 Dec 2026 (subah, auto-run) | #27 Wingspans Short bani, upload 9 Dec (8 Dec ki slot Lifespan se bhar chuki thi) |
 | 7 Dec 2026 | Owner: "naye ideas le kar isi topic par shorts" → animals series. Ideas 26–31 add kiye. #26 Lifespan Short bani (upload 8 Dec, Private) |
