@@ -1,5 +1,5 @@
 {
-  "_help": "One entry per YouTube channel. upload_days: 0=Mon ... 6=Sun (Pakistan time). privacy: private = you review and publish yourself (recommended). format: long or short (Shorts are 9:16, ~45 s, '#Shorts' added). queue: topic file name in queue/ (default = channel key). Every channel that is due runs in the same daily run, Shorts first.",
+  "_help": "One entry per YouTube channel. upload_days: 0=Mon ... 6=Sun (Pakistan time). privacy: private = you review and publish yourself (recommended). format: long or short (Shorts are 9:16, ~45 s, '#Shorts' added). queue: topic file name in queue/ (default = channel key). Every channel that is due runs in the same daily run, Shorts first. publish_time: 'HH:MM' Pakistan time when the private upload goes public automatically (YouTube schedule); empty = stays private.",
   "timezone_offset_hours": 5,
   "channels": {
     "explainerwithmr": {
@@ -33,7 +33,8 @@
       "fallback_engine": "anim2d",
       "muse_max_clips": 24,
       "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale",
-      "format": "long"
+      "format": "long",
+      "publish_time": "20:00"
     },
     "explainerwithmr_shorts": {
       "enabled": true,
@@ -73,7 +74,8 @@
       "finance_disclaimer": false,
       "fallback_engine": "anim2d",
       "muse_max_clips": 0,
-      "muse_style": ""
+      "muse_style": "",
+      "publish_time": "20:00"
     },
     "scalescope": {
       "enabled": true,
@@ -106,7 +108,8 @@
       "fallback_engine": "anim2d",
       "muse_max_clips": 24,
       "muse_style": "clean modern documentary look, everyday city and home scenes, soft natural light, realistic people from behind or at a distance",
-      "format": "long"
+      "format": "long",
+      "publish_time": "20:00"
     },
     "desertcropsworld": {
       "enabled": false,

@@ -94,6 +94,23 @@ def due_reason(key, ch, today):
     return None
 
 
+def publish_at(ch, cfg, now_utc=None):
+    """UTC time (RFC 3339) when YouTube should switch the private video to public, from the
+    channel's 'publish_time' (local "HH:MM"), or None. A time already passed (or under
+    15 minutes away) moves to the next day."""
+    hhmm = (ch.get('publish_time') or '').strip()
+    if not hhmm:
+        return None
+    off = dt.timedelta(hours=cfg.get('timezone_offset_hours', 5))
+    now_utc = now_utc or dt.datetime.utcnow()
+    local = now_utc + off
+    h, m = (int(x) for x in hhmm.split(':'))
+    when = local.replace(hour=h, minute=m, second=0, microsecond=0)
+    if when - local < dt.timedelta(minutes=15):
+        when += dt.timedelta(days=1)
+    return (when - off).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
 # ---------------------------------------------------------------- topics
 def too_similar(topic, used, limit=0.62):
     t = topic.lower()
@@ -348,18 +365,25 @@ def run_one(cfg, a, key, today):
     entry = {'date': today.isoformat(), 'topic': topic, 'title': p['title'], 'source': src,
              'file': os.path.relpath(final, ROOT), 'status': 'made'}
     if not a.dry_run:
-        vid = yt.upload(final, p['title'], desc, tags, ch.get('category_id', '27'), ch.get('privacy', 'private'))
+        pub = publish_at(ch, cfg)
+        vid = yt.upload(final, p['title'], desc, tags, ch.get('category_id', '27'), ch.get('privacy', 'private'),
+                        publish_at=pub)
         if not is_short(ch):            # Shorts show a frame of the video, not a custom thumbnail
             yt.set_thumbnail(vid, thumb)
         entry.update(status='uploaded', video_id=vid, privacy=ch.get('privacy', 'private'),
                      url=f'https://youtu.be/{vid}')
+        if pub:
+            entry['publish_at'] = pub
+            log(f'  scheduled: goes public at {pub} UTC ({ch["publish_time"]} local)')
     if not a.dry_run or a.remember:
         st = load_state(key); st['videos'].append(entry); save_state(key, st)
     report([f"## Studio Agent: {ch.get('handle', key)} ({key})", '',
             f"- topic ({src}): {topic}", f"- title: {p['title']}", f"- checks: {'; '.join(notes)}",
             f"- video: {entry['file']}",
             f"- status: {entry['status']}" + (f" ({entry.get('privacy')}) {entry.get('url')}" if entry.get('url') else ' (dry run, not uploaded)'),
-            '', 'Next: open YouTube Studio, watch it once, then switch it to Public.' if entry.get('url') else ''])
+            (f"- scheduled: private now, goes PUBLIC automatically at {ch['publish_time']} (Pakistan time)" if entry.get('publish_at') else ''),
+            '', ('Next: watch it once in YouTube Studio before then; to stop it, change the schedule there.' if entry.get('publish_at')
+                 else 'Next: open YouTube Studio, watch it once, then switch it to Public.') if entry.get('url') else ''])
 
 
 def main():

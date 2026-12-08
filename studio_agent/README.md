@@ -3,7 +3,7 @@
 Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScope-l3g** dono ko sambhalta hai.
 
 ```
-roz subha ~9 AM (PK)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
+roz subha ~9 AM (PK) banti hai, private upload, raat 8 PM khud Public (schedule)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
    -> original script (free Google Gemini AI)  ->  quality + safety check
    -> aawaz (Kokoro) + 2D animation + music + captions  ->  thumbnail, title, description, chapters, tags
    -> sahi channel check  ->  YouTube par PRIVATE upload  ->  yaad rakhta hai (state/)

@@ -102,6 +102,9 @@ def unit_tests(tmp):
     check('Short title gets #Shorts', ok and ps['title'].endswith('#Shorts'))
     ds = agent.build_description(ps, sh, [{'start': 0, 'title': 'A'}])
     check('Short description has no chapters, has #Shorts', 'Chapters' not in ds and '#Shorts' in ds)
+    check('morning run schedules public at 20:00 PKT same day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 4, 0)) == '2026-12-09T15:00:00Z')
+    check('run after 20:00 PKT schedules next day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 15, 30)) == '2026-12-10T15:00:00Z')
+    check('no publish_time = stays private', agent.publish_at({}, cfg) is None)
 
 
 def upload_tests(tmp):
