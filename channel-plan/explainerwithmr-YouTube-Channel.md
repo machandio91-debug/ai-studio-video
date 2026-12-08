@@ -758,5 +758,6 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek long.
 
 ### Long Video #3 – What If You Swam in Europa's Hidden Ocean? (4:42) – publish 8 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/kjPojtMonvM/edit (private, publish 8 Dec 10 PM PKT)
 - Template `pipelines/europa_long/` · `videos/europa_long.mp4` (1920×1080, 281.6 s, -14.3 LUFS, stills QA ✅) + thumbnail + `europa_long_subtitles_en.srt`
 - Visual: ice blue + violet + aqua + coral, paper-cut layers, iris/slide transitions, depth gauge, split-screen Version 1/2 – pehli video jo space-only nahi (ice, underwater, seafloor).
