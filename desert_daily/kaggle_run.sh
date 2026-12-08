@@ -46,6 +46,16 @@ wait_kernel() {
 if [ "${KREUSE:-0}" = 1 ]; then
   st=$(kaggle kernels status "$K" 2>&1 || true); echo "$st"
   case "$st" in *COMPLETE*|*complete*) ;; *) echo "Notebook not finished yet"; exit 1 ;; esac
+  # make sure the finished notebook was made for THIS job (another run may have pushed a different one)
+  rm -rf work/kpull work/knew; kaggle kernels pull "$K" -p work/kpull
+  python "$SCRIPT" kernel work/knew "$KAGGLE_USERNAME" NvidiaTeslaT4 >/dev/null
+  python - <<'PY' || { echo "The finished Kaggle notebook was made for a different video: not reusing it"; exit 1; }
+import glob, sys
+new = open(glob.glob('work/knew/*.py')[0]).read()
+old = ''.join(open(f).read() for f in glob.glob('work/kpull/*') if f.endswith(('.py', '.ipynb')))
+keys = [l.strip() for l in new.splitlines() if 'prompts' in l]
+sys.exit(0 if keys and all(k in old for k in keys) else 1)
+PY
   mkdir -p "$OUT"; kaggle kernels output "$K" -p "$OUT"; python "$SCRIPT" check "$OUT"; exit 0
 fi
 # push once and wait: pushing again sends the notebook to the back of Kaggle's GPU queue.
