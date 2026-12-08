@@ -2,7 +2,8 @@
   "done": [
     "01-dates",
     "02-cactus",
-    "03-watermelon"
+    "03-watermelon",
+    "04-circle-farms"
   ],
   "log": [
     {
@@ -10,6 +11,12 @@
       "id": "03-watermelon",
       "title": "How Is Watermelon Growing in Pure Sand? 🍉",
       "video": "https://studio.youtube.com/video/egL23KJN100/edit"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "04-circle-farms",
+      "title": "Why Do Desert Farms Look Like Circles?",
+      "video": "https://studio.youtube.com/video/miuCO1r01mQ/edit"
     }
   ],
   "long_done": [
