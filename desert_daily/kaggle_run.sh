@@ -42,6 +42,10 @@ wait_kernel() {
   done
   echo "Kaggle did not finish in time"; exit 1
 }
+# KREUSE=1: do not run Kaggle again, just download the last finished output (rebuild with new music/text)
+if [ "${KREUSE:-0}" = 1 ]; then
+  mkdir -p "$OUT"; kaggle kernels output "$K" -p "$OUT"; python "$SCRIPT" check "$OUT"; exit 0
+fi
 # try T4 first; if Kaggle keeps it in the queue for 45 min, push again letting Kaggle pick any free GPU
 python "$SCRIPT" kernel "$KD" "$KAGGLE_USERNAME" NvidiaTeslaT4
 kaggle kernels push -p "$KD"

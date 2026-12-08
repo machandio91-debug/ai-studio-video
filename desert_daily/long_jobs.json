@@ -1,8 +1,9 @@
 {
   "style": "realistic documentary footage, natural bright sunlight, wide cinematic landscape shot, sharp detail, real textures, no text",
   "negative": "worst quality, low quality, blurry, distorted, deformed, watermark, text, logo, subtitles, cartoon, illustration, 3d render, extra limbs, bad hands, extra fingers, morphing",
-  "start_date": "2026-12-09",
+  "start_date": "2026-12-07",
   "every_days": 3,
+  "music_tracks": ["Inspired", "Ascending the Vale", "Wholesome", "Floating Cities", "Clean Soul"],
   "jobs": [
     {
       "id": "L1-desert-to-farm",
@@ -464,6 +465,473 @@
             [
               "And subscribe for more stories of crops that grow where they shouldn't.",
               "aerial view of a green farm in the middle of the desert at golden hour",
+              "img"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-desert-fruits",
+      "title": "6 Fruits That Love Desert Heat (And How They Survive) 🌴🍉",
+      "thumb_text": "DESERT FRUITS",
+      "thumb_shot": 3,
+      "tags": [
+        "desert fruits",
+        "fruits that grow in the desert",
+        "date palm",
+        "watermelon origin",
+        "ber fruit",
+        "pomegranate farming",
+        "prickly pear cactus",
+        "fig tree",
+        "desert farming",
+        "Khairpur dates",
+        "agriculture documentary"
+      ],
+      "description": "Fifty degrees in the shade and almost no rain, yet some fruit trees love it. In this video: dates, watermelon, ber (the desert apple), pomegranate, prickly pear cactus fruit and figs. How they survive the heat, where they come from, and why the sun makes them sweeter.\n\nChapters are shown in the video.\n\nWhich one is your favourite? Tell me in the comments 👇\n\nSources:\n- FAO, Date palm cultivation (Zaid & de Wet), climate and heat requirements: https://www.fao.org/4/Y4360E/y4360e08.htm\n- Date palm farming in Pakistan (Khairpur, Aseel): https://en.wikipedia.org/wiki/Date_palm_farming_in_Pakistan\n- Dawn, The golden harvest of Khairpur: https://www.dawn.com/news/647053/the-golden-harvest-of-khairpur\n- Renner et al. 2021, PNAS, Kordofan melon genome and watermelon origin: https://pmc.ncbi.nlm.nih.gov/articles/PMC8201767\n- Smithsonian, Researchers uncover the watermelon's origins: https://www.smithsonianmag.com/smart-news/researchers-uncover-watermelons-origins-180977872/\n- Winrock, Ziziphus mauritiana, a valuable tree for arid lands: https://winrock.org/ziziphus-mauritiana-a-valuable-tree-for-arid-and-semi-arid-lands/\n- Ziziphus mauritiana: https://en.wikipedia.org/wiki/Ziziphus_mauritiana\n- Pomegranate: https://en.wikipedia.org/wiki/Pomegranate\n- Opuntia (prickly pear): https://en.wikipedia.org/wiki/Opuntia\n- Crassulacean acid metabolism (CAM): https://en.wikipedia.org/wiki/Crassulacean_acid_metabolism\n- Kislev et al. 2006, Science, Early domesticated fig in the Jordan Valley: https://www.science.org/doi/10.1126/science.1125910\n\nVisuals in this video are AI-generated illustrations, not real footage of the places named.",
+      "sections": [
+        {
+          "title": "Fruits of the heat",
+          "lines": [
+            [
+              "Summer in the desert. Fifty degrees in the shade, and almost no rain.",
+              "heat haze rising over golden sand dunes at noon, slow aerial drone move",
+              "clip"
+            ],
+            [
+              "Most plants would dry up and die here in a few days. The ground cracks, and the wind steals every bit of moisture.",
+              "a dried dead shrub on cracked desert ground under harsh sunlight",
+              "img"
+            ],
+            [
+              "But some fruit trees do not just survive this heat. They need it.",
+              "a green fruit orchard at the edge of the desert, bright sun, wide shot",
+              "img"
+            ],
+            [
+              "Their sweetest fruit comes from the hottest, driest places on Earth. The harder the summer, the sweeter the harvest.",
+              "a wooden table at a desert farm with dates, watermelon, pomegranates and figs, golden light",
+              "img"
+            ],
+            [
+              "Today we look at six fruits that love desert heat.",
+              "a farmer carrying a basket of fresh fruit between rows of trees in a sunny desert farm",
+              "img"
+            ],
+            [
+              "How they survive, where they come from, and why the heat makes them sweeter.",
+              "close-up of ripe fruit glowing in warm late afternoon sunlight",
+              "img"
+            ],
+            [
+              "Some of them you eat every week. One of them grows on a cactus.",
+              "a prickly pear cactus with red fruits on its pads, desert background",
+              "img"
+            ],
+            [
+              "Let us start with the king of the desert.",
+              "a tall date palm silhouetted against a desert sunrise",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "1. Dates",
+          "lines": [
+            [
+              "Number one. The date palm.",
+              "a grove of tall date palms with heavy orange fruit bunches, slow camera move between trunks",
+              "clip"
+            ],
+            [
+              "People have grown dates in desert oases for thousands of years. Whole towns grew up around these trees.",
+              "an old desert oasis with date palms around a small pool of water",
+              "img"
+            ],
+            [
+              "Dates need long, very hot summers. Without strong heat, the fruit does not ripen properly.",
+              "bunches of yellow and red dates ripening on a palm under strong sun",
+              "img"
+            ],
+            [
+              "Farmers even measure the heat a date crop gets, adding it up day by day until harvest.",
+              "a farmer looking up at date bunches high in a palm tree on a hot day",
+              "img"
+            ],
+            [
+              "There is an old saying about the date palm.",
+              "a single date palm in the middle of sand, wide shot, clear sky",
+              "img"
+            ],
+            [
+              "Its feet must stand in water, and its head in the fire of the sun.",
+              "the base of date palms standing in irrigation water, bright sun overhead",
+              "img"
+            ],
+            [
+              "That is the secret. The leaves can take the heat, but the roots still need water. In fact, a date farm uses a lot of water, so farmers try to give it carefully.",
+              "water flowing in a small channel between date palm trunks",
+              "img"
+            ],
+            [
+              "Here is something surprising. Date palms are either male or female.",
+              "a male date palm flower cluster and a female flower cluster side by side, close-up",
+              "img"
+            ],
+            [
+              "Only female trees give fruit, so farmers often pollinate them by hand.",
+              "a farmer high up on a date palm tying male flower strands into a female flower cluster",
+              "img"
+            ],
+            [
+              "They climb the tree, and place pollen from a male tree into the female flowers.",
+              "a man climbing a tall date palm trunk with a rope belt, blue sky",
+              "img"
+            ],
+            [
+              "Pakistan is one of the biggest date growers in the world.",
+              "a large date farm in Sindh with rows of palms and drying mats",
+              "img"
+            ],
+            [
+              "A big part of it comes from Khairpur in Sindh.",
+              "workers spreading dates on mats to dry in the sun at a farm",
+              "img"
+            ],
+            [
+              "The famous variety there is Aseel, and a lot of it is dried into chuhara.",
+              "piles of dried brown dates on a mat in bright sunlight, close-up",
+              "img"
+            ],
+            [
+              "One tree can keep giving fruit for decades. Many farmers plant a palm for their children and grandchildren.",
+              "an old thick date palm trunk with fresh green fronds on top",
+              "img"
+            ],
+            [
+              "Sweet, full of energy, and easy to store. No wonder it is called the bread of the desert.",
+              "a bowl of shiny dates on a wooden plate, soft warm light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "2. Watermelon",
+          "lines": [
+            [
+              "Number two. The watermelon.",
+              "a watermelon field on sandy soil with big striped fruits among green vines, slow drone move",
+              "clip"
+            ],
+            [
+              "A watermelon is around ninety percent water.",
+              "a watermelon cut open showing juicy red flesh with drops of water",
+              "img"
+            ],
+            [
+              "So it sounds strange that it comes from hot, dry Africa. But that is exactly why it is so useful there. It is food and drink in one fruit.",
+              "a dry savanna landscape in Africa with scattered trees and red sand",
+              "img"
+            ],
+            [
+              "For a long time, people thought its wild ancestor was from southern Africa.",
+              "a small wild bitter melon on a vine in dry grass",
+              "img"
+            ],
+            [
+              "But a genetic study in 2021 pointed somewhere else.",
+              "a scientist in a lab cutting a small melon next to a microscope",
+              "img"
+            ],
+            [
+              "Its closest wild relative was found in Sudan, a melon called the Kordofan melon.",
+              "a pale green wild melon with white flesh cut open on a rock, desert background",
+              "img"
+            ],
+            [
+              "Ancient Egyptian paintings may even show watermelons, more than four thousand years ago.",
+              "an ancient Egyptian tomb wall painting style scene of fruit offerings on a table",
+              "img"
+            ],
+            [
+              "In sandy soil, watermelon vines spread fast, and their roots chase water deep down.",
+              "young watermelon vines spreading over sand with drip pipes beside them",
+              "img"
+            ],
+            [
+              "Hot days help the fruit build sugar, and that is why desert watermelons can taste so sweet.",
+              "a farmer knocking on a large watermelon in a sandy field to check if it is ripe",
+              "img"
+            ],
+            [
+              "In Pakistan, sandy river lands and desert edges grow huge amounts of it every summer. Trucks full of watermelons fill the roads in early summer.",
+              "a pile of watermelons on a roadside stall in summer heat",
+              "img"
+            ],
+            [
+              "Water in a bottle, made by the sun.",
+              "a slice of watermelon held up against the bright desert sun",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "3. Ber, the desert apple",
+          "lines": [
+            [
+              "Number three. A fruit many people grew up eating. Ber.",
+              "a ber tree full of small round yellow green fruits, slow camera move through branches",
+              "clip"
+            ],
+            [
+              "Its scientific name is Ziziphus mauritiana, and it grows across South Asia.",
+              "close-up of small shiny ber fruits on a thorny branch",
+              "img"
+            ],
+            [
+              "Some call it the king of arid fruits, or the desert apple.",
+              "a ber tree growing alone in dry sandy land under blue sky",
+              "img"
+            ],
+            [
+              "Its secret is underground. A taproot that grows deep and fast.",
+              "cross-section of dry soil showing a long deep tree root reaching downward",
+              "img"
+            ],
+            [
+              "That root reaches moisture far below the dry surface. So even when the top soil is dust, the tree still drinks.",
+              "cracked dry ground with a thorny tree standing strong, low angle",
+              "img"
+            ],
+            [
+              "In the hottest, driest months, the tree can drop its leaves to save water.",
+              "a thorny tree with few leaves in a hot dusty landscape",
+              "img"
+            ],
+            [
+              "Then it waits, and grows again when water returns.",
+              "fresh green leaves sprouting on a thorny branch, soft morning light",
+              "img"
+            ],
+            [
+              "It also handles wind, poor soil and high heat.",
+              "wind blowing dust across a dry field with ber trees in a row",
+              "img"
+            ],
+            [
+              "That makes it a gift for farmers in dry areas who cannot water often. Farmers can also graft better varieties onto wild ber trees, to get bigger, sweeter fruit.",
+              "a village farmer picking ber fruits into a cloth bag",
+              "img"
+            ],
+            [
+              "Small fruit, tough tree, and a taste many people remember from childhood.",
+              "a child holding a handful of ber fruits, smiling, rural background",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "4. Pomegranate",
+          "lines": [
+            [
+              "Number four. The pomegranate, or anar.",
+              "a pomegranate orchard with red fruits hanging from branches, slow drone move",
+              "clip"
+            ],
+            [
+              "It is believed to come from the region around Iran, a land of hot summers and dry air.",
+              "dry rocky hills with an orchard of fruit trees in a valley, warm light",
+              "img"
+            ],
+            [
+              "The pomegranate tree is tough. Once its roots are settled, it can handle drought well.",
+              "a pomegranate tree growing on dry stony ground",
+              "img"
+            ],
+            [
+              "Its leaves are small and shiny, which helps cut water loss.",
+              "close-up of small glossy pomegranate leaves in sunlight",
+              "img"
+            ],
+            [
+              "But here is the farmer trick. Too little water while the fruit grows, then sudden water, and the fruit can crack.",
+              "a cracked open pomegranate on the tree showing red seeds",
+              "img"
+            ],
+            [
+              "So farmers water it slowly and evenly, often with drip lines.",
+              "drip irrigation pipes running along a row of pomegranate trees",
+              "img"
+            ],
+            [
+              "Strong sun gives the skin its deep red color. That is one reason the best pomegranates often come from dry, sunny hills.",
+              "a deep red pomegranate glowing in strong sunlight on a branch",
+              "img"
+            ],
+            [
+              "Inside, hundreds of seeds, each one wrapped in juice.",
+              "a pomegranate cut open showing hundreds of shining red seeds, macro",
+              "img"
+            ],
+            [
+              "In Pakistan, pomegranates grow in dry hilly areas like parts of Balochistan. Many people also know the famous Kandhari anar from across the border.",
+              "a fruit market stall stacked with pomegranates in a dry hilly town",
+              "img"
+            ],
+            [
+              "A fruit that lives with very little and still gives so much.",
+              "hands breaking a pomegranate open over a bowl",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "5. Prickly pear",
+          "lines": [
+            [
+              "Number five. A fruit that grows on a cactus. The prickly pear.",
+              "a prickly pear cactus covered in red and orange fruits, slow camera move",
+              "clip"
+            ],
+            [
+              "It comes from the Americas, especially Mexico, and is now grown in dry lands around the world.",
+              "a field of prickly pear cactus plants in a dry landscape",
+              "img"
+            ],
+            [
+              "Cactus pads are thick and full of stored water.",
+              "close-up of a green cactus pad with small spines and a waxy surface",
+              "img"
+            ],
+            [
+              "And they have a clever trick for breathing.",
+              "cactus pads in the desert at dusk, sky turning orange",
+              "img"
+            ],
+            [
+              "Most plants open tiny pores in the day to take in air, and lose water while doing it.",
+              "macro of a green leaf surface with tiny pores, scientific style",
+              "img"
+            ],
+            [
+              "Cactus plants open their pores at night, when the air is cool, and keep them closed in the hot day.",
+              "a cactus under a starry night sky in the desert",
+              "img"
+            ],
+            [
+              "This saves a huge amount of water. Scientists call this trick CAM, and many desert plants use it.",
+              "a cactus standing tall at noon in harsh sunlight with no shade",
+              "img"
+            ],
+            [
+              "The fruit is sweet, juicy, and covered in tiny spines.",
+              "close-up of a red prickly pear fruit with small spines",
+              "img"
+            ],
+            [
+              "People pick them with tongs or thick gloves, then peel them carefully. The tiny spines are hard to see, and they sting for hours.",
+              "gloved hands picking a prickly pear fruit with metal tongs",
+              "img"
+            ],
+            [
+              "Inside is bright red or orange flesh, like a desert candy.",
+              "a peeled prickly pear cut open showing bright pink flesh and seeds",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "6. Figs",
+          "lines": [
+            [
+              "Number six. The fig, or anjeer.",
+              "a fig tree with large leaves and purple figs in warm sunlight, slow camera move",
+              "clip"
+            ],
+            [
+              "Figs are one of the oldest fruits people ever grew.",
+              "an old fig tree with twisted branches near ancient stone ruins",
+              "img"
+            ],
+            [
+              "Archaeologists found figs in the Jordan Valley that are around eleven thousand years old.",
+              "archaeologists brushing soil at a dig site in a dry valley",
+              "img"
+            ],
+            [
+              "The fig tree loves heat and sun, and once grown, its roots spread wide and deep.",
+              "a fig tree growing on a dry rocky slope, wide shot",
+              "img"
+            ],
+            [
+              "Hot, dry summers help the fruit ripen and become very sweet. Rain at harvest time is actually bad for figs, because the fruit can split and spoil.",
+              "ripe purple figs splitting open on a branch in the sun",
+              "img"
+            ],
+            [
+              "And dry air is perfect for drying figs in the sun.",
+              "figs drying on wooden racks under the sun",
+              "img"
+            ],
+            [
+              "Dried figs can last for months, which made them perfect food for desert travellers. Like dates, they gave energy on long journeys across the sand.",
+              "a caravan of camels crossing desert dunes at sunset",
+              "img"
+            ],
+            [
+              "A fresh fig is soft and full of tiny seeds.",
+              "a fig cut in half showing pink flesh and tiny seeds, macro",
+              "img"
+            ],
+            [
+              "Old, tough, and sweet. A true desert survivor.",
+              "a basket of fresh figs on a stone wall, warm light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "The secret of the heat",
+          "lines": [
+            [
+              "So what do all these fruits have in common?",
+              "a table with dates, watermelon, ber, pomegranates, prickly pears and figs, golden light, slow push in",
+              "clip"
+            ],
+            [
+              "Deep roots, or stored water, or leaves that save every drop.",
+              "a collage style scene of a deep root, a cactus pad and small shiny leaves",
+              "img"
+            ],
+            [
+              "And the heat is not their enemy. Strong sun helps them build the sugar we love. More sunlight means more energy for the plant, and some of that energy ends up stored as sugar in the fruit.",
+              "sunlight shining through fruit tree leaves in a desert orchard",
+              "img"
+            ],
+            [
+              "But even these tough plants need some water.",
+              "a drip emitter dropping water at the base of a young fruit tree in sand",
+              "img"
+            ],
+            [
+              "That is why smart watering is the real key to desert fruit farming. Drip lines, mulch, and the right tree in the right place can turn dry land into an orchard.",
+              "rows of young fruit trees with drip lines in a desert farm, aerial view",
+              "img"
+            ],
+            [
+              "Which of these six fruits is your favourite? Tell me in the comments.",
+              "a farmer smiling and holding a basket of mixed fruit in a desert orchard",
+              "img"
+            ],
+            [
+              "If you enjoyed this, subscribe for more stories from the desert farms of the world.",
+              "a desert farm at sunset with long shadows of fruit trees",
+              "img"
+            ],
+            [
+              "See you in the next one.",
+              "golden sand dunes at dusk with a single date palm on the horizon",
               "img"
             ]
           ]

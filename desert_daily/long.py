@@ -187,14 +187,67 @@ def cmd_build(shot_dir, out):
         f.writelines(f"file '{p}'\n" for p in parts)
     joined = os.path.join(tmp, 'joined.mkv')
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', joined])
-    music = os.path.join(tmp, 'music.mp3')
-    run([sys.executable, os.path.join(ROOT, 'night_studio', 'make_music.py'), music, '--seconds', f'{total + 2:.0f}',
-         '--style', 'ambient', '--seed', str(sum(map(ord, j['id'])) % 9 + 1)])
+    music = music_bed(j, total + 2, tmp)
+    # music sits under the voice and swells back up in the pauses / chapter cards (sidechain ducking)
     run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', joined, '-i', music, '-filter_complex',
-         f'[1:a]volume=0.13,afade=t=out:st={total - 3:.2f}:d=3[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,'
+         '[0:a]asplit=2[v][key];'
+         f'[1:a]highpass=f=45,volume=0.15,afade=t=out:st={total - 4:.2f}:d=4[m0];'
+         '[m0][key]sidechaincompress=threshold=0.015:ratio=8:attack=20:release=500:makeup=1[m];'
+         '[v][m]amix=inputs=2:duration=first:normalize=0,'
          'loudnorm=I=-14:TP=-1.5:LRA=11[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
          '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', out])
     print(f'built {out} ({total / 60:.1f} min)')
+
+
+KM_URL = 'https://incompetech.com/music/royalty-free/mp3-royaltyfree/'
+KM_CREDIT = ('"{t}" Kevin MacLeod (incompetech.com)\n'
+             'Licensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/')
+
+
+def music_bed(j, seconds, tmp):
+    """Real royalty-free tracks (Kevin MacLeod, CC BY 4.0) chained with crossfades; the credit goes into
+    work/long.json so `ready` adds it to the description. Falls back to our own generated music."""
+    import urllib.parse, urllib.request
+    tracks = j.get('music_tracks') or jobs().get('music_tracks') or []
+    seed = sum(map(ord, j['id']))
+    tracks = tracks[seed % len(tracks):] + tracks[:seed % len(tracks)] if tracks else []
+    cache = os.path.join(WORK, 'music'); os.makedirs(cache, exist_ok=True)
+    files, used, got = [], [], 0.0
+    for t in tracks * 3:
+        f = os.path.join(cache, t.replace(' ', '_') + '.mp3')
+        try:
+            if not os.path.exists(f):
+                urllib.request.urlretrieve(KM_URL + urllib.parse.quote(t) + '.mp3', f)
+            d = daily.dur(f)
+        except Exception as e:  # noqa: BLE001
+            print(f'music download failed for {t}: {e}', flush=True); continue
+        files.append(f); got += d - 3
+        if t not in used:
+            used.append(t)
+        if got >= seconds:
+            break
+    out = os.path.join(tmp, 'music.wav')
+    if got < seconds:
+        print('no real music: using generated music', flush=True)
+        out = os.path.join(tmp, 'music.mp3')
+        run([sys.executable, os.path.join(ROOT, 'night_studio', 'make_music.py'), out, '--seconds', f'{seconds:.0f}',
+             '--style', j.get('music', 'desert'), '--seed', str(seed % 9 + 1)])
+        j.pop('music_credit', None)
+    else:
+        ins = sum((['-i', f] for f in files), [])
+        flt = ''.join(f'[{i}:a]aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2[n{i}];'
+                      for i in range(len(files)))
+        last = 'n0'
+        for i in range(1, len(files)):
+            flt += f'[{last}][n{i}]acrossfade=d=3:c1=tri:c2=tri[x{i}];'; last = f'x{i}'
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + ins + ['-filter_complex', flt.rstrip(';'),
+             '-map', f'[{last}]', '-t', f'{seconds:.2f}', out] if len(files) > 1 else
+            ['ffmpeg', '-nostdin', '-y', '-v', 'error'] + ins + ['-filter_complex', flt.rstrip(';').replace('[n0]', ''),
+             '-t', f'{seconds:.2f}', out])
+        j['music_credit'] = '\n\n'.join(KM_CREDIT.format(t=t) for t in used)
+        print('music:', ', '.join(used), flush=True)
+    daily.save(os.path.join(WORK, 'long.json'), j)
+    return out
 
 
 def cmd_thumb(shot_dir, out):
@@ -222,7 +275,8 @@ def cmd_ready(video, date, shot_dir=None):
     want = dt.datetime.fromisoformat(f'{date}T13:00:00+00:00')          # 6 PM Pakistan time
     soon = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30)
     daily.save(os.path.join(folder, 'info.json'), {
-        'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
+        'channel': 'desertcropsworld', 'title': j['title'],
+        'description': j['description'] + ('\n\nMusic:\n' + j['music_credit'] if j.get('music_credit') else ''),
         'tags': j['tags'], 'ai_disclosure': True,
         'publish_at': max(want, soon).strftime('%Y-%m-%dT%H:%M:%SZ')})
     print(f'ready/desert-{j["id"]}')
