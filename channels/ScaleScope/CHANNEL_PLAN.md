@@ -100,6 +100,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 26 | Lifespan | Card grid + year counter, cards grey | Dark purple, cards | Winner: clam |
 | 27 | Wingspans | Nested top-view silhouettes | Din ka aasmaan, badal | Small plane jitne wings |
 | 28 | Heaviest | Balance scale (taraazu) + crowd | Purple + orange glow | Scale toot gaya, ~700 log |
+| 30 | Tallest animals | Elevator + height chart (har square = 1 ft) | Blueprint (neela grid, safed lines) | Giraffe ki gardan akeli ~6 ft, aap se lambi |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -118,7 +119,6 @@ Video ke baad is table mein nayi row zaroor add karo.
 **Themes (look) ka bank:** blueprint (neela grid + safed lines), chalkboard, neon sign, paper cut-out (halka background, saaye), retro pixel, sunset gradient, underwater, desert / savanna, ice / snow. Ek theme lagatar do videos mein nahi.
 
 **Agle ideas ke liye suggested format (badal sakte ho, par table se alag ho):**
-- #30 Tallest animals vs school bus → 🛗 Elevator, **blueprint** theme
 - #29 Biggest eyes → 🔬 Lens / zoom-in, **paper cut-out** theme
 - #31 Strongest for their size → 📦 Stack tower (weights), **chalkboard / gym** theme
 - #20 Biggest snakes → 🎢 Side-scroll (lambaai), **jungle green** theme. Disputed numbers par "~ est."
@@ -188,7 +188,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
 | 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/s1Coj-Tt88k/edit. `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
-| 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | Idea, animals series |
+| 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | ✅ Video + post bani (9 Dec subah), upload **11 Dec**, scheduled 10 PM PKT: VIDEO_LINK. `tools/ss_tallest.py` (blueprint height chart + elevator; giraffe, ostrich, bus khud banaye) |
 | 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
 
 > **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
@@ -204,6 +204,8 @@ Video ke baad is table mein nayi row zaroor add karo.
 **#27 Wingspans:** Human arm span ≈ height, ~6 ft | 1.8 m. Bald eagle up to ~2.3 m | ~7.5 ft (Wikipedia 1.8–2.3 m). Andean condor up to ~3.3 m | ~10.8 ft (Wikipedia). Wandering albatross up to ~3.5 m | ~11.5 ft, sab se bade living wings (Wikipedia; AMNH ~3 m average). Quetzalcoatlus ~10–11 m | ~33–36 ft (est., Britannica/Wikipedia; kuch nayi studies kam batati hain, is liye "est." aur description mein "estimates vary"). Small plane: Cessna 172 wingspan 36 ft 1 in ≈ 11 m (AOPA), video mein brand nahi likha.
 
 **#28 Heaviest:** Person = ~80 kg | ~175 lb (round number, video mein likha). Hippo male avg ~1,500 kg | ~3,300 lb (Wikipedia ~1,480 kg bulls; SDZWA ~1,546 kg) → ~19 log. White rhino male ~2,300 kg | ~5,000 lb (Save the Rhino 1,800–2,500 kg; IFAW 2,000–2,400) → ~29 log. African bush elephant male ~6,000 kg | ~13,000 lb (Britannica/Wikipedia avg; record ~10.4 t) → ~75 log. Patagotitan ~57 t | ~125,000 lb (est.; NHM London 57,000 kg, range 42–71 t, Otero & Carballido 2020) → ~700 log, ~9–10 elephants. Sab "~" ke saath.
+
+**#30 Tallest:** You ~5'9" (US adult male avg). Ostrich up to ~9 ft | 2.75 m (Britannica). School bus ~10.5 ft (full-size bus ~10–11 ft; roof A/C se zyada). African bush elephant bull ~10.5 ft | 3.2 m at the shoulder (Wikipedia avg 3.04–3.36 m; record 3.96 m). Giraffe male up to ~18 ft | 5.5 m (Britannica). Gardan ~6 ft | 1.8 m (San Diego Zoo; Wikipedia males ~2 m).
 
 **#26 Lifespans:** Hamster ~2–3 yrs (Britannica). Dog ~10–13 yrs (average). Human ~73 yrs (world life expectancy, UN/WHO ~2023). Giant tortoise: Jonathan (Guinness, oldest living land animal), ~190+ yrs (estimate). Bowhead whale ~211 yrs (estimate, 2000 study). Greenland shark ~392 yrs (estimate ±120, Science 2016). Ocean quahog "Ming" 507 yrs, shell rings counted (Bangor University 2013), born ~1499, dredged off Iceland 2006. Mayfly hata diya (Fluent icon nahi tha).
 
@@ -231,6 +233,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
 | 8 Dec 2026 | Owner: "niche wohi rahe, per har video mein visual unique ho" → section 2d banaya (used formats table, naye formats/themes bank). Subah wala task bhi update kiya |
 | 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled (s1Coj-Tt88k). 3 poll images (Hippo / White Rhino / African Elephant) |
 | 7 Dec 2026 | Owner: "schedule bhi kar diya karo" → upload_ready.py mein `publish_at` (10 PM PKT). 8 Dec se aage ki naye uploads khud schedule hongi. 7/8/9 Dec wali 3 videos owner Studio mein khud schedule kare |
