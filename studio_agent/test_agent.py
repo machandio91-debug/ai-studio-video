@@ -89,6 +89,22 @@ def unit_tests(tmp):
     check('finance disclaimer added', agent.DISCLAIMER in p['scenes'][-1]['narration'])
     d = agent.build_description(p, cfg['channels']['scalescope'], [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
     check('description has chapters + disclaimer', '0:00 A' in d and '1:15 B' in d and agent.DISCLAIMER in d)
+    sh = cfg['channels']['explainerwithmr_shorts']
+    check('Short is due every day', all(agent.due_reason('explainerwithmr_shorts', sh, tue + dt.timedelta(days=i)) is None for i in range(7)))
+    check('Shorts use the same channel token', sh['token_secret'] == ch['token_secret'] and sh['aspect'] == '9:16')
+    agent.save_state('explainerwithmr_shorts', {'videos': []})
+    check('a Short may share a long video subject', not agent.too_similar('What if the Moon vanished', agent.all_used_topics(cfg, 'short')))
+    open(os.path.join(agent.QUEUE, 'explainerwithmr_shorts.txt'), 'w').write('# x\nWhat if you stayed awake 3 days?\n')
+    check('Short topic comes from its own queue', agent.choose_topic('explainerwithmr_shorts', sh, cfg, 'auto', '')[0] == 'What if you stayed awake 3 days?')
+    ps = {'title': 'What If You Stayed Awake 3 Days?', 'description': 'D', 'hashtags': ['#Science'],
+          'scenes': [{'title': 'A', 'narration': 'word ' * 100}, {'title': 'B', 'narration': 'end.'}]}
+    ok, _ = agent.quality_check(ps, sh)
+    check('Short title gets #Shorts', ok and ps['title'].endswith('#Shorts'))
+    ds = agent.build_description(ps, sh, [{'start': 0, 'title': 'A'}])
+    check('Short description has no chapters, has #Shorts', 'Chapters' not in ds and '#Shorts' in ds)
+    check('morning run schedules public at 20:00 PKT same day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 4, 0)) == '2026-12-09T15:00:00Z')
+    check('run after 20:00 PKT schedules next day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 15, 30)) == '2026-12-10T15:00:00Z')
+    check('no publish_time = stays private', agent.publish_at({}, cfg) is None)
 
 
 def upload_tests(tmp):

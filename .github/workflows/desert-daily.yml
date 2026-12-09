@@ -3,13 +3,15 @@ name: Desert Daily Short
 # @DesertCropsWorld: one Short every day, fully free.
 # Kaggle free GPU makes 7 AI clips (Wan) -> Kokoro voice + text + ambience -> PRIVATE upload,
 # scheduled by YouTube to go public at 8 PM Pakistan time the same day.
+# Every day after the Short: one long video (8-10 min), public at 10 PM Pakistan time.
 # Scripts come from desert_daily/jobs.json (first job not in desert_daily/state.json).
 on:
   schedule:
-    # GitHub often starts scheduled runs hours late, so try early and again later;
-    # whichever runs second sees today's video is done and skips.
-    - cron: '13 21 * * *'    # 2:13 AM Pakistan time
-    - cron: '13 0 * * *'     # 5:13 AM Pakistan time (backup)
+    # Work starts 8 AM Pakistan time. GitHub sometimes drops or delays scheduled runs,
+    # so two backups follow; a backup that sees today's video done skips.
+    - cron: '13 3 * * *'     # 8:13 AM Pakistan time
+    - cron: '43 4 * * *'     # 9:43 AM Pakistan time (backup)
+    - cron: '13 6 * * *'     # 11:13 AM Pakistan time (last backup)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -21,7 +23,7 @@ on:
         type: boolean
         default: false
       long:
-        description: 'Long video (8-10 min): auto = only on its day (every 3rd day), force = make it now, skip = no'
+        description: 'Long video (8-10 min): auto = daily if a script is waiting, force = make it now, skip = no'
         type: choice
         options: [auto, force, skip]
         default: auto
@@ -75,6 +77,9 @@ jobs:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KREUSE: ${{ inputs.reuse && '1' || '0' }}
+          KWAIT: '290'
+          KQMAX: '240'
         run: bash desert_daily/kaggle_run.sh
       - name: Test clips (dummy)
         if: ${{ steps.job.outputs.id != 'SKIP' && inputs.dummy }}
@@ -110,7 +115,7 @@ jobs:
           git commit -m "Desert daily: ${{ steps.job.outputs.id }} uploaded" || exit 0
           git pull -q --rebase origin main && git push
 
-  # every 3rd day (start_date / every_days in desert_daily/long_jobs.json): one 8-10 min video, after the Short
+  # every day (start_date / every_days in desert_daily/long_jobs.json): one 8-10 min video, after the Short
   long:
     needs: short
     if: ${{ always() }}
@@ -173,7 +178,7 @@ jobs:
             work/long.mp4
             work/thumbnail.jpg
           retention-days: 14
-      - name: Upload to @DesertCropsWorld (private, publishes 6 PM PKT)
+      - name: Upload to @DesertCropsWorld (private, publishes 10 PM PKT)
         if: ${{ steps.due.outputs.due == 'yes' && !inputs.dry_run && !inputs.dummy }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

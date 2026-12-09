@@ -1,4 +1,9 @@
 # Your own topic ideas for @explainerwithmr, one per line. The agent uses these FIRST.
 # Lines starting with # are ignored; used topics get marked "# done".
+What if you lived in zero gravity for 10 years? (time-jump: day 1, month 1, year 1, year 10; NASA data on bone and muscle loss, fluid shift, eyesight)
+What if you lived on a planet with 2x Earth's gravity for 10 years? (time-jump; heart, spine, joints, blood pressure, how the body adapts)
+What if you never slept for 30 days? (time-jump: night 1, day 3, day 11, day 30; real sleep-deprivation studies and records; say clearly what is unknown)
+What if you did 1,000 push-ups every day for 1 year? (time-jump: day 1, week 1, month 1, year 1; muscle growth, soreness, tendons, overuse injuries)
+What if you ate 10,000 calories a day for 1 year? (time-jump: day 1, week 1, month 1, year 1; weight gain math, liver, heart, insulin; not medical advice)
 What If You Fell Into Mercury? (Journey Down: sunlit side, night side, the iron core)
-What If You Swam in Europa's Hidden Ocean? (Journey Down: ice shell, ocean, seafloor)
+# done (hand-made 8 Dec): What If You Swam in Europa's Hidden Ocean?

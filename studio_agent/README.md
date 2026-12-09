@@ -3,7 +3,7 @@
 Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScope-l3g** dono ko sambhalta hai.
 
 ```
-roz 5:23 PM (PK)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
+roz subha ~9 AM (PK) banti hai, private upload, raat 8 PM khud Public (schedule)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
    -> original script (free Google Gemini AI)  ->  quality + safety check
    -> aawaz (Kokoro) + 2D animation + music + captions  ->  thumbnail, title, description, chapters, tags
    -> sahi channel check  ->  YouTube par PRIVATE upload  ->  yaad rakhta hai (state/)
@@ -117,7 +117,7 @@ muse2api ko ek computer par chalna hota hai jahan Muse ka login ho. GitHub ka co
    - `MUSE2API_BASE_URL` = tunnel ka https link
    - `MUSE2API_KEY` = .env wala key
 5. `channels.json` mein jis channel ke liye chahiye, `"engine": "muse"` kar dein.
-6. Jab agent chalta hai (5:23 PM), us waqt PC aur tunnel on hone chahiye. PC band ho to agent khud 2D animation (`fallback_engine`) par chala jata hai, video phir bhi banti hai.
+6. Jab agent chalta hai (subha ~9 AM), us waqt PC aur tunnel on hone chahiye. PC band ho to agent khud 2D animation (`fallback_engine`) par chala jata hai, video phir bhi banti hai.
 
 Settings: `muse_max_clips` (ek video mein kitne naye Muse clips), `muse_style` (clips ka look).
 Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse ke realistic clips ke liye yeh zaroori hai.
@@ -131,6 +131,7 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
   - ScaleScope: Wednesday + Saturday
   - har channel max 2 videos/hafta, 2 din ka gap
 - **Apne topics:** `queue/explainerwithmr.txt` ya `queue/scalescope.txt` mein ek line ek topic. Agent pehle inhein use karta hai, warna khud naye topic dhoondta hai.
+- **Shorts (@explainerwithmr):** `explainerwithmr_shorts` roz ek vertical Short (~45 sec, `#Shorts`) banata hai, usi channel token se. Topics `queue/explainerwithmr_shorts.txt` mein. Har run mein jo bhi due ho sab banta hai: pehle Short, phir long video (Tue/Fri). Short band karna ho to `channels.json` mein `explainerwithmr_shorts.enabled: false`.
 - **Kisi din apna topic:** Actions → Run workflow → topic box mein likh dein.
 - **Har video ke baad:** YouTube Studio mein dekhein → facts check karein → Public karein.
 - **Status:** har run ke page par "Status" table dikhta hai: kaunsa channel due hai aur last video kya thi.
