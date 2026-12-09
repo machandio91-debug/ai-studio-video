@@ -749,6 +749,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #8 SN 1181 | navy/purple + coral | space + pavilion | flat shapes |
 | Long #3 Europa | ice blue + violet + aqua + coral | ice / underwater / seafloor | paper-cut layers, iris transitions |
 | #9 Iguana/dengue (Short) | cream paper + emerald/lime/magenta | lab / jungle leaves | thick ink line-art, zoom-in |
+| Long #4 Tunnel | terracotta + gold + charcoal + teal | Earth interior / rock strata | geometric strata + halftone dots, drop-wipe |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -771,3 +772,7 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 
 **QA sabaq (9 Dec 2026):** `render.js still` har frame ko saaf canvas par banata hai, is liye "stale canvas" bug (jis shot me poora background nahi bana, wahan pichhla caption reh jaata hai) stills me nahi dikhta. **Har video ke baad final.mp4 se frames nikaal kar contact sheet dekho**, sirf stills nahi. Har shot ka pehla kaam: poori screen ka background.
 - Europa long (8 Dec, publish ho chuki) me split-screen hisse (~3:22–3:50) me captions aapas me chadh gaye the – user ko bataya.
+
+### Long Video #4 – What If You Dug a Tunnel Through the Earth? (5:09) – publish 9 Dec 10 PM
+- Template `pipelines/tunnel_long/` · `videos/tunnel_long.mp4` (1920×1080, 308.9 s, -14.4 LUFS, final-mp4 contact sheet QA ✅) + thumbnail + `tunnel_long_subtitles_en.srt`
+- Version 1/2: 42 min (uniform Earth) vs ~38 min (Klotz 2015). Mystery: inner core spin (Yang & Song 2023).
