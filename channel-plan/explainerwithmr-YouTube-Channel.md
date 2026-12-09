@@ -765,5 +765,6 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 
 ### Video #9 – Can a Lizard Help Fight Dengue? (Short, 47 s) – bana 9 Dec, publish 10 Dec 8 PM
 - Template `pipelines/iguana_short/` · `videos/iguana_dengue_short.mp4` (1080×1920, 47 s, -14.4 LUFS, stills QA ✅)
+- **Uploaded:** https://studio.youtube.com/video/QBHRUiW-o9I/edit (private, publish 10 Dec 8 PM PKT)
 - Naya look: light cream lab paper, thick ink line-art, emerald/lime/magenta (pehli light-background video).
 - Facts: NPR 6 Dec 2026 – iguana TRIM gene protected human cells in lab vs dengue, yellow fever, West Nile (Science). Lab only; drug idea, not gene therapy.
