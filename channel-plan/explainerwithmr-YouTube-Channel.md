@@ -774,5 +774,6 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - Europa long (8 Dec, publish ho chuki) me split-screen hisse (~3:22–3:50) me captions aapas me chadh gaye the – user ko bataya.
 
 ### Long Video #4 – What If You Dug a Tunnel Through the Earth? (5:09) – publish 9 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/tYL_4jOkIH8/edit (private, publish 9 Dec 10 PM PKT)
 - Template `pipelines/tunnel_long/` · `videos/tunnel_long.mp4` (1920×1080, 308.9 s, -14.4 LUFS, final-mp4 contact sheet QA ✅) + thumbnail + `tunnel_long_subtitles_en.srt`
 - Version 1/2: 42 min (uniform Earth) vs ~38 min (Klotz 2015). Mystery: inner core spin (Yang & Song 2023).
