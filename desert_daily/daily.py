@@ -180,17 +180,26 @@ def cmd_build(clip_dir, out):
                   f'crop={W}:{H},setsar=1,trim=duration={seg:.3f},setpts=PTS-STARTPTS[v{i}]')
     n = len(lines)
     vf.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[vc]')
-    draws = []
-    for idx, txt in j.get('texts', {}).items():
+    # news-desk look (desert_daily/newslook.py): always-on frame + a headline band for each on-screen text
+    import newslook
+    fr = os.path.join(tmp, 'sframe.png'); newslook.short_frame(fr, W, H)
+    ov, last, extra = [], 'vc', ['-i', fr]
+    ov.append(f'[{last}][{n}:v]overlay[o0]'); last = 'o0'
+    for m, (idx, txt) in enumerate(sorted(j.get('texts', {}).items(), key=lambda kv: int(kv[0]))):
         s, seg = segs[int(idx)]
-        draws.append(f"drawtext=fontfile={font}:text='{esc(txt)}':fontsize=58:fontcolor=white:borderw=6:"
-                     f"bordercolor=black@0.85:x=(w-text_w)/2:y=h*0.16:enable='between(t,{s + 0.2:.2f},{s + seg:.2f})':"
-                     f"alpha='if(lt(t-{s + 0.2:.2f},0.35),(t-{s + 0.2:.2f})/0.35,1)'")
-    vf.append('[vc]' + (','.join(draws) + ',' if draws else '') + 'format=yuv420p[v]')
+        hp = os.path.join(tmp, f'shead{m}.png'); newslook.short_headline(txt, hp, W, H)
+        extra += ['-loop', '1', '-t', f'{total:.2f}', '-i', hp]
+        a0, a1 = s + 0.2, s + seg
+        ov.append(f"[{n + 1 + m}:v]format=rgba,fade=t=in:st={a0:.2f}:d=0.3:alpha=1,"
+                  f"fade=t=out:st={a1 - 0.3:.2f}:d=0.3:alpha=1[h{m}];[{last}][h{m}]overlay=eof_action=pass[o{m + 1}]")
+        last = f'o{m + 1}'
+    vf.append(';'.join(ov) + f';[{last}]format=yuv420p[v]')
+    inputs += extra
+    na = n + 1 + len(j.get('texts', {}))          # first voice input
     ai = []
     for i, (p, d) in enumerate(lines):
         inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
-        ai.append(f'[{n + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
+        ai.append(f'[{na + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
     ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
     ai.append(f"anoisesrc=color=brown:amplitude=0.6:duration={total:.2f}:sample_rate=44100,lowpass=f=500,highpass=f=60,"
               f"volume='0.07+0.03*sin(2*PI*t/6)':eval=frame,afade=t=in:d=1.2,afade=t=out:st={total - 1.2:.2f}:d=1.2[wind]")
