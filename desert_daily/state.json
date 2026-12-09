@@ -27,7 +27,8 @@
     }
   ],
   "long_done": [
-    "L1-desert-to-farm"
+    "L1-desert-to-farm",
+    "L2-desert-fruits"
   ],
   "long_log": [
     {
@@ -35,6 +36,12 @@
       "id": "L1-desert-to-farm",
       "title": "How Deserts Are Turned Into Farms (6 Real Methods) 🌵➡️🌾",
       "video": "https://studio.youtube.com/video/UTzNHEqkCbQ/edit"
+    },
+    {
+      "day": "2026-12-09",
+      "id": "L2-desert-fruits",
+      "title": "6 Fruits That Love Desert Heat (And How They Survive) 🌴🍉",
+      "video": "https://studio.youtube.com/video/kAw0a3VNXj4/edit"
     }
   ]
 }
