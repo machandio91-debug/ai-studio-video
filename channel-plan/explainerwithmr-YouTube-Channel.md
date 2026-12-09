@@ -777,3 +777,5 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - **Uploaded:** https://studio.youtube.com/video/tYL_4jOkIH8/edit (private, publish 9 Dec 10 PM PKT)
 - Template `pipelines/tunnel_long/` · `videos/tunnel_long.mp4` (1920×1080, 308.9 s, -14.4 LUFS, final-mp4 contact sheet QA ✅) + thumbnail + `tunnel_long_subtitles_en.srt`
 - Version 1/2: 42 min (uniform Earth) vs ~38 min (Klotz 2015). Mystery: inner core spin (Yang & Song 2023).
+
+**Faisla (9 Dec 2026): Option A** – roz ka Short sirf main (chat) banaunga. Studio Agent ka `explainerwithmr_shorts` band karne ka PR: https://github.com/machandio91-debug/ai-studio-video/pull/9 (merge user karega). 10 Dec ko dono Shorts 8 PM par takra rahe the (Iguana + Agent ka "zero gravity 24 hours" https://youtu.be/3hXgPpGipMA) – user Agent wala Short Studio me 11 Dec ya kisi aur waqt par move karega. Roz ke reminder me ab Studio Agent ki schedule bhi check hoti hai.
