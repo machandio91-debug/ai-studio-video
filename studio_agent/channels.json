@@ -78,7 +78,7 @@
       "publish_time": "20:00"
     },
     "scalescope": {
-      "enabled": true,
+      "enabled": false,
       "handle": "@ScaleScope-l3g",
       "expected_channel_id": "",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
