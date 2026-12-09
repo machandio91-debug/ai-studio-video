@@ -93,7 +93,7 @@ const SC = {
     [S(4), l => { oceanBG(l, 1); seafloor(l, 780); vent(W / 2, 790, 1.3, l); diver(W / 2 + 320, 420, 0.9, l, { wave: true }); txt('?', W / 2 - 360, 420, 140, { col: E.aqua }); }, 's', 0.01]]); },
   question(u, S) { shotsI(u, [
     [0, l => { oceanBG(l, 1); seafloor(l, 820); txt('IS ANYTHING ALIVE?', W / 2, 360, 96, { col: E.ice0, s: 0.9 + 0.1 * pop(l, 0.2) }); }, 'c', 0.008],
-    [S(2), l => { panel(60, 150, 880, 700, () => { oceanBG(l, 1); seafloor(l, 760); vent(W / 2 - 200, 780, 1.4, l); vent(W / 2 + 250, 770, 1.0, l); tubeWorms(W / 2 + 500, 790, 1.4, l); });
+    [S(2), l => { spaceBG(l); panel(60, 150, 880, 700, () => { oceanBG(l, 1); seafloor(l, 760); vent(W / 2 - 200, 780, 1.4, l); vent(W / 2 + 250, 770, 1.0, l); tubeWorms(W / 2 + 500, 790, 1.4, l); });
       panel(980, 150, 880, 700, () => { oceanBG(l, 1); seafloor(l, 760); txt('ZZZ', W / 2, 500, 140, { col: 'rgba(200,220,255,0.4)' }); }, 30);
       label('VERSION 1: ACTIVE VENTS', 500, 920, 40, prog(l, 0.3, 0.4), E.coral, P.white); label('VERSION 2: QUIET FLOOR', 1420, 920, 40, prog(l, S(4) - S(2), 0.4), E.vio1, P.white);
       if (l > S(4) - S(2)) { save(); alpha(0.5); ctx.fillStyle = '#000'; ctx.fillRect(60, 150, 880, 700); restore(); } else if (l > 0.3) { save(); alpha(0.4); ctx.fillStyle = '#000'; ctx.fillRect(980, 150, 880, 700); restore(); } }, 'i', 0.004],

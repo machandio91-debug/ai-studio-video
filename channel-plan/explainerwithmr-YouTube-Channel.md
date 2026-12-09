@@ -768,3 +768,6 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - **Uploaded:** https://studio.youtube.com/video/QBHRUiW-o9I/edit (private, publish 10 Dec 8 PM PKT)
 - Naya look: light cream lab paper, thick ink line-art, emerald/lime/magenta (pehli light-background video).
 - Facts: NPR 6 Dec 2026 – iguana TRIM gene protected human cells in lab vs dengue, yellow fever, West Nile (Science). Lab only; drug idea, not gene therapy.
+
+**QA sabaq (9 Dec 2026):** `render.js still` har frame ko saaf canvas par banata hai, is liye "stale canvas" bug (jis shot me poora background nahi bana, wahan pichhla caption reh jaata hai) stills me nahi dikhta. **Har video ke baad final.mp4 se frames nikaal kar contact sheet dekho**, sirf stills nahi. Har shot ka pehla kaam: poori screen ka background.
+- Europa long (8 Dec, publish ho chuki) me split-screen hisse (~3:22–3:50) me captions aapas me chadh gaye the – user ko bataya.
