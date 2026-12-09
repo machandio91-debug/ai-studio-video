@@ -89,7 +89,7 @@ def unit_tests(tmp):
     check('finance disclaimer added', agent.DISCLAIMER in p['scenes'][-1]['narration'])
     d = agent.build_description(p, cfg['channels']['scalescope'], [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
     check('description has chapters + disclaimer', '0:00 A' in d and '1:15 B' in d and agent.DISCLAIMER in d)
-    sh = cfg['channels']['explainerwithmr_shorts']
+    sh = dict(cfg['channels']['explainerwithmr_shorts'], enabled=True)  # scheduling logic; the channel itself may be disabled in channels.json
     check('Short is due every day', all(agent.due_reason('explainerwithmr_shorts', sh, tue + dt.timedelta(days=i)) is None for i in range(7)))
     check('Shorts use the same channel token', sh['token_secret'] == ch['token_secret'] and sh['aspect'] == '9:16')
     agent.save_state('explainerwithmr_shorts', {'videos': []})
