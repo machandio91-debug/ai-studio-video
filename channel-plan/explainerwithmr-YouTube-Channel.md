@@ -696,7 +696,7 @@ Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact 
 |---|---|---|
 | ✅ 8 Dec | What If You Lived on Mercury? ☿ – "A day there lasts longer than a year." | BepiColombo Mercury orbit me |
 | ✅ 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
-| 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
+| ✅ 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
 | 11 Dec | A Star System That Shouldn't Exist ⭐⭐⭐ – just 28 light-years away | Ajeeb triple-star system |
 | 12 Dec | Why Do Shooting Stars Come Every December? 🌠 – Geminids, rocky asteroid 3200 Phaethon se | Geminids peak 13/14 Dec |
 | 13 Dec | Can 10 Minutes of Exercise Replace a Nap? 🏃 – memory after a sleepless night | Nayi sleep/memory study |
@@ -748,6 +748,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #7 Mercury | navy/purple + orange | space | flat shapes |
 | #8 SN 1181 | navy/purple + coral | space + pavilion | flat shapes |
 | Long #3 Europa | ice blue + violet + aqua + coral | ice / underwater / seafloor | paper-cut layers, iris transitions |
+| #9 Iguana/dengue (Short) | cream paper + emerald/lime/magenta | lab / jungle leaves | thick ink line-art, zoom-in |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -761,3 +762,8 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - **Uploaded:** https://studio.youtube.com/video/kjPojtMonvM/edit (private, publish 8 Dec 10 PM PKT)
 - Template `pipelines/europa_long/` · `videos/europa_long.mp4` (1920×1080, 281.6 s, -14.3 LUFS, stills QA ✅) + thumbnail + `europa_long_subtitles_en.srt`
 - Visual: ice blue + violet + aqua + coral, paper-cut layers, iris/slide transitions, depth gauge, split-screen Version 1/2 – pehli video jo space-only nahi (ice, underwater, seafloor).
+
+### Video #9 – Can a Lizard Help Fight Dengue? (Short, 47 s) – bana 9 Dec, publish 10 Dec 8 PM
+- Template `pipelines/iguana_short/` · `videos/iguana_dengue_short.mp4` (1080×1920, 47 s, -14.4 LUFS, stills QA ✅)
+- Naya look: light cream lab paper, thick ink line-art, emerald/lime/magenta (pehli light-background video).
+- Facts: NPR 6 Dec 2026 – iguana TRIM gene protected human cells in lab vs dengue, yellow fever, West Nile (Science). Lab only; drug idea, not gene therapy.
