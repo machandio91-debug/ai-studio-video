@@ -50,7 +50,7 @@ same_job() {
 import glob, sys
 new = open(glob.glob('work/knew/*.py')[0]).read()
 old = ''.join(open(f).read() for f in glob.glob('work/kpull/*') if f.endswith(('.py', '.ipynb')))
-keys = [l.strip() for l in new.splitlines() if 'prompts' in l]
+keys = [l.strip() for l in new.splitlines() if l.startswith('JOB =')]
 sys.exit(0 if keys and all(k in old for k in keys) else 1)
 PY
 }
