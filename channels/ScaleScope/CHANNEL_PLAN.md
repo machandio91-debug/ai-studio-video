@@ -233,6 +233,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
 | 8 Dec 2026 | Owner: "niche wohi rahe, per har video mein visual unique ho" → section 2d banaya (used formats table, naye formats/themes bank). Subah wala task bhi update kiya |
 | 8 Dec 2026 (subah, auto-run) | #28 Heaviest land animals Short bani, naya style (balance scale + crowd). Upload 10 Dec, YouTube par 10 PM PKT ke liye scheduled (s1Coj-Tt88k). 3 poll images (Hippo / White Rhino / African Elephant) |
