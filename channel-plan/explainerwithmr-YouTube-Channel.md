@@ -774,6 +774,7 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 
 **QA sabaq (9 Dec 2026):** `render.js still` har frame ko saaf canvas par banata hai, is liye "stale canvas" bug (jis shot me poora background nahi bana, wahan pichhla caption reh jaata hai) stills me nahi dikhta. **Har video ke baad final.mp4 se frames nikaal kar contact sheet dekho**, sirf stills nahi. Har shot ka pehla kaam: poori screen ka background.
 - Europa long (8 Dec, publish ho chuki) me split-screen hisse (~3:22–3:50) me captions aapas me chadh gaye the – user ko bataya.
+- **Faisla (9 Dec):** Owner ne kaha Europa video wese hi rahe – remake NAHI karna, dobara mat poochna.
 
 ### Long Video #4 – What If You Dug a Tunnel Through the Earth? (5:09) – publish 9 Dec 10 PM
 - **Uploaded:** https://studio.youtube.com/video/tYL_4jOkIH8/edit (private, publish 9 Dec 10 PM PKT)
