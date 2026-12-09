@@ -37,7 +37,7 @@
       "publish_time": "20:00"
     },
     "explainerwithmr_shorts": {
-      "enabled": true,
+      "enabled": false,
       "format": "short",
       "queue": "explainerwithmr_shorts",
       "_note": "Daily YouTube Short on the same channel as explainerwithmr (same token). Topics: queue/explainerwithmr_shorts.txt",
