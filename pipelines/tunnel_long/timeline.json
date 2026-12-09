@@ -1,0 +1,348 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Imagine you start drilling straight down.",
+    "start": 0.6,
+    "end": 3.288
+   },
+   {
+    "text": "Through the ground beneath your feet, through the center of the Earth, and out the other side.",
+    "start": 3.738,
+    "end": 9.391
+   },
+   {
+    "text": "That's a tunnel almost thirteen thousand kilometers long.",
+    "start": 9.841,
+    "end": 13.511
+   },
+   {
+    "text": "The deepest hole humans have ever drilled is only about twelve kilometers deep.",
+    "start": 13.961,
+    "end": 19.379
+   },
+   {
+    "text": "So what would you pass on the way down?",
+    "start": 19.829,
+    "end": 21.963
+   },
+   {
+    "text": "And if you jumped in, how long would the fall take?",
+    "start": 22.413,
+    "end": 25.698
+   },
+   {
+    "text": "Let's dig through the Earth, layer by layer.",
+    "start": 26.148,
+    "end": 28.921
+   },
+   {
+    "text": "Some of this is solid science, and some of it is still a mystery.",
+    "start": 29.371,
+    "end": 33.723
+   },
+   {
+    "text": "We'll tell you which is which.",
+    "start": 34.173,
+    "end": 35.987
+   }
+  ],
+  "dur": 37.837
+ },
+ {
+  "key": "crust",
+  "title": "The Crust",
+  "start": 37.836666666666666,
+  "sents": [
+   {
+    "text": "First, the crust.",
+    "start": 0.6,
+    "end": 1.944
+   },
+   {
+    "text": "It's the thin, rocky skin we live on.",
+    "start": 2.394,
+    "end": 4.911
+   },
+   {
+    "text": "Under the oceans it's only about five to ten kilometers thick.",
+    "start": 5.361,
+    "end": 9.841
+   },
+   {
+    "text": "Under the continents, it can reach around seventy kilometers.",
+    "start": 10.291,
+    "end": 14.494
+   },
+   {
+    "text": "Compared to the whole planet, that's thinner than the skin of an apple.",
+    "start": 14.944,
+    "end": 19.04
+   },
+   {
+    "text": "In 1970, scientists in the Soviet Union started drilling the Kola Superdeep Borehole.",
+    "start": 19.49,
+    "end": 26.359
+   },
+   {
+    "text": "After about twenty years, they reached just over twelve kilometers.",
+    "start": 26.809,
+    "end": 31.289
+   },
+   {
+    "text": "At the bottom, the rock was around one hundred and eighty degrees Celsius, so hot it behaved almost like plastic.",
+    "start": 31.739,
+    "end": 39.441
+   },
+   {
+    "text": "They had to stop.",
+    "start": 39.891,
+    "end": 41.32
+   },
+   {
+    "text": "And they hadn't even made it through the crust.",
+    "start": 41.77,
+    "end": 44.266
+   }
+  ],
+  "dur": 46.116
+ },
+ {
+  "key": "mantle",
+  "title": "The Mantle",
+  "start": 83.9526666666667,
+  "sents": [
+   {
+    "text": "Below the crust is the mantle, a layer about two thousand nine hundred kilometers thick.",
+    "start": 0.6,
+    "end": 6.595
+   },
+   {
+    "text": "It's made of hot rock, and here's the strange part.",
+    "start": 7.045,
+    "end": 10.586
+   },
+   {
+    "text": "It's solid, yet over millions of years it slowly flows, like an incredibly thick putty.",
+    "start": 11.036,
+    "end": 17.137
+   },
+   {
+    "text": "It moves only a few centimeters per year, about as fast as your fingernails grow.",
+    "start": 17.587,
+    "end": 23.241
+   },
+   {
+    "text": "But that slow flow is powerful enough to push continents around, build mountains, and feed volcanoes.",
+    "start": 23.691,
+    "end": 30.56
+   },
+   {
+    "text": "The deeper you go, the hotter and more squeezed everything gets.",
+    "start": 31.01,
+    "end": 35.042
+   }
+  ],
+  "dur": 36.892
+ },
+ {
+  "key": "outer",
+  "title": "The Outer Core",
+  "start": 120.8446666666667,
+  "sents": [
+   {
+    "text": "About two thousand nine hundred kilometers down, the rock ends, and you hit an ocean of liquid metal.",
+    "start": 0.6,
+    "end": 7.704
+   },
+   {
+    "text": "This is the outer core, mostly molten iron and nickel, at around four to five thousand degrees Celsius.",
+    "start": 8.154,
+    "end": 15.621
+   },
+   {
+    "text": "This metal ocean is constantly churning.",
+    "start": 16.071,
+    "end": 18.929
+   },
+   {
+    "text": "And as it moves, it creates electric currents that generate Earth's magnetic field, the invisible shield that protects us from the solar wind.",
+    "start": 19.379,
+    "end": 29.342
+   }
+  ],
+  "dur": 31.192
+ },
+ {
+  "key": "inner",
+  "title": "The Inner Core",
+  "start": 152.03666666666666,
+  "sents": [
+   {
+    "text": "Five thousand one hundred kilometers down, you reach the very heart of the planet.",
+    "start": 0.6,
+    "end": 5.976
+   },
+   {
+    "text": "The inner core is a solid ball of iron, about two thousand four hundred kilometers wide, roughly two thirds the size of our Moon.",
+    "start": 6.426,
+    "end": 15.834
+   },
+   {
+    "text": "And it's incredibly hot, over five thousand degrees, about as hot as the surface of the Sun.",
+    "start": 16.284,
+    "end": 22.94
+   },
+   {
+    "text": "So why isn't it liquid?",
+    "start": 23.39,
+    "end": 25.267
+   },
+   {
+    "text": "Pressure.",
+    "start": 25.717,
+    "end": 26.571
+   },
+   {
+    "text": "Down here, the pressure is more than three million times the air pressure at the surface.",
+    "start": 27.021,
+    "end": 32.29
+   },
+   {
+    "text": "It squeezes the iron so hard it stays solid.",
+    "start": 32.74,
+    "end": 36.068
+   },
+   {
+    "text": "Nobody has ever seen it.",
+    "start": 36.518,
+    "end": 38.203
+   },
+   {
+    "text": "We only know it exists because of earthquake waves.",
+    "start": 38.653,
+    "end": 42.173
+   },
+   {
+    "text": "In 1936, a Danish scientist named Inge Lehmann noticed that some waves were bouncing off something solid deep inside.",
+    "start": 42.623,
+    "end": 52.074
+   },
+   {
+    "text": "And there's still a mystery here.",
+    "start": 52.524,
+    "end": 54.444
+   },
+   {
+    "text": "A study in 2023 suggested the inner core's spin, compared to the rest of the planet, may have paused and started to reverse.",
+    "start": 54.894,
+    "end": 64.643
+   },
+   {
+    "text": "Other scientists disagree, and the debate is still going.",
+    "start": 65.093,
+    "end": 69.061
+   }
+  ],
+  "dur": 70.911
+ },
+ {
+  "key": "fall",
+  "title": "The Big Jump",
+  "start": 222.94799999999984,
+  "sents": [
+   {
+    "text": "Now, the fun part.",
+    "start": 0.6,
+    "end": 2.136
+   },
+   {
+    "text": "Imagine the tunnel is finished, with no air inside, and somehow it doesn't melt.",
+    "start": 2.586,
+    "end": 7.962
+   },
+   {
+    "text": "You jump in.",
+    "start": 8.412,
+    "end": 9.628
+   },
+   {
+    "text": "Gravity pulls you down faster and faster until you shoot through the center at around eight kilometers per second.",
+    "start": 10.078,
+    "end": 17.438
+   },
+   {
+    "text": "Then you slow down, and arrive on the other side just as you come to a stop.",
+    "start": 17.888,
+    "end": 22.965
+   },
+   {
+    "text": "So how long does the trip take?",
+    "start": 23.415,
+    "end": 25.655
+   },
+   {
+    "text": "Version one: the classic answer, using a perfectly even Earth, is about forty two minutes.",
+    "start": 26.105,
+    "end": 32.463
+   },
+   {
+    "text": "Version two: in 2015, a physicist named Alexander Klotz redid the math using the real way Earth's density changes with depth.",
+    "start": 32.913,
+    "end": 43.558
+   },
+   {
+    "text": "His answer was about thirty eight minutes.",
+    "start": 44.008,
+    "end": 46.589
+   },
+   {
+    "text": "Because Earth is densest near the center, you speed up faster and arrive a little sooner.",
+    "start": 47.039,
+    "end": 52.693
+   }
+  ],
+  "dur": 54.543
+ },
+ {
+  "key": "end",
+  "title": "Why It Matters",
+  "start": 277.49066666666636,
+  "sents": [
+   {
+    "text": "Of course, nobody can really dig this tunnel.",
+    "start": 0.6,
+    "end": 3.523
+   },
+   {
+    "text": "We've barely scratched the skin of our own planet.",
+    "start": 3.973,
+    "end": 6.874
+   },
+   {
+    "text": "Almost everything we know about Earth's interior comes from listening to earthquakes.",
+    "start": 7.324,
+    "end": 12.743
+   },
+   {
+    "text": "So here's my question for you.",
+    "start": 13.193,
+    "end": 15.241
+   },
+   {
+    "text": "If we could drill as deep as we want, where should we drill next: on Mars, or on the Moon?",
+    "start": 15.691,
+    "end": 21.664
+   },
+   {
+    "text": "Tell us in the comments, and subscribe to Explainer With MR for more journeys into the unknown.",
+    "start": 22.114,
+    "end": 28.493
+   }
+  ],
+  "dur": 30.343
+ }
+]
