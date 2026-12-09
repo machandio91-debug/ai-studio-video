@@ -123,6 +123,19 @@ Video ke baad is table mein nayi row zaroor add karo.
 - #31 Strongest for their size → 📦 Stack tower (weights), **chalkboard / gym** theme
 - #20 Biggest snakes → 🎢 Side-scroll (lambaai), **jungle green** theme. Disputed numbers par "~ est."
 
+## 2e. News-desk template + thumbnail (owner ka rule, 9 Dec 2026)
+
+> **Owner:** "Fox News jaisa thumbnail aur template har video mein, apna banaya hua."
+> Hum sirf TV-news ka **genre** lete hain (navy + laal banner, ticker, bada headline). Fox ya kisi network ka naam, logo, rang-combo ya exact layout NAHI. "BREAKING", "LIVE", "NEWS ALERT" kabhi nahi likhna, kyunke hum news channel nahi hain (dekhne walon ko dhoka hoga).
+
+- Tool: `tools/ss_news.py`
+  - `news_wrap(frame_at, ticker)`: har frame par upar ScaleScope bar (apna globe + ruler logo, laal "SIZE CHECK" tag) aur neeche chalta ticker (laal "COMPARED" label + video ke facts).
+  - `thumbnail(out_jpg, top, big_lines, icons)`: 1080x1920, icons "VS" ke saath, laal tag line, bada headline (aakhri line peeli).
+- Har video: render se pehle `frame_at = news_wrap(frame_at, "<FACT 1>   •   <FACT 2>   •   ...")`. Ticker mein sirf video ke checked numbers.
+- Video ka khud ka title y≈320 par rehta hai; bar 130–222 aur ticker 1522–1592 par hain. Footnote 1500 ke upar rakho.
+- `thumbnail.jpg` ready folder mein jata hai (upload_ready khud lagata hai). Custom thumbnail ke liye channel phone-verified hona chahiye. Shorts feed mein YouTube kabhi kabhi apna frame dikhata hai, is liye cover frame (0.8s) bhi isi look mein hai.
+- Pehli video jis mein ye laga: #31 (10 Dec subah). 10 aur 11 Dec wali videos pehle hi upload ho chuki thin.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -233,6 +246,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
 | 8 Dec 2026 | Owner: "niche wohi rahe, per har video mein visual unique ho" → section 2d banaya (used formats table, naye formats/themes bank). Subah wala task bhi update kiya |
