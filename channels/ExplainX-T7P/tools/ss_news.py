@@ -100,3 +100,14 @@ def thumbnail(out, top, big, icons=(), tag="SIZE CHECK", bg=None):
     paste(img, bt, W / 2, 1345, min(1.0, (W - 60) / bt.width, 300 / bt.height))
     img.convert("RGB").save(out, quality=92)
     return out
+
+
+def with_cover(frame_at, cover_path, hold=0.5):
+    """Shorts: the cover (thumbnail) is shown for the first `hold` seconds, then the video starts.
+    In the YouTube app the owner picks this first frame as the Short's cover. Render DUR + hold seconds."""
+    cov = Image.open(cover_path).convert("RGB").resize((W, H))
+    def f(t):
+        if t < hold:
+            return cov
+        return frame_at(t - hold)
+    return f

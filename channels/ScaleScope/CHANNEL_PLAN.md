@@ -134,6 +134,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 - Har video: render se pehle `frame_at = news_wrap(frame_at, "<FACT 1>   •   <FACT 2>   •   ...")`. Ticker mein sirf video ke checked numbers.
 - Video ka khud ka title y≈320 par rehta hai; bar 130–222 aur ticker 1522–1592 par hain. Footnote 1500 ke upar rakho.
 - `thumbnail.jpg` ready folder mein jata hai (upload_ready khud lagata hai). Custom thumbnail ke liye channel phone-verified hona chahiye. Shorts feed mein YouTube kabhi kabhi apna frame dikhata hai, is liye cover frame (0.8s) bhi isi look mein hai.
+- **Shorts cover (owner, 9 Dec):** Shorts feed custom thumbnail nahi dikhata, is liye thumbnail video ke **pehle 0.5 second** mein cover ban kar aata hai: `frame_at = with_cover(news_wrap(frame_at, ...), "<dir>/thumbnail.jpg")` aur render `DUR + 0.5`. Cover headline hi hook hai (sawal). Owner YouTube app mein Edit → Cover se pehla frame chunta hai. Music/cuts ko 0.5s aage shift karo.
 - Pehli video jis mein ye laga: #31 (10 Dec subah). 10 aur 11 Dec wali videos pehle hi upload ho chuki thin.
 
 ## 3. Schedule
