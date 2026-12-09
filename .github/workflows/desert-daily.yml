@@ -68,6 +68,8 @@ jobs:
           DAY=$(TZ=Asia/Karachi date +%F)
           if [ "${{ github.event_name }}" = schedule ] && grep -q "\"date\": \"$DAY\"" desert_daily/state.json; then
             echo "Today's video is already uploaded: skipping"; echo "id=SKIP" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = schedule ] && [ "$(TZ=Asia/Karachi date +%-H)" -ge 17 ]; then
+            echo "GitHub started this scheduled run too late (after 5 PM PKT): skipping"; echo "id=SKIP" >> "$GITHUB_OUTPUT"
           else
             echo "id=$(python desert_daily/daily.py next)" >> "$GITHUB_OUTPUT"
           fi
@@ -132,6 +134,9 @@ jobs:
           DUE=$(python desert_daily/long.py due "$DAY")
           if [ "$MODE" = skip ]; then DUE=no; fi
           if [ "$MODE" = force ]; then DUE=yes; fi
+          if [ "${{ github.event_name }}" = schedule ] && [ "$(TZ=Asia/Karachi date +%-H)" -ge 17 ]; then
+            echo "GitHub started this scheduled run too late (after 5 PM PKT): no long video"; DUE=no
+          fi
           if [ "$DUE" = yes ] && [ "$MODE" != force ] && grep -q "\"day\": \"$DAY\"" desert_daily/state.json; then
             echo "Today's long video is already uploaded"; DUE=no
           fi
