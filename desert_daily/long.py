@@ -148,6 +148,13 @@ def cmd_build(shot_dir, out):
     tmp = os.path.join(WORK, 'lbuild'); os.makedirs(tmp, exist_ok=True)
     k = Kokoro(*daily.kokoro_paths())
     font = next(f for f in daily.FONT_CANDIDATES if os.path.exists(f))
+    import newslook
+    badge_p, bar_p, lab_p = (os.path.join(tmp, n) for n in ('badge.png', 'tbar.png', 'tlabel.png'))
+    newslook.corner_badge(badge_p); lab_w = newslook.ticker_bar(bar_p, lab_p, W, H)
+    tick = os.path.join(tmp, 'ticker.txt')
+    with open(tick, 'w') as f:
+        f.write('   •   '.join(sec['title'] for sec in j['sections']) + '   •   New desert farming reports every day   •   ')
+    SPEED = 140                                        # ticker pixels per second, continuous across parts
     parts, total, last_sec = [], 0.0, -1
     for n, (si, text, _, kind) in enumerate(shots(j)):
         a, sr = k.create(text, voice=j.get('voice', 'am_michael'), speed=0.95, lang='en-us')
@@ -171,16 +178,26 @@ def cmd_build(shot_dir, out):
                  f"crop={W}:{H},tpad=stop_mode=clone:stop_duration={seg:.3f}")
             vin = ['-i', src]
         v += ",setsar=1"
+        extra, ov = [], ''
+        v += f",trim=duration={seg:.3f}[base]"
+        ov = (f"[base][2:v]overlay=W-w-40:36[b1];[b1][3:v]overlay[b2];"
+              f"[b2]drawtext=fontfile={newslook.OSWALD}:textfile={tick}:fontsize=34:fontcolor=white:y=h-50:"
+              f"x={lab_w + 20}+w-mod((t+{total:.3f})*{SPEED}\\,text_w+w)[b3];[b3][4:v]overlay[b4]")
+        extra = ['-i', badge_p, '-i', bar_p, '-i', lab_p]
         if chapter or n == 0:
-            title = daily.esc(j['sections'][si]['title'])
-            v += (f",drawbox=x=0:y=ih-210:w=iw:h=120:color=black@0.45:t=fill:enable='lt(t,3.6)',"
-                  f"drawtext=fontfile={font}:text='{title}':fontsize=64:fontcolor=white:x=80:y=h-185:"
-                  f"enable='lt(t,3.6)':alpha='if(lt(t,0.4),t/0.4,if(gt(t,3.2),(3.6-t)/0.4,1))'")
-        v += f",trim=duration={seg:.3f},format=yuv420p"
+            lt = os.path.join(tmp, f'lt{n:03d}.png')
+            newslook.lower_third(j['sections'][si]['title'], lt, W, H)
+            extra += ['-loop', '1', '-t', f'{seg:.3f}', '-i', lt]
+            ov += (f";[5:v]format=rgba,fade=t=in:st=0.3:d=0.4:alpha=1,fade=t=out:st=4.6:d=0.4:alpha=1[lt];"
+                   f"[b4][lt]overlay=x='if(lt(t,0.3),-200,-200*max(0,1-(t-0.3)/0.4))':eof_action=pass[b5]")
+            last = 'b5'
+        else:
+            last = 'b4'
+        v_final = ov + f";[{last}]format=yuv420p"
         ms = int(lead * 1000)
         part = os.path.join(tmp, f'p{n:03d}.mp4')
-        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + vin + ['-i', wav, '-filter_complex',
-             f'[0:v]{v}[v];[1:a]aresample=44100,adelay={ms}|{ms},apad,atrim=duration={seg:.3f},'
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + vin + ['-i', wav] + extra + ['-filter_complex',
+             f'[0:v]{v};{v_final}[v];[1:a]aresample=44100,adelay={ms}|{ms},apad,atrim=duration={seg:.3f},'
              f'aformat=channel_layouts=stereo[a]', '-map', '[v]', '-map', '[a]', '-t', f'{seg:.3f}',
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', str(FPS), '-c:a', 'pcm_s16le', part])
         parts.append(part); total += seg
@@ -254,16 +271,21 @@ def music_bed(j, seconds, tmp):
 
 
 def cmd_thumb(shot_dir, out):
-    j = current()
-    n = j.get('thumb_shot', 0); kind = shots(j)[n][3]
-    src = os.path.join(shot_dir, f'shot{n:03d}.' + ('png' if kind == 'img' else 'mp4'))
-    font = next(f for f in daily.FONT_CANDIDATES if os.path.exists(f))
-    txt = daily.esc(j['thumb_text'])
-    run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + (['-ss', '1.5'] if kind != 'img' else []) + ['-i', src,
-         '-frames:v', '1', '-vf',
-         f"scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=saturation=1.25:contrast=1.08,"
-         f"drawtext=fontfile={font}:text='{txt}':fontsize=128:fontcolor=yellow:borderw=10:bordercolor=black:"
-         f"x=(w-text_w)/2:y=h-text_h-70", '-q:v', '2', out])
+    """News-desk thumbnail (desert_daily/newslook.py): main shot + framed inset + red tag + navy headline band."""
+    import newslook
+    j = current(); sh = shots(j)
+    tmp = os.path.join(WORK, 'thumb'); os.makedirs(tmp, exist_ok=True)
+
+    def still(n, dst):
+        kind = sh[n][3]
+        src = os.path.join(shot_dir, f'shot{n:03d}.' + ('png' if kind == 'img' else 'mp4'))
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + (['-ss', '1.5'] if kind != 'img' else []) +
+            ['-i', src, '-frames:v', '1', '-q:v', '2', dst])
+        return dst
+    main = j.get('thumb_shot', 0)
+    inset = j.get('thumb_inset', len(sh) // 2 if len(sh) // 2 != main else main + 1)
+    newslook.thumbnail(still(main, os.path.join(tmp, 'main.jpg')), still(inset, os.path.join(tmp, 'inset.jpg')),
+                       j.get('thumb_headline', j['thumb_text']), out)
 
 
 # ------------------------------------------------------------------ ready / done
