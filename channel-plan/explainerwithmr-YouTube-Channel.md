@@ -782,3 +782,10 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - Version 1/2: 42 min (uniform Earth) vs ~38 min (Klotz 2015). Mystery: inner core spin (Yang & Song 2023).
 
 **Faisla (9 Dec 2026): Option A** – roz ka Short sirf main (chat) banaunga. Studio Agent ka `explainerwithmr_shorts` band karne ka PR: https://github.com/machandio91-debug/ai-studio-video/pull/9 (merge user karega). 10 Dec ko dono Shorts 8 PM par takra rahe the (Iguana + Agent ka "zero gravity 24 hours" https://youtu.be/3hXgPpGipMA) – user Agent wala Short Studio me 11 Dec ya kisi aur waqt par move karega. Roz ke reminder me ab Studio Agent ki schedule bhi check hoti hai.
+
+## THUMBNAIL RULE (10 Dec 2026, owner ne "Han" kaha) – "SCIENCE ALERT" news-style
+- Har **long video thumbnail** (1920×1080) aur har **Short cover** (1080×1920, `ready/<x>_short/thumbnail.jpg`) ab `channel-plan/tools/alert_style.js` ka `alertFrame(ctx, W, H, {top, big, big2?, banner, side})` use karegi.
+- Examples: `pipelines/tunnel_long/thumb_alert.js` (long), `pipelines/iguana_short/thumb_alert.js` (Short cover). Page me `addScriptTag` se alert_style.js daalo, pehle video ka apna hero art draw karo, phir alertFrame.
+- Look: SCIENCE (peela) + ALERT (laal) badge, bade safed + peele CAPS alfaaz mote kaale border ke saath, neeche laal patti me ek SAWAL, laal frame. Long me banner bottom-right YouTube time badge se bacha hua.
+- Sirf thumbnail/cover badla hai – **video ka style wohi** (unique visuals rule qaim).
+- KABHI NAHI: Fox News ya kisi channel/network ka naam, logo, badge; "LIVE"/"BREAKING NEWS" jhoota daawa; "NASA SHOCKED" jaisi jhooti baat. Banner ka sawal video me jawab paaye.
