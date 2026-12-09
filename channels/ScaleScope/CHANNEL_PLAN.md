@@ -188,7 +188,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
 | 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/s1Coj-Tt88k/edit. `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
-| 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | ✅ Video + post bani (9 Dec subah), upload **11 Dec**, scheduled 10 PM PKT: VIDEO_LINK. `tools/ss_tallest.py` (blueprint height chart + elevator; giraffe, ostrich, bus khud banaye) |
+| 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | ✅ Video + post bani (9 Dec subah), upload **11 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/ZYbIHmOQaG8/edit. `tools/ss_tallest.py` (blueprint height chart + elevator; giraffe, ostrich, bus khud banaye) |
 | 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
 
 > **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
