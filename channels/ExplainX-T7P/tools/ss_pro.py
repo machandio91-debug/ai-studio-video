@@ -2,7 +2,7 @@
 - voiceover from frame 0 (Kokoro, Apache-2.0, free), punchy, no dead air
 - the video opens on the payoff claim, then proves it fast (a new item every ~2 s)
 - each spoken line drives a segment of an existing frame_at timeline (time-remapped to the voice)
-- word-by-word caption in the lower-middle, whoosh on every new item, music ducked under the voice
+- word-by-word caption, whoosh on every new item, our own music (music.py) clearly audible under the voice
 Usage from a video script:
     lines = [(text, src_t0, src_t1), ...]
     vo = tts(lines_text, B)                 # -> list of (start, dur) per line, writes B/voice.wav
@@ -95,7 +95,7 @@ def captions(frame_at, texts, spans, y=1200, size=74):
 
 
 def mix(B, total, spans, music_wav, out_wav):
-    """Voice on top, music ducked to ~25% while speaking, whoosh at each line start."""
+    """Voice on top of OUR music (music.py), music only lightly ducked so it stays clearly heard (owner, 10 Dec), whoosh at each line start."""
     import soundfile as sf
     R = 48000; n = int(total * R); tt = np.arange(n) / R
     v, vsr = sf.read(f"{B}/voice.wav")
@@ -107,13 +107,13 @@ def mix(B, total, spans, music_wav, out_wav):
     m *= 0.6 / max(1e-9, np.abs(m).max())
     env = np.abs(voice)
     k = int(0.15 * R); env = np.convolve(env, np.ones(k) / k, "same")
-    duck = 1 - 0.7 * np.clip(env / 0.05, 0, 1)
+    duck = 1 - 0.35 * np.clip(env / 0.05, 0, 1)
     rng = np.random.default_rng(7); sfx = np.zeros(n)
     for s, _ in spans[1:]:
         a = int(max(0, s - 0.18) * R); L = int(0.35 * R); x = np.arange(L) / L
         noise = rng.standard_normal(L)
         w = np.convolve(noise, np.ones(30) / 30, "same") * np.sin(np.pi * x) ** 2 * 0.22
         sfx[a:a + L] += w[:max(0, min(L, n - a))]
-    outm = voice + m * duck * 0.55 + sfx
+    outm = voice + m * duck * 1.0 + sfx
     outm = np.stack([outm, outm], 1) * 0.9 / max(1e-9, np.abs(outm).max())
     sf.write(out_wav, outm, R)
