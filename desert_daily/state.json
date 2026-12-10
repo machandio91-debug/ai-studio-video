@@ -35,7 +35,8 @@
   ],
   "long_done": [
     "L1-desert-to-farm",
-    "L2-desert-fruits"
+    "L2-desert-fruits",
+    "L3-sea-of-plastic"
   ],
   "long_log": [
     {
@@ -49,6 +50,12 @@
       "id": "L2-desert-fruits",
       "title": "6 Fruits That Love Desert Heat (And How They Survive) 🌴🍉",
       "video": "https://studio.youtube.com/video/kAw0a3VNXj4/edit"
+    },
+    {
+      "day": "2026-12-10",
+      "id": "L3-sea-of-plastic",
+      "title": "Europe's Sea of Plastic: How a Desert Feeds a Continent 🍅🌍",
+      "video": "https://studio.youtube.com/video/aUMulwHfSZ4/edit"
     }
   ]
 }
