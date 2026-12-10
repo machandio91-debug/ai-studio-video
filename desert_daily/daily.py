@@ -221,17 +221,30 @@ def publish_time(date):
     return max(want, soon).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
-def cmd_ready(video, date):
+def cmd_ready(video, date, clip_dir=None):
     import shutil
     j = current_job()
     folder = os.path.join(ROOT, 'ready', f'desert-{j["id"]}')
     os.makedirs(folder, exist_ok=True)
     shutil.copy(video, os.path.join(folder, 'video.mp4'))
+    if clip_dir:
+        cmd_cover(clip_dir, os.path.join(folder, 'thumbnail.jpg'))
     save(os.path.join(folder, 'info.json'), {
         'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
         'tags': j['tags'], 'ai_disclosure': True,
         'publish_at': publish_time(date)})          # 8 PM Pakistan time; stays private until then
     print(f'ready/desert-{j["id"]}')
+
+
+def cmd_cover(clip_dir, out):
+    """News-desk 9:16 cover (desert_daily/newslook.py) from a clean clip frame (no on-screen text)."""
+    import newslook
+    j = current_job()
+    n = j.get('cover_clip', 5)
+    still = os.path.join(WORK, 'cover.jpg')
+    run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', '2', '-i', os.path.join(clip_dir, f'clip{n}.mp4'),
+         '-frames:v', '1', '-q:v', '2', still])
+    newslook.short_cover(still, j.get('cover_text', j['title']), out)
 
 
 def cmd_done(date='', video_url=''):
@@ -246,5 +259,5 @@ def cmd_done(date='', video_url=''):
 if __name__ == '__main__':
     a = sys.argv[1:]
     {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2], *(a[3:4])), 'dummy-clips': lambda: cmd_dummy(a[1]),
-     'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2]),
+     'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2], *(a[3:4])), 'cover': lambda: cmd_cover(a[1], a[2]),
      'done': lambda: cmd_done(*(a[1:3])), 'check': lambda: cmd_check(a[1])}[a[0]]()
