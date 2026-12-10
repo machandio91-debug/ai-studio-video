@@ -752,6 +752,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #3 Europa | ice blue + violet + aqua + coral | ice / underwater / seafloor | paper-cut layers, iris transitions |
 | #9 Iguana/dengue (Short) | cream paper + emerald/lime/magenta | lab / jungle leaves | thick ink line-art, zoom-in |
 | Long #4 Tunnel | terracotta + gold + charcoal + teal | Earth interior / rock strata | geometric strata + halftone dots, drop-wipe |
+| Long #5 Jupiter | navy/plum + cream/sand/rust bands + gold | Jupiter cloud decks, hydrogen sea, core | ART-DECO poster rays + linocut hatching, venetian-blind transitions, depth column HUD |
 | #10 Geminids (Short) | pine-green night + snow teal + amber/ember | winter hills + pines, Sun orbit, Earth horizon | LOW-POLY triangle facets, meteor-streak wipe |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
@@ -797,3 +798,9 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - Naya look: low-poly triangle facets, pine-green winter night + snow + amber meteors, meteor-streak wipe transition.
 - Facts: peak night 13–14 Dec 2026, thin crescent Moon sets early (Space.com, EarthSky); ZHR ~120, up to 100–150/hr ideal (AMS via EarthSky); parent 3200 Phaethon ~5 km, perihelion inside Mercury orbit, >700 °C; ~35 km/s.
 - 11 Dec slot = agent ka zero-gravity Short (owner ne move kiya).
+
+### Long Video #5 – What If You Fell Into Jupiter? (5:39) – publish 10 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/pX0lJPDuDKE/edit (private, publish 10 Dec 10 PM PKT) + SCIENCE ALERT thumbnail (pehli long)
+- Template `pipelines/jupiter_long/` · `videos/jupiter_long.mp4` (1920×1080, 338.9 s, -14.8 LUFS, stills + final-mp4 QA ✅) + thumbnail + `jupiter_long_subtitles_en.srt`
+- Visual: art-deco sunburst + linocut hatch, cream/rust/plum bands, deco data boxes + depth column, venetian-blind transitions.
+- Facts: Galileo probe 7 Dec 1995, ~58 min, ~23 bar, ~152 °C, ~150 km (NASA); dilute core Wahl 2017 (Juno); giant impact Liu 2019 (Nature).
