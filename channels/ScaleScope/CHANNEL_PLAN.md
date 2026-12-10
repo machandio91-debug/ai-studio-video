@@ -102,6 +102,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 28 | Heaviest | Balance scale (taraazu) + crowd | Purple + orange glow | Scale toot gaya, ~700 log |
 | 30 | Tallest animals | Elevator + height chart (har square = 1 ft) | Blueprint (neela grid, safed lines) | Giraffe ki gardan akeli ~6 ft, aap se lambi |
 | 29 | Biggest eyes | Paper cut-out: aankhein kaghaz ke suraakhon se jhaankti hain + peela inch tape | Cream paper / craft | Basketball lurhak kar aata hai: squid ki aankh us se badi |
+| 31 | Strongest for size | Chalk "stack towers" (1 block = 1 body weight), beetle ka tower itna lamba ke board zoom-out ho jata hai | Chalkboard / gym (gehra hara, chalk) | Beetle #1 lagta hai, phir 1 mm ka mite jeet jata hai (crown) |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -120,7 +121,6 @@ Video ke baad is table mein nayi row zaroor add karo.
 **Themes (look) ka bank:** blueprint (neela grid + safed lines), chalkboard, neon sign, paper cut-out (halka background, saaye), retro pixel, sunset gradient, underwater, desert / savanna, ice / snow. Ek theme lagatar do videos mein nahi.
 
 **Agle ideas ke liye suggested format (badal sakte ho, par table se alag ho):**
-- #31 Strongest for their size → 📦 Stack tower (weights), **chalkboard / gym** theme
 - #20 Biggest snakes → 🎢 Side-scroll (lambaai), **jungle green** theme. Disputed numbers par "~ est."
 
 ## 2e. News-desk template + thumbnail (owner ka rule, 9 Dec 2026)
@@ -237,11 +237,13 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 | 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/s1Coj-Tt88k/edit. `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
 | 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | ✅ Video + post bani (10 Dec subah), upload **12 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/yuL2qOpbrYs/edit → **PRO v2 (10 Dec) https://studio.youtube.com/video/qLWLxVhoXx8/edit**, purani owner delete karega. `tools/ss_eyes.py` (paper cut-out holes + inch tape; pehli video news template + cover ke saath) |
 | 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | ✅ Video + post bani (9 Dec subah), upload **11 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/ZYbIHmOQaG8/edit → **PRO v2 (10 Dec) https://studio.youtube.com/video/2QVTkZhfH2Y/edit**, purani owner delete karega. `tools/ss_tallest.py` (blueprint height chart + elevator; giraffe, ostrich, bus khud banaye) |
-| 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
+| 31 | 🐜 Strongest for their size (human → ant → dung beetle → moss mite) | ✅ Video + post bani (10 Dec raat, owner ki request), upload **13 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/m78Nc7y0Ny8/edit. `tools/ss_strength.py` + `ss_strength_pro.py` (pehli video jo shuru se PRO formula pe bani) |
 
 > **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
 
 ## 4b. Data sources
+
+**#31 Strongest for size:** Dung beetle *Onthophagus taurus* pulls 1,141x its body weight (Knell & Simmons, Proc. R. Soc. B 2004; QMUL press release, Scientific American). Moss mite *Archegozetes longisetosus* ~1,180x (Heethoff & Koerner, J. Exp. Biol. 2007; Wikipedia) — study khud kehti hai doosri species zyada ho sakti hain, is liye "strongest animal" nahi kaha, sirf in 4 mein jeet. Leafcutter ant: lab mein max ~8.8x (J. Exp. Biol. 2019, *Atta cephalotes*); popular "50x" naapa hua nahi, is liye "~9x". Human: world-record deadlift ~501 kg ≈ ~2.5x lifter ka wazan (est.). "100 tons" = 175 lb × 1,141 ≈ 199,700 lb ≈ 100 US tons.
 
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
@@ -288,6 +290,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 10 Dec 2026 (audit) | Owner ne poocha views kyun nahi. vidIQ audit: pehli 2 Shorts ~1.2K, baaqi 4–46, 0 subs. Asal wajah: static pehla second + payoff akhir mein + generic titles. Section 2f bana, `hook_open` tool, #30/#29 ke v2 (payoff pehle) `ready/scalescope_tallest_v2`, `ready/scalescope_eyes_v2` tayyar. Purani 0.5s cover rule band. |
 | 10 Dec 2026 (pro) | Owner: "bare youtubers jaisa kaam, result aana chahiye". 3 viral Shorts ka scene-by-scene analysis, section 2g bana, `ss_pro.py` (voiceover + captions + re-time + duck mix). #30 Tallest (16 s) aur #29 Eyes (12.7 s) ke pro versions `ready/*_v2` mein. Purane scheduled versions owner delete kare to v2 upload. |
 | 10 Dec 2026 (pro upload) | Owner ki ijazat se dono PRO v2 scheduled upload: Giraffe 11 Dec 10 PM (2QVTkZhfH2Y), Eyes 12 Dec 10 PM (qLWLxVhoXx8). Owner purani ZYbIHmOQaG8 aur yuL2qOpbrYs delete karega. |
+| 10 Dec 2026 (raat) | Owner: "13 ka short bhi bana kar upload kar do". #31 Strongest for size PRO formula pe bani (21.6 s, voiceover, chalk towers + zoom-out, mite khud draw kiya). Upload 13 Dec 10 PM PKT (m78Nc7y0Ny8). Poll: Leafcutter Ant / Dung Beetle / Moss Mite. Agla subah wala run 14 Dec ke liye #20 (snakes) banaye. |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
