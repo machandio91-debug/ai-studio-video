@@ -104,7 +104,7 @@ jobs:
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
         run: |
           DAY=$(TZ=Asia/Karachi date +%F)
-          python desert_daily/daily.py ready work/final.mp4 "$DAY"
+          python desert_daily/daily.py ready work/final.mp4 "$DAY" work/clips
           python studio_agent/upload_ready.py "ready/desert-${{ steps.job.outputs.id }}" | tee work/upload.log
           URL=$(grep -o 'https://studio.youtube.com/video/[^ ]*' work/upload.log | head -1)
           python desert_daily/daily.py done "$DAY" "$URL"

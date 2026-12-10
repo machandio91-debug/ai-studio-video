@@ -201,6 +201,48 @@ def short_headline(text, out, W=1080, H=1920):
     im.save(out)
 
 
+def short_cover(bg, headline, out, W=1080, H=1920, tag=DESK):
+    """9:16 cover / thumbnail for a Short: photo + red tag + big navy headline band + brand strip."""
+    im = ImageOps.fit(Image.open(bg).convert('RGB'), (W, H), Image.LANCZOS)
+    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.3)).enhance(1.1)
+    d = ImageDraw.Draw(im)
+    ft = font(ANTON, 64); tww, thh, ttop = tw(d, tag, ft)
+    tx, ty, th = 50, 150, 100
+    d.polygon([(tx, ty), (tx + tww + 76, ty), (tx + tww + 48, ty + th), (tx, ty + th)], fill=RED)
+    d.text((tx + 28, ty + th / 2 - thh / 2 - ttop), tag, font=ft, fill=WHITE)
+    words = headline.upper().split()
+    lines, cur = [], []
+    for w in words:                                    # up to ~3 short lines
+        if cur and len(' '.join(x.strip('*') for x in cur + [w])) > 13:
+            lines.append(cur); cur = []
+        cur.append(w)
+    lines.append(cur)
+    plain = max((' '.join(w.strip('*') for w in l) for l in lines), key=len)
+    f = fit(d, plain, ANTON, 170, W - 110)
+    lh = tw(d, 'AG', f)[1] + 22
+    bh = lh * len(lines) + 56; by = int(H * 0.60) - bh // 2
+    im.paste(gradient(W, bh, NAVY, NAVY2), (0, by))
+    d.rectangle([0, by - 12, W, by], fill=RED); d.rectangle([0, by + bh, W, by + bh + 12], fill=RED)
+    y = by + 28 - tw(d, 'AG', f)[2]
+    key = False
+    for l in lines:
+        lw = tw(d, ' '.join(w.strip('*') for w in l), f)[0]
+        x = (W - lw) / 2
+        for w in l:
+            key = key or w.startswith('*'); end = w.endswith('*') and len(w) > 1
+            d.text((x, y), w.strip('*'), font=f, fill=YELLOW if key else WHITE)
+            x += tw(d, w.strip('*') + ' ', f)[0]
+            if end:
+                key = False
+        y += lh
+    y = H - 300
+    d.rectangle([0, y, W, y + 90], fill=(6, 14, 34))
+    fb = font(OSWALD, 44, 'SemiBold'); w, h, top = tw(d, BRAND, fb)
+    b = badge(66); im.paste(b, (40, y + 12), b)
+    d.text((126, y + 45 - h / 2 - top), BRAND, font=fb, fill=WHITE)
+    im.save(out, quality=90)
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == 'demo':
