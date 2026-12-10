@@ -140,6 +140,6 @@ def render(frame_at, dur, out_mp4, cover_png, cover_t=0.6):
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                           "-pix_fmt", "yuv420p", out_mp4], stdin=subprocess.PIPE)
     for n in range(int(dur * FPS)):
-        p.stdin.write(frame_at(n / FPS).tobytes())
+        p.stdin.write(frame_at(n / FPS).convert("RGB").tobytes())  # RGBA frames broke the video (10 Dec)
     p.stdin.close(); p.wait()
     frame_at(cover_t).save(cover_png)
