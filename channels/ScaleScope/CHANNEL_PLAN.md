@@ -166,7 +166,7 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 **Hamara pro cut (har video):** `tools/ss_pro.py`
 - Script 6–8 lines: line 1 = payoff ka dawa ("This eye is bigger than a basketball."), phir har item ek chhoti line, akhri line wapas pehle dawe pe (seamless loop).
 - `spans = tts(texts, B)` (Kokoro `am_michael`, speed 1.12) → `remap(frame_at, LINES, spans, TOTAL)` (har line ke dauran visuals ka woh hissa chalta hai) → `captions(..., y=<khali jagah>)` (2–3 lafz, bolta lafz peela) → `news_wrap` → `render` → `mix(B, TOTAL, spans, music.wav, mix.wav)` (music voice ke neeche dab jata hai, har naye item pe whoosh) → loudnorm -14.
-- **Music (owner, 10 Dec): hamesha apna banaya music (`music.py`), jaisa pehli videos mein tha.** Voice ke neeche bhi saaf sunai de (`mix` sirf ~35% dabata hai). Bahar ka koi music nahi.
+- **Music (owner, 10 Dec): hamesha apna banaya music (`music.py`), jaisa pehli videos mein tha.** Voice ke neeche bhi saaf sunai de (`mix` sirf ~35% dabata hai). Bahar ka koi music nahi. **Comparison ke hisaab se:** music har video ke liye nayi lambai par banao (`music.py <out> <TOTAL> <twist line start> <pichhli line start> <twist line start> 124 <root>`): items ke saath build-up, twist wali line pe drop. Purani timeline ka music dobara mat lagao.
 - Lambai 12–18 s. Misaal: `ss_tallest_pro.py`, `ss_eyes_pro.py`.
 - Pehle poori timeline wali visual script (ss_<topic>.py) normal banao, phir `ss_<topic>_pro.py` us ko voice pe re-time karta hai.
 - Captions kisi title/label/ticker se na takrayen (contact sheet se check).
