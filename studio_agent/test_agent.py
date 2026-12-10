@@ -69,7 +69,7 @@ def unit_tests(tmp):
     import agent
     agent.STATE = os.path.join(tmp, 'state'); agent.QUEUE = os.path.join(tmp, 'queue'); os.makedirs(agent.QUEUE)
     cfg = agent.load_config()
-    ch = cfg['channels']['explainerwithmr']
+    ch = dict(cfg['channels']['explainerwithmr'], enabled=True)   # tests the schedule logic even while the channel is switched off
     tue = dt.date(2026, 12, 1)                       # a Tuesday (upload day 1)
     check('due on an upload day with no history', agent.due_reason('explainerwithmr', ch, tue) is None)
     check('not due on a non-upload day', agent.due_reason('explainerwithmr', ch, tue + dt.timedelta(days=1)) is not None)
