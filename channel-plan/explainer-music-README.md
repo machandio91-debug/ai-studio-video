@@ -16,3 +16,5 @@ mus = st.mean(1)[:n]  # agar baqi audio.py mono 'mus' expect karta hai; ya seedh
 ```
 Levels: 0–0.35 sirf pads, 0.35–0.65 + melody, 0.65+ + bass/drums. Hook ~0.55, info scenes 0.4–0.5, Version 1/2 ya climax 0.9–1.0, ending 0.6–0.7.
 Har video ka style topic ke hisaab se chuno, aur lagatar 2 videos me same style na ho to behtar (Visual log ke saath "Music" bhi likho).
+
+**Faisla (10 Dec 2026):** Owner ne naye music ke 4 sample (space/life/mystery/wonder) sun kar kaha "Sahi hain". Aage har video isi engine se.
