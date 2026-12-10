@@ -700,7 +700,7 @@ Roz ka Short pehle isi list se, tareekh ke hisaab se (✅ lagate jao). Har fact 
 | ✅ 9 Dec | The Star That Exploded in 1181 💥 – "People saw it 845 years ago… and it's still weird." | 1181 supernova remnant ki nayi detailed image |
 | ✅ 10 Dec | Can a Lizard Help Fight Dengue? 🦎 – "An iguana protein attacked dengue in the lab." (early research!) | Iguana immune protein vs dengue/yellow fever/West Nile (NPR) |
 | 11 Dec | A Star System That Shouldn't Exist ⭐⭐⭐ – just 28 light-years away | Ajeeb triple-star system |
-| 12 Dec | Why Do Shooting Stars Come Every December? 🌠 – Geminids, rocky asteroid 3200 Phaethon se | Geminids peak 13/14 Dec |
+| ✅ 12 Dec | Why Do Shooting Stars Come Every December? 🌠 – Geminids, rocky asteroid 3200 Phaethon se | Geminids peak 13/14 Dec |
 | 13 Dec | Can 10 Minutes of Exercise Replace a Nap? 🏃 – memory after a sleepless night | Nayi sleep/memory study |
 | 14 Dec | Scorpions Are Older Than Dinosaurs 🦂 | 310 million saal purana scorpion-ancestor fossil |
 | 15 Dec | The Mysterious Red Dots of the Early Universe 🔴 | JWST "little red dots" |
@@ -752,6 +752,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #3 Europa | ice blue + violet + aqua + coral | ice / underwater / seafloor | paper-cut layers, iris transitions |
 | #9 Iguana/dengue (Short) | cream paper + emerald/lime/magenta | lab / jungle leaves | thick ink line-art, zoom-in |
 | Long #4 Tunnel | terracotta + gold + charcoal + teal | Earth interior / rock strata | geometric strata + halftone dots, drop-wipe |
+| #10 Geminids (Short) | pine-green night + snow teal + amber/ember | winter hills + pines, Sun orbit, Earth horizon | LOW-POLY triangle facets, meteor-streak wipe |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -789,3 +790,10 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - Look: SCIENCE (peela) + ALERT (laal) badge, bade safed + peele CAPS alfaaz mote kaale border ke saath, neeche laal patti me ek SAWAL, laal frame. Long me banner bottom-right YouTube time badge se bacha hua.
 - Sirf thumbnail/cover badla hai – **video ka style wohi** (unique visuals rule qaim).
 - KABHI NAHI: Fox News ya kisi channel/network ka naam, logo, badge; "LIVE"/"BREAKING NEWS" jhoota daawa; "NASA SHOCKED" jaisi jhooti baat. Banner ka sawal video me jawab paaye.
+
+### Video #10 – Geminids: Why Shooting Stars Come Every December (Short, 48.7 s) – bana 10 Dec, publish 12 Dec 8 PM
+- **Uploaded:** https://studio.youtube.com/video/U2__31kglMw/edit (private, publish 12 Dec 8 PM PKT) + SCIENCE ALERT cover (pehla)
+- Template `pipelines/geminids_short/` · `videos/geminids_short.mp4` (1080×1920, 48.7 s, -14.3 LUFS, stills + final-mp4 QA ✅)
+- Naya look: low-poly triangle facets, pine-green winter night + snow + amber meteors, meteor-streak wipe transition.
+- Facts: peak night 13–14 Dec 2026, thin crescent Moon sets early (Space.com, EarthSky); ZHR ~120, up to 100–150/hr ideal (AMS via EarthSky); parent 3200 Phaethon ~5 km, perihelion inside Mercury orbit, >700 °C; ~35 km/s.
+- 11 Dec slot = agent ka zero-gravity Short (owner ne move kiya).
