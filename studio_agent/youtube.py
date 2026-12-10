@@ -77,6 +77,21 @@ class YouTube:
                                f"expected {expected_handle or ''} {expected_id or ''}. Nothing was uploaded.")
         return ch
 
+    def video_status(self, ids):
+        """{id: 'EXISTS (privacy, publishAt) title' or 'DELETED / not found'} for videos on this channel."""
+        q = urllib.parse.quote(','.join(ids))
+        code, _, raw = _req('GET', f'{API}/videos?part=status,snippet&id={q}', headers=self._auth())
+        if code != 200:
+            raise YouTubeError(f'could not read videos (HTTP {code}): {raw[:300]!r}')
+        found = {it['id']: it for it in json.loads(raw).get('items') or []}
+        out = {}
+        for v in ids:
+            it = found.get(v)
+            out[v] = ('DELETED / not found' if not it else
+                      f"EXISTS ({it['status'].get('privacyStatus')}, publishAt {it['status'].get('publishAt', '-')}) "
+                      f"{it['snippet'].get('title', '')}")
+        return out
+
     # ---------------------------------------------------------------- upload
     def upload(self, path, title, description, tags, category_id='27', privacy='private',
                made_for_kids=False, ai_disclosure=True, publish_at=None, language='en'):

@@ -46,6 +46,16 @@ def main(argv=None):
     if name not in cfg:
         raise SystemExit(f'unknown channel {name!r}; choose one of {sorted(cfg)}')
     ch = cfg[name]
+    if info.get('check_ids'):  # read-only: which of these videos still exist on the channel?
+        if a.dry_run:
+            print('dry run: would check', info['check_ids']); return
+        yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
+                     os.environ.get(ch['token_secret']))
+        got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
+        print(f"verified channel: {got['title']} {got['handle']}")
+        for vid, st in yt.video_status(info['check_ids']).items():
+            print(f'CHECK {vid}: {st}')
+        return
     if not os.path.exists(video):
         raise SystemExit(f'missing {video}')
     print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
