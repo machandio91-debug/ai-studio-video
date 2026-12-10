@@ -804,3 +804,33 @@ Studio Agent (Tue/Fri, private) alag se chalta rahega. Ek din me ek Short + ek l
 - Template `pipelines/jupiter_long/` · `videos/jupiter_long.mp4` (1920×1080, 338.9 s, -14.8 LUFS, stills + final-mp4 QA ✅) + thumbnail + `jupiter_long_subtitles_en.srt`
 - Visual: art-deco sunburst + linocut hatch, cream/rust/plum bands, deco data boxes + depth column, venetian-blind transitions.
 - Facts: Galileo probe 7 Dec 1995, ~58 min, ~23 bar, ~152 °C, ~150 km (NASA); dilute core Wahl 2017 (Juno); giant impact Liu 2019 (Nature).
+
+## 📊 Views audit (10 Dec 2026) – owner ne poochha "views me maza kyun nahi"
+Public numbers (vidIQ, 10 Dec raat):
+
+| Video | Type | Views |
+|---|---|---|
+| What If Earth's Magnetic Shield Switched Off? (3 Dec) | Short | **643** (16 likes, 4 comments) |
+| Mercury: Where One Day Lasts Two Years (8 Dec) | Short | **384** |
+| The Star That Exploded in 1181 (9 Dec) | Short | 107 |
+| Why Is the Universe Mostly Empty? (7 Dec) | Short | 84 |
+| Can a Lizard Help Fight Dengue? (10 Dec, kuch ghante) | Short | 8 |
+| Earth tunnel (9 Dec) | Long | 12 |
+| Europa (8 Dec) | Long | 1 |
+| Agent: Magnetic Field for a Day (5 Dec) | Long | 2 |
+| Agent: Atmospheric Pressure Doubled (8 Dec) | Long | 0 |
+| Jupiter (10 Dec, abhi publish) | Long | 0 |
+
+**Nateeja:**
+1. Shorts chal rahe hain (100–650). Long videos bilkul nahi (0–12). Masla long videos hain.
+2. Jeetne wale Shorts = **"What If / ajeeb fact" + Earth/planet**. News-type biology (dengue) aur abstract (universe empty) kamzor.
+3. Comments lagbhag 0 → Shorts ke aakhir me seedha sawal nahi poocha ja raha.
+4. Long videos ko koi Short "bhejta" nahi: Short aur long ka topic alag hota hai, Related-video link nahi.
+5. Roz 2–3 uploads (Short + long + Agent long) → har long ko impressions bohat kam; Agent ki long videos (alag voice, generic tags "field", "doubled") aur magnetic topic DUPLICATE.
+6. Naya chhota channel: long video ko pehle 24 ghante me Shorts viewers + search se views chahiye; "What if you fell into Jupiter" jaise title theek hain, lekin bina Short-bridge ke impressions nahi milte.
+
+**Fix (10 Dec se, triggers me likh diya):**
+- Har long video ke din wala Short **usi long video ka teaser** ho (same topic, "Full video on our channel"), owner Studio me Short → *Related video* = woh long video.
+- Short topics: "What If…?" / "One day on X lasts…" jaise sawal, Earth/space/body. Title sawal ya chaunkane wala fact, 40 chars ke andar.
+- Har Short ki aakhri line: ek seedha A/B sawal ("Would you jump in? Yes or no?") → comments.
+- Pehle 1 second me bada sawal text screen par (already cover), loop ending.
