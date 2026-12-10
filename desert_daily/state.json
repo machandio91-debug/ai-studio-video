@@ -4,7 +4,8 @@
     "02-cactus",
     "03-watermelon",
     "04-circle-farms",
-    "05-pomegranate"
+    "05-pomegranate",
+    "06-fig"
   ],
   "log": [
     {
@@ -24,6 +25,12 @@
       "id": "05-pomegranate",
       "title": "What's Inside a Desert Pomegranate?",
       "video": "https://studio.youtube.com/video/zJBBEERkvaU/edit"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "06-fig",
+      "title": "Fig Harvest From a Desert Tree",
+      "video": "https://studio.youtube.com/video/joccGs01zVI/edit"
     }
   ],
   "long_done": [

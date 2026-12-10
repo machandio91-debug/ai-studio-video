@@ -60,7 +60,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
-          pip install -q kokoro-onnx soundfile kaggle six
+          pip install -q kokoro-onnx soundfile kaggle six pillow
       - name: Pick today's script
         id: job
         run: |
@@ -149,7 +149,7 @@ jobs:
         if: ${{ steps.due.outputs.due == 'yes' }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
-          pip install -q kokoro-onnx soundfile kaggle six numpy
+          pip install -q kokoro-onnx soundfile kaggle six numpy pillow
       - name: Pick the long script
         id: job
         if: ${{ steps.due.outputs.due == 'yes' }}
