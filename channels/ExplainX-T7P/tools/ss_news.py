@@ -103,11 +103,35 @@ def thumbnail(out, top, big, icons=(), tag="SIZE CHECK", bg=None):
 
 
 def with_cover(frame_at, cover_path, hold=0.5):
-    """Shorts: the cover (thumbnail) is shown for the first `hold` seconds, then the video starts.
+    """DEPRECATED 10 Dec: a static first frame makes viewers swipe. Use hook_open instead.
+    Shorts: the cover (thumbnail) is shown for the first `hold` seconds, then the video starts.
     In the YouTube app the owner picks this first frame as the Short's cover. Render DUR + hold seconds."""
     cov = Image.open(cover_path).convert("RGB").resize((W, H))
     def f(t):
         if t < hold:
             return cov
         return frame_at(t - hold)
+    return f
+
+
+def hook_open(frame_at, peek_t, caption=None, peek=1.2, colors=None):
+    """Shorts hook (10 Dec audit): NO static first frame. The first `peek` seconds play the video's
+    most surprising moment (starting at `peek_t`) with a slow zoom and a big caption, then a white
+    flash cuts to the normal start. Viewers decide in ~1 s whether to swipe, so open on the payoff.
+    Render DUR + peek seconds and shift music/SFX cuts by `peek`."""
+    cap = text_img(caption, 92, colors or [WHITE, YELLOW], 14) if caption else None
+    def f(t):
+        if t < peek:
+            fr = frame_at(peek_t + t * 0.6).convert("RGBA")
+            z = 1.0 + 0.10 * (t / peek)
+            zw, zh = int(W * z), int(H * z)
+            fr = fr.resize((zw, zh)).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+            if cap is not None:
+                paste(fr, cap, W // 2, 330, min(1.0, 0.6 + t * 2.5))
+            return fr
+        fr = frame_at(t - peek)
+        if t < peek + 0.12:  # white flash cut
+            a = 1 - (t - peek) / 0.12
+            fr = Image.blend(fr.convert("RGB"), Image.new("RGB", (W, H), WHITE), 0.8 * a)
+        return fr
     return f

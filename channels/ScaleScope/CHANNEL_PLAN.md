@@ -134,8 +134,30 @@ Video ke baad is table mein nayi row zaroor add karo.
 - Har video: render se pehle `frame_at = news_wrap(frame_at, "<FACT 1>   •   <FACT 2>   •   ...")`. Ticker mein sirf video ke checked numbers.
 - Video ka khud ka title y≈320 par rehta hai; bar 130–222 aur ticker 1522–1592 par hain. Footnote 1500 ke upar rakho.
 - `thumbnail.jpg` ready folder mein jata hai (upload_ready khud lagata hai). Custom thumbnail ke liye channel phone-verified hona chahiye. Shorts feed mein YouTube kabhi kabhi apna frame dikhata hai, is liye cover frame (0.8s) bhi isi look mein hai.
-- **Shorts cover (owner, 9 Dec):** Shorts feed custom thumbnail nahi dikhata, is liye thumbnail video ke **pehle 0.5 second** mein cover ban kar aata hai: `frame_at = with_cover(news_wrap(frame_at, ...), "<dir>/thumbnail.jpg")` aur render `DUR + 0.5`. Cover headline hi hook hai (sawal). Owner YouTube app mein Edit → Cover se pehla frame chunta hai. Music/cuts ko 0.5s aage shift karo.
+- ~~Shorts cover 0.5s~~ **10 Dec audit ke baad BAND:** ruka hua pehla frame viewers ko swipe karwata hai. Ab `hook_open` (section 2f) use karo. Cover sirf `thumbnail.jpg` (channel grid/search ke liye).
 - Pehli video jis mein ye laga: #31 (10 Dec subah). 10 aur 11 Dec wali videos pehle hi upload ho chuki thin.
+
+## 2f. 10 Dec 2026 audit: views kyun nahi aa rahe + growth rules (HAR video pe lagoo)
+
+**Data (vidIQ public, 10 Dec):** 0 subscribers. #1 Stars 1,203 views (8 likes), #2 Race 1,197 (5 likes). Uske baad: Ocean 46, Buildings 19, Animals 12, Lifespan 4, Wings 16. Comments sab pe 0.
+Matlab: YouTube ne pehli 2 Shorts ko ~1,200 logon ko test ke liye dikhaya, likes 0.4–0.7% (achhi Short 3%+), 0 comment, 0 subscribe → viewers ne swipe kiya → har agli Short ka test chhota hota gaya.
+
+**Galtiyan jo mili:**
+1. **Hook (sab se bari):** har video ke pehle ~1.5 s sirf ek ruka hua sawal ("WHO LIVES THE LONGEST?") + chhoti cheez, kuch hilta nahi. Shorts mein faisla 1 second mein hota hai. 9 Dec wala 0.5 s static cover is ko aur bura kar raha tha.
+2. **Payoff akhir mein chhupa:** asli wow (falcon, squid eye vs basketball) 17–20 s pe aata hai, tab tak log ja chuke.
+3. **Title generic:** "The Biggest Animal EVER?" jaise titles pe hazaron videos hain. Jo 2 chali unke title mein twist tha ("The Answer Isn't The Cheetah", "Earth vs The Biggest Star").
+4. **Chhota text / khali jagah:** footnotes ~20 px, kai frames mein cheez beech mein chhoti, upar-neeche khali.
+5. **Ghaib din:** 5–6 Dec koi upload nahi (worker restart). Agent ne 4 Dec ko ek finance long video (0He1L16jp08, "30-Year Fixed Mortgage", private) bhi channel pe daal di thi → owner Studio se delete kare agar ab bhi hai.
+6. **Comment ka sawal sirf description mein:** koi nahi parhta.
+
+**Naye rules (har video):**
+- **Payoff pehle:** `full = hook_open(frame_at, <twist_t>, caption=None, peek=1.2)` (`tools/ss_news.py`). Pehle 1.2 s video ka sab se hairaan kun pal zoom ke saath, phir white flash, phir shuru se. Render `DUR + 1.2`, audio: pehle 1.2 s twist wala hissa, phir poora mix (dekho #29/#30 v2).
+- Title card 0.8 s se zyada ruka na rahe; pehle 3 s mein kam az kam 2 cheezein hilein.
+- **Title = twist ka bayan, sawal nahi:** "A Squid Eye Is Bigger Than a Basketball", "A Giraffe's Neck Is Taller Than You", "~700 People Weigh As Much As One Dinosaur". 50 characters se kam, ek number ya "vs".
+- Main cheez frame ki height ka 40%+ le; koi text 34 px se chhota nahi (footnote bhi 30 px+).
+- Akhir mein on-screen sawal 1.5 s: "WHICH SHOCKED YOU MORE? 👇" (comments ke liye), aur pinned comment owner lagaye.
+- Roz 1 Short, koi gap nahi. 10 PM PKT (12 PM New York) theek hai, wahi rakho.
+- Har hafte vidIQ se views check (public), agar koi Short 500+ jaye to usi format ka part 2 banao.
 
 ## 3. Schedule
 
@@ -230,6 +252,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 **#4 Tallest buildings** (architectural height, CTBUH/Wikipedia "List of tallest buildings" record holders): Philadelphia City Hall 1901, 167 m | 548 ft. Woolworth Building 1913, 241 m | 791 ft. Chrysler Building 1930, 319 m | 1,046 ft. Empire State Building 1931, 381 m | 1,250 ft. Willis Tower 1974, 442 m | 1,450 ft. Petronas Towers 1998, 452 m | 1,483 ft. Taipei 101 2004, 508 m | 1,667 ft. Burj Khalifa 2010, 828 m | 2,717 ft. Jeddah Tower planned 1,000+ m | 3,281+ ft (under construction). Statue of Liberty 93 m | 305 ft (with pedestal). **Jaan boojh kar chhore gaye:** 40 Wall Street (1930, sirf kuch mahine) aur World Trade Center (1972–74, 9/11 ki wajah se sensitive). Is liye video mein "Selected record-holders" likha hai.
 
 ## 5. QA checklist
+- [ ] (10 Dec) Pehla frame static nahi: `hook_open` se payoff pehle 1.2 s mein? Title twist ka bayan hai? Koi text 34 px se chhota nahi? Akhir mein comment wala sawal?
 
 **Risk rules:**
 - Disputed sarhadon wale naqshe, siyasat, mazhab aur jang ke topics nahi banane.
@@ -250,6 +273,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | Date | Kya hua |
 |---|---|
 | 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
+| 10 Dec 2026 (audit) | Owner ne poocha views kyun nahi. vidIQ audit: pehli 2 Shorts ~1.2K, baaqi 4–46, 0 subs. Asal wajah: static pehla second + payoff akhir mein + generic titles. Section 2f bana, `hook_open` tool, #30/#29 ke v2 (payoff pehle) `ready/scalescope_tallest_v2`, `ready/scalescope_eyes_v2` tayyar. Purani 0.5s cover rule band. |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |

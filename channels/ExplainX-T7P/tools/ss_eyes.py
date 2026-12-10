@@ -4,7 +4,8 @@ Usage: python3 -I ss_eyes.py <build_dir> [stills]"""
 import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *  # noqa
-from ss_news import news_wrap, thumbnail, with_cover
+from ss_news import news_wrap, thumbnail, hook_open
+PEEK = 1.2  # hook: open on the payoff (10 Dec audit)
 
 B = sys.argv[1]
 DUR = 26.0
@@ -188,13 +189,13 @@ def make_thumb(path):
 
 if __name__ == "__main__":
     th = make_thumb(f"{B}/thumbnail.jpg")
-    full = with_cover(news_wrap(frame_at, TICKER), th)
+    full = hook_open(news_wrap(frame_at, TICKER), T_BALL + 1.2, None, PEEK)
     if len(sys.argv) > 2 and sys.argv[2] == "stills":
-        ts = [0.2, 1.2, 3.4, 6.6, 9.4, 12.0, 15.0, 17.6, 18.8, 21.0, 23.9, 26.4]
+        ts = [0.05, 0.6, 1.25, 1.6, 3.4, 6.6, 9.4, 12.0, 15.0, 17.6, 18.8, 21.0, 23.9]
         ims = [full(x).resize((270, 480)) for x in ts]
         sh = Image.new("RGB", (270 * 6, 480 * 2))
         for n, im in enumerate(ims):
             sh.paste(im, ((n % 6) * 270, (n // 6) * 480))
         sh.save(f"{B}/sheet.png"); sys.exit()
-    render(full, DUR + 0.5, f"{B}/video_silent.mp4", f"{B}/cover.png", 0.2)
+    render(full, DUR + PEEK, f"{B}/video_silent.mp4", f"{B}/cover.png", 0.3)
     print("done")

@@ -5,6 +5,8 @@ import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *  # noqa
 from fluent import icon
+from ss_news import hook_open
+PEEK = 1.2  # hook: open on the payoff (10 Dec audit)
 
 B = sys.argv[1]
 DUR = 28.0
@@ -270,12 +272,13 @@ def frame_at(t):
 
 
 if __name__ == "__main__":
+    full = hook_open(frame_at, T_TWIST + 1.6, None, PEEK)
     if len(sys.argv) > 2 and sys.argv[2] == "stills":
-        ts = [0.8, 3.2, 6.8, 9.6, 11.6, 13.6, 16.5, 19.0, 20.8, 23.5, 26.0, 27.9]
-        ims = [frame_at(x).resize((270, 480)) for x in ts]
+        ts = [0.05, 0.8, 1.6, 3.2, 6.8, 9.6, 11.6, 13.6, 16.5, 19.0, 20.8, 23.5, 26.0]
+        ims = [full(x).resize((270, 480)) for x in ts]
         sh = Image.new("RGB", (270 * 6, 480 * 2))
         for n, im in enumerate(ims):
             sh.paste(im, ((n % 6) * 270, (n // 6) * 480))
         sh.save(f"{B}/sheet.png"); sys.exit()
-    render(frame_at, DUR, f"{B}/video_silent.mp4", f"{B}/cover.png", 0.8)
+    render(full, DUR + PEEK, f"{B}/video_silent.mp4", f"{B}/cover.png", 0.3)
     print("done")
