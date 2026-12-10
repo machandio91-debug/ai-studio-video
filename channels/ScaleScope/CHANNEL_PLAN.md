@@ -14,7 +14,7 @@
 Size, speed, depth, height, age, number. Ek video mein ek comparison ho jo zoom, race ya bars se dikhaya jaye.
 
 - Har video 20–30 second ki vertical Short
-- **Voice nahi hogi.** Sirf music, SFX aur bada on-screen text
+- ~~Voice nahi hogi~~ **10 Dec se badla (owner: "bare youtubers jaisa kaam"):** tez English voiceover (Kokoro, free, Apache-2.0) + bolte hue captions + music/SFX. Dekho section 2g.
 - Aakhir mein twist ho ("…and this one is still growing"), aur loop ending
 - **Data 100% sahi hona chahiye.** Har number ka source note karna hai (NASA, Guinness, Britannica, Wikipedia). Ghalat number se comments mein trust jata hai.
 - Science facts wale "Why…?" explainer **nahi** banane. Woh owner ke doosre science channel ka kaam hai, aur dono channels mein takkar nahi honi chahiye.
@@ -159,6 +159,18 @@ Matlab: YouTube ne pehli 2 Shorts ko ~1,200 logon ko test ke liye dikhaya, likes
 - Roz 1 Short, koi gap nahi. 10 PM PKT (12 PM New York) theek hai, wahi rakho.
 - Har hafte vidIQ se views check (public), agar koi Short 500+ jaye to usi format ka part 2 banao.
 
+## 2g. PRO formula (10 Dec 2026, 3 viral comparison Shorts dekh kar: 218K, 119K, 944K views)
+
+Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the tallest tree were 1 foot tall…", "Hot enough to melt lead"), (2) har 1.5–2 s naya item ya number, (3) koi dead air nahi, tez voiceover (2 mein se 3 mein), (4) 12–20 s lambai jo loop ho, (5) payoff ka tease shuru mein hi, (6) koi outro nahi.
+
+**Hamara pro cut (har video):** `tools/ss_pro.py`
+- Script 6–8 lines: line 1 = payoff ka dawa ("This eye is bigger than a basketball."), phir har item ek chhoti line, akhri line wapas pehle dawe pe (seamless loop).
+- `spans = tts(texts, B)` (Kokoro `am_michael`, speed 1.12) → `remap(frame_at, LINES, spans, TOTAL)` (har line ke dauran visuals ka woh hissa chalta hai) → `captions(..., y=<khali jagah>)` (2–3 lafz, bolta lafz peela) → `news_wrap` → `render` → `mix(B, TOTAL, spans, music.wav, mix.wav)` (music voice ke neeche dab jata hai, har naye item pe whoosh) → loudnorm -14.
+- Lambai 12–18 s. Misaal: `ss_tallest_pro.py`, `ss_eyes_pro.py`.
+- Pehle poori timeline wali visual script (ss_<topic>.py) normal banao, phir `ss_<topic>_pro.py` us ko voice pe re-time karta hai.
+- Captions kisi title/label/ticker se na takrayen (contact sheet se check).
+- Voice sirf facts bole jo verified hain; "~" wale numbers voice mein "about" ke saath.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -274,6 +286,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 |---|---|
 | 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
 | 10 Dec 2026 (audit) | Owner ne poocha views kyun nahi. vidIQ audit: pehli 2 Shorts ~1.2K, baaqi 4–46, 0 subs. Asal wajah: static pehla second + payoff akhir mein + generic titles. Section 2f bana, `hook_open` tool, #30/#29 ke v2 (payoff pehle) `ready/scalescope_tallest_v2`, `ready/scalescope_eyes_v2` tayyar. Purani 0.5s cover rule band. |
+| 10 Dec 2026 (pro) | Owner: "bare youtubers jaisa kaam, result aana chahiye". 3 viral Shorts ka scene-by-scene analysis, section 2g bana, `ss_pro.py` (voiceover + captions + re-time + duck mix). #30 Tallest (16 s) aur #29 Eyes (12.7 s) ke pro versions `ready/*_v2` mein. Purane scheduled versions owner delete kare to v2 upload. |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
