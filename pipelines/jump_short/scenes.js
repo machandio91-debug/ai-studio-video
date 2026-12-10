@@ -80,7 +80,7 @@ function mouse(x, y, s, u) { save(); ctx.translate(x, y); ctx.scale(s, s); ell(0
 function flash(l, at, d = 0.5, c = '#fff') { const a = clamp(1 - (l - at) / d); if (l >= at && a > 0) { save(); alpha(a); ctx.fillStyle = c; ctx.fillRect(-300, -300, W + 600, H + 600); restore(); } }
 function vs(x, y, w, h, t, col) { box(x, y, w, h, C.cream); rr(x + w / 2 - 120, y - 30, 240, 60, 12, col); ctx.beginPath(); ctx.roundRect(x + w / 2 - 120, y - 30, 240, 60, 12); OUT(6); txt(t, x + w / 2, y, 34, { w: 900, col: C.ink, shadow: false }); }
 // ---------- short scenes (1080x1920; title label y=250, captions y=1420) ----------
-function worldHop(l, g, ppm, type, maxM, name, info, bg) { bg(); const j = jumpScene(l, g, ppm, type, { max: maxM, rx: 150, sx: 820, sy: 560, rest: 0.5 }); pill(info, CX, 380, 52, prog(l, 0.3, 0.4)); return j; }
+function worldHop(l, g, ppm, type, maxM, name, info, bg) { bg(); const j = jumpScene(l, g, ppm, type, { max: maxM, rx: 150, sx: 820, sy: 560, rest: 0.5 }); pill(info, CX, 1290, 52, prog(l, 0.3, 0.4)); return j; }
 const SC = {
   hook(u, S, D) { shots(u, [
     [0, l => { dotsBG(C.cyan, '#7fe3f5'); worldHop(l, 9.81, 400, 'earth', 1, 'EARTH', 'EARTH · 0.6 s', () => {}); }, 'c', 0.01],
@@ -88,12 +88,12 @@ const SC = {
   mars(u, S, D) { shots(u, [[0, l => { worldHop(l, 3.71, 260, 'mars', 2, 'MARS', 'MARS · 1.3 m', () => dotsBG('#ffb08a', '#e0683a')); planet('mars', 860, 860, 90, l); }, 'c', 0.006]]); },
   moon(u, S, D) { shots(u, [[0, l => { worldHop(l, 1.62, 175, 'moon', 4, 'MOON', 'MOON · 3 m', () => spaceBG(l)); planet('earth', 880, 860, 70, l); }, 'c', 0.006]]); },
   pluto(u, S, D) { shots(u, [[0, l => { spaceBG(l, '#1b1540', '#3b2f6e'); ground('pluto', l); ruler(150, 85, 9, 1);
-      for (let k = 0; k < 3; k++) { rr(640, GY - 255 * (k + 1), 300, 255, 6, k % 2 ? '#d0c4f0' : '#e6dcff'); for (let w = 0; w < 2; w++) rr(680 + w * 140, GY - 255 * (k + 1) + 70, 80, 90, 6, C.cyan); }
-      ctx.beginPath(); ctx.rect(640, GY - 765, 300, 765); OUT(6); poly([[610, GY - 765], [790, GY - 880], [970, GY - 765]], C.red);
-      const j = hop(l, 0.62, 0.5); you(420, GY + 4, j.h * 85, l, { crouch: j.crouch, mood: j.air ? 'wow' : 'happy', s: 0.8 }); stopwatch(820, 300, j.air, 10.1); pill('PLUTO · 8 m', 380, 380, 52, prog(l, 0.3, 0.4)); }, 'c', 0.004]]); },
+      for (let k = 0; k < 3; k++) { rr(680, GY - 227 * (k + 1), 260, 227, 6, k % 2 ? '#d0c4f0' : '#e6dcff'); for (let w = 0; w < 2; w++) rr(710 + w * 120, GY - 227 * (k + 1) + 60, 80, 90, 6, C.cyan); }
+      ctx.beginPath(); ctx.rect(680, GY - 681, 260, 681); OUT(6); poly([[650, GY - 681], [810, GY - 760], [970, GY - 681]], C.red);
+      const j = hop(l, 0.62, 0.5); you(400, GY + 4, j.h * 85, l, { crouch: j.crouch, mood: j.air ? 'wow' : 'happy', s: 0.75 }); stopwatch(850, 290, j.air, 10.1); pill('PLUTO · 8 m · 10 s', CX, 1290, 52, prog(l, 0.3, 0.4)); }, 'c', 0.004]]); },
   comet(u, S, D) { shots(u, [
-    [0, l => { spaceBG(l); comet67(CX, 1250, 1.6, l); const up = Math.max(0, l - 0.6); you(CX - 60, 1000 - up * 140, 0, l, { crouch: l < 0.6 ? 0.9 : 0, mood: 'wow', s: 0.9, fly: l >= 0.6 }); burst(CX, 420, 190, C.yellow, 'NEVER\nCOMES DOWN', 46, prog(l, 1.2, 0.4)); }, 'c', 0.008],
-    [S(1), l => { spaceBG(l); comet67(CX, 1250 + l * 60, 1.6 - l * 0.08, l); you(CX - 60, 300 - l * 30, 0, l, { mood: 'wow', s: 0.6 - l * 0.03, fly: true }); pill('BYE!', CX, 520, 60, prog(l, 0.6, 0.4), C.mag, C.cream); }, 'k', 0.004]]); },
+    [0, l => { spaceBG(l); comet67(CX, 1250, 1.6, l); const up = Math.max(0, l - 0.6); you(CX - 60, Math.max(720, 1000 - up * 140), 0, l, { crouch: l < 0.6 ? 0.9 : 0, mood: 'wow', s: 0.9, fly: l >= 0.6 }); burst(820, 600, 150, C.yellow, 'NEVER\nCOMES DOWN', 36, prog(l, 1.2, 0.4)); }, 'c', 0.008],
+    [S(1), l => { spaceBG(l); comet67(CX, 1250 + l * 60, 1.6 - l * 0.08, l); you(CX - 60, Math.max(420, 560 - l * 40), 0, l, { mood: 'wow', s: Math.max(0.35, 0.6 - l * 0.04), fly: true }); pill('BYE!', CX, 760, 60, prog(l, 0.6, 0.4), C.mag, C.cream); }, 'k', 0.004]]); },
   end(u, S, D) { shots(u, [
     [0, l => { dotsBG(C.cream, '#ffe9b8'); vs(70, 420, 440, 560, 'A', C.cyan); vs(570, 420, 440, 560, 'B', C.mag); planet('moon', 290, 650, 130, l); planet('pluto', 790, 650, 130, l); pill('THE MOON', 290, 880, 40, prog(l, 0.3, 0.4)); pill('PLUTO', 790, 880, 40, prog(l, 0.9, 0.4)); pill('COMMENT A OR B', CX, 1130, 48, prog(l, S(1), 0.4), C.ink, C.yellow); }, 'c', 0.004],
     [S(2), l => { dotsBG(C.cyan, '#7fe3f5'); worldHop(l + 0.3, 9.81, 400, 'earth', 1, 'EARTH', 'EARTH · 0.6 s', () => {}); }, 'k', 0.01]]); },
