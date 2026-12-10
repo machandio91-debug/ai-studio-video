@@ -1,0 +1,231 @@
+1
+00:00:00,600 --> 00:00:05,187
+Imagine you jump out of a spaceship above Jupiter, and start to fall.
+
+2
+00:00:05,637 --> 00:00:07,919
+There is no ground waiting for you.
+
+3
+00:00:08,369 --> 00:00:11,377
+No rocks, no ocean, no place to land.
+
+4
+00:00:11,827 --> 00:00:17,886
+Just air that gets thicker, and hotter, and stranger, for tens of thousands of kilometres.
+
+5
+00:00:18,336 --> 00:00:23,115
+Only one machine has ever done this, and it lasted less than an hour.
+
+6
+00:00:23,565 --> 00:00:25,677
+So what would you see on the way down?
+
+7
+00:00:26,127 --> 00:00:28,409
+And what is hiding at the very centre?
+
+8
+00:00:28,859 --> 00:00:31,718
+Let's fall into Jupiter, layer by layer.
+
+9
+00:00:32,168 --> 00:00:34,344
+Some of this is solid science.
+
+10
+00:00:34,794 --> 00:00:38,463
+Some of it is still a mystery, and we'll tell you which is which.
+
+11
+00:00:40,913 --> 00:00:43,004
+From space, Jupiter is huge.
+
+12
+00:00:43,454 --> 00:00:50,174
+About eleven Earths could line up across its face, and more than a thousand Earths could fit inside it.
+
+13
+00:00:50,624 --> 00:00:55,637
+It is made mostly of hydrogen and helium, the same stuff as the Sun.
+
+14
+00:00:56,087 --> 00:00:57,751
+And it spins fast.
+
+15
+00:00:58,201 --> 00:01:03,918
+One day on Jupiter lasts only about ten hours, the shortest day of any planet.
+
+16
+00:01:04,368 --> 00:01:13,307
+That fast spin stretches the clouds into stripes, light zones and dark belts, racing around the planet in opposite directions.
+
+17
+00:01:13,757 --> 00:01:19,688
+And as you get closer, gravity pulls on you about two and a half times harder than on Earth.
+
+18
+00:01:22,138 --> 00:01:23,802
+You hit the cloud tops.
+
+19
+00:01:24,252 --> 00:01:29,735
+It is freezing up here, around minus one hundred and forty five degrees Celsius.
+
+20
+00:01:30,185 --> 00:01:34,430
+The highest clouds are made of ammonia ice, white and fluffy.
+
+21
+00:01:34,880 --> 00:01:43,648
+Fall a little deeper, and you pass through a second layer, darker clouds that scientists think are made of ammonium hydrosulfide.
+
+22
+00:01:44,098 --> 00:01:51,287
+Deeper still, there should be clouds of water ice and water droplets, with lightning flashing inside them.
+
+23
+00:01:51,737 --> 00:02:04,836
+Off to the side you might see the Great Red Spot, a storm wider than our whole planet, that has been spinning for at least a hundred and fifty years, with winds of hundreds of kilometres per hour.
+
+24
+00:02:07,286 --> 00:02:10,699
+We know some of this because we have actually done it.
+
+25
+00:02:11,149 --> 00:02:22,328
+On December seventh, 1995, NASA's Galileo probe dropped into Jupiter at about one hundred and seventy thousand kilometres per hour.
+
+26
+00:02:22,778 --> 00:02:27,109
+A heat shield took the fire of entry, then a parachute opened.
+
+27
+00:02:27,559 --> 00:02:33,852
+For about fifty eight minutes it sent back data, as the pressure climbed and the temperature rose.
+
+28
+00:02:34,302 --> 00:02:43,070
+When it went silent, the pressure was about twenty three times Earth's air pressure, and it was around one hundred and fifty degrees Celsius.
+
+29
+00:02:43,520 --> 00:02:48,832
+It had gone only about one hundred and fifty kilometres below the cloud tops.
+
+30
+00:02:49,282 --> 00:02:52,887
+Jupiter is about seventy thousand kilometres deep.
+
+31
+00:02:53,337 --> 00:02:55,577
+The probe barely scratched the surface.
+
+32
+00:02:58,027 --> 00:03:01,014
+So let's keep going where no machine has gone.
+
+33
+00:03:01,464 --> 00:03:07,266
+As you fall, the air gets so thick and so hot that it stops behaving like a gas.
+
+34
+00:03:07,716 --> 00:03:10,980
+There is no moment where you splash into an ocean.
+
+35
+00:03:11,430 --> 00:03:16,124
+The hydrogen around you just slowly turns into a hot, dense fluid.
+
+36
+00:03:16,574 --> 00:03:22,547
+Thousands of kilometres down, the pressure is more than a million times Earth's air pressure.
+
+37
+00:03:22,997 --> 00:03:30,165
+Here, hydrogen is squeezed so hard that it starts to act like a liquid metal, carrying electric currents.
+
+38
+00:03:30,615 --> 00:03:41,068
+Scientists think this ocean of metallic hydrogen, churning as the planet spins, creates Jupiter's magnetic field, the strongest of any planet.
+
+39
+00:03:41,518 --> 00:03:45,508
+And remember, your body would have been crushed long before this point.
+
+40
+00:03:47,958 --> 00:03:49,942
+So what is at the very centre?
+
+41
+00:03:50,392 --> 00:03:52,803
+This is where the science splits in two.
+
+42
+00:03:53,253 --> 00:03:55,642
+Version one is the classic picture.
+
+43
+00:03:56,092 --> 00:04:07,420
+For decades, many models said Jupiter grew from a solid core of rock and ice, maybe ten times Earth's mass, which then pulled in a huge blanket of gas.
+
+44
+00:04:07,870 --> 00:04:16,382
+If so, at the bottom of your fall, you would hit a compact, super-hot ball, with temperatures of around twenty thousand degrees.
+
+45
+00:04:16,832 --> 00:04:24,213
+Version two came from NASA's Juno spacecraft, which has been orbiting Jupiter since 2016.
+
+46
+00:04:24,663 --> 00:04:33,389
+By measuring Jupiter's gravity very precisely, a study in 2017 found the core seems fuzzy, or dilute.
+
+47
+00:04:33,839 --> 00:04:41,433
+Heavy elements look mixed out over a huge region, maybe half of the planet's radius, with no sharp edge.
+
+48
+00:04:41,883 --> 00:04:42,651
+Why?
+
+49
+00:04:43,101 --> 00:04:54,557
+A study in 2019 suggested that young Jupiter was hit head-on by a planet about ten times Earth's mass, and the crash stirred the core like a spoon.
+
+50
+00:04:55,007 --> 00:04:59,274
+Others think a fuzzy core could form slowly, without any crash.
+
+51
+00:04:59,724 --> 00:05:01,367
+Which version is right?
+
+52
+00:05:01,817 --> 00:05:03,097
+We don't know yet.
+
+53
+00:05:05,547 --> 00:05:08,875
+Jupiter is more than just a big ball of gas.
+
+54
+00:05:09,325 --> 00:05:16,472
+Its gravity may have shaped where the other planets ended up, maybe even helping Earth become the world it is.
+
+55
+00:05:16,922 --> 00:05:22,298
+By falling through it, even in our imagination, we learn how planets are born.
+
+56
+00:05:22,748 --> 00:05:28,444
+Juno is still sending back data, and every new orbit brings us closer to the answer.
+
+57
+00:05:28,894 --> 00:05:31,518
+So which world should we fall into next?
+
+58
+00:05:31,968 --> 00:05:35,000
+Tell us in the comments, and subscribe for the next journey down.

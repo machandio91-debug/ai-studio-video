@@ -1,0 +1,348 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Imagine you jump out of a spaceship above Jupiter, and start to fall.",
+    "start": 0.6,
+    "end": 5.187
+   },
+   {
+    "text": "There is no ground waiting for you.",
+    "start": 5.637,
+    "end": 7.919
+   },
+   {
+    "text": "No rocks, no ocean, no place to land.",
+    "start": 8.369,
+    "end": 11.377
+   },
+   {
+    "text": "Just air that gets thicker, and hotter, and stranger, for tens of thousands of kilometres.",
+    "start": 11.827,
+    "end": 17.886
+   },
+   {
+    "text": "Only one machine has ever done this, and it lasted less than an hour.",
+    "start": 18.336,
+    "end": 23.115
+   },
+   {
+    "text": "So what would you see on the way down?",
+    "start": 23.565,
+    "end": 25.677
+   },
+   {
+    "text": "And what is hiding at the very centre?",
+    "start": 26.127,
+    "end": 28.409
+   },
+   {
+    "text": "Let's fall into Jupiter, layer by layer.",
+    "start": 28.859,
+    "end": 31.718
+   },
+   {
+    "text": "Some of this is solid science.",
+    "start": 32.168,
+    "end": 34.344
+   },
+   {
+    "text": "Some of it is still a mystery, and we'll tell you which is which.",
+    "start": 34.794,
+    "end": 38.463
+   }
+  ],
+  "dur": 40.313
+ },
+ {
+  "key": "above",
+  "title": "The Giant",
+  "start": 40.31333333333334,
+  "sents": [
+   {
+    "text": "From space, Jupiter is huge.",
+    "start": 0.6,
+    "end": 2.691
+   },
+   {
+    "text": "About eleven Earths could line up across its face, and more than a thousand Earths could fit inside it.",
+    "start": 3.141,
+    "end": 9.861
+   },
+   {
+    "text": "It is made mostly of hydrogen and helium, the same stuff as the Sun.",
+    "start": 10.311,
+    "end": 15.324
+   },
+   {
+    "text": "And it spins fast.",
+    "start": 15.774,
+    "end": 17.438
+   },
+   {
+    "text": "One day on Jupiter lasts only about ten hours, the shortest day of any planet.",
+    "start": 17.888,
+    "end": 23.605
+   },
+   {
+    "text": "That fast spin stretches the clouds into stripes, light zones and dark belts, racing around the planet in opposite directions.",
+    "start": 24.055,
+    "end": 32.994
+   },
+   {
+    "text": "And as you get closer, gravity pulls on you about two and a half times harder than on Earth.",
+    "start": 33.444,
+    "end": 39.375
+   }
+  ],
+  "dur": 41.225
+ },
+ {
+  "key": "clouds",
+  "title": "Three Cloud Decks",
+  "start": 81.53800000000003,
+  "sents": [
+   {
+    "text": "You hit the cloud tops.",
+    "start": 0.6,
+    "end": 2.264
+   },
+   {
+    "text": "It is freezing up here, around minus one hundred and forty five degrees Celsius.",
+    "start": 2.714,
+    "end": 8.197
+   },
+   {
+    "text": "The highest clouds are made of ammonia ice, white and fluffy.",
+    "start": 8.647,
+    "end": 12.892
+   },
+   {
+    "text": "Fall a little deeper, and you pass through a second layer, darker clouds that scientists think are made of ammonium hydrosulfide.",
+    "start": 13.342,
+    "end": 22.11
+   },
+   {
+    "text": "Deeper still, there should be clouds of water ice and water droplets, with lightning flashing inside them.",
+    "start": 22.56,
+    "end": 29.749
+   },
+   {
+    "text": "Off to the side you might see the Great Red Spot, a storm wider than our whole planet, that has been spinning for at least a hundred and fifty years, with winds of hundreds of kilometres per hour.",
+    "start": 30.199,
+    "end": 43.298
+   }
+  ],
+  "dur": 45.148
+ },
+ {
+  "key": "probe",
+  "title": "The Probe That Fell",
+  "start": 126.68600000000005,
+  "sents": [
+   {
+    "text": "We know some of this because we have actually done it.",
+    "start": 0.6,
+    "end": 4.013
+   },
+   {
+    "text": "On December seventh, 1995, NASA's Galileo probe dropped into Jupiter at about one hundred and seventy thousand kilometres per hour.",
+    "start": 4.463,
+    "end": 15.642
+   },
+   {
+    "text": "A heat shield took the fire of entry, then a parachute opened.",
+    "start": 16.092,
+    "end": 20.423
+   },
+   {
+    "text": "For about fifty eight minutes it sent back data, as the pressure climbed and the temperature rose.",
+    "start": 20.873,
+    "end": 27.166
+   },
+   {
+    "text": "When it went silent, the pressure was about twenty three times Earth's air pressure, and it was around one hundred and fifty degrees Celsius.",
+    "start": 27.616,
+    "end": 36.384
+   },
+   {
+    "text": "It had gone only about one hundred and fifty kilometres below the cloud tops.",
+    "start": 36.834,
+    "end": 42.146
+   },
+   {
+    "text": "Jupiter is about seventy thousand kilometres deep.",
+    "start": 42.596,
+    "end": 46.201
+   },
+   {
+    "text": "The probe barely scratched the surface.",
+    "start": 46.651,
+    "end": 48.891
+   }
+  ],
+  "dur": 50.741
+ },
+ {
+  "key": "deep",
+  "title": "The Hydrogen Sea",
+  "start": 177.4273333333333,
+  "sents": [
+   {
+    "text": "So let's keep going where no machine has gone.",
+    "start": 0.6,
+    "end": 3.587
+   },
+   {
+    "text": "As you fall, the air gets so thick and so hot that it stops behaving like a gas.",
+    "start": 4.037,
+    "end": 9.839
+   },
+   {
+    "text": "There is no moment where you splash into an ocean.",
+    "start": 10.289,
+    "end": 13.553
+   },
+   {
+    "text": "The hydrogen around you just slowly turns into a hot, dense fluid.",
+    "start": 14.003,
+    "end": 18.697
+   },
+   {
+    "text": "Thousands of kilometres down, the pressure is more than a million times Earth's air pressure.",
+    "start": 19.147,
+    "end": 25.12
+   },
+   {
+    "text": "Here, hydrogen is squeezed so hard that it starts to act like a liquid metal, carrying electric currents.",
+    "start": 25.57,
+    "end": 32.738
+   },
+   {
+    "text": "Scientists think this ocean of metallic hydrogen, churning as the planet spins, creates Jupiter's magnetic field, the strongest of any planet.",
+    "start": 33.188,
+    "end": 43.641
+   },
+   {
+    "text": "And remember, your body would have been crushed long before this point.",
+    "start": 44.091,
+    "end": 48.081
+   }
+  ],
+  "dur": 49.931
+ },
+ {
+  "key": "core",
+  "title": "Two Possible Cores",
+  "start": 227.35799999999992,
+  "sents": [
+   {
+    "text": "So what is at the very centre?",
+    "start": 0.6,
+    "end": 2.584
+   },
+   {
+    "text": "This is where the science splits in two.",
+    "start": 3.034,
+    "end": 5.445
+   },
+   {
+    "text": "Version one is the classic picture.",
+    "start": 5.895,
+    "end": 8.284
+   },
+   {
+    "text": "For decades, many models said Jupiter grew from a solid core of rock and ice, maybe ten times Earth's mass, which then pulled in a huge blanket of gas.",
+    "start": 8.734,
+    "end": 20.062
+   },
+   {
+    "text": "If so, at the bottom of your fall, you would hit a compact, super-hot ball, with temperatures of around twenty thousand degrees.",
+    "start": 20.512,
+    "end": 29.024
+   },
+   {
+    "text": "Version two came from NASA's Juno spacecraft, which has been orbiting Jupiter since 2016.",
+    "start": 29.474,
+    "end": 36.855
+   },
+   {
+    "text": "By measuring Jupiter's gravity very precisely, a study in 2017 found the core seems fuzzy, or dilute.",
+    "start": 37.305,
+    "end": 46.031
+   },
+   {
+    "text": "Heavy elements look mixed out over a huge region, maybe half of the planet's radius, with no sharp edge.",
+    "start": 46.481,
+    "end": 54.075
+   },
+   {
+    "text": "Why?",
+    "start": 54.525,
+    "end": 55.293
+   },
+   {
+    "text": "A study in 2019 suggested that young Jupiter was hit head-on by a planet about ten times Earth's mass, and the crash stirred the core like a spoon.",
+    "start": 55.743,
+    "end": 67.199
+   },
+   {
+    "text": "Others think a fuzzy core could form slowly, without any crash.",
+    "start": 67.649,
+    "end": 71.916
+   },
+   {
+    "text": "Which version is right?",
+    "start": 72.366,
+    "end": 74.009
+   },
+   {
+    "text": "We don't know yet.",
+    "start": 74.459,
+    "end": 75.739
+   }
+  ],
+  "dur": 77.589
+ },
+ {
+  "key": "end",
+  "title": "The King",
+  "start": 304.9466666666663,
+  "sents": [
+   {
+    "text": "Jupiter is more than just a big ball of gas.",
+    "start": 0.6,
+    "end": 3.928
+   },
+   {
+    "text": "Its gravity may have shaped where the other planets ended up, maybe even helping Earth become the world it is.",
+    "start": 4.378,
+    "end": 11.525
+   },
+   {
+    "text": "By falling through it, even in our imagination, we learn how planets are born.",
+    "start": 11.975,
+    "end": 17.351
+   },
+   {
+    "text": "Juno is still sending back data, and every new orbit brings us closer to the answer.",
+    "start": 17.801,
+    "end": 23.497
+   },
+   {
+    "text": "So which world should we fall into next?",
+    "start": 23.947,
+    "end": 26.571
+   },
+   {
+    "text": "Tell us in the comments, and subscribe for the next journey down.",
+    "start": 27.021,
+    "end": 31.053
+   }
+  ],
+  "dur": 32.903
+ }
+]
