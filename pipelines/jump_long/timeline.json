@@ -1,0 +1,592 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You bend your knees, and jump, as hard as you can.",
+    "start": 0.6,
+    "end": 4.163
+   },
+   {
+    "text": "On Earth, you are back on the ground in less than a second.",
+    "start": 4.613,
+    "end": 8.154
+   },
+   {
+    "text": "But here, on a small comet, you just keep going up.",
+    "start": 8.604,
+    "end": 12.167
+   },
+   {
+    "text": "And up.",
+    "start": 12.617,
+    "end": 13.513
+   },
+   {
+    "text": "And you never come back down.",
+    "start": 13.963,
+    "end": 15.904
+   },
+   {
+    "text": "In this video, we jump on every planet, from the heaviest to the lightest.",
+    "start": 16.354,
+    "end": 21.069
+   },
+   {
+    "text": "On one world you can barely leave the ground.",
+    "start": 21.519,
+    "end": 24.505
+   },
+   {
+    "text": "On another, your jump lasts ten seconds.",
+    "start": 24.955,
+    "end": 27.729
+   },
+   {
+    "text": "And on one, a single jump is a one way ticket to space.",
+    "start": 28.179,
+    "end": 32.232
+   },
+   {
+    "text": "Then we'll look at a question scientists still can't answer: could human bodies stay healthy living in low gravity?",
+    "start": 32.682,
+    "end": 40.234
+   },
+   {
+    "text": "Let's jump.",
+    "start": 40.684,
+    "end": 41.836
+   }
+  ],
+  "dur": 43.686
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 43.68600000000001,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "On Earth, a normal standing jump lifts you about half a metre, and you are in the air for about two thirds of a second.",
+    "start": 2.373,
+    "end": 10.159
+   },
+   {
+    "text": "We'll use the exact same jump everywhere, with the same leg power, and we'll ignore the heavy space suit you would really need.",
+    "start": 10.609,
+    "end": 18.78
+   },
+   {
+    "text": "The rule is simple.",
+    "start": 19.23,
+    "end": 20.787
+   },
+   {
+    "text": "If gravity is half as strong, you go twice as high.",
+    "start": 21.237,
+    "end": 24.949
+   },
+   {
+    "text": "If gravity is ten times weaker, you go ten times higher, and you hang in the air ten times longer.",
+    "start": 25.399,
+    "end": 32.311
+   },
+   {
+    "text": "And one more thing.",
+    "start": 32.761,
+    "end": 34.233
+   },
+   {
+    "text": "The giant planets have no solid ground.",
+    "start": 34.683,
+    "end": 37.414
+   },
+   {
+    "text": "So for those, imagine we give you a floating platform, right where the clouds begin.",
+    "start": 37.864,
+    "end": 43.731
+   },
+   {
+    "text": "Ready?",
+    "start": 44.181,
+    "end": 44.949
+   },
+   {
+    "text": "We start with the heaviest.",
+    "start": 45.399,
+    "end": 47.191
+   }
+  ],
+  "dur": 49.041
+ },
+ {
+  "key": "jupiter",
+  "title": "Jupiter",
+  "start": 92.72666666666672,
+  "sents": [
+   {
+    "text": "Jupiter.",
+    "start": 0.6,
+    "end": 1.603
+   },
+   {
+    "text": "Gravity here is about two and a half times stronger than on Earth.",
+    "start": 2.053,
+    "end": 6.17
+   },
+   {
+    "text": "The moment you step onto the platform, you feel it.",
+    "start": 6.62,
+    "end": 9.692
+   },
+   {
+    "text": "Your arms are heavy.",
+    "start": 10.142,
+    "end": 11.827
+   },
+   {
+    "text": "Standing up straight is hard work.",
+    "start": 12.277,
+    "end": 14.624
+   },
+   {
+    "text": "You jump, and you rise only about twenty centimetres, the height of a shoe box.",
+    "start": 15.074,
+    "end": 20.663
+   },
+   {
+    "text": "And you are back down in a quarter of a second.",
+    "start": 21.113,
+    "end": 23.887
+   },
+   {
+    "text": "Around you, there is no ground at all, only clouds of ammonia, and storms bigger than our whole planet.",
+    "start": 24.337,
+    "end": 31.441
+   },
+   {
+    "text": "This is the hardest place to jump in the solar system.",
+    "start": 31.891,
+    "end": 35.368
+   },
+   {
+    "text": "But don't worry, it only gets easier from here.",
+    "start": 35.818,
+    "end": 38.805
+   }
+  ],
+  "dur": 40.655
+ },
+ {
+  "key": "almost",
+  "title": "The Almost Earths",
+  "start": 133.3813333333334,
+  "sents": [
+   {
+    "text": "Next, four worlds where your jump feels almost normal.",
+    "start": 0.6,
+    "end": 4.227
+   },
+   {
+    "text": "On Neptune, gravity is a little stronger than on Earth, and you jump about forty four centimetres.",
+    "start": 4.677,
+    "end": 11.546
+   },
+   {
+    "text": "But winds here can blow at around two thousand kilometres per hour, the fastest in the solar system.",
+    "start": 11.996,
+    "end": 18.801
+   },
+   {
+    "text": "On Saturn, you jump about forty seven centimetres.",
+    "start": 19.251,
+    "end": 23.049
+   },
+   {
+    "text": "And here's a strange fact: Saturn is so light for its size, that on average, it is less dense than water.",
+    "start": 23.499,
+    "end": 30.944
+   },
+   {
+    "text": "On Uranus, a world tipped over on its side, you jump about fifty six centimetres.",
+    "start": 31.394,
+    "end": 37.623
+   },
+   {
+    "text": "And then there is Venus.",
+    "start": 38.073,
+    "end": 39.78
+   },
+   {
+    "text": "Your jump is almost exactly like on Earth.",
+    "start": 40.23,
+    "end": 43.238
+   },
+   {
+    "text": "But Venus is the deadliest place on this list.",
+    "start": 43.688,
+    "end": 46.824
+   },
+   {
+    "text": "The air is about ninety times thicker than ours, like being nearly a kilometre under the ocean, and it is about four hundred and sixty five degrees Celsius, hot enough to melt lead.",
+    "start": 47.274,
+    "end": 59.925
+   },
+   {
+    "text": "Now let's go somewhere lighter.",
+    "start": 60.375,
+    "end": 62.572
+   }
+  ],
+  "dur": 64.422
+ },
+ {
+  "key": "rocky",
+  "title": "Mercury and Mars",
+  "start": 197.8033333333333,
+  "sents": [
+   {
+    "text": "Mercury and Mars are very different, but their gravity is almost the same, only about thirty eight percent of Earth's.",
+    "start": 0.6,
+    "end": 8.792
+   },
+   {
+    "text": "Here, the same jump lifts you about one point three metres, high enough to hop over a car bonnet, and you stay in the air for almost two seconds.",
+    "start": 9.242,
+    "end": 19.119
+   },
+   {
+    "text": "On Mercury, the day side can reach about four hundred and thirty degrees, and the night side drops to around minus one hundred and eighty.",
+    "start": 19.569,
+    "end": 28.7
+   },
+   {
+    "text": "On Mars, the air is so thin that you couldn't breathe, and it is usually far below freezing.",
+    "start": 29.15,
+    "end": 35.721
+   },
+   {
+    "text": "But for jumping, Mars would be fun.",
+    "start": 36.171,
+    "end": 38.731
+   },
+   {
+    "text": "Basketball players here could dunk with ease.",
+    "start": 39.181,
+    "end": 41.911
+   },
+   {
+    "text": "And it gets even better.",
+    "start": 42.361,
+    "end": 44.068
+   }
+  ],
+  "dur": 45.918
+ },
+ {
+  "key": "moon",
+  "title": "The Moon",
+  "start": 243.72133333333323,
+  "sents": [
+   {
+    "text": "The Moon.",
+    "start": 0.6,
+    "end": 1.581
+   },
+   {
+    "text": "Gravity here is only about one sixth of Earth's.",
+    "start": 2.031,
+    "end": 5.317
+   },
+   {
+    "text": "Your jump now lifts you about three metres, as high as a basketball hoop, and you float for almost four seconds before you land.",
+    "start": 5.767,
+    "end": 14.705
+   },
+   {
+    "text": "That is long enough to say a whole sentence in mid air.",
+    "start": 15.155,
+    "end": 18.441
+   },
+   {
+    "text": "The Apollo astronauts found that walking was awkward, so they often bounced along like kangaroos.",
+    "start": 18.891,
+    "end": 25.397
+   },
+   {
+    "text": "The longest anyone has ever stayed on the Moon was about seventy five hours, during Apollo seventeen in 1972.",
+    "start": 25.847,
+    "end": 35.383
+   },
+   {
+    "text": "Nobody has lived in low gravity for longer than that.",
+    "start": 35.833,
+    "end": 39.439
+   },
+   {
+    "text": "Remember that, because it matters later.",
+    "start": 39.889,
+    "end": 42.513
+   }
+  ],
+  "dur": 44.363
+ },
+ {
+  "key": "pluto",
+  "title": "Pluto",
+  "start": 288.0839999999998,
+  "sents": [
+   {
+    "text": "Pluto.",
+    "start": 0.6,
+    "end": 1.496
+   },
+   {
+    "text": "It is not a planet anymore, but it is too good to skip.",
+    "start": 1.946,
+    "end": 5.637
+   },
+   {
+    "text": "Gravity here is tiny, about one sixteenth of Earth's.",
+    "start": 6.087,
+    "end": 9.884
+   },
+   {
+    "text": "Your jump lifts you about eight metres, as high as a two storey house.",
+    "start": 10.334,
+    "end": 15.07
+   },
+   {
+    "text": "And the jump lasts about ten seconds.",
+    "start": 15.52,
+    "end": 17.995
+   },
+   {
+    "text": "You could take off, look around, wave at the heart shaped ice plain in the distance, and still be on your way down.",
+    "start": 18.445,
+    "end": 26.445
+   },
+   {
+    "text": "Of course, it is around minus two hundred and thirty degrees Celsius, so you would freeze long before you finished the jump.",
+    "start": 26.895,
+    "end": 34.596
+   },
+   {
+    "text": "But we are not done.",
+    "start": 35.046,
+    "end": 36.667
+   },
+   {
+    "text": "There are worlds even smaller.",
+    "start": 37.117,
+    "end": 39.187
+   }
+  ],
+  "dur": 41.037
+ },
+ {
+  "key": "comet",
+  "title": "One Way Ticket",
+  "start": 329.12066666666635,
+  "sents": [
+   {
+    "text": "On the dwarf planet Ceres, in the asteroid belt, your jump would lift you about seventeen metres, and last more than twenty seconds.",
+    "start": 0.6,
+    "end": 9.923
+   },
+   {
+    "text": "But now, the twist.",
+    "start": 10.373,
+    "end": 11.93
+   },
+   {
+    "text": "Let's go to a small comet, like the one called sixty seven P, that a European spacecraft visited.",
+    "start": 12.38,
+    "end": 19.356
+   },
+   {
+    "text": "Its gravity is so weak that the speed needed to escape it is less than one metre per second.",
+    "start": 19.806,
+    "end": 26.099
+   },
+   {
+    "text": "Your normal jump launches you at about three metres per second.",
+    "start": 26.549,
+    "end": 30.816
+   },
+   {
+    "text": "So you jump, and you just keep going, out into space, forever.",
+    "start": 31.266,
+    "end": 35.341
+   },
+   {
+    "text": "This really almost happened to a robot.",
+    "start": 35.791,
+    "end": 38.18
+   },
+   {
+    "text": "In 2014, the Philae lander touched down on this comet, but its harpoons did not fire.",
+    "start": 38.63,
+    "end": 45.777
+   },
+   {
+    "text": "It bounced about a kilometre up, and drifted for around two hours before it came down again.",
+    "start": 46.227,
+    "end": 52.136
+   },
+   {
+    "text": "Lucky robot.",
+    "start": 52.586,
+    "end": 53.866
+   },
+   {
+    "text": "You would not be so lucky.",
+    "start": 54.316,
+    "end": 56.215
+   }
+  ],
+  "dur": 58.065
+ },
+ {
+  "key": "health",
+  "title": "Two Versions",
+  "start": 387.1853333333329,
+  "sents": [
+   {
+    "text": "So low gravity looks like fun.",
+    "start": 0.6,
+    "end": 2.733
+   },
+   {
+    "text": "But could people actually live there?",
+    "start": 3.183,
+    "end": 5.466
+   },
+   {
+    "text": "This is where the science splits in two.",
+    "start": 5.916,
+    "end": 8.327
+   },
+   {
+    "text": "Version one says low gravity is not enough.",
+    "start": 8.777,
+    "end": 11.742
+   },
+   {
+    "text": "In space, with no weight at all, astronauts lose about one to one and a half percent of their bone mass every month, and their muscles can shrink, even with daily exercise.",
+    "start": 12.192,
+    "end": 24.011
+   },
+   {
+    "text": "If the Moon or Mars is too weak to keep bodies strong, future settlers could slowly weaken, the same way.",
+    "start": 24.461,
+    "end": 31.778
+   },
+   {
+    "text": "Version two says a little gravity might be enough.",
+    "start": 32.228,
+    "end": 35.663
+   },
+   {
+    "text": "In 2023, Japanese scientists published results from mice raised on the space station, in spinning cages that copied the Moon's gravity.",
+    "start": 36.113,
+    "end": 46.95
+   },
+   {
+    "text": "Their muscles kept their size, which is a good sign.",
+    "start": 47.4,
+    "end": 50.941
+   },
+   {
+    "text": "But their muscle fibres still changed, and other work found their bones were only partly protected.",
+    "start": 51.391,
+    "end": 57.834
+   },
+   {
+    "text": "So some gravity helps, but we don't know how much a human needs.",
+    "start": 58.284,
+    "end": 62.465
+   },
+   {
+    "text": "No person has ever lived in partial gravity for more than about three days.",
+    "start": 62.915,
+    "end": 68.163
+   },
+   {
+    "text": "Which version is right?",
+    "start": 68.613,
+    "end": 70.256
+   },
+   {
+    "text": "We'll only find out when people go back to the Moon, and stay.",
+    "start": 70.706,
+    "end": 74.589
+   }
+  ],
+  "dur": 76.439
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 463.6239999999994,
+  "sents": [
+   {
+    "text": "So, from the heaviest to the lightest.",
+    "start": 0.6,
+    "end": 2.861
+   },
+   {
+    "text": "On Jupiter, a shoe box high hop.",
+    "start": 3.311,
+    "end": 5.999
+   },
+   {
+    "text": "On Venus, a normal jump in deadly heat.",
+    "start": 6.449,
+    "end": 9.585
+   },
+   {
+    "text": "On Mars and Mercury, over a car.",
+    "start": 10.035,
+    "end": 12.894
+   },
+   {
+    "text": "On the Moon, a basketball hoop.",
+    "start": 13.344,
+    "end": 15.563
+   },
+   {
+    "text": "On Pluto, a house, for ten seconds.",
+    "start": 16.013,
+    "end": 18.658
+   },
+   {
+    "text": "And on a small comet, a jump that never ends.",
+    "start": 19.108,
+    "end": 22.436
+   },
+   {
+    "text": "Now it's your turn.",
+    "start": 22.886,
+    "end": 24.486
+   },
+   {
+    "text": "If you could try just one jump, would it be on the Moon, or on Pluto?",
+    "start": 24.936,
+    "end": 29.352
+   },
+   {
+    "text": "Tell us in the comments.",
+    "start": 29.802,
+    "end": 31.381
+   }
+  ],
+  "dur": 33.231
+ }
+]

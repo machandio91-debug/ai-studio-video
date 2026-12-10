@@ -1,0 +1,654 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Imagine you are standing on the equator, and the ground under your feet starts to speed up.",
+    "start": 0.6,
+    "end": 6.317
+   },
+   {
+    "text": "You feel lighter.",
+    "start": 6.767,
+    "end": 8.175
+   },
+   {
+    "text": "The ocean starts to rise around you.",
+    "start": 8.625,
+    "end": 10.887
+   },
+   {
+    "text": "The Sun races across the sky, and sets before lunch.",
+    "start": 11.337,
+    "end": 15.091
+   },
+   {
+    "text": "And every hour, it gets faster.",
+    "start": 15.541,
+    "end": 17.739
+   },
+   {
+    "text": "By the end of this video, the whole planet will be spinning so fast that you simply float away into space.",
+    "start": 18.189,
+    "end": 25.079
+   },
+   {
+    "text": "So what happens on the way there?",
+    "start": 25.529,
+    "end": 27.663
+   },
+   {
+    "text": "When do the oceans move?",
+    "start": 28.113,
+    "end": 29.926
+   },
+   {
+    "text": "When do our satellites stop working?",
+    "start": 30.376,
+    "end": 32.893
+   },
+   {
+    "text": "And what was Earth's real day length, a billion years ago?",
+    "start": 33.343,
+    "end": 37.077
+   },
+   {
+    "text": "Scientists are still arguing about that last one.",
+    "start": 37.527,
+    "end": 40.705
+   },
+   {
+    "text": "Let's speed up the Earth, and watch what breaks first.",
+    "start": 41.155,
+    "end": 44.483
+   }
+  ],
+  "dur": 46.333
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 46.33333333333334,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "Right now, one day lasts twenty four hours, and if you stand on the equator, you are already moving at about one thousand six hundred and seventy kilometres per hour.",
+    "start": 2.373,
+    "end": 13.487
+   },
+   {
+    "text": "You don't feel it, because everything moves with you.",
+    "start": 13.937,
+    "end": 17.201
+   },
+   {
+    "text": "That spin is not perfectly free.",
+    "start": 17.651,
+    "end": 19.977
+   },
+   {
+    "text": "It throws the planet outward a little at the middle, so the equator sits about twenty one kilometres farther from Earth's centre than the poles do.",
+    "start": 20.427,
+    "end": 29.515
+   },
+   {
+    "text": "And it makes you a tiny bit lighter at the equator, by about a third of a percent.",
+    "start": 29.965,
+    "end": 35.127
+   },
+   {
+    "text": "Nothing in nature could really speed the Earth up.",
+    "start": 35.577,
+    "end": 38.713
+   },
+   {
+    "text": "In fact, the Moon is doing the opposite.",
+    "start": 39.163,
+    "end": 41.787
+   },
+   {
+    "text": "It is slowly braking our planet, and the day gets longer by about two thousandths of a second every century.",
+    "start": 42.237,
+    "end": 49.661
+   },
+   {
+    "text": "So this is a thought experiment.",
+    "start": 50.111,
+    "end": 52.245
+   },
+   {
+    "text": "But every step uses real physics.",
+    "start": 52.695,
+    "end": 55.041
+   },
+   {
+    "text": "Here is the most important rule: the push that flings you outward grows with the square of the speed.",
+    "start": 55.491,
+    "end": 62.019
+   },
+   {
+    "text": "Spin twice as fast, and the push gets four times stronger.",
+    "start": 62.469,
+    "end": 66.608
+   },
+   {
+    "text": "That is why this gets scary very quickly.",
+    "start": 67.058,
+    "end": 69.767
+   }
+  ],
+  "dur": 71.617
+ },
+ {
+  "key": "h22",
+  "title": "22-Hour Day",
+  "start": 117.95066666666673,
+  "sents": [
+   {
+    "text": "Step one.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "We shave two hours off the day.",
+    "start": 2.095,
+    "end": 4.399
+   },
+   {
+    "text": "A day now lasts twenty two hours.",
+    "start": 4.849,
+    "end": 7.175
+   },
+   {
+    "text": "At first, almost nothing seems different.",
+    "start": 7.625,
+    "end": 10.313
+   },
+   {
+    "text": "Clocks are wrong, and sleep feels strange.",
+    "start": 10.763,
+    "end": 13.387
+   },
+   {
+    "text": "But the water notices first.",
+    "start": 13.837,
+    "end": 15.693
+   },
+   {
+    "text": "Rock is stiff, and it takes a very long time to change shape.",
+    "start": 16.143,
+    "end": 20.452
+   },
+   {
+    "text": "Water is not stiff.",
+    "start": 20.902,
+    "end": 22.523
+   },
+   {
+    "text": "It flows toward the equator, where the outward push is strongest.",
+    "start": 22.973,
+    "end": 27.197
+   },
+   {
+    "text": "Sea levels around the middle of the planet start to climb, and coasts near the poles start to drain.",
+    "start": 27.647,
+    "end": 34.005
+   },
+   {
+    "text": "Cities on the equator are in trouble.",
+    "start": 34.455,
+    "end": 37.121
+   },
+   {
+    "text": "And here is the part people forget.",
+    "start": 37.571,
+    "end": 39.939
+   },
+   {
+    "text": "The air moves too.",
+    "start": 40.389,
+    "end": 41.797
+   },
+   {
+    "text": "The spin is what bends the winds into giant swirls, and a faster spin bends them harder.",
+    "start": 42.247,
+    "end": 48.306
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 48.756,
+    "end": 50.697
+   }
+  ],
+  "dur": 52.547
+ },
+ {
+  "key": "h12",
+  "title": "12-Hour Day",
+  "start": 170.4979999999999,
+  "sents": [
+   {
+    "text": "Step two.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "Twelve hour days.",
+    "start": 2.095,
+    "end": 3.482
+   },
+   {
+    "text": "The Sun now rises every twelve hours, so you get about six hours of daylight, and six hours of night.",
+    "start": 3.932,
+    "end": 11.292
+   },
+   {
+    "text": "At the equator you weigh about one percent less than today.",
+    "start": 11.742,
+    "end": 15.625
+   },
+   {
+    "text": "That doesn't sound like much, but the oceans feel it across the whole planet.",
+    "start": 16.075,
+    "end": 20.917
+   },
+   {
+    "text": "Water keeps pouring toward the middle, and a bulge of ocean wraps around the equator.",
+    "start": 21.367,
+    "end": 26.829
+   },
+   {
+    "text": "Now, look up.",
+    "start": 27.279,
+    "end": 28.537
+   },
+   {
+    "text": "Our weather and TV satellites sit in a special orbit, about thirty six thousand kilometres up, where one lap takes exactly one Earth day, so they hover over the same spot.",
+    "start": 28.987,
+    "end": 41.467
+   },
+   {
+    "text": "With a twelve hour day, they can't keep up.",
+    "start": 41.917,
+    "end": 44.733
+   },
+   {
+    "text": "The planet spins out from under them.",
+    "start": 45.183,
+    "end": 47.573
+   },
+   {
+    "text": "To hover again, a satellite would have to drop to about twenty thousand kilometres, which is where our GPS satellites already fly.",
+    "start": 48.023,
+    "end": 57.217
+   },
+   {
+    "text": "And remember, we are still speeding up.",
+    "start": 57.667,
+    "end": 60.185
+   }
+  ],
+  "dur": 62.035
+ },
+ {
+  "key": "h6",
+  "title": "6-Hour Day",
+  "start": 232.53266666666644,
+  "sents": [
+   {
+    "text": "Step three.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "Six hour days.",
+    "start": 2.138,
+    "end": 3.567
+   },
+   {
+    "text": "Sunrise, sunset, sunrise, sunset, four times between breakfast and dinner.",
+    "start": 4.017,
+    "end": 9.799
+   },
+   {
+    "text": "At the equator, the outward push is now sixteen times stronger than today, and you weigh about five percent less than today.",
+    "start": 10.249,
+    "end": 18.398
+   },
+   {
+    "text": "The oceans have left the far north and far south.",
+    "start": 18.848,
+    "end": 22.069
+   },
+   {
+    "text": "Land appears where seafloor used to be.",
+    "start": 22.519,
+    "end": 25.079
+   },
+   {
+    "text": "The winds change shape too.",
+    "start": 25.529,
+    "end": 27.407
+   },
+   {
+    "text": "Look at Jupiter.",
+    "start": 27.857,
+    "end": 29.179
+   },
+   {
+    "text": "It spins once every ten hours, and its sky is split into many narrow stripes of wind.",
+    "start": 29.629,
+    "end": 35.816
+   },
+   {
+    "text": "Computer models of fast spinning planets suggest a faster Earth would also break into more, narrower wind belts.",
+    "start": 36.266,
+    "end": 44.757
+   },
+   {
+    "text": "Weather that used to drift slowly could now race between them.",
+    "start": 45.207,
+    "end": 49.239
+   },
+   {
+    "text": "And the solid rock itself starts to feel the strain, as the whole planet is pulled into a flatter shape.",
+    "start": 49.689,
+    "end": 56.345
+   },
+   {
+    "text": "But that's still not the end.",
+    "start": 56.795,
+    "end": 58.629
+   }
+  ],
+  "dur": 60.479
+ },
+ {
+  "key": "h2",
+  "title": "2-Hour Day",
+  "start": 293.0119999999996,
+  "sents": [
+   {
+    "text": "Step four.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "Two hour days.",
+    "start": 2.181,
+    "end": 3.503
+   },
+   {
+    "text": "Now the Sun crosses the sky in about one hour.",
+    "start": 3.953,
+    "end": 7.345
+   },
+   {
+    "text": "At the equator, you are moving at around twenty thousand kilometres per hour, and the outward push is so strong that you weigh only about half of what you weigh today.",
+    "start": 7.795,
+    "end": 18.505
+   },
+   {
+    "text": "You could jump twice as high.",
+    "start": 18.955,
+    "end": 20.917
+   },
+   {
+    "text": "Buildings would be lighter.",
+    "start": 21.367,
+    "end": 22.882
+   },
+   {
+    "text": "But the planet is not happy.",
+    "start": 23.332,
+    "end": 25.401
+   },
+   {
+    "text": "The equator is being pulled outward with huge force, and the poles are being squashed.",
+    "start": 25.851,
+    "end": 31.334
+   },
+   {
+    "text": "The air at the equator would stretch higher, and at the poles it would be thinner.",
+    "start": 31.784,
+    "end": 36.349
+   },
+   {
+    "text": "This is now a very different world, and it is still getting faster.",
+    "start": 36.799,
+    "end": 41.087
+   }
+  ],
+  "dur": 42.937
+ },
+ {
+  "key": "break",
+  "title": "Breaking Point",
+  "start": 335.9493333333329,
+  "sents": [
+   {
+    "text": "Step five.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "The breaking point.",
+    "start": 2.202,
+    "end": 3.525
+   },
+   {
+    "text": "At a day of about one hour and twenty four minutes, something amazing happens.",
+    "start": 3.975,
+    "end": 9.073
+   },
+   {
+    "text": "At the equator, you are moving at about twenty eight thousand kilometres per hour.",
+    "start": 9.523,
+    "end": 14.75
+   },
+   {
+    "text": "That is the speed the International Space Station flies at.",
+    "start": 15.2,
+    "end": 18.784
+   },
+   {
+    "text": "You are going so fast that you are in orbit, while standing on the ground.",
+    "start": 19.234,
+    "end": 24.013
+   },
+   {
+    "text": "Gravity and the outward push cancel out.",
+    "start": 24.463,
+    "end": 27.129
+   },
+   {
+    "text": "You weigh nothing.",
+    "start": 27.579,
+    "end": 28.881
+   },
+   {
+    "text": "Step off the ground, and you would simply drift up, and never come back down.",
+    "start": 29.331,
+    "end": 34.088
+   },
+   {
+    "text": "The air, the water, and loose rocks at the equator would start to lift away into space.",
+    "start": 34.538,
+    "end": 40.319
+   },
+   {
+    "text": "The exact moment would shift a little, because by now the Earth would be badly flattened.",
+    "start": 40.769,
+    "end": 46.273
+   },
+   {
+    "text": "But around here, spin beats gravity.",
+    "start": 46.723,
+    "end": 49.39
+   },
+   {
+    "text": "And if it kept going, the planet itself would start to come apart.",
+    "start": 49.84,
+    "end": 54.107
+   },
+   {
+    "text": "So, we've broken the Earth.",
+    "start": 54.557,
+    "end": 56.285
+   },
+   {
+    "text": "But here is the twist.",
+    "start": 56.735,
+    "end": 58.377
+   },
+   {
+    "text": "Earth's day really was much shorter, long ago.",
+    "start": 58.827,
+    "end": 61.771
+   }
+  ],
+  "dur": 63.621
+ },
+ {
+  "key": "past",
+  "title": "Two Versions",
+  "start": 399.57066666666617,
+  "sents": [
+   {
+    "text": "About one point four billion years ago, a day on Earth lasted only about eighteen to nineteen hours.",
+    "start": 0.6,
+    "end": 8.003
+   },
+   {
+    "text": "A study published in 2018 worked this out from patterns locked in ancient rock layers.",
+    "start": 8.453,
+    "end": 15.023
+   },
+   {
+    "text": "Back then, the Moon was closer, and it has been slowly drifting away, by about four centimetres every year, while braking our spin.",
+    "start": 15.473,
+    "end": 24.476
+   },
+   {
+    "text": "So how did the day grow from nineteen hours to twenty four?",
+    "start": 24.926,
+    "end": 28.937
+   },
+   {
+    "text": "Version one is the simple story.",
+    "start": 29.387,
+    "end": 31.84
+   },
+   {
+    "text": "The Moon's pull slowed the Earth down steadily, a little bit every year, all the way to today.",
+    "start": 32.29,
+    "end": 38.541
+   },
+   {
+    "text": "Version two is stranger.",
+    "start": 38.991,
+    "end": 40.783
+   },
+   {
+    "text": "In 2023, two scientists, Ross Mitchell and Uwe Kirscher, looked at many ancient day length records and found that the day may have got stuck at about nineteen hours, for roughly a billion years.",
+    "start": 41.233,
+    "end": 55.846
+   },
+   {
+    "text": "Their idea is that the Sun was heating the atmosphere in a daily rhythm, pushing the spin the other way, and for a long time the two forces balanced, like a tug of war that nobody wins.",
+    "start": 56.296,
+    "end": 69.288
+   },
+   {
+    "text": "Another study the same year, from the University of Toronto, found a similar long pause at about nineteen and a half hours.",
+    "start": 69.738,
+    "end": 78.677
+   },
+   {
+    "text": "If they are right, it was a strangely calm stretch in Earth's history, sometimes called the boring billion.",
+    "start": 79.127,
+    "end": 86.145
+   },
+   {
+    "text": "But the old rock records are hard to read.",
+    "start": 86.595,
+    "end": 89.283
+   },
+   {
+    "text": "Which version is right?",
+    "start": 89.733,
+    "end": 91.376
+   },
+   {
+    "text": "Scientists are still working on it.",
+    "start": 91.826,
+    "end": 94.002
+   }
+  ],
+  "dur": 95.852
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 495.42266666666603,
+  "sents": [
+   {
+    "text": "So here is what we learned.",
+    "start": 0.6,
+    "end": 2.477
+   },
+   {
+    "text": "Speed up the Earth, and the water moves first.",
+    "start": 2.927,
+    "end": 5.807
+   },
+   {
+    "text": "Then our satellites fall out of step.",
+    "start": 6.257,
+    "end": 8.647
+   },
+   {
+    "text": "Then the winds break into stripes.",
+    "start": 9.097,
+    "end": 11.209
+   },
+   {
+    "text": "And at about a ninety minute day, the equator lifts into space.",
+    "start": 11.659,
+    "end": 15.968
+   },
+   {
+    "text": "In real life, the Earth is going the other way.",
+    "start": 16.418,
+    "end": 19.639
+   },
+   {
+    "text": "Our days are slowly getting longer, and in the far future, they will be longer still.",
+    "start": 20.089,
+    "end": 25.529
+   },
+   {
+    "text": "Now it's your turn.",
+    "start": 25.979,
+    "end": 27.579
+   },
+   {
+    "text": "If you could choose, would you live on a twelve hour day, or a thirty six hour day?",
+    "start": 28.029,
+    "end": 33.213
+   },
+   {
+    "text": "Tell us in the comments, and we'll see which side wins.",
+    "start": 33.663,
+    "end": 37.077
+   }
+  ],
+  "dur": 38.927
+ }
+]
