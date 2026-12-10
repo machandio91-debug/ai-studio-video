@@ -754,6 +754,10 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #4 Tunnel | terracotta + gold + charcoal + teal | Earth interior / rock strata | geometric strata + halftone dots, drop-wipe |
 | Long #5 Jupiter | navy/plum + cream/sand/rust bands + gold | Jupiter cloud decks, hydrogen sea, core | ART-DECO poster rays + linocut hatching, venetian-blind transitions, depth column HUD |
 | #10 Geminids (Short) | pine-green night + snow teal + amber/ember | winter hills + pines, Sun orbit, Earth horizon | LOW-POLY triangle facets, meteor-streak wipe |
+| Long #6 Spin | (spin_long) teal/indigo dusk + sunrise gold | spinning Earth, day clock, Moon | "wonder" music, clock-dial HUD |
+| Long #7 Jump | comic POP-ART: halftone, sunburst rays, bold primaries | every planet's ground + comet 67P | thick ink outlines, stopwatch + ruler HUD, "space" music |
+| #11 Jump (Short) | same pop-art (teaser of Long #7) | Earth, Mars, Moon, Pluto, comet | vertical, loop ending |
+| Long #8 Sun | PAPER CUT-OUT: cream card + red/orange/plum | Sun layers: corona → core | torn-paper transitions, paper-card LAYERS HUD, "mystery" music |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -836,3 +840,14 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pehle 1 second me bada sawal text screen par (already cover), loop ending.
 
 **Faisla (10 Dec 2026, owner):** Studio Agent ki explainerwithmr long videos BAND (channels.json enabled:false; woh 8 PM par public hoti thin = hamare Short se takraav). Long video roz 10 PM hi rahegi (owner ka jawab "2" = "Roz hi rahe").
+
+
+## 11–13 Dec 2026 videos (owner: "13 tak k videos bana kar upload kar do")
+### Long Video #6 – What If Earth Spun Faster and Couldn't Stop? (8:55) – publish 11 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/6mX9C5UpAGk/edit (private, scheduled). Template `pipelines/spin_long/`. Formula: What If + escalating stages + Version 1 vs 2 ending.
+### Long Video #7 – What If You Jumped on Every Planet? (8:20) – publish 12 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/g-HyjHFT6og/edit (private, scheduled). Template `pipelines/jump_long/` (83 MB, -14.5 LUFS, stills + final QA ✅). Formula: ranking hardest → easiest jump, comet cliffhanger.
+### Video #11 – How High Can You Jump on Every World? (Short, 41.9 s) – publish 13 Dec 8 PM
+- **Uploaded:** https://studio.youtube.com/video/0jpH6kbt6sM/edit (private, scheduled). Teaser of Long #7 → Studio me Related video = Long #7. Ending A/B: "Moon or Pluto?" + loop.
+### Long Video #8 – What If You Fell Into the Sun? – publish 13 Dec 10 PM
+- Template `pipelines/sun_long/`. Journey Down format, 10 layers, Version 1 (waves) vs Version 2 (nanoflares) ending.
