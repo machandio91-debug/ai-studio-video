@@ -73,9 +73,9 @@ def headline_lines(text):
     return [words[:cut], words[cut:]]
 
 
-def draw_words(d, x, y, words, f, colors=(WHITE, YELLOW), stroke=0):
-    """*marked words* (one or several in a row) are drawn in the accent colour."""
-    key = False
+def draw_words(d, x, y, words, f, colors=(WHITE, YELLOW), stroke=0, key=False):
+    """*marked words* (one or several in a row, even across lines) are drawn in the accent colour.
+    Returns whether the highlight is still open at the end of this line."""
     for w in words:
         start, end = w.startswith('*'), w.endswith('*') and len(w) > 1
         key = key or start
@@ -84,6 +84,7 @@ def draw_words(d, x, y, words, f, colors=(WHITE, YELLOW), stroke=0):
         x += tw(d, w + ' ', f)[0]
         if end:
             key = False
+    return key
 
 
 # ------------------------------------------------------------------ thumbnail 1280x720
@@ -123,8 +124,9 @@ def thumbnail(bg, inset, headline, out, tag=DESK):
     band = gradient(W, band_h, NAVY, NAVY2)
     im.paste(band, (0, by)); d.rectangle([0, by - 8, W, by], fill=RED)
     y = by + 20 - tw(d, 'AG', f)[2]
+    key = False
     for l in lines:
-        draw_words(d, 50, y, l, f); y += lh
+        key = draw_words(d, 50, y, l, f, key=key); y += lh
     # brand strip
     d.rectangle([0, H - 58, W, H], fill=(6, 14, 34))
     fb = font(OSWALD, 30, 'SemiBold')
@@ -195,9 +197,10 @@ def short_headline(text, out, W=1080, H=1920):
     d.rectangle([0, y0, W, y0 + bh], fill=NAVY + (235,))
     d.rectangle([0, y0 + bh, W, y0 + bh + 8], fill=RED)
     y = y0 + 17 - tw(d, 'AG', f)[2]
+    key = False
     for l in lines:
         lw = tw(d, ' '.join(w.strip('*') for w in l), f)[0]
-        draw_words(d, (W - lw) / 2, y, l, f); y += lh
+        key = draw_words(d, (W - lw) / 2, y, l, f, key=key); y += lh
     im.save(out)
 
 
