@@ -1,0 +1,105 @@
+[
+ {
+  "key": "hook",
+  "title": "GEMINIDS",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Every December, the sky rains shooting stars.",
+    "start": 0.15,
+    "end": 3.393
+   },
+   {
+    "text": "And they come from a weird rock.",
+    "start": 3.693,
+    "end": 5.741
+   }
+  ],
+  "dur": 6.391
+ },
+ {
+  "key": "rock",
+  "title": "NOT A COMET",
+  "start": 6.390666666666665,
+  "sents": [
+   {
+    "text": "Most meteor showers come from icy comets.",
+    "start": 0.15,
+    "end": 3.115
+   },
+   {
+    "text": "The Geminids come from 3200 Phaethon, a rock about five kilometres wide.",
+    "start": 3.415,
+    "end": 10.05
+   }
+  ],
+  "dur": 10.7
+ },
+ {
+  "key": "sun",
+  "title": "TOO CLOSE",
+  "start": 17.090666666666667,
+  "sents": [
+   {
+    "text": "It swings closer to the Sun than Mercury, bakes at over 700 degrees, and sheds dust.",
+    "start": 0.15,
+    "end": 6.657
+   }
+  ],
+  "dur": 7.307
+ },
+ {
+  "key": "trail",
+  "title": "DUST TRAIL",
+  "start": 24.397333333333336,
+  "sents": [
+   {
+    "text": "Each December, Earth flies through that dust.",
+    "start": 0.15,
+    "end": 3.073
+   },
+   {
+    "text": "Tiny grains hit our air at 35 kilometres per second and burn up.",
+    "start": 3.373,
+    "end": 8.173
+   }
+  ],
+  "dur": 8.823
+ },
+ {
+  "key": "when",
+  "title": "THIS YEAR",
+  "start": 33.22,
+  "sents": [
+   {
+    "text": "The peak is the night of December 13 to 14, with a thin early-setting Moon.",
+    "start": 0.15,
+    "end": 5.953
+   },
+   {
+    "text": "Dark skies can show up to a hundred an hour.",
+    "start": 6.253,
+    "end": 9.154
+   }
+  ],
+  "dur": 9.804
+ },
+ {
+  "key": "end",
+  "title": "LOOK UP",
+  "start": 43.023999999999994,
+  "sents": [
+   {
+    "text": "So look up after midnight.",
+    "start": 0.15,
+    "end": 1.985
+   },
+   {
+    "text": "How many will you count?",
+    "start": 2.285,
+    "end": 3.97
+   }
+  ],
+  "dur": 4.62
+ }
+]
