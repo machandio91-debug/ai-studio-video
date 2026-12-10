@@ -1,0 +1,115 @@
+[
+ {
+  "key": "hook",
+  "title": "ONE JUMP",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Jump on Earth, and you are back down in less than a second.",
+    "start": 0.15,
+    "end": 3.969
+   },
+   {
+    "text": "Now jump everywhere else.",
+    "start": 4.269,
+    "end": 6.039
+   }
+  ],
+  "dur": 6.689
+ },
+ {
+  "key": "mars",
+  "title": "MARS",
+  "start": 6.689333333333333,
+  "sents": [
+   {
+    "text": "On Mars, the same jump goes over one metre high.",
+    "start": 0.15,
+    "end": 3.841
+   },
+   {
+    "text": "You hang in the air for almost two seconds.",
+    "start": 4.141,
+    "end": 6.957
+   }
+  ],
+  "dur": 7.607
+ },
+ {
+  "key": "moon",
+  "title": "THE MOON",
+  "start": 14.296000000000001,
+  "sents": [
+   {
+    "text": "On the Moon, three metres.",
+    "start": 0.15,
+    "end": 1.857
+   },
+   {
+    "text": "Almost four seconds of floating.",
+    "start": 2.157,
+    "end": 4.439
+   }
+  ],
+  "dur": 5.089
+ },
+ {
+  "key": "pluto",
+  "title": "PLUTO",
+  "start": 19.38533333333334,
+  "sents": [
+   {
+    "text": "On Pluto, eight metres.",
+    "start": 0.15,
+    "end": 2.006
+   },
+   {
+    "text": "That is almost three floors, and ten seconds in the air.",
+    "start": 2.306,
+    "end": 5.826
+   }
+  ],
+  "dur": 6.476
+ },
+ {
+  "key": "comet",
+  "title": "A COMET",
+  "start": 25.86133333333334,
+  "sents": [
+   {
+    "text": "But on a small comet, the same jump never comes down.",
+    "start": 0.15,
+    "end": 3.926
+   },
+   {
+    "text": "You just drift away into space.",
+    "start": 4.226,
+    "end": 6.423
+   }
+  ],
+  "dur": 7.073
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 32.93466666666667,
+  "sents": [
+   {
+    "text": "So, the Moon or Pluto?",
+    "start": 0.15,
+    "end": 1.878
+   },
+   {
+    "text": "Where would you jump first?",
+    "start": 2.178,
+    "end": 3.991
+   },
+   {
+    "text": "Because back on Earth, you are already down.",
+    "start": 4.291,
+    "end": 7.235
+   }
+  ],
+  "dur": 7.885
+ }
+]
