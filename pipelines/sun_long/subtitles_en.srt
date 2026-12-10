@@ -1,0 +1,503 @@
+1
+00:00:00,600 --> 00:00:06,403
+Imagine you step off a spaceship, right next to Earth, and start falling toward the Sun.
+
+2
+00:00:06,853 --> 00:00:08,218
+Nothing pushes you.
+
+3
+00:00:08,668 --> 00:00:10,161
+Nothing pulls you back.
+
+4
+00:00:10,611 --> 00:00:13,534
+Just the Sun, getting bigger, every single day.
+
+5
+00:00:13,984 --> 00:00:16,288
+At first you have weeks of waiting.
+
+6
+00:00:16,738 --> 00:00:17,954
+Then hours.
+
+7
+00:00:18,404 --> 00:00:23,737
+Then, in the last moments, you are moving faster than anything people have ever built.
+
+8
+00:00:24,187 --> 00:00:27,601
+And when you reach the Sun, there is no ground to hit.
+
+9
+00:00:28,051 --> 00:00:34,899
+You just keep sinking, through fire that gets thicker, and hotter, and stranger, all the way to the centre.
+
+10
+00:00:35,349 --> 00:00:41,407
+There is also a strange puzzle on the way, one that scientists still argue about today.
+
+11
+00:00:41,857 --> 00:00:44,972
+So let's fall into the Sun, layer by layer.
+
+12
+00:00:45,422 --> 00:00:47,598
+Some of this is solid science.
+
+13
+00:00:48,048 --> 00:00:51,717
+Some of it is still a mystery, and we'll tell you which is which.
+
+14
+00:00:54,167 --> 00:00:55,490
+First, the rules.
+
+15
+00:00:55,940 --> 00:00:57,817
+This is a thought experiment.
+
+16
+00:00:58,267 --> 00:01:02,683
+You wear a magic suit that can survive any heat and any pressure.
+
+17
+00:01:03,133 --> 00:01:05,160
+In real life, nothing could.
+
+18
+00:01:05,610 --> 00:01:11,178
+We start at Earth's distance, about one hundred and fifty million kilometres away.
+
+19
+00:01:11,628 --> 00:01:14,422
+And we start with no sideways speed at all.
+
+20
+00:01:14,872 --> 00:01:16,216
+That part matters.
+
+21
+00:01:16,666 --> 00:01:23,194
+Earth is not falling into the Sun, because it is moving sideways, fast enough to keep missing.
+
+22
+00:01:23,644 --> 00:01:26,631
+Take that speed away, and you fall straight in.
+
+23
+00:01:27,081 --> 00:01:29,385
+So how long does the fall take?
+
+24
+00:01:29,835 --> 00:01:31,755
+About sixty five days.
+
+25
+00:01:32,205 --> 00:01:36,408
+Two months of falling, with nothing to do but watch the Sun grow.
+
+26
+00:01:38,858 --> 00:01:42,463
+For the first few weeks, almost nothing seems to happen.
+
+27
+00:01:42,913 --> 00:01:45,793
+The Sun just looks a little bigger each morning.
+
+28
+00:01:46,243 --> 00:01:49,934
+You pass the orbit of Venus after about six weeks.
+
+29
+00:01:50,384 --> 00:01:52,304
+Then the orbit of Mercury.
+
+30
+00:01:52,754 --> 00:01:54,973
+And now everything speeds up.
+
+31
+00:01:55,423 --> 00:01:58,836
+In real life, we have sent one machine this close.
+
+32
+00:01:59,286 --> 00:02:06,817
+In December twenty twenty four, the Parker Solar Probe passed just six point one million kilometres above the Sun.
+
+33
+00:02:07,267 --> 00:02:12,536
+It was moving at about six hundred and ninety two thousand kilometres per hour.
+
+34
+00:02:12,986 --> 00:02:16,506
+That made it the fastest object people have ever built.
+
+35
+00:02:16,956 --> 00:02:21,479
+Its heat shield faced temperatures of around fourteen hundred degrees.
+
+36
+00:02:21,929 --> 00:02:25,491
+But you are falling straight in, with no sideways speed.
+
+37
+00:02:25,941 --> 00:02:31,936
+By the time you reach the Sun, you are moving at about six hundred kilometres every second.
+
+38
+00:02:32,386 --> 00:02:38,082
+That is over two million kilometres per hour, about three times faster than the probe.
+
+39
+00:02:38,532 --> 00:02:40,793
+And now, you hit the outer layer.
+
+40
+00:02:43,243 --> 00:02:45,846
+This first layer is called the corona.
+
+41
+00:02:46,296 --> 00:02:50,754
+It is the glowing crown you can see during a total solar eclipse.
+
+42
+00:02:51,204 --> 00:02:53,295
+And here is the strange part.
+
+43
+00:02:53,745 --> 00:02:56,668
+The corona is over one million degrees.
+
+44
+00:02:57,118 --> 00:03:02,174
+But the surface below it is only about five thousand five hundred degrees.
+
+45
+00:03:02,624 --> 00:03:08,085
+It is like walking away from a campfire, and the air getting hotter instead of colder.
+
+46
+00:03:08,535 --> 00:03:12,418
+Even stranger, you might not feel that heat very much.
+
+47
+00:03:12,868 --> 00:03:15,193
+The corona is incredibly thin.
+
+48
+00:03:15,643 --> 00:03:19,931
+There are so few particles that they cannot pass much heat into you.
+
+49
+00:03:20,381 --> 00:03:23,282
+This is why the Parker probe could fly through it.
+
+50
+00:03:23,732 --> 00:03:28,084
+So why is the outer layer hundreds of times hotter than the surface?
+
+51
+00:03:28,534 --> 00:03:30,262
+Remember that question.
+
+52
+00:03:30,712 --> 00:03:33,016
+We will come back to it at the end.
+
+53
+00:03:35,467 --> 00:03:38,582
+Now you reach the surface, called the photosphere.
+
+54
+00:03:39,032 --> 00:03:41,421
+This is the layer we see from Earth.
+
+55
+00:03:41,871 --> 00:03:43,898
+But it is not solid at all.
+
+56
+00:03:44,348 --> 00:03:48,721
+It is glowing gas, about five thousand five hundred degrees.
+
+57
+00:03:49,171 --> 00:03:51,603
+Up close, it looks like boiling rice.
+
+58
+00:03:52,053 --> 00:03:56,554
+Bright bubbles called granules rise up, cool down, and sink again.
+
+59
+00:03:57,004 --> 00:04:01,228
+Each one is about as wide as France, and lasts only minutes.
+
+60
+00:04:01,678 --> 00:04:05,028
+Here and there, you see dark patches called sunspots.
+
+61
+00:04:05,478 --> 00:04:09,979
+They look black, but they are still around three and a half thousand degrees.
+
+62
+00:04:10,429 --> 00:04:14,717
+They only look dark because everything around them is even brighter.
+
+63
+00:04:15,167 --> 00:04:19,007
+Gravity here is about twenty eight times stronger than on Earth.
+
+64
+00:04:19,457 --> 00:04:23,276
+If you could stand, you would weigh as much as a small car.
+
+65
+00:04:23,726 --> 00:04:25,859
+But there is nothing to stand on.
+
+66
+00:04:26,309 --> 00:04:27,802
+So you keep sinking.
+
+67
+00:04:30,252 --> 00:04:33,068
+Below the surface is the convection zone.
+
+68
+00:04:33,518 --> 00:04:36,889
+It is about two hundred thousand kilometres deep.
+
+69
+00:04:37,339 --> 00:04:39,835
+You could stack around fifteen Earths in it.
+
+70
+00:04:40,285 --> 00:04:44,466
+This whole layer is churning, like a giant pot of boiling soup.
+
+71
+00:04:44,916 --> 00:04:50,057
+Hot gas rises to the top, cools, and sinks back down, again and again.
+
+72
+00:04:50,507 --> 00:04:55,030
+The bubbles you saw on the surface are the tops of these giant currents.
+
+73
+00:04:55,480 --> 00:04:58,040
+The deeper you go, the hotter it gets.
+
+74
+00:04:58,490 --> 00:05:02,543
+At the bottom of this layer, it is around two million degrees.
+
+75
+00:05:02,993 --> 00:05:05,724
+And all this moving gas does something else.
+
+76
+00:05:06,174 --> 00:05:11,081
+It twists the Sun's magnetic field, like rubber bands wound too tight.
+
+77
+00:05:11,531 --> 00:05:16,352
+When those bands snap, they can throw out huge flares and solar storms.
+
+78
+00:05:16,802 --> 00:05:20,919
+Some of those storms reach Earth, and light up the northern lights.
+
+79
+00:05:23,369 --> 00:05:25,502
+Next comes the radiative zone.
+
+80
+00:05:25,952 --> 00:05:27,936
+Here the gas stops boiling.
+
+81
+00:05:28,386 --> 00:05:30,882
+It is so dense that it just sits still.
+
+82
+00:05:31,332 --> 00:05:34,447
+Energy can only move one way now, as light.
+
+83
+00:05:34,897 --> 00:05:37,158
+But the light cannot travel straight.
+
+84
+00:05:37,608 --> 00:05:43,411
+It hits a particle, bounces in a random direction, hits another, and bounces again.
+
+85
+00:05:43,861 --> 00:05:45,312
+Trillions of times.
+
+86
+00:05:45,762 --> 00:05:50,114
+It is like trying to leave a crowded stadium with your eyes closed.
+
+87
+00:05:50,564 --> 00:05:56,153
+Because of this maze, light made in the centre can take a very long time to escape.
+
+88
+00:05:56,603 --> 00:06:01,702
+One well known estimate is around one hundred and seventy thousand years.
+
+89
+00:06:02,152 --> 00:06:07,272
+Other estimates are much shorter, and scientists still debate the exact number.
+
+90
+00:06:07,722 --> 00:06:13,546
+But either way, the sunlight on your face today started its journey long before you were born.
+
+91
+00:06:15,996 --> 00:06:18,193
+And finally, you reach the core.
+
+92
+00:06:18,643 --> 00:06:21,075
+It is about fifteen million degrees.
+
+93
+00:06:21,525 --> 00:06:28,117
+The gas here is squeezed so hard that it is about one hundred and fifty times denser than water.
+
+94
+00:06:28,567 --> 00:06:31,063
+And this is where the magic happens.
+
+95
+00:06:31,513 --> 00:06:34,287
+Hydrogen is crushed together to make helium.
+
+96
+00:06:34,737 --> 00:06:36,763
+This is called nuclear fusion.
+
+97
+00:06:37,213 --> 00:06:42,675
+Every second, the core fuses about six hundred million tonnes of hydrogen.
+
+98
+00:06:43,125 --> 00:06:46,879
+About four million tonnes of it turns into pure energy.
+
+99
+00:06:47,329 --> 00:06:50,657
+That energy is what lights up every day on Earth.
+
+100
+00:06:51,107 --> 00:06:55,502
+The Sun has been doing this for about four point six billion years.
+
+101
+00:06:55,952 --> 00:06:58,917
+And it has enough fuel for billions of years more.
+
+102
+00:06:59,367 --> 00:07:02,077
+You have reached the very centre of our star.
+
+103
+00:07:02,527 --> 00:07:05,257
+But remember that puzzle from the corona?
+
+104
+00:07:07,707 --> 00:07:12,656
+Why is the outer layer of the Sun hundreds of times hotter than its surface?
+
+105
+00:07:13,106 --> 00:07:14,685
+Nobody knows for sure.
+
+106
+00:07:15,135 --> 00:07:17,119
+But there are two main ideas.
+
+107
+00:07:17,569 --> 00:07:19,276
+Version one says waves.
+
+108
+00:07:19,726 --> 00:07:26,104
+The Sun's boiling surface shakes its magnetic field lines, like someone shaking a long rope.
+
+109
+00:07:26,554 --> 00:07:31,418
+Those waves travel up into the corona, and dump their energy there as heat.
+
+110
+00:07:31,868 --> 00:07:34,450
+Version two says tiny explosions.
+
+111
+00:07:34,900 --> 00:07:43,070
+Back in the nineteen eighties, the physicist Eugene Parker suggested millions of small flares, called nanoflares.
+
+112
+00:07:43,520 --> 00:07:46,059
+Each one is too small to see clearly.
+
+113
+00:07:46,509 --> 00:07:49,773
+But together, they could keep the corona boiling hot.
+
+114
+00:07:50,223 --> 00:07:57,242
+In twenty nineteen, the probe named after him found sudden flips in the solar wind, called switchbacks.
+
+115
+00:07:57,692 --> 00:08:00,060
+They may be clues for both ideas.
+
+116
+00:08:00,510 --> 00:08:03,006
+Maybe the answer is a mix of both.
+
+117
+00:08:03,456 --> 00:08:05,440
+The data is still coming in.
+
+118
+00:08:07,890 --> 00:08:11,239
+So that is what it would be like to fall into the Sun.
+
+119
+00:08:11,689 --> 00:08:19,263
+Two months of falling, a crown of fire, a boiling surface, a maze of light, and a fusion furnace at the centre.
+
+120
+00:08:19,713 --> 00:08:21,419
+Now it is your turn.
+
+121
+00:08:21,869 --> 00:08:24,131
+What do you think heats the corona?
+
+122
+00:08:24,581 --> 00:08:26,138
+Version one, the waves?
+
+123
+00:08:26,588 --> 00:08:29,340
+Or version two, the tiny explosions?
+
+124
+00:08:29,790 --> 00:08:31,369
+Tell us in the comments.
+
+125
+00:08:31,819 --> 00:08:34,272
+And which world should we fall into next?
+
+126
+00:08:34,722 --> 00:08:36,685
+See you on the next journey.
