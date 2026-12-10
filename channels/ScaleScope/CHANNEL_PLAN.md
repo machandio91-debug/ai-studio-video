@@ -101,6 +101,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 27 | Wingspans | Nested top-view silhouettes | Din ka aasmaan, badal | Small plane jitne wings |
 | 28 | Heaviest | Balance scale (taraazu) + crowd | Purple + orange glow | Scale toot gaya, ~700 log |
 | 30 | Tallest animals | Elevator + height chart (har square = 1 ft) | Blueprint (neela grid, safed lines) | Giraffe ki gardan akeli ~6 ft, aap se lambi |
+| 29 | Biggest eyes | Paper cut-out: aankhein kaghaz ke suraakhon se jhaankti hain + peela inch tape | Cream paper / craft | Basketball lurhak kar aata hai: squid ki aankh us se badi |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -119,7 +120,6 @@ Video ke baad is table mein nayi row zaroor add karo.
 **Themes (look) ka bank:** blueprint (neela grid + safed lines), chalkboard, neon sign, paper cut-out (halka background, saaye), retro pixel, sunset gradient, underwater, desert / savanna, ice / snow. Ek theme lagatar do videos mein nahi.
 
 **Agle ideas ke liye suggested format (badal sakte ho, par table se alag ho):**
-- #29 Biggest eyes → 🔬 Lens / zoom-in, **paper cut-out** theme
 - #31 Strongest for their size → 📦 Stack tower (weights), **chalkboard / gym** theme
 - #20 Biggest snakes → 🎢 Side-scroll (lambaai), **jungle green** theme. Disputed numbers par "~ est."
 
@@ -201,7 +201,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 26 | ⏳ Who lives the longest? (hamster → dog → human → tortoise → bowhead → Greenland shark → clam 507 yrs) | ✅ Video + post bani (7 Dec), upload **8 Dec**, Private: https://studio.youtube.com/video/sC_MlK8ZGW0/edit. `tools/ss_lifespan.py` |
 | 27 | 🦅 Biggest wingspans ever (eagle → albatross → Quetzalcoatlus ~est.) | ✅ Video + post bani (7 Dec subah), upload **9 Dec**, Private: https://studio.youtube.com/video/S4jqNVQJQZQ/edit. `tools/ss_wingspan.py` (silhouettes khud banaye) |
 | 28 | 🐘 Heaviest land animals (human → hippo → rhino → elephant → Patagotitan ~est.) | ✅ Video + post bani (8 Dec subah), upload **10 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/s1Coj-Tt88k/edit. `tools/ss_weight.py` (balance scale: kitne log = ek janwar, phir ~700 logon ki crowd) |
-| 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | Idea, animals series. Numbers check karne hain |
+| 29 | 👁️ Biggest eyes (human → ostrich → blue whale → colossal squid) | ✅ Video + post bani (10 Dec subah), upload **12 Dec**, scheduled 10 PM PKT: VIDEO_LINK. `tools/ss_eyes.py` (paper cut-out holes + inch tape; pehli video news template + cover ke saath) |
 | 30 | 🦒 Tallest animals vs a school bus (#24 ka animals version) | ✅ Video + post bani (9 Dec subah), upload **11 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/ZYbIHmOQaG8/edit. `tools/ss_tallest.py` (blueprint height chart + elevator; giraffe, ostrich, bus khud banaye) |
 | 31 | 🐜 Strongest for their size (human → gorilla → ant → dung beetle) | Idea, animals series. "x times body weight" sources check karne hain |
 
@@ -220,6 +220,8 @@ Video ke baad is table mein nayi row zaroor add karo.
 **#28 Heaviest:** Person = ~80 kg | ~175 lb (round number, video mein likha). Hippo male avg ~1,500 kg | ~3,300 lb (Wikipedia ~1,480 kg bulls; SDZWA ~1,546 kg) → ~19 log. White rhino male ~2,300 kg | ~5,000 lb (Save the Rhino 1,800–2,500 kg; IFAW 2,000–2,400) → ~29 log. African bush elephant male ~6,000 kg | ~13,000 lb (Britannica/Wikipedia avg; record ~10.4 t) → ~75 log. Patagotitan ~57 t | ~125,000 lb (est.; NHM London 57,000 kg, range 42–71 t, Otero & Carballido 2020) → ~700 log, ~9–10 elephants. Sab "~" ke saath.
 
 **#30 Tallest:** You ~5'9" (US adult male avg). Ostrich up to ~9 ft | 2.75 m (Britannica). School bus ~10.5 ft (full-size bus ~10–11 ft; roof A/C se zyada). African bush elephant bull ~10.5 ft | 3.2 m at the shoulder (Wikipedia avg 3.04–3.36 m; record 3.96 m). Giraffe male up to ~18 ft | 5.5 m (Britannica). Gardan ~6 ft | 1.8 m (San Diego Zoo; Wikipedia males ~2 m).
+
+**#29 Eyes (diameter):** Human ~1 in | ~2.4 cm (Wikipedia, human eye ~24 mm). Ostrich ~2 in | 5 cm, sab se badi aankh zameen par (IFAW/Britannica). Blue whale ~4.3 in | 10.9 cm, kisi bhi zinda vertebrate mein sab se badi (Guinness; kuch sources ~6 in kehte hain, is liye Guinness wala chhota number liya). Colossal squid ~11 in | 27 cm, 2007 New Zealand specimen (Guinness 27–28 cm). Basketball (size 7) ~9.4 in | 24 cm.
 
 **#26 Lifespans:** Hamster ~2–3 yrs (Britannica). Dog ~10–13 yrs (average). Human ~73 yrs (world life expectancy, UN/WHO ~2023). Giant tortoise: Jonathan (Guinness, oldest living land animal), ~190+ yrs (estimate). Bowhead whale ~211 yrs (estimate, 2000 study). Greenland shark ~392 yrs (estimate ±120, Science 2016). Ocean quahog "Ming" 507 yrs, shell rings counted (Bangor University 2013), born ~1499, dredged off Iceland 2006. Mayfly hata diya (Fluent icon nahi tha).
 
@@ -247,6 +249,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
