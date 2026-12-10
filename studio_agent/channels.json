@@ -3,7 +3,7 @@
   "timezone_offset_hours": 5,
   "channels": {
     "explainerwithmr": {
-      "enabled": true,
+      "enabled": false,
       "handle": "@explainerwithmr",
       "expected_channel_id": "",
       "token_secret": "YT_REFRESH_TOKEN_EXPLAINERWITHMR",
@@ -34,7 +34,8 @@
       "muse_max_clips": 24,
       "muse_style": "cinematic science documentary look, dramatic natural light, rich detail, epic scale",
       "format": "long",
-      "publish_time": "20:00"
+      "publish_time": "20:00",
+      "_note": "Off since 10 Dec 2026 (owner): agent long videos got 0-2 views and repeated topics; hand-made daily long video at 10 PM PKT replaces them."
     },
     "explainerwithmr_shorts": {
       "enabled": false,
