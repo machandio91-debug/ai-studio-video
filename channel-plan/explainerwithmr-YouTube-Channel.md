@@ -849,5 +849,6 @@ Public numbers (vidIQ, 10 Dec raat):
 - **Uploaded:** https://studio.youtube.com/video/g-HyjHFT6og/edit (private, scheduled). Template `pipelines/jump_long/` (83 MB, -14.5 LUFS, stills + final QA ✅). Formula: ranking hardest → easiest jump, comet cliffhanger.
 ### Video #11 – How High Can You Jump on Every World? (Short, 41.9 s) – publish 13 Dec 8 PM
 - **Uploaded:** https://studio.youtube.com/video/0jpH6kbt6sM/edit (private, scheduled). Teaser of Long #7 → Studio me Related video = Long #7. Ending A/B: "Moon or Pluto?" + loop.
-### Long Video #8 – What If You Fell Into the Sun? – publish 13 Dec 10 PM
+### Long Video #8 – What If You Fell Into the Sun? (8:40) – publish 13 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/5PNyV3fn7zY/edit (private, scheduled; 76 MB, -14.7 LUFS, stills + final QA ✅).
 - Template `pipelines/sun_long/`. Journey Down format, 10 layers, Version 1 (waves) vs Version 2 (nanoflares) ending.
