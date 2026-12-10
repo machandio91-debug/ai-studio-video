@@ -834,3 +834,5 @@ Public numbers (vidIQ, 10 Dec raat):
 - Short topics: "What If…?" / "One day on X lasts…" jaise sawal, Earth/space/body. Title sawal ya chaunkane wala fact, 40 chars ke andar.
 - Har Short ki aakhri line: ek seedha A/B sawal ("Would you jump in? Yes or no?") → comments.
 - Pehle 1 second me bada sawal text screen par (already cover), loop ending.
+
+**Faisla (10 Dec 2026, owner):** Studio Agent ki explainerwithmr long videos BAND (channels.json enabled:false; woh 8 PM par public hoti thin = hamare Short se takraav). Long video roz 10 PM hi rahegi (owner ka jawab "2" = "Roz hi rahe").
