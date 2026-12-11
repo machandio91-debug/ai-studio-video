@@ -103,6 +103,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 30 | Tallest animals | Elevator + height chart (har square = 1 ft) | Blueprint (neela grid, safed lines) | Giraffe ki gardan akeli ~6 ft, aap se lambi |
 | 29 | Biggest eyes | Paper cut-out: aankhein kaghaz ke suraakhon se jhaankti hain + peela inch tape | Cream paper / craft | Basketball lurhak kar aata hai: squid ki aankh us se badi |
 | 31 | Strongest for size | Chalk "stack towers" (1 block = 1 body weight), beetle ka tower itna lamba ke board zoom-out ho jata hai | Chalkboard / gym (gehra hara, chalk) | Beetle #1 lagta hai, phir 1 mm ka mite jeet jata hai (crown) |
+| 20 | Biggest snakes | Jungle side-scroll: 4 snakes lanes mein grow, camera Titanoboa ke sir ke peeche pan, phir zoom-out aur 7 lete hue insaan | Jungle green + peeli measuring tape | Python record lagta hai, phir Titanoboa = 7 of you |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -227,7 +228,7 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 | 17 | 🕳️ How big is a black hole? (Earth → Sun → TON 618, estimated) | Idea. Black hole sizes ke saath "~ estimated" |
 | 18 | ⚛️ How small is an atom? (zoom IN: hair → cell → virus → DNA → atom) | Idea. #14 ka ulta version |
 | 19 | 🔊 Speed of everything (walk → car → sound → bullet → light) | Idea |
-| 20 | 🐍 Biggest snakes ever (anaconda, python, Titanoboa ~estimated) | Idea |
+| 20 | 🐍 Biggest snakes ever (anaconda, python, Titanoboa ~estimated) | ✅ Video + post bani (11 Dec subah, auto-run), upload **14 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/Vs6Fg6oN97k/edit. `tools/ss_snakes.py` + `ss_snakes_pro.py` (20.2 s, voiceover, music drop on Titanoboa) |
 | 21 | 🏈 How long is a football field compared to... (ships, planes, whales) | Idea, USA reference |
 | 22 | 🌍 Earth's layers: how deep to the core? (crust → mantle → core) | Idea |
 | 23 | ⏳ Age of everything (universe → Earth → dinosaurs → humans), 1 year timeline | Idea |
@@ -245,6 +246,8 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 ## 4b. Data sources
 
 **#31 Strongest for size:** Dung beetle *Onthophagus taurus* pulls 1,141x its body weight (Knell & Simmons, Proc. R. Soc. B 2004; QMUL press release, Scientific American). Moss mite *Archegozetes longisetosus* ~1,180x (Heethoff & Koerner, J. Exp. Biol. 2007; Wikipedia) — study khud kehti hai doosri species zyada ho sakti hain, is liye "strongest animal" nahi kaha, sirf in 4 mein jeet. Leafcutter ant: lab mein max ~8.8x (J. Exp. Biol. 2019, *Atta cephalotes*); popular "50x" naapa hua nahi, is liye "~9x". Human: world-record deadlift ~501 kg ≈ ~2.5x lifter ka wazan (est.). "100 tons" = 175 lb × 1,141 ≈ 199,700 lb ≈ 100 US tons.
+
+**#20 Biggest snakes:** Titanoboa ~12.8 m / ~42 ft, fossil vertebrae se estimate (Head et al., Nature 2009; ±2 m), wazan uncertain is liye use nahi kiya. Reticulated python record 7.67 m / 25 ft 2 in ("Medusa", Guinness 2011, captive). Green anaconda reliable max ~5.21 m / ~17 ft, heaviest reliable 97.5 kg / ~215 lb. King cobra up to ~18 ft (~5.5 m), longest venomous snake ("~" lagaya). 7 × 5 ft 9 in ≈ 40 ft.
 
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
@@ -292,6 +295,8 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 10 Dec 2026 (pro) | Owner: "bare youtubers jaisa kaam, result aana chahiye". 3 viral Shorts ka scene-by-scene analysis, section 2g bana, `ss_pro.py` (voiceover + captions + re-time + duck mix). #30 Tallest (16 s) aur #29 Eyes (12.7 s) ke pro versions `ready/*_v2` mein. Purane scheduled versions owner delete kare to v2 upload. |
 | 10 Dec 2026 (pro upload) | Owner ki ijazat se dono PRO v2 scheduled upload: Giraffe 11 Dec 10 PM (2QVTkZhfH2Y), Eyes 12 Dec 10 PM (qLWLxVhoXx8). Owner purani ZYbIHmOQaG8 aur yuL2qOpbrYs delete karega. |
 | 10 Dec 2026 (raat) | Owner: "13 ka short bhi bana kar upload kar do". #31 Strongest for size PRO formula pe bani (21.6 s, voiceover, chalk towers + zoom-out, mite khud draw kiya). Upload 13 Dec 10 PM PKT (m78Nc7y0Ny8). Poll: Leafcutter Ant / Dung Beetle / Moss Mite. Agla subah wala run 14 Dec ke liye #20 (snakes) banaye. |
+| 10 Dec 2026 (music) | Owner: "music jo banae the wohi use karo, comparison ke hisaab se". Mix duck 0.35, har video ka music twist par drop (rule 2g). v3 folders (tallest/eyes/strength) bane, upload NAHI: delete-check mein Giraffe 2QVTkZhfH2Y public mili. Eyes/Strongest ko v3 se tabhi badlen jab owner purane delete kare (pehle `scalescope_check` chalao). |
+| 11 Dec 2026 (subah, auto-run) | #20 Biggest snakes PRO formula pe bani (20.2 s, jungle side-scroll, 7 of you twist). Upload 14 Dec 10 PM PKT (Vs6Fg6oN97k). Poll: King Cobra / Reticulated Python / Green Anaconda (sawal: aaj zinda sab se lamba?). Agla run 15 Dec ke liye ideas bank ka agla idea. |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
