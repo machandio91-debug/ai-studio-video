@@ -758,6 +758,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #7 Jump | comic POP-ART: halftone, sunburst rays, bold primaries | every planet's ground + comet 67P | thick ink outlines, stopwatch + ruler HUD, "space" music |
 | #11 Jump (Short) | same pop-art (teaser of Long #7) | Earth, Mars, Moon, Pluto, comet | vertical, loop ending |
 | Long #8 Sun | PAPER CUT-OUT: cream card + red/orange/plum | Sun layers: corona → core | torn-paper transitions, paper-card LAYERS HUD, "mystery" music |
+| #12 Sunfall (Short) | THERMAL-CAMERA false colour (black→violet→magenta→orange→white) | Earth → Sun layers → core | isotherm contour lines, scanlines, heat-scale legend bar, bottom readout HUD, "space" music |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -852,3 +853,7 @@ Public numbers (vidIQ, 10 Dec raat):
 ### Long Video #8 – What If You Fell Into the Sun? (8:40) – publish 13 Dec 10 PM
 - **Uploaded:** https://studio.youtube.com/video/5PNyV3fn7zY/edit (private, scheduled; 76 MB, -14.7 LUFS, stills + final QA ✅).
 - Template `pipelines/sun_long/`. Journey Down format, 10 layers, Version 1 (waves) vs Version 2 (nanoflares) ending.
+### Video #12 – You Fell Into the Sun. Here's Every Layer (Short, 47.2 s) – bana 11 Dec, publish 14 Dec 8 PM
+- **Uploaded:** https://studio.youtube.com/video/slpGzr4azD4/edit (private, scheduled) + SCIENCE ALERT cover ("65 DAYS OF FALLING" / "HOW HOT IS THE CORE?")
+- Teaser of Long #8 (Sun) → Studio: Related video = "What If You Fell Into the Sun?". Formula: "you" hook ≤9 words + escalation layers with on-screen counters (day, speed, temp), twist at 71% (corona hotter than surface), A/B ending + loop (last frame = first frame).
+- Template `pipelines/sunfall_short/` · `videos/sunfall_short.mp4` (1080×1920, 47.2 s, -15.2 LUFS, stills + final QA ✅).
