@@ -1,0 +1,146 @@
+[
+ {
+  "key": "hook",
+  "title": "DAY 0",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You stepped off Earth.",
+    "start": 0.15,
+    "end": 1.601
+   },
+   {
+    "text": "Now fall into the Sun.",
+    "start": 1.901,
+    "end": 3.671
+   }
+  ],
+  "dur": 4.321
+ },
+ {
+  "key": "fall",
+  "title": "DAY 65",
+  "start": 4.321333333333333,
+  "sents": [
+   {
+    "text": "Day sixty-five.",
+    "start": 0.15,
+    "end": 1.622
+   },
+   {
+    "text": "You hit two million kilometres an hour.",
+    "start": 1.922,
+    "end": 4.525
+   }
+  ],
+  "dur": 5.175
+ },
+ {
+  "key": "corona",
+  "title": "LAYER 1",
+  "start": 9.496,
+  "sents": [
+   {
+    "text": "Layer one, the corona.",
+    "start": 0.15,
+    "end": 1.857
+   },
+   {
+    "text": "Over a million degrees, but so thin you barely feel it.",
+    "start": 2.157,
+    "end": 5.847
+   }
+  ],
+  "dur": 6.497
+ },
+ {
+  "key": "surface",
+  "title": "LAYER 2",
+  "start": 15.993333333333336,
+  "sents": [
+   {
+    "text": "The surface.",
+    "start": 0.15,
+    "end": 1.238
+   },
+   {
+    "text": "Five thousand five hundred degrees, and twenty-eight times Earth's gravity.",
+    "start": 1.538,
+    "end": 6.445
+   }
+  ],
+  "dur": 7.095
+ },
+ {
+  "key": "maze",
+  "title": "LAYER 3",
+  "start": 23.088000000000005,
+  "sents": [
+   {
+    "text": "Deeper, light bounces around for maybe a hundred and seventy thousand years.",
+    "start": 0.15,
+    "end": 5.291
+   }
+  ],
+  "dur": 5.941
+ },
+ {
+  "key": "core",
+  "title": "THE CORE",
+  "start": 29.029333333333337,
+  "sents": [
+   {
+    "text": "The core.",
+    "start": 0.15,
+    "end": 1.153
+   },
+   {
+    "text": "Fifteen million degrees.",
+    "start": 1.453,
+    "end": 3.159
+   }
+  ],
+  "dur": 3.809
+ },
+ {
+  "key": "twist",
+  "title": "WAIT\u2026",
+  "start": 32.83866666666667,
+  "sents": [
+   {
+    "text": "But the corona, outside, is hotter than the surface.",
+    "start": 0.15,
+    "end": 3.755
+   },
+   {
+    "text": "Nobody is sure why.",
+    "start": 4.055,
+    "end": 5.677
+   }
+  ],
+  "dur": 6.327
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 39.16533333333333,
+  "sents": [
+   {
+    "text": "Corona or core?",
+    "start": 0.15,
+    "end": 1.707
+   },
+   {
+    "text": "Comment A or B.",
+    "start": 2.007,
+    "end": 3.565
+   },
+   {
+    "text": "It all starts with one step off Earth.",
+    "start": 3.865,
+    "end": 6.361
+   }
+  ],
+  "dur": 7.011
+ }
+]
