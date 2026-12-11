@@ -71,7 +71,7 @@ Long:
 - What If Earth Spun Faster and Couldn't Stop? ✅
 - You Fell Into the Sun. Here's What Happens Every Second. ✅
 - What If a Black Hole Entered the Solar System? (Every planet's fate)
-- Falling Into the Mariana Trench, Every 1,000 Metres
+- Falling Into the Mariana Trench, Every 1,000 Metres ✅
 - What If Earth Shrank Every Day?
 
 Rules stay the same as before: original only, facts checked, no other channel's names/look, honest titles (the video must answer the title).
