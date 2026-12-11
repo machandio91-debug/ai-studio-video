@@ -33,8 +33,13 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
+| `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
+- **Remotion first (all chats):** for every NEW hand-made video, short, intro, thumbnail animation or motion graphic, build it in `remotion/`
+  (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
+  In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
+  Older canvas pipelines (`pipelines/*`) stay as references; the daily agent keeps its own engine until it is moved.
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
   (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
   Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.

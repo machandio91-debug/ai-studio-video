@@ -1,7 +1,7 @@
 # @explainerwithmr house style (use this for EVERY video for this channel)
 
 When the user says "video bana do / video chahiye" for **@explainerwithmr** (science, space, "what if"),
-in any chat, build it in this style. Template code: `pipelines/venus_video/` (copy the folder, change script + scenes).
+in any chat, build it in this style. Build new videos in **Remotion** (`remotion/`, see its README) in this look; `pipelines/venus_video/` is the visual reference (diver, HUD, scenes) to port.
 
 Inspiration = only the **genre** of big science-animation channels (the user shared screenshots of one).
 Never copy their birds, characters, logo, script, music or exact look.
