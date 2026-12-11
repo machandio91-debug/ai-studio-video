@@ -141,6 +141,44 @@
       "fallback_engine": "anim2d",
       "muse_max_clips": 0,
       "muse_style": ""
+    },
+    "cybersafe": {
+      "enabled": false,
+      "_setup": "Set enabled=true after: channel created, handle filled in, YT_REFRESH_TOKEN_CYBERSAFE secret added. See docs/CYBER_CHANNEL_START.md",
+      "handle": "",
+      "expected_channel_id": "",
+      "token_secret": "YT_REFRESH_TOKEN_CYBERSAFE",
+      "niche": "online safety for everyday people: AI scams, phishing, fake calls and texts, account and password security, phone privacy, identity theft prevention",
+      "audience": "adults 25-65 in the US, UK, Canada and Australia who use phones and online banking and want to protect their money and family; not technical",
+      "style_rules": "Defensive awareness only: NEVER give step-by-step hacking or attack instructions. Open with a short dramatized scene clearly framed as an example ('Imagine your phone rings...'), then the twist ('that wasn't your son'). Promise: how it works, the red flags, the one thing that stops it. Explain the scam step by step, then 3-5 red flags, then a simple protection checklist, then what to do if it already happened (contact your bank, report to the FTC / Action Fraud / local police). Use only facts from official sources (FTC, FBI IC3, CISA, national cyber agencies, banks) and say them in words. Calm, serious, no fear-mongering, no product hype.",
+      "minutes": 9,
+      "aspect": "16:9",
+      "voice": "am_adam",
+      "engine": "anim2d",
+      "category_id": "28",
+      "base_tags": [
+        "online safety",
+        "scams",
+        "scam awareness",
+        "cybersecurity",
+        "explained"
+      ],
+      "upload_days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_per_week": 7,
+      "min_days_between": 1,
+      "privacy": "private",
+      "finance_disclaimer": false,
+      "fallback_engine": "anim2d",
+      "format": "long",
+      "publish_time": ""
     }
   },
   "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."

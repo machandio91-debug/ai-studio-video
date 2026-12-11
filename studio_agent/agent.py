@@ -330,7 +330,10 @@ def run_one(cfg, a, key, today):
     if not a.dry_run:
         from youtube import YouTube
         tok = os.environ.get(ch['token_secret'], '').strip()
-        if not tok or not os.environ.get('YT_CLIENT_ID'):
+        if not (ch.get('handle') or ch.get('expected_channel_id')):
+            log('channel has no handle / expected_channel_id in channels.json: switching to DRY RUN so nothing goes to a wrong channel')
+            a.dry_run = True
+        elif not tok or not os.environ.get('YT_CLIENT_ID'):
             log('no YouTube secrets for this channel: switching to DRY RUN (video is made, not uploaded)')
             a.dry_run = True
         else:
