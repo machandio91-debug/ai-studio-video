@@ -1,0 +1,648 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Look up at the night sky.",
+    "start": 0.6,
+    "end": 2.371
+   },
+   {
+    "text": "In one corner, the stars are bending, stretching into little arcs.",
+    "start": 2.821,
+    "end": 7.151
+   },
+   {
+    "text": "Nothing is there.",
+    "start": 7.601,
+    "end": 8.775
+   },
+   {
+    "text": "You cannot see it.",
+    "start": 9.225,
+    "end": 10.654
+   },
+   {
+    "text": "But it is pulling on every planet you know.",
+    "start": 11.104,
+    "end": 13.856
+   },
+   {
+    "text": "A black hole is crossing the Solar System, and it is heading for the Sun.",
+    "start": 14.306,
+    "end": 18.957
+   },
+   {
+    "text": "Today you will see which planet goes first.",
+    "start": 19.407,
+    "end": 22.116
+   },
+   {
+    "text": "You will see the exact distance where it pulls on Earth as hard as the Sun does.",
+    "start": 22.566,
+    "end": 27.793
+   },
+   {
+    "text": "And you will see what happens to us.",
+    "start": 28.243,
+    "end": 30.419
+   },
+   {
+    "text": "So let's start long before it arrives.",
+    "start": 30.869,
+    "end": 33.493
+   }
+  ],
+  "dur": 35.343
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 35.34266666666666,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "Our black hole is not made up.",
+    "start": 2.373,
+    "end": 4.442
+   },
+   {
+    "text": "In twenty twenty two, astronomers announced the first black hole ever found drifting alone in space, with no star around it.",
+    "start": 4.892,
+    "end": 13.703
+   },
+   {
+    "text": "It is about five thousand light years away, and it has about seven times the mass of the Sun.",
+    "start": 14.153,
+    "end": 20.638
+   },
+   {
+    "text": "So ours has seven Suns of mass too.",
+    "start": 21.088,
+    "end": 23.797
+   },
+   {
+    "text": "But all of that is packed into a ball only about forty kilometres wide.",
+    "start": 24.247,
+    "end": 29.111
+   },
+   {
+    "text": "It gives off no light at all.",
+    "start": 29.561,
+    "end": 31.759
+   },
+   {
+    "text": "We give it a normal speed for things moving through our part of the galaxy, fifty kilometres every second.",
+    "start": 32.209,
+    "end": 39.334
+   },
+   {
+    "text": "That is about ten times the distance from Earth to the Sun, every single year.",
+    "start": 39.784,
+    "end": 44.84
+   },
+   {
+    "text": "And keep watching to the end, because there is one question here that even computer simulations answer in two different ways.",
+    "start": 45.29,
+    "end": 53.418
+   }
+  ],
+  "dur": 55.268
+ },
+ {
+  "key": "comets",
+  "title": "200 Years Before",
+  "start": 90.61066666666669,
+  "sents": [
+   {
+    "text": "Two hundred years before it arrives, nobody notices anything.",
+    "start": 0.6,
+    "end": 4.888
+   },
+   {
+    "text": "The black hole is still two thousand times farther away than the Sun.",
+    "start": 5.338,
+    "end": 9.647
+   },
+   {
+    "text": "But out there is the Oort cloud, a giant shell of icy comets around the Solar System.",
+    "start": 10.097,
+    "end": 16.369
+   },
+   {
+    "text": "The black hole's gravity starts to nudge them.",
+    "start": 16.819,
+    "end": 19.678
+   },
+   {
+    "text": "Some slow down, and fall inward, toward the Sun.",
+    "start": 20.128,
+    "end": 23.499
+   },
+   {
+    "text": "For the next two centuries, more comets than usual light up our skies.",
+    "start": 23.949,
+    "end": 28.578
+   },
+   {
+    "text": "Most of them miss.",
+    "start": 29.028,
+    "end": 30.436
+   },
+   {
+    "text": "But a sky full of comets is a warning sign.",
+    "start": 30.886,
+    "end": 33.937
+   },
+   {
+    "text": "And it is not the strangest one.",
+    "start": 34.387,
+    "end": 36.669
+   }
+  ],
+  "dur": 38.519
+ },
+ {
+  "key": "lens",
+  "title": "10 Years Before",
+  "start": 129.13000000000005,
+  "sents": [
+   {
+    "text": "Ten years before.",
+    "start": 0.6,
+    "end": 2.115
+   },
+   {
+    "text": "The black hole is now about a hundred times farther than the Sun.",
+    "start": 2.565,
+    "end": 6.639
+   },
+   {
+    "text": "It is still invisible.",
+    "start": 7.089,
+    "end": 8.86
+   },
+   {
+    "text": "But astronomers can find it another way.",
+    "start": 9.31,
+    "end": 11.934
+   },
+   {
+    "text": "When it passes in front of distant stars, its gravity bends their light, like a lens.",
+    "start": 12.384,
+    "end": 18.336
+   },
+   {
+    "text": "The stars brighten, and smear into rings.",
+    "start": 18.786,
+    "end": 21.431
+   },
+   {
+    "text": "This is exactly how the real lonely black hole was found, with the help of the Hubble Space Telescope.",
+    "start": 21.881,
+    "end": 28.644
+   },
+   {
+    "text": "So we would know it is coming.",
+    "start": 29.094,
+    "end": 30.971
+   },
+   {
+    "text": "We would calculate its path.",
+    "start": 31.421,
+    "end": 33.341
+   },
+   {
+    "text": "And we could do absolutely nothing to stop it.",
+    "start": 33.791,
+    "end": 36.949
+   }
+  ],
+  "dur": 38.799
+ },
+ {
+  "key": "neptune",
+  "title": "Year 0 \u00b7 Neptune",
+  "start": 167.92866666666657,
+  "sents": [
+   {
+    "text": "Year zero.",
+    "start": 0.6,
+    "end": 1.88
+   },
+   {
+    "text": "It crosses the orbit of Neptune, the farthest planet.",
+    "start": 2.33,
+    "end": 5.893
+   },
+   {
+    "text": "Neptune is thirty times farther from the Sun than Earth, so the Sun holds it with a weak grip.",
+    "start": 6.343,
+    "end": 12.465
+   },
+   {
+    "text": "Now imagine the black hole passes five times the Earth Sun distance away from Neptune.",
+    "start": 12.915,
+    "end": 18.91
+   },
+   {
+    "text": "Seven Suns of mass, six times closer.",
+    "start": 19.36,
+    "end": 22.453
+   },
+   {
+    "text": "It pulls on Neptune about two hundred and fifty times harder than the Sun does.",
+    "start": 22.903,
+    "end": 27.981
+   },
+   {
+    "text": "The Sun loses that tug of war instantly.",
+    "start": 28.431,
+    "end": 31.353
+   },
+   {
+    "text": "Neptune is yanked off its orbit.",
+    "start": 31.803,
+    "end": 33.979
+   },
+   {
+    "text": "It might be thrown out of the Solar System.",
+    "start": 34.429,
+    "end": 37.309
+   },
+   {
+    "text": "Or it might start circling the black hole instead.",
+    "start": 37.759,
+    "end": 40.789
+   },
+   {
+    "text": "And the black hole is still coming.",
+    "start": 41.239,
+    "end": 43.393
+   }
+  ],
+  "dur": 45.243
+ },
+ {
+  "key": "giants",
+  "title": "Years 1 \u2013 2 \u00b7 The Giants",
+  "start": 213.17199999999977,
+  "sents": [
+   {
+    "text": "Year one.",
+    "start": 0.6,
+    "end": 1.603
+   },
+   {
+    "text": "Uranus.",
+    "start": 2.053,
+    "end": 3.077
+   },
+   {
+    "text": "Year two.",
+    "start": 3.527,
+    "end": 4.636
+   },
+   {
+    "text": "Saturn.",
+    "start": 5.086,
+    "end": 6.003
+   },
+   {
+    "text": "Each giant planet gets a turn.",
+    "start": 6.453,
+    "end": 8.8
+   },
+   {
+    "text": "And each one feels the same thing: a sudden extra pull, much stronger than the Sun's, for a few months.",
+    "start": 9.25,
+    "end": 16.055
+   },
+   {
+    "text": "Orbits that were stable for four billion years get stretched into long ovals.",
+    "start": 16.505,
+    "end": 21.817
+   },
+   {
+    "text": "Saturn's moons wobble.",
+    "start": 22.267,
+    "end": 23.995
+   },
+   {
+    "text": "Comets and asteroids are scattered everywhere.",
+    "start": 24.445,
+    "end": 27.24
+   },
+   {
+    "text": "Then it reaches Jupiter, the biggest planet of all.",
+    "start": 27.69,
+    "end": 30.997
+   },
+   {
+    "text": "If the black hole passes one Earth Sun distance from Jupiter, it pulls on Jupiter almost two hundred times harder than the Sun.",
+    "start": 31.447,
+    "end": 39.959
+   },
+   {
+    "text": "Even the king of the planets can be thrown away like a pebble.",
+    "start": 40.409,
+    "end": 44.27
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 44.72,
+    "end": 46.661
+   }
+  ],
+  "dur": 48.511
+ },
+ {
+  "key": "earth",
+  "title": "Year 2.6 \u00b7 Earth",
+  "start": 261.68333333333294,
+  "sents": [
+   {
+    "text": "About two point six years after Neptune, it is Earth's turn.",
+    "start": 0.6,
+    "end": 4.803
+   },
+   {
+    "text": "Here is the number I promised.",
+    "start": 5.253,
+    "end": 7.621
+   },
+   {
+    "text": "When the black hole is two point six five times the Earth Sun distance from us, it pulls on Earth exactly as hard as the Sun does.",
+    "start": 8.071,
+    "end": 17.116
+   },
+   {
+    "text": "Do the math.",
+    "start": 17.566,
+    "end": 18.761
+   },
+   {
+    "text": "Seven Suns of mass, but farther away, and the two pulls are equal.",
+    "start": 19.211,
+    "end": 23.691
+   },
+   {
+    "text": "From that moment, Earth is being tugged in two directions.",
+    "start": 24.141,
+    "end": 27.81
+   },
+   {
+    "text": "Our nearly circular orbit starts to stretch.",
+    "start": 28.26,
+    "end": 31.225
+   },
+   {
+    "text": "Some months we swing closer to the Sun, and the oceans warm up.",
+    "start": 31.675,
+    "end": 35.857
+   },
+   {
+    "text": "Other months we are pulled far away, into the cold.",
+    "start": 36.307,
+    "end": 39.677
+   },
+   {
+    "text": "Seasons stop making sense.",
+    "start": 40.127,
+    "end": 42.133
+   },
+   {
+    "text": "And the year itself changes length.",
+    "start": 42.583,
+    "end": 44.929
+   }
+  ],
+  "dur": 46.779
+ },
+ {
+  "key": "sun",
+  "title": "Year 2.8 \u00b7 The Sun",
+  "start": 308.4626666666662,
+  "sents": [
+   {
+    "text": "Then it reaches the Sun.",
+    "start": 0.6,
+    "end": 2.328
+   },
+   {
+    "text": "Would the Sun be eaten?",
+    "start": 2.778,
+    "end": 4.378
+   },
+   {
+    "text": "Only if the black hole came very, very close, within about one point three million kilometres of the Sun's centre, roughly two Sun widths.",
+    "start": 4.828,
+    "end": 14.833
+   },
+   {
+    "text": "Inside that distance, the black hole's gravity would tear the Sun apart into a long glowing stream.",
+    "start": 15.283,
+    "end": 21.939
+   },
+   {
+    "text": "Most paths would miss by far more than that.",
+    "start": 22.389,
+    "end": 24.992
+   },
+   {
+    "text": "But even a miss is a disaster, because the black hole drags the Sun itself.",
+    "start": 25.442,
+    "end": 30.733
+   },
+   {
+    "text": "The Sun gets pulled off its path, and every planet still circling it has to follow.",
+    "start": 31.183,
+    "end": 36.623
+   }
+  ],
+  "dur": 38.473
+ },
+ {
+  "key": "you",
+  "title": "If You Fell In",
+  "start": 346.93533333333284,
+  "sents": [
+   {
+    "text": "And what if you, personally, fell toward it?",
+    "start": 0.6,
+    "end": 3.245
+   },
+   {
+    "text": "You would not make it to the edge.",
+    "start": 3.695,
+    "end": 5.743
+   },
+   {
+    "text": "At about one thousand five hundred kilometres away, the pull on your feet would be so much stronger than the pull on your head that you would be stretched apart.",
+    "start": 6.193,
+    "end": 15.815
+   },
+   {
+    "text": "Scientists really call this spaghettification.",
+    "start": 16.265,
+    "end": 19.102
+   },
+   {
+    "text": "For our black hole, it happens long before the forty kilometre ball of darkness.",
+    "start": 19.552,
+    "end": 24.971
+   },
+   {
+    "text": "You would never even see the point of no return.",
+    "start": 25.421,
+    "end": 28.514
+   }
+  ],
+  "dur": 30.364
+ },
+ {
+  "key": "versions",
+  "title": "Two Versions",
+  "start": 377.29933333333275,
+  "sents": [
+   {
+    "text": "So, what happens to the planets in the end?",
+    "start": 0.6,
+    "end": 3.096
+   },
+   {
+    "text": "This is the question with two answers.",
+    "start": 3.546,
+    "end": 5.765
+   },
+   {
+    "text": "Version one: the black hole kidnaps them.",
+    "start": 6.215,
+    "end": 9.159
+   },
+   {
+    "text": "In twenty twenty one, two astronomers, Pavlik and Shore, ran computer simulations of the real Solar System meeting a black hole of ten Suns.",
+    "start": 9.609,
+    "end": 20.169
+   },
+   {
+    "text": "In some runs, planets were pulled away from the Sun and ended up circling the black hole instead, forming a brand new, dark planetary system.",
+    "start": 20.619,
+    "end": 30.56
+   },
+   {
+    "text": "Version two: in other runs, the system is torn apart, and planets are flung out into the galaxy, as rogue planets with no sun at all, frozen and dark forever.",
+    "start": 31.01,
+    "end": 42.871
+   },
+   {
+    "text": "And in some runs, when the black hole passes far enough away, the planets barely notice, and their orbits change only a little.",
+    "start": 43.321,
+    "end": 52.196
+   },
+   {
+    "text": "Which version is ours?",
+    "start": 52.646,
+    "end": 54.374
+   },
+   {
+    "text": "It depends on one thing: the exact path.",
+    "start": 54.824,
+    "end": 57.811
+   },
+   {
+    "text": "A few Earth Sun distances to the left or right, and you get a different ending.",
+    "start": 58.261,
+    "end": 63.381
+   }
+  ],
+  "dur": 65.231
+ },
+ {
+  "key": "real",
+  "title": "Should We Worry?",
+  "start": 442.5299999999993,
+  "sents": [
+   {
+    "text": "So, should you worry?",
+    "start": 0.6,
+    "end": 2.051
+   },
+   {
+    "text": "No.",
+    "start": 2.501,
+    "end": 3.247
+   },
+   {
+    "text": "The nearest black hole we know is about one thousand five hundred light years away.",
+    "start": 3.697,
+    "end": 9.116
+   },
+   {
+    "text": "Space is so empty that a black hole passing through our Solar System is extremely unlikely, and nothing we have found is heading our way.",
+    "start": 9.566,
+    "end": 19.486
+   },
+   {
+    "text": "And if one ever did, telescopes would see it bending starlight many years before it arrived.",
+    "start": 19.936,
+    "end": 26.016
+   }
+  ],
+  "dur": 27.866
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 470.3959999999992,
+  "sents": [
+   {
+    "text": "So, that was the trip.",
+    "start": 0.6,
+    "end": 2.157
+   },
+   {
+    "text": "The first warning is a sky full of comets, two hundred years early.",
+    "start": 2.607,
+    "end": 7.13
+   },
+   {
+    "text": "Neptune goes first.",
+    "start": 7.58,
+    "end": 9.159
+   },
+   {
+    "text": "And at two point six five times the Earth Sun distance, the black hole pulls on Earth as hard as the Sun.",
+    "start": 9.609,
+    "end": 16.798
+   },
+   {
+    "text": "Now your turn.",
+    "start": 17.248,
+    "end": 18.677
+   },
+   {
+    "text": "If Earth had to choose, would you rather be kidnapped by the black hole, or flung into space as a rogue planet?",
+    "start": 19.127,
+    "end": 26.722
+   },
+   {
+    "text": "Comment A for the black hole, B for rogue planet.",
+    "start": 27.172,
+    "end": 30.372
+   },
+   {
+    "text": "And if you want to go somewhere hot instead, we fell into the Sun too.",
+    "start": 30.822,
+    "end": 35.238
+   }
+  ],
+  "dur": 37.088
+ }
+]
