@@ -760,6 +760,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #8 Sun | PAPER CUT-OUT: cream card + red/orange/plum | Sun layers: corona → core | torn-paper transitions, paper-card LAYERS HUD, "mystery" music |
 | #12 Sunfall (Short) | THERMAL-CAMERA false colour (black→violet→magenta→orange→white) | Earth → Sun layers → core | isotherm contour lines, scanlines, heat-scale legend bar, bottom readout HUD, "space" music |
 | Long #9 Trench | NEON BIOLUMINESCENT LINE-ART + SONAR: deep blue → black, glowing outline creatures | Surface → Challenger Deep (10,935 m) | right-side DEPTH/PRESSURE/ZONE ruler HUD, scrolling sonar grid, marine snow, lamp cone, "space" music (seed 7) + sonar pings |
+| #13 Sink (Short) | WATERCOLOUR WASH (peach-gold → turquoise → indigo → ink) + paper grain | Surface → Challenger Deep, one continuous fall | flat SILHOUETTES (ink in light, cream in dark), yellow MEASURING-TAPE depth HUD + analog PRESSURE GAUGE, streak transitions, "mystery" music (seed 11) + splash/pings |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -861,3 +862,8 @@ Public numbers (vidIQ, 10 Dec raat):
 ### Long Video #9 – You Sank Into the Mariana Trench. Every 1,000 m (8:39) – bana 11 Dec, publish 14 Dec 10 PM
 - **Uploaded:** https://studio.youtube.com/video/_g_aML_7MWk/edit (private, scheduled; 64 MB, -14.3 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "11 KM DOWN / NO LIGHT / WHERE DO THE FISH STOP?".
 - Template `pipelines/trench_long/`. Journey Down "every 1,000 m" format; cold open = flash-forward to the plastic bag at 10,898 m; 3 promises (sunlight dies / crushing pressure / the fish stop); twist at 72% = Version 1 (TMAO chemistry wall, Yancey 2014) vs Version 2 (warmer trench); A/B ending "snailfish or the bottom?" + link to Sun video.
+
+### Video #13 – What If You Sank 11 km Into the Ocean? (Short, 47.8 s) – bana 12 Dec, publish 15 Dec 8 PM
+- **Uploaded:** https://studio.youtube.com/video/h_w9AmSi-Cw/edit (private, scheduled) + SCIENCE ALERT cover ("11 KM / STRAIGHT DOWN" / "WHAT'S AT THE BOTTOM?").
+- Teaser of Long #9 (Trench) → Studio: Related video = "You Sank Into the Mariana Trench. Every 1,000 m". Formula: "you" hook (9 words) + depth counter (tape + gauge) + 6 numbered steps (1,000 / 3,000 / 3,800 / 6,000 / 8,336 / 10,935 m), twist at 77% (plastic bag), A/B ending + loop (last frame = first frame).
+- Template `pipelines/sink_short/` · `videos/sink_short.mp4` (1080×1920, -15.2 LUFS, stills + final QA ✅).
