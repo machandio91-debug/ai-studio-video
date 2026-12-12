@@ -70,7 +70,7 @@ Long:
 - Jumping on Every Planet (and Moon) in the Solar System ✅
 - What If Earth Spun Faster and Couldn't Stop? ✅
 - You Fell Into the Sun. Here's What Happens Every Second. ✅
-- What If a Black Hole Entered the Solar System? (Every planet's fate)
+- What If a Black Hole Entered the Solar System? (Every planet's fate) ✅
 - Falling Into the Mariana Trench, Every 1,000 Metres ✅
 - What If Earth Shrank Every Day?
 
