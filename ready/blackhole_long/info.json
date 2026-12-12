@@ -1,0 +1,21 @@
+{
+  "channel": "explainerwithmr",
+  "title": "What If a Black Hole Entered Our Solar System? 🕳️",
+  "description": "What if a black hole with 7 times the Sun's mass drifted into our Solar System? Planet by planet, from the first comets 200 years early to the distance where it pulls on Earth as hard as the Sun.\n\nChapters:\n0:00 What if a black hole entered the Solar System?\n0:35 The Rules\n1:30 200 Years Before\n2:09 10 Years Before\n2:47 Year 0 · Neptune\n3:33 Years 1 – 2 · The Giants\n4:21 Year 2.6 · Earth\n5:08 Year 2.8 · The Sun\n5:46 If You Fell In\n6:17 Two Versions\n7:22 Should We Worry?\n7:50 Your Turn\n\nSolid science vs what if: the black hole is modelled on the first black hole found alone in space (OGLE-2011-BLG-0462, about 7 solar masses, about 5,000 light-years away). Its speed (50 km/s) and path are our assumptions. Pull ratios, the equal-pull distance (2.65 × Earth–Sun distance), the Sun's tidal-disruption distance (~1.3 million km) and the spaghettification distance (~1,500 km) are simple Newtonian estimates for 7 solar masses. What would really happen to the planets depends on the exact path; simulations give different outcomes.\n\nSources:\n- Sahu et al. 2022, ApJ - An isolated stellar-mass black hole detected through astrometric microlensing: https://arxiv.org/abs/2201.13296\n- Lam et al. 2022 / Mróz et al. 2022 - mass debate: https://arxiv.org/abs/2207.10729\n- Sahu et al. 2025 - OGLE-2011-BLG-0462 confirmed as an isolated black hole (7.15 ± 0.83 solar masses): https://arxiv.org/abs/2503.07820\n- Pavlík & Shore 2021, A&A - Close encounters with the Death Star: interactions between collapsed bodies and the Solar System: https://arxiv.org/abs/2103.12745\n- El-Badry et al. 2023, MNRAS - Gaia BH1, the nearest known black hole (~1,560 light-years): https://arxiv.org/abs/2209.06833\n- NASA - Oort Cloud: https://science.nasa.gov/solar-system/oort-cloud/\n\nAnimation, script, voice and music made by Explainer with MR. Animation built with Remotion. Voice: Kokoro TTS (Apache-2.0). Original music made with code.\n\n#space #blackhole #science",
+  "tags": [
+    "black hole",
+    "what if a black hole entered the solar system",
+    "black hole solar system",
+    "rogue black hole",
+    "spaghettification",
+    "gravitational lensing",
+    "solar system",
+    "what if",
+    "space science",
+    "neptune",
+    "black hole passing earth",
+    "OGLE-2011-BLG-0462"
+  ],
+  "ai_disclosure": false,
+  "publish_at": "2026-12-15T17:00:00Z"
+}
