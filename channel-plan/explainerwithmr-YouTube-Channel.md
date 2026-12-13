@@ -763,6 +763,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #13 Sink (Short) | WATERCOLOUR WASH (peach-gold → turquoise → indigo → ink) + paper grain | Surface → Challenger Deep, one continuous fall | flat SILHOUETTES (ink in light, cream in dark), yellow MEASURING-TAPE depth HUD + analog PRESSURE GAUGE, streak transitions, "mystery" music (seed 11) + splash/pings |
 | Long #10 Black Hole | BRASS ORRERY + copper spacetime warp grid on teal-black | Oort Cloud → Neptune → giants → Earth → Sun → event horizon | real gravitational LENSING (arcs + Einstein ring), YEAR odometer + PULL meter HUD, built in REMOTION, "mystery" music (seed 21) |
 | #14 Black Hole (Short) | STAINED GLASS: leaded jewel-tone panes (cobalt/plum/ruby/emerald/amber), light shining through | Earth, 7 suns, Oort comets, lensed stars, Neptune, Jupiter, Sun vs hole | glass hero objects (band-pane planets, ray-pane sun, amber-ring black hole), ruby YEAR plaque HUD, SUNBEAM-sweep transitions, built in Remotion, "space" music (seed 23) + glass chimes |
+| Long #11 Shrink | BLUEPRINT: Prussian-blue drafting paper + white technical line-art + safety orange/yellow | shrinking Earth, Moon orbit vs Earth's grip, air columns, Everest, Mars/Moon/Ceres outlines, Titan vs Mars | dimension arrows, live engineering TITLE-BLOCK HUD (day → radius/gravity/air), pressure gauge, sheet-slide transitions + slow camera push, built in Remotion, "wonder" music (seed 31) |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -879,3 +880,8 @@ Public numbers (vidIQ, 10 Dec raat):
 - **Uploaded:** https://studio.youtube.com/video/eiyX0qRD9vk/edit (private, scheduled) + SCIENCE ALERT cover ("YOU CAN'T / SEE IT" / "WHICH PLANET GOES FIRST?").
 - Teaser of Long #10 (Black Hole) → Studio: Related video = "What If a Black Hole Entered Our Solar System?". Formula: "you/your planet" hook (9 words) + YEAR counter + escalation (-200 comets / -10 lensing / 0 Neptune / 2 Jupiter / 2.6 Earth equal pull), twist at ~75% (40 km wide), A/B ending + loop (last frame = first frame).
 - Built in Remotion (`remotion/src/videos/BlackHoleShort.tsx`), audio in `pipelines/blackhole_short/` · `videos/blackhole_short.mp4` (1080×1920, -14.9 LUFS, stills + final QA ✅).
+
+### Long Video #11 – What If Earth Shrank Every Day and Couldn't Stop? (8:28) – bana 13 Dec, publish 16 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/2zQble4OlWI/edit (private, scheduled; 71 MB, -14.5 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "THE MOON LEAVES / NO STOPPING / WHEN CAN YOU JUMP OFF?".
+- Built in Remotion (`remotion/src/videos/Shrink.tsx`), audio/script in `pipelines/shrink_long/` (mix.sh, CRF 27 to stay under 100 MB).
+- Formula: escalation "…and Couldn't Stop" with a DAY counter. Cold open = flash-forward to day 815 (you jump off a 3.5 km Earth); 3 promises (Moon leaves / Everest air everywhere / jump off); open loop "why do some small worlds keep their air?"; chapters Day 1 → 10 → 16 → 31 → 55 → 63 → 129 → 259 → 815; Version 1 (Titan, Huygens 2005) vs Version 2 (Mars, MAVEN 2018) at 74%; A/B "stay or last rocket?" + link to Spin video.
