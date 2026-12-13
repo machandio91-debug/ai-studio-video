@@ -2,6 +2,7 @@ import React from 'react';
 import { Composition, Still, staticFile } from 'remotion';
 import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
 import { BlackHole, BlackHoleProps, BlackHoleThumbArt } from './videos/BlackHole';
+import { BlackHoleShort, BlackHoleShortProps, BlackHoleShortCover } from './videos/BlackHoleShort';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -19,6 +20,9 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'demo', timeline: [] } as CyberDemoProps} calculateMetadata={fromTimeline} />
     <Composition id="BlackHole" component={BlackHole} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'blackhole', timeline: [] } as BlackHoleProps} calculateMetadata={fromTimeline} />
+    <Composition id="BlackHoleShort" component={BlackHoleShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'blackhole_short', timeline: [] } as BlackHoleShortProps} calculateMetadata={fromTimeline} />
+    <Still id="BlackHoleShortCover" component={BlackHoleShortCover} width={1080} height={1920} />
     <Still id="BlackHoleThumbArt" component={BlackHoleThumbArt} width={1920} height={1080} />
   </>
 );
