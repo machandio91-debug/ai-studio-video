@@ -762,6 +762,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #9 Trench | NEON BIOLUMINESCENT LINE-ART + SONAR: deep blue → black, glowing outline creatures | Surface → Challenger Deep (10,935 m) | right-side DEPTH/PRESSURE/ZONE ruler HUD, scrolling sonar grid, marine snow, lamp cone, "space" music (seed 7) + sonar pings |
 | #13 Sink (Short) | WATERCOLOUR WASH (peach-gold → turquoise → indigo → ink) + paper grain | Surface → Challenger Deep, one continuous fall | flat SILHOUETTES (ink in light, cream in dark), yellow MEASURING-TAPE depth HUD + analog PRESSURE GAUGE, streak transitions, "mystery" music (seed 11) + splash/pings |
 | Long #10 Black Hole | BRASS ORRERY + copper spacetime warp grid on teal-black | Oort Cloud → Neptune → giants → Earth → Sun → event horizon | real gravitational LENSING (arcs + Einstein ring), YEAR odometer + PULL meter HUD, built in REMOTION, "mystery" music (seed 21) |
+| #14 Black Hole (Short) | STAINED GLASS: leaded jewel-tone panes (cobalt/plum/ruby/emerald/amber), light shining through | Earth, 7 suns, Oort comets, lensed stars, Neptune, Jupiter, Sun vs hole | glass hero objects (band-pane planets, ray-pane sun, amber-ring black hole), ruby YEAR plaque HUD, SUNBEAM-sweep transitions, built in Remotion, "space" music (seed 23) + glass chimes |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -873,3 +874,8 @@ Public numbers (vidIQ, 10 Dec raat):
 - **Uploaded:** https://studio.youtube.com/video/D040wQXr3l8/edit (private, scheduled; 69 MB, -14.6 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "7 SUNS OF MASS / INVISIBLE / WHICH PLANET GOES FIRST?".
 - FIRST video built in **Remotion** (`remotion/src/videos/BlackHole.tsx`, audio/script in `pipelines/blackhole_long/`, mix with `mix.sh`).
 - Formula: escalation, every planet's fate in order (Oort Cloud → Neptune → giants → Earth → Sun → you). Cold open = stars bending into arcs (lensing) before anything is seen; 3 promises (which planet goes first / equal-pull distance / what happens to us); twist at 74% = Version 1 kidnapped vs Version 2 flung into space (Pavlík & Shore 2021); "should we worry?" = nearest known BH ~1,500 ly; A/B ending "kidnapped or rogue planet?".
+
+### Video #14 – What If a Black Hole Came for Earth? (Short, 44 s) – bana 13 Dec, publish 16 Dec 8 PM
+- **Uploaded:** https://studio.youtube.com/video/eiyX0qRD9vk/edit (private, scheduled) + SCIENCE ALERT cover ("YOU CAN'T / SEE IT" / "WHICH PLANET GOES FIRST?").
+- Teaser of Long #10 (Black Hole) → Studio: Related video = "What If a Black Hole Entered Our Solar System?". Formula: "you/your planet" hook (9 words) + YEAR counter + escalation (-200 comets / -10 lensing / 0 Neptune / 2 Jupiter / 2.6 Earth equal pull), twist at ~75% (40 km wide), A/B ending + loop (last frame = first frame).
+- Built in Remotion (`remotion/src/videos/BlackHoleShort.tsx`), audio in `pipelines/blackhole_short/` · `videos/blackhole_short.mp4` (1080×1920, -14.9 LUFS, stills + final QA ✅).
