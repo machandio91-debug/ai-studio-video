@@ -1,0 +1,21 @@
+{
+  "channel": "explainerwithmr",
+  "title": "What If Earth Shrank Every Day and Couldn't Stop?",
+  "description": "Earth gets 1% narrower every day and it never stops. Day by day we follow what happens: the Moon drifts away, the air everywhere becomes as thin as the top of Everest, and one day you can jump off the planet.\nA what-if science trip with real numbers, from day 1 to the day Earth is smaller than an atom.\n\nChapters:\n0:00 What If?\n0:39 The Rules\n1:28 Day 1\n2:12 Day 10\n2:43 Day 16 · The Moon\n3:25 Day 31 · Thin Air\n4:05 Day 55 · Everest Everywhere\n4:35 Day 63 · Mars Size\n5:09 Day 129 · Moon Size\n5:42 Day 259 · Ceres Size\n6:18 Two Versions\n7:20 Day 815 · Jump Off\n7:54 Your Turn\n\nThis is a \"what if\" scenario. Our rules: Earth's radius shrinks 1% per day and rock, ocean and air vanish evenly (same density), so gravity scales with width and air pressure with width squared. Numbers are rounded; the Moon's escape day is a rough estimate.\n\nSources:\n- NASA Earth, Mars and Moon fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\n- NASA - Ceres: https://science.nasa.gov/dwarf-planets/ceres/\n- NOAA - Tides and water levels (the Sun's tidal pull is about half the Moon's): https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html\n- West 1999, J Appl Physiol - Barometric pressures on Mt. Everest: https://doi.org/10.1152/jappl.1999.86.3.1062\n- Fulchignoni et al. 2005, Nature - Titan's atmosphere measured by Huygens: https://doi.org/10.1038/nature04314\n- Jakosky et al. 2018, Icarus - Loss of the Martian atmosphere to space (MAVEN): https://doi.org/10.1016/j.icarus.2018.05.030\n\nAnimation, script, voice and music made by Explainer with MR. Animation built with Remotion. Voice: Kokoro TTS (Apache-2.0). Original music made with code.\n\n#space #science #whatif",
+  "tags": [
+    "what if earth shrank",
+    "shrinking earth",
+    "what if",
+    "earth gravity",
+    "moon leaves earth",
+    "thin air",
+    "armstrong limit",
+    "ceres",
+    "titan atmosphere",
+    "mars atmosphere",
+    "planet size comparison",
+    "space science"
+  ],
+  "ai_disclosure": false,
+  "publish_at": "2026-12-16T17:00:00Z"
+}
