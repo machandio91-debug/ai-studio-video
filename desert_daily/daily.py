@@ -221,6 +221,22 @@ def cmd_build(clip_dir, out):
         inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
         ai.append(f'[{na + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
     ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
+    mus = short_music(j, total, tmp) if fast else None
+    if mus:   # v2: light music bed, ~18-20 dB under the voice, ducked further while the voice speaks
+        inputs += ['-i', mus]; mi = na + n
+        save(os.path.join(WORK, 'job.json'), j)          # keeps music_credit for `ready`
+        ai.append('[vo]asplit=2[vo1][key]')
+        ai.append(f'[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,highpass=f=60,loudnorm=I=-16:TP=-2,'
+                  f'volume=0.13,afade=t=in:d=0.3,afade=t=out:st={total - 1.0:.2f}:d=1.0[m0]')
+        ai.append('[m0][key]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350:makeup=1[mus]')
+        ai.append('[vo1][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
+                  'aformat=channel_layouts=stereo[a]')
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + inputs +
+            ['-filter_complex', ';'.join(vf + ai), '-map', '[v]', '-map', '[a]', '-t', f'{total:.2f}',
+             '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
+             '-movflags', '+faststart', out])
+        print(f'built {out} ({total:.1f}s, music)')
+        return
     ai.append(f"anoisesrc=color=brown:amplitude=0.6:duration={total:.2f}:sample_rate=44100,lowpass=f=500,highpass=f=60,"
               f"volume='0.07+0.03*sin(2*PI*t/6)':eval=frame,afade=t=in:d=1.2,afade=t=out:st={total - 1.2:.2f}:d=1.2[wind]")
     ai.append('[vo][wind]amix=inputs=2:duration=shortest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
@@ -230,6 +246,32 @@ def cmd_build(clip_dir, out):
          '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
          '-movflags', '+faststart', out])
     print(f'built {out} ({total:.1f}s)')
+
+
+SHORT_TRACKS = ['Inspired', 'Wholesome', 'Ascending the Vale', 'Clean Soul', 'Floating Cities']
+KM_URL = 'https://incompetech.com/music/royalty-free/mp3-royaltyfree/'
+KM_CREDIT = ('"{t}" Kevin MacLeod (incompetech.com)\n'
+             'Licensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/')
+
+
+def short_music(j, seconds, tmp):
+    """One Kevin MacLeod track (CC BY 4.0) for a Short; credit saved in the job. None if it can't be fetched."""
+    import urllib.parse, urllib.request
+    tracks = j.get('music_tracks') or SHORT_TRACKS
+    t = tracks[sum(map(ord, j['id'])) % len(tracks)]
+    cache = os.path.join(WORK, 'music'); os.makedirs(cache, exist_ok=True)
+    f = os.path.join(cache, t.replace(' ', '_') + '.mp3')
+    try:
+        if not os.path.exists(f):
+            urllib.request.urlretrieve(KM_URL + urllib.parse.quote(t) + '.mp3', f)
+        if dur(f) < seconds:
+            raise ValueError('track too short')
+    except Exception as e:  # noqa: BLE001
+        print(f'music download failed for {t}: {e} (wind bed instead)', flush=True)
+        return None
+    j['music_credit'] = KM_CREDIT.format(t=t)
+    print('music:', t, flush=True)
+    return f
 
 
 # ------------------------------------------------------------------ ready / done
@@ -250,7 +292,8 @@ def cmd_ready(video, date, clip_dir=None):
     if clip_dir:
         cmd_cover(clip_dir, os.path.join(folder, 'thumbnail.jpg'))
     save(os.path.join(folder, 'info.json'), {
-        'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
+        'channel': 'desertcropsworld', 'title': j['title'],
+        'description': j['description'] + ('\n\nMusic:\n' + j['music_credit'] if j.get('music_credit') else ''),
         'tags': j['tags'], 'ai_disclosure': True,
         'publish_at': publish_time(date)})          # 8 PM Pakistan time; stays private until then
     print(f'ready/desert-{j["id"]}')
