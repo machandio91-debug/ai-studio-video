@@ -61,3 +61,17 @@ Research 15 Dec (Shorts with 1M+ views this month):
 Title style that wins now: short, mysterious statement or "Why ...?", 4–8 words, no hashtags in the title
 ("Feed the Termites First", "Infinite Food Source"). Our titles follow this from 11-clay-pots on.
 Next to test: a 60–90 s story Short (one place or person, problem → clever fix → result), like Mildly Elsewhere / Lazy Motion.
+
+## 8. Audio rule (15 Dec, from the viral Shorts vidIQ analysed: "clear voice over subtle background music")
+- Voice first and clear; whole mix -14 LUFS (YouTube's loudness target).
+- Music: one Kevin MacLeod CC-BY track, about 16–20 dB under the voice, ducked further while the voice speaks
+  (sidechain), short fade in/out. Credit added to the description automatically.
+- If the music download fails, the old soft wind bed is used.
+
+## 9. Monetization status (vidIQ audit, 15 Dec)
+| Requirement | Now | Needed |
+|---|---|---|
+| Subscribers | 13 | 1,000 |
+| Shorts views, last 90 days | ~6,200 | 10M |
+| Public watch hours, 365 days | ~0 | 4,000 |
+From 1 Feb 2027, new applicants need 8,000 watch hours or 20M Shorts views (vidIQ). Apply before then if possible.
