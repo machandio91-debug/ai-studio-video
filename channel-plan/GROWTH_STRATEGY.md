@@ -12,6 +12,24 @@ The channel is **not connected to vidIQ**, so CTR, retention and traffic sources
 
 ---
 
+## 0. DAILY RULE (owner, 14 Dec): every video follows a channel that is viral RIGHT NOW
+Owner: "From now on every video should follow the viral channel that is growing right now and getting millions of views."
+Before writing ANY Short or long video, do this first (about 10 vidIQ credits; balance ~2,000/month, enough for 2 videos a day):
+1. `vidiq_trending_videos` (videoFormat short or long, titleQuery "what if space science" or the planned theme,
+   sortBy `recentVphEngaged`, published in the last 14 days, language en) and/or `vidiq_outliers`
+   (keyword in our niche, publishedWithin thisMonth, minViews 1,000,000 for Shorts / 300,000 for long).
+2. Pick ONE reference video: **1M+ views** (long: 300K+ is OK if fewer exist), from a channel that is **growing now**
+   (recent upload, high views/hour), inside space / physics / "what if". Never a kids' cartoon, AI-slop or re-upload channel.
+3. Study it: thumbnail (`vidiq_get_images`), title shape, first 10 seconds and structure (`vidiq_video_transcript`,
+   or `vidiq_watch_shortform_content` for a Short). Write down: hook line type, length, number of steps, where the twist is,
+   the thumbnail layout (object, number, words, colours).
+4. Make OUR video with the same **mechanism** on **our own topic or angle**: our script, our art, our diver, our voice,
+   our music. Never copy its title word-for-word, script, characters, art style, thumbnail image or channel look.
+   If its topic is a common science idea (e.g. gravity x100), our version must use a different angle, numbers and story.
+5. In the plan entry write: "Reference: <channel> – <title> (<views>, <date>) – mechanism copied: …" so the
+   weekly check can see which references work for us.
+This step overrides the topic choice in section 5 when the reference points to a better topic.
+
 ## 1. Where the channel stands (public numbers, 14 Dec)
 | | Result |
 |---|---|
