@@ -6,16 +6,16 @@
   {
    "id": "11-clay-pots",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Do Desert Farmers Bury Clay Pots?",
    "lines": [
-    "Why do desert farmers bury *clay pots* next to their plants?",
-    "The pot is not glazed, so its walls are full of tiny pores.",
-    "Farmers fill it with water and cover the top.",
-    "Water slowly seeps through the clay, right to the roots.",
-    "Dry soil pulls water out faster. Wet soil slows it down.",
-    "Almost nothing is lost to the burning sun.",
-    "This trick is over two thousand years old. That's why farmers bury clay pots."
+    "Why do farmers bury *clay pots* in the desert?",
+    "The clay has tiny pores.",
+    "Fill it with water, cover the top.",
+    "Water seeps out, right to the roots.",
+    "Dry soil pulls it faster. Wet soil, slower.",
+    "Almost nothing is lost to the sun.",
+    "Two thousand years old, and still the best trick."
    ],
    "prompts": [
     "a farmer in a cloth turban lowers an unglazed round clay pot into a hole next to young green plants in dry sandy soil, slow push-in",
@@ -43,16 +43,16 @@
   {
    "id": "12-straw-squares",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Are These Desert Dunes Covered in Straw Squares?",
    "lines": [
-    "Why are these desert dunes covered in *giant straw squares*?",
-    "This is the Tengger Desert in China.",
-    "Workers push wheat straw into the sand, in a grid about one meter wide.",
-    "Each square slows the wind, so the sand stops moving.",
-    "Grids like this have helped keep a railway from being buried since the 1950s.",
-    "Then shrubs are planted inside, and their roots hold the dunes.",
-    "All this, from straw pushed into sand."
+    "Why are these dunes covered in *straw squares*?",
+    "This is China's Tengger Desert.",
+    "Workers push straw into the sand, one meter apart.",
+    "Each square slows the wind.",
+    "So the sand stops moving.",
+    "Then shrubs grow inside and hold the dune.",
+    "Since the 1950s, it has guarded a railway."
    ],
    "prompts": [
     "aerial drone view over golden sand dunes covered with a huge checkerboard grid of straw squares, slow forward flight",
@@ -80,16 +80,16 @@
   {
    "id": "13-half-moons",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Are Farmers Digging Half Moons in the Desert?",
    "lines": [
     "Why are farmers digging *half moons* in the desert?",
-    "In Africa's dry Sahel, rain comes fast and runs away.",
-    "So farmers dig half-moon pits, with the curved wall facing downhill.",
-    "The wall catches the rainwater and holds it in the pit.",
-    "They add manure, and plant seeds or trees inside.",
-    "Bare, hard land can slowly turn green again.",
-    "From above, you see hundreds of half moons."
+    "In the Sahel, rain runs away fast.",
+    "So they dig curved pits across the slope.",
+    "The wall traps the rain.",
+    "Add manure, plant seeds.",
+    "Bare land turns green again.",
+    "From above: hundreds of half moons."
    ],
    "prompts": [
     "aerial drone view of a dry brown hillside covered with hundreds of half-moon shaped earth pits in rows, slow pan",
@@ -117,16 +117,16 @@
   {
    "id": "14-ash-vines",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Are These Grapes Growing in Black Ash Holes?",
    "lines": [
-    "Why are these grapes growing in *holes in black ash*?",
-    "This is Lanzarote, a dry volcanic island in Spain.",
-    "Farmers dig deep pits through the ash, down to the soil below.",
-    "The black ash helps keep the moisture in the ground.",
-    "A small half-circle stone wall shields each vine from the wind.",
-    "There is very little rain, yet the vines still grow grapes.",
-    "One vine, one hole, one little wall."
+    "Why do grapes grow in *holes in black ash*?",
+    "This is Lanzarote, a dry volcanic island.",
+    "Farmers dig pits through the ash to the soil.",
+    "The ash helps hold moisture in.",
+    "A small stone wall blocks the wind.",
+    "Almost no rain, yet grapes grow.",
+    "One vine, one hole, one wall."
    ],
    "prompts": [
     "wide view of a black volcanic landscape with many round pits, each holding one green grapevine and a small curved stone wall, slow push-in",
@@ -154,16 +154,16 @@
   {
    "id": "15-qanat",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "How Desert Towns Got Water With No Pumps",
    "lines": [
-    "How did desert towns get water *with no pumps*, thousands of years ago?",
-    "They dug a tunnel called a qanat.",
-    "It starts deep underground near the hills, where there is groundwater.",
-    "Then it slopes gently down for kilometers, to the farms below.",
-    "Gravity does all the work, so water flows with no pump at all.",
-    "From above, you only see a long line of holes, used to dig and clean it.",
-    "Some qanats in Iran still carry water today."
+    "How did deserts get water *with no pumps*?",
+    "A tunnel called a qanat.",
+    "It starts underground, at the groundwater.",
+    "Then slopes gently down for kilometers.",
+    "Gravity moves the water. No pump.",
+    "From above, just a line of holes.",
+    "Some in Iran still flow today."
    ],
    "prompts": [
     "aerial drone view of a desert plain with a long straight line of round holes leading toward a green village, slow flight",
@@ -191,15 +191,15 @@
   {
    "id": "16-date-climb",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Do Date Farmers Climb Every Palm?",
    "lines": [
-    "Why do date farmers *climb every palm* by hand?",
-    "Date palms are either male or female.",
-    "Only female trees grow dates, so farms keep very few males.",
-    "Wind alone often isn't enough for a good crop.",
-    "So farmers cut male flower strands and climb up to the female flowers.",
-    "They tie the strands inside, and the dates begin to form.",
+    "Why do farmers *climb every date palm*?",
+    "Palms are male or female.",
+    "Only females grow dates.",
+    "Wind alone often isn't enough.",
+    "So farmers carry male flowers to the top.",
+    "They tie them into the female flowers.",
     "No climb, fewer dates."
    ],
    "prompts": [
@@ -228,15 +228,15 @@
   {
    "id": "17-fog-nets",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "How Do They Catch Water From Fog?",
    "lines": [
-    "Can you catch *water from fog*? In the desert, they do.",
-    "On dry mountains near the ocean, thick fog rolls in.",
-    "People stretch big mesh nets right in its path.",
-    "Tiny fog droplets hit the net and join into bigger drops.",
-    "The drops run down into a gutter, then into a pipe.",
-    "On a foggy day, one big net can collect hundreds of liters.",
+    "Can you catch *water from fog*?",
+    "On dry coastal mountains, fog rolls in.",
+    "People hang big mesh nets in its path.",
+    "Tiny droplets join into big drops.",
+    "They drip into a gutter and a pipe.",
+    "One net can fill hundreds of liters a day.",
     "No rain needed. Only fog."
    ],
    "prompts": [
@@ -265,16 +265,16 @@
   {
    "id": "18-sand-dam",
    "format": "v2",
-   "speed": 1.05,
+   "speed": 1.1,
    "title": "Why Build a Wall Across a Dry River?",
    "lines": [
     "Why build a wall across a *dry river*?",
-    "In parts of Kenya, rivers flow only after heavy rain.",
-    "So villagers build a concrete wall across the riverbed.",
-    "When the flood comes, the river drops its sand behind the wall.",
-    "The sand fills up like a sponge, with water hidden between the grains.",
-    "Covered by sand, much less of it dries up in the sun.",
-    "Months later, people still get water from a river that looks dry."
+    "In Kenya, some rivers flow only after rain.",
+    "Villagers build a wall across the riverbed.",
+    "Floods drop sand behind it.",
+    "The sand holds water like a sponge.",
+    "Shaded by sand, it doesn't dry up.",
+    "Months later, the dry river still gives water."
    ],
    "prompts": [
     "a low concrete wall across a wide dry sandy riverbed in a dry African landscape, slow push-in",
