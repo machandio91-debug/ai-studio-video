@@ -1,4 +1,4 @@
-name: YouTube - stop a scheduled video (keeps it private)
+name: YouTube - make a video private (stops schedule, nothing deleted)
 on:
   workflow_dispatch:
     inputs:
@@ -8,7 +8,7 @@ on:
       token_secret:
         description: 'Which channel'
         type: choice
-        options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD]
+        options: [YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE, YT_REFRESH_TOKEN_DESERTCROPSWORLD]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
 jobs:
   unschedule:
@@ -18,5 +18,7 @@ jobs:
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
         run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}"
