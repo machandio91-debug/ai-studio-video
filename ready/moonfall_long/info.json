@@ -1,0 +1,20 @@
+{
+  "channel": "explainerwithmr",
+  "title": "What If the Moon Fell Toward Earth and Couldn't Stop?",
+  "description": "The Moon starts falling toward Earth and never stops. Step by step we follow it in: giant tides, the day the tides freeze, a Moon that rises in the west, and the moment it breaks apart into a ring.\nA what-if science trip with real physics, from 384,400 km down to the Roche limit.\n\nChapters:\n0:00 What If?\n0:34 The Rules\n1:18 384,400 km · Today\n1:57 200,000 km\n2:33 100,000 km\n3:23 42,164 km · Tides Freeze\n4:10 25,000 km · Rising in the West\n4:53 Cracks\n5:27 18,000 km · The Roche Limit\n6:07 A Ring Around Earth\n6:49 Two Versions\n7:53 Moon Rain\n8:29 Your Turn\n\nThis is a \"what if\" scenario: something slowly steals the Moon's orbital speed, while Earth keeps its 24-hour day. Tidal pull grows with the cube of closeness; tide heights are rough equilibrium estimates and numbers are rounded. In reality the Moon is moving away from Earth by about 3.8 cm per year.\n\nSources:\n- NASA Moon fact sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\n- NASA - Apollo laser ranging, the Moon recedes ~3.8 cm/year: https://science.nasa.gov/moon/\n- NOAA - Tides and water levels: https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html\n- NASA - Phobos is slowly falling toward Mars: https://science.nasa.gov/mars/moons/phobos/\n- O'Donoghue et al. 2018, Icarus / NASA - Saturn's 'ring rain': https://science.nasa.gov/missions/cassini/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/\n- Hyodo, Genda & Madeira 2024, Nature Geoscience - Pollution resistance of Saturn's ring particles: https://doi.org/10.1038/s41561-024-01598-9\n\nAnimation, script, voice and music made by Explainer with MR. Animation built with Remotion. Voice: Kokoro TTS (Apache-2.0). Original music made with code.\n\n#space #science #whatif",
+  "tags": [
+    "what if the moon fell",
+    "moon falling to earth",
+    "what if",
+    "moon closer to earth",
+    "roche limit",
+    "tides",
+    "earth ring",
+    "phobos",
+    "saturn rings",
+    "space science",
+    "astronomy"
+  ],
+  "ai_disclosure": false,
+  "publish_at": "2026-12-17T17:00:00Z"
+}
