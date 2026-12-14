@@ -234,6 +234,24 @@ Risky model (war, politics, religion, real people, brand, kisi aur ka character/
 
 Nateeja: **race / time-to-reach / doubling** formats sab se tez chal rahe hain. Isi liye order: #42, #47, #48, #43, #49, phir #41, #44, #45, #46.
 
+### 2i-b. ROZ KA NICHE CHECK & BALANCE (owner, 15 Dec 2026: "niche k hisaab se daily check and balance... vidiq aur tumhen")
+Har subah video banane se PEHLE (daily task step 1b), ~7 vidIQ credits/din (sirf read):
+1. **Channel check:** `vidiq_channel_videos` UCncG-tosd2QkbQSULij7VmA (Shorts): kal/parson wali video ke views, channel ka average, sab se achhi aur sab se kamzor.
+   Plan ke "Daily check log" (neeche) mein ek row. Koi Short 500+ → uska Part 2 ideas bank mein sab se upar. 3 videos lagatar < 50 views → format badlo (2i table ka agla format) aur owner ko batao.
+2. **Niche gate (har idea ke liye, sab HAAN hon tabhi video bane):**
+   - Comparison / scale / simulation test hai? ("The world, compared")
+   - Finance NAHI, "Why…?" science explainer NAHI (woh doosra channel), voice NAHI.
+   - Risk-free: war, politics, religion, maps/borders, real people, brands, kisi aur ka footage/music/character NAHI.
+   - Har number source ke saath sahi, disputed ho to "~".
+   - Model format (2i) 1M+ views wala aur hamare niche ke qareeb; sirf format liya, copy nahi.
+   - Visual pichhli videos (2d table) se alag.
+   Koi "NAHI" → idea chhor do ya badlo, owner ko wajah batao.
+3. **Owner ko roz ek chhoti report** (Roman Urdu): kal ki video ke views, niche gate pass/fail, aaj ka model format, koi masla.
+
+Daily check log:
+| Date | Kal ki video views | Channel avg | Niche gate | Aaj ka model | Note |
+|---|---|---|---|---|---|
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
