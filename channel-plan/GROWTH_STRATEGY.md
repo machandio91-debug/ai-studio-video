@@ -30,6 +30,23 @@ Before writing ANY Short or long video, do this first (about 10 vidIQ credits; b
    weekly check can see which references work for us.
 This step overrides the topic choice in section 5 when the reference points to a better topic.
 
+## 0b. DAILY CHECK & BALANCE (owner, 14 Dec): done by the morning Short task, before making the Short
+About 10 vidIQ credits a day.
+1. `vidiq_channel_videos` @explainerwithmr, short + long: views, likes and comments of every video from the last 7 days.
+2. Compare each video with (a) our own median and (b) its viral reference from step 0. Mark it 🟢 above median /
+   🟡 normal / 🔴 weak. The reference is in its plan entry.
+3. Niche pulse: from the step-0 trending search, note which themes are rising or fading (gravity, every planet,
+   "for 5 seconds", collisions…).
+4. Decide, and write it down: which formula/theme to do MORE of, which to STOP, and any thumbnail/title to change.
+   A 🔴 long video older than 3 days → suggest a new thumbnail (BIG HERO) or title to the owner.
+   A topic or format that is 🔴 twice → drop it from section 5.
+   A 🟢 video → make its Short teaser, or a follow-up ("Part 2" / another planet) within 3 days.
+5. Add one row to `channel-plan/DAILY_CHECK.md` (date | subs | best video | weakest video | niche trend | decision)
+   and use that decision for today's Short and long.
+6. Report to the owner in 3–4 short Roman Urdu lines at the top of the Short report: kal kya chala, kya nahi chala,
+   aaj kya badla.
+Sunday's weekly task looks at the 7 rows together and updates sections 3 and 5.
+
 ## 1. Where the channel stands (public numbers, 14 Dec)
 | | Result |
 |---|---|
