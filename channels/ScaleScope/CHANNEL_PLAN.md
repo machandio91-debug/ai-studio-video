@@ -106,6 +106,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 20 | Biggest snakes | Jungle side-scroll: 4 snakes lanes mein grow, camera Titanoboa ke sir ke peeche pan, phir zoom-out aur 7 lete hue insaan | Jungle green + peeli measuring tape | Python record lagta hai, phir Titanoboa = 7 of you |
 | 6 | Planets (Earth = basketball) | Basketball court: har planet gend ki tarah court par girta aur uchhalta hai, camera har step zoom-out | Gym / hardwood court (lakri ka farsh, spotlights, hoops) | Sun peeche se uthta hai: ~85 ft, poore 94 ft court jitna |
 | 7 | Tallest mountains | Height gauge (altimeter) + live foot counters: pahar zameen se uthte hain, Mauna Kea pani mein doobta hai, jet 35,000 ft par guzarta hai, phir sky zoom-out | Sunset sky (purple → orange, upar taare) | Mars ka pahar jet ki line se do guna upar |
+| 8 | Tallest trees | 🌑 Shadow reveal: 4 kaale saaye ("?"), ek ek neon sign ki tarah neeche se upar jalta hai + live foot counter, floor par reflection | Neon sign on dark brick wall | Aakhri saaya ek darakht: Hyperion ~380 ft, Liberty se +75 ft |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -161,6 +162,7 @@ Matlab: YouTube ne pehli 2 Shorts ko ~1,200 logon ko test ke liye dikhaya, likes
 - Akhir mein on-screen sawal 1.5 s: "WHICH SHOCKED YOU MORE? 👇" (comments ke liye), aur pinned comment owner lagaye.
 - Roz 1 Short, koi gap nahi. 10 PM PKT (12 PM New York) theek hai, wahi rakho.
 - Har hafte vidIQ se views check (public), agar koi Short 500+ jaye to usi format ka part 2 banao.
+- **Monday 14 Dec views (vidIQ):** Stars 1,204, Race 1,198, Ocean 46, QNd8ro9wWoI 19, S4jqNVQJQZQ 18, Eyes PRO 15, r2k2PKAJzDU 13, sC_MlK8ZGW0 4, Heaviest 2, Giraffe PRO 2, Strongest 2 (abhi publish hui). Koi nayi Short 500+ nahi; PRO formula se abhi views nahi badhe → part 2 ki zaroorat nahi, formula jaari, agle Monday phir check.
 
 ## 2g. PRO formula (10 Dec 2026, 3 viral comparison Shorts dekh kar: 218K, 119K, 944K views)
 
@@ -218,7 +220,7 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 | 5 | 🦕 Biggest animals ever (blue whale vs dinosaurs vs human) | ✅ Video + post bani (7 Dec), upload **7 Dec**, Private: https://studio.youtube.com/video/r2k2PKAJzDU/edit (4–6 Dec ke subah wale run worker restart ki wajah se nahi chale). `tools/ss_animals.py` |
 | 6 | 🪐 All planets size comparison (Mercury → Jupiter, then the Sun) | ✅ Video + post bani (12 Dec subah, auto-run), upload **15 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/azgxPA7rkDE/edit. `tools/ss_planets.py` + `ss_planets_pro.py` (21 s, "If Earth were a basketball", music drop on the Sun) |
 | 7 | 🏔️ Tallest mountains: Everest vs Mauna Kea vs Olympus Mons (Mars) | ✅ Video + post bani (13 Dec subah, auto-run), upload **16 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/UilTe4eQXkI/edit. `tools/ss_mountains.py` + `ss_mountains_pro.py` (19.4 s, music drop on Olympus Mons) |
-| 8 | 🌳 Tallest trees vs Statue of Liberty vs Big Ben | Idea |
+| 8 | 🌳 Tallest trees vs Statue of Liberty vs Big Ben | ✅ Video + post bani (14 Dec subah, auto-run), upload **17 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/onq1AvB8kjs/edit. `tools/ss_trees.py` + `ss_trees_pro.py` (18.4 s, music drop on Hyperion) |
 | 9 | 🚀 Fastest things ever made (car, jet, rocket, Parker Solar Probe) | Idea |
 | 10 | 🌙 Biggest moons in the Solar System vs Earth's Moon | Idea |
 | 11 | 🕳️ Deepest holes ever dug (Kola Superdeep vs mines vs ocean) | Idea |
@@ -254,6 +256,8 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 **#6 Planets (Earth = basketball):** NASA NSSDC fact sheets ke mean diameters: Mercury 4,879 km, Venus 12,104, Earth 12,742, Mars 6,779, Jupiter 139,820, Saturn 116,460, Uranus 50,724, Neptune 49,244, Sun 1,391,400 km. NBA ball 29.5 in circumference = ~9.4 in diameter; NBA court 94 ft, rim 10 ft (Wikipedia, Basketball court). Scale: Earth = 9.4 in → Mercury 3.6 in (softball ~3.8 in), Mars 5.0 in (grapefruit), Venus 8.9 in, Neptune 3.0 ft, Uranus 3.1 ft, Saturn 7.2 ft (rings ke baghair), Jupiter 8.6 ft, Sun 85.4 ft. Player 6'6" sirf reference.
 
 **#7 Tallest mountains:** Denali 20,310 ft (USGS 2015). Everest 29,032 ft above sea level (2020 Nepal-China survey, 8,848.86 m). Mauna Kea ~33,500 ft base (sea floor) se peak tak, sirf ~13,800 ft paani se upar (sources 33,480–33,500 kehte hain, is liye "~"). Jets aam taur par ~35,000 ft par cruise karte hain (31–42k ft, "about"). Olympus Mons ~72,000 ft / 21.9 km (MOLA; doosre baseline se 84,000 ft bhi kaha jata hai, is liye "~" aur "about twice"), ~2.5x Everest, chaurai ~600 km / ~370 miles. K2 jaan boojh kar nahi liya (Kashmir sarhad ka risk). Video mein heights to scale, widths nahi (ticker mein likha).
+
+**#8 Tallest trees:** Hyperion (coast redwood, Redwood NP, California) 380.8 ft (2019 measurement; pehle 379.1 ft) → "~380 ft", tallest known living tree. General Sherman (giant sequoia) 274.9 ft, sab se bara darakht volume ke hisaab se (NPS). Statue of Liberty 305 ft 1 in zameen se torch ki nok tak (NPS). Big Ben / Elizabeth Tower ~316 ft (96 m, UK Parliament) → "~". Twist: 380 − 305 = ~75 ft. Heights to scale, widths nahi.
 
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
@@ -305,6 +309,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 11 Dec 2026 (subah, auto-run) | #20 Biggest snakes PRO formula pe bani (20.2 s, jungle side-scroll, 7 of you twist). Upload 14 Dec 10 PM PKT (Vs6Fg6oN97k). Poll: King Cobra / Reticulated Python / Green Anaconda (sawal: aaj zinda sab se lamba?). Agla run 15 Dec ke liye ideas bank ka agla idea. |
 | 12 Dec 2026 (subah, auto-run) | Animals series poori ho gayi, is liye ideas bank ka sab se chhota number #6 Planets bana: "If Earth were a basketball" (basketball court theme, planets gend ki tarah girte hain, Sun = ~85 ft, court 94 ft). Upload 15 Dec 10 PM PKT (azgxPA7rkDE). QA fix: Sun/Earth sprites mein translucent fill ne suraakh bana diye the (neele dhabbe), overlay se theek kiya. Poll: Saturn / Jupiter / Uranus. |
 | 13 Dec 2026 (subah, auto-run) | #7 Tallest mountains bani: sunset altimeter format (live counters, Mauna Kea underwater, jet line, zoom-out). Twist: Olympus Mons ~72,000 ft, planes se ~2x. Upload 16 Dec 10 PM PKT (UilTe4eQXkI). QA fixes: jet label gauge/Mauna Kea label se takra raha tha, paani Everest par chadh raha tha, pehli cut 23 s thi to lines chhoti ki (19.4 s). Poll: Denali / Everest / Mauna Kea (base se sab se lamba: Mauna Kea). |
+| 14 Dec 2026 (subah, auto-run) | #8 Tallest trees bani: neon-sign shadow reveal (brick wall, 4 saaye ek ek jalte hain, live counters). Twist: Hyperion ~380 ft, Statue of Liberty se ~75 ft lamba. Upload 17 Dec 10 PM PKT (onq1AvB8kjs). QA fixes: titles news bar ke neeche kat rahe the (y 335, S 2.3), +75 FT label darakht par chadh raha tha (bracket x 1040). Pehla dispatch folder naam `ready/…` ki wajah se fail hua (kuch upload nahi hua), dobara sahi naam se. Poll: Statue of Liberty / Big Ben / General Sherman (sab se lamba: Big Ben ~316). |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
