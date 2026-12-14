@@ -77,7 +77,7 @@ Long:
 - What If a Black Hole Entered the Solar System? (Every planet's fate) ✅
 - Falling Into the Mariana Trench, Every 1,000 Metres ✅
 - What If Earth Shrank Every Day? ✅
-- What If the Moon Fell Toward Earth and Couldn't Stop? (every 10,000 km)
+- What If the Moon Fell Toward Earth and Couldn't Stop? (every 10,000 km) ✅
 - You Fell Into Jupiter's Great Red Spot. Every 100 km
 - What If Earth Lost Its Atmosphere One Layer at a Time?
 

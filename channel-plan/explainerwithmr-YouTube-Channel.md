@@ -765,6 +765,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #14 Black Hole (Short) | STAINED GLASS: leaded jewel-tone panes (cobalt/plum/ruby/emerald/amber), light shining through | Earth, 7 suns, Oort comets, lensed stars, Neptune, Jupiter, Sun vs hole | glass hero objects (band-pane planets, ray-pane sun, amber-ring black hole), ruby YEAR plaque HUD, SUNBEAM-sweep transitions, built in Remotion, "space" music (seed 23) + glass chimes |
 | Long #11 Shrink | BLUEPRINT: Prussian-blue drafting paper + white technical line-art + safety orange/yellow | shrinking Earth, Moon orbit vs Earth's grip, air columns, Everest, Mars/Moon/Ceres outlines, Titan vs Mars | dimension arrows, live engineering TITLE-BLOCK HUD (day → radius/gravity/air), pressure gauge, sheet-slide transitions + slow camera push, built in Remotion, "wonder" music (seed 31) |
 | #15 Shrink (Short) | RISOGRAPH PRINT: warm paper + fluoro pink / blue / yellow overprint, halftone dots, mis-registered plates, paper grain | shrinking Earth, jump bars + scale, Moon tether snapping, beach vs mountain, Everest + sealed city, boiling glass + thermometer, 3.5 km planet | rubber-stamp DAY counter + EARTH WIDTH bar HUD, PLATE-SHIFT transitions (ink plates fly apart and snap back), built in Remotion, "wonder" music (seed 47) |
+| #12 Moon Fall (Long) | CHALKBOARD: dark green slate, chalk-texture filter, hand-drawn draw-on strokes, pastel chalk (cream / yellow / blue / pink) | Moon + tide bulges, 2× / 4× size compare, tide gauge bars, synchronous orbit ring, Moon rising in the west, crack map + Roche limit circle, debris → ring, Saturn compare, ring-rain shooting stars, A/B sky cards | DISTANCE-RULER HUD (km + TIDES ×N), ERASER-WIPE transitions, built in Remotion, "mystery" music (seed 53) + eraser/chalk sfx |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
@@ -887,6 +888,11 @@ Public numbers (vidIQ, 10 Dec raat):
 - Built in Remotion (`remotion/src/videos/Shrink.tsx`), audio/script in `pipelines/shrink_long/` (mix.sh, CRF 27 to stay under 100 MB).
 - Formula: escalation "…and Couldn't Stop" with a DAY counter. Cold open = flash-forward to day 815 (you jump off a 3.5 km Earth); 3 promises (Moon leaves / Everest air everywhere / jump off); open loop "why do some small worlds keep their air?"; chapters Day 1 → 10 → 16 → 31 → 55 → 63 → 129 → 259 → 815; Version 1 (Titan, Huygens 2005) vs Version 2 (Mars, MAVEN 2018) at 74%; A/B "stay or last rocket?" + link to Spin video.
 
+
+### Long Video #12 – What If the Moon Fell Toward Earth and Couldn't Stop? (9:15) – bana 14 Dec, publish 17 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/Hoj5UatIeds/edit (private, scheduled; 74 MB, -14.8 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "IT BREAKS / 18,000 KM / WHAT HAPPENS TO THE TIDES?".
+- Built in Remotion (`remotion/src/videos/MoonFall.tsx`), audio/script in `pipelines/moonfall_long/` (mix.sh, CRF 27). Render ~1.5 h (chalk feTurbulence filter is slow — next time pre-render the texture as an image).
+- Formula: escalation "…and Couldn't Stop?" with a distance ruler (384,400 → 200,000 → 100,000 → 42,164 → 25,000 → 21,000 → 18,000 km). Cold open = flash-forward (Moon cracking, rising in the west); open loop "how long would a broken Moon last?"; Version 1 (rings last billions of years, Hyodo et al. 2024 Nature Geoscience) vs Version 2 (ring rain, Saturn ~300 million years, NASA/Cassini/Keck 2018); A/B "Moon 9× wider or a ring across the sky?".
 
 ## 📊 Weekly test 13 Dec 2026 (vidIQ public numbers)
 | Video | Type | Views / likes / comments |
