@@ -869,28 +869,28 @@ Public numbers (vidIQ, 10 Dec raat):
 - Template `pipelines/trench_long/`. Journey Down "every 1,000 m" format; cold open = flash-forward to the plastic bag at 10,898 m; 3 promises (sunlight dies / crushing pressure / the fish stop); twist at 72% = Version 1 (TMAO chemistry wall, Yancey 2014) vs Version 2 (warmer trench); A/B ending "snailfish or the bottom?" + link to Sun video.
 
 ### Video #13 – What If You Sank 11 km Into the Ocean? (Short, 47.8 s) – bana 12 Dec, publish 15 Dec 8 PM
-- **Uploaded:** https://studio.youtube.com/video/h_w9AmSi-Cw/edit (private, scheduled) + SCIENCE ALERT cover ("11 KM / STRAIGHT DOWN" / "WHAT'S AT THE BOTTOM?").
+- **Uploaded:** https://studio.youtube.com/video/npZd1-kXJvk/edit (private, scheduled) + SCIENCE ALERT cover ("11 KM / STRAIGHT DOWN" / "WHAT'S AT THE BOTTOM?").
 - Teaser of Long #9 (Trench) → Studio: Related video = "You Sank Into the Mariana Trench. Every 1,000 m". Formula: "you" hook (9 words) + depth counter (tape + gauge) + 6 numbered steps (1,000 / 3,000 / 3,800 / 6,000 / 8,336 / 10,935 m), twist at 77% (plastic bag), A/B ending + loop (last frame = first frame).
 - Template `pipelines/sink_short/` · `videos/sink_short.mp4` (1080×1920, -15.2 LUFS, stills + final QA ✅).
 
 ### Long Video #10 – What If a Black Hole Entered Our Solar System? (8:28) – bana 12 Dec, publish 15 Dec 10 PM
-- **Uploaded:** https://studio.youtube.com/video/D040wQXr3l8/edit (private, scheduled; 69 MB, -14.6 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "7 SUNS OF MASS / INVISIBLE / WHICH PLANET GOES FIRST?".
+- **Uploaded:** https://studio.youtube.com/video/9Rea0gbnQG8/edit (private, scheduled; 69 MB, -14.6 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "7 SUNS OF MASS / INVISIBLE / WHICH PLANET GOES FIRST?".
 - FIRST video built in **Remotion** (`remotion/src/videos/BlackHole.tsx`, audio/script in `pipelines/blackhole_long/`, mix with `mix.sh`).
 - Formula: escalation, every planet's fate in order (Oort Cloud → Neptune → giants → Earth → Sun → you). Cold open = stars bending into arcs (lensing) before anything is seen; 3 promises (which planet goes first / equal-pull distance / what happens to us); twist at 74% = Version 1 kidnapped vs Version 2 flung into space (Pavlík & Shore 2021); "should we worry?" = nearest known BH ~1,500 ly; A/B ending "kidnapped or rogue planet?".
 
 ### Video #14 – What If a Black Hole Came for Earth? (Short, 44 s) – bana 13 Dec, publish 16 Dec 8 PM
-- **Uploaded:** https://studio.youtube.com/video/eiyX0qRD9vk/edit (private, scheduled) + SCIENCE ALERT cover ("YOU CAN'T / SEE IT" / "WHICH PLANET GOES FIRST?").
+- **Uploaded:** https://studio.youtube.com/video/YhpsV1MV9wA/edit (private, scheduled) + SCIENCE ALERT cover ("YOU CAN'T / SEE IT" / "WHICH PLANET GOES FIRST?").
 - Teaser of Long #10 (Black Hole) → Studio: Related video = "What If a Black Hole Entered Our Solar System?". Formula: "you/your planet" hook (9 words) + YEAR counter + escalation (-200 comets / -10 lensing / 0 Neptune / 2 Jupiter / 2.6 Earth equal pull), twist at ~75% (40 km wide), A/B ending + loop (last frame = first frame).
 - Built in Remotion (`remotion/src/videos/BlackHoleShort.tsx`), audio in `pipelines/blackhole_short/` · `videos/blackhole_short.mp4` (1080×1920, -14.9 LUFS, stills + final QA ✅).
 
 ### Long Video #11 – What If Earth Shrank Every Day and Couldn't Stop? (8:28) – bana 13 Dec, publish 16 Dec 10 PM
-- **Uploaded:** https://studio.youtube.com/video/2zQble4OlWI/edit (private, scheduled; 71 MB, -14.5 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "THE MOON LEAVES / NO STOPPING / WHEN CAN YOU JUMP OFF?".
+- **Uploaded:** https://studio.youtube.com/video/IrqdDY01kTc/edit (private, scheduled; 71 MB, -14.5 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "THE MOON LEAVES / NO STOPPING / WHEN CAN YOU JUMP OFF?".
 - Built in Remotion (`remotion/src/videos/Shrink.tsx`), audio/script in `pipelines/shrink_long/` (mix.sh, CRF 27 to stay under 100 MB).
 - Formula: escalation "…and Couldn't Stop" with a DAY counter. Cold open = flash-forward to day 815 (you jump off a 3.5 km Earth); 3 promises (Moon leaves / Everest air everywhere / jump off); open loop "why do some small worlds keep their air?"; chapters Day 1 → 10 → 16 → 31 → 55 → 63 → 129 → 259 → 815; Version 1 (Titan, Huygens 2005) vs Version 2 (Mars, MAVEN 2018) at 74%; A/B "stay or last rocket?" + link to Spin video.
 
 
 ### Long Video #12 – What If the Moon Fell Toward Earth and Couldn't Stop? (9:15) – bana 14 Dec, publish 17 Dec 10 PM
-- **Uploaded:** https://studio.youtube.com/video/Hoj5UatIeds/edit (private, scheduled; 74 MB, -14.8 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "IT BREAKS / 18,000 KM / WHAT HAPPENS TO THE TIDES?".
+- **Uploaded:** https://studio.youtube.com/video/HADKz3WyhSE/edit (private, scheduled; 74 MB, -14.8 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "IT BREAKS / 18,000 KM / WHAT HAPPENS TO THE TIDES?".
 - Built in Remotion (`remotion/src/videos/MoonFall.tsx`), audio/script in `pipelines/moonfall_long/` (mix.sh, CRF 27). Render ~1.5 h (chalk feTurbulence filter is slow — next time pre-render the texture as an image).
 - Formula: escalation "…and Couldn't Stop?" with a distance ruler (384,400 → 200,000 → 100,000 → 42,164 → 25,000 → 21,000 → 18,000 km). Cold open = flash-forward (Moon cracking, rising in the west); open loop "how long would a broken Moon last?"; Version 1 (rings last billions of years, Hyodo et al. 2024 Nature Geoscience) vs Version 2 (ring rain, Saturn ~300 million years, NASA/Cassini/Keck 2018); A/B "Moon 9× wider or a ring across the sky?".
 
@@ -911,6 +911,6 @@ Public numbers (vidIQ, 10 Dec raat):
 **Owner se chahiye:** Studio → Analytics → Content → Shorts "Viewed vs swiped away" screenshot, aur long videos ka impressions CTR + average view duration screenshot.
 
 ### Video #15 – What If Earth Shrank 1% Every Day? (Short, 45.6 s) – bana 14 Dec, publish 17 Dec 8 PM
-- **Uploaded:** https://studio.youtube.com/video/DK1JLM697-U/edit (private, scheduled) + SCIENCE ALERT cover ("THE MOON / LEAVES" / "WHEN CAN YOU JUMP OFF EARTH?").
+- **Uploaded:** https://studio.youtube.com/video/JqPG5IuUVh4/edit (private, scheduled) + SCIENCE ALERT cover ("THE MOON / LEAVES" / "WHEN CAN YOU JUMP OFF EARTH?").
 - Teaser of Long #11 (Shrink) → Studio: Related video = "What If Earth Shrank Every Day and Couldn't Stop?". Formula: "you" hook (8 words) + DAY counter escalation (10 → 16 → 31 → 55 → 139), twist at 70% (day 815, jump off forever), A/B ending + loop.
 - Template `pipelines/shrink_short/` + `remotion/src/videos/ShrinkShort.tsx` · `videos/shrink_short.mp4` (1080×1920, -15.1 LUFS, stills + final QA ✅).
