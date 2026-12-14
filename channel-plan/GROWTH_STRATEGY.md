@@ -105,6 +105,20 @@ almost no other text. None use a news-style badge or a bottom bar.
 - Make **2 versions** per long video: A = BIG HERO, B = old SCIENCE ALERT. Owner uploads B in Studio → Test & Compare.
 - Shorts cover = the hook frame with `heroFrame` (vertical).
 
+## 4b. Music vs voice mix (owner, 14 Dec)
+vidIQ does not measure audio, so the mix follows the standard used by big explainer channels, and vidIQ retention
+(once the channel is connected) tells us if viewers leave where music is loud.
+Measured 14 Dec: our old mix had the music only **~8 dB (long) / ~12 dB (Short)** under the voice, too loud, and in
+pauses almost as loud as the voice. New house standard, already set in every `pipelines/*/mix.sh` / `build.sh`:
+| | Music under speech | Music in pauses | ffmpeg |
+|---|---|---|---|
+| Long | 18–22 dB below voice | 6–10 dB below voice | `volume=0.2`, `sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350` |
+| Short | 14–18 dB below voice | 6–10 dB below voice | `volume=0.3`, same sidechain |
+Final: -14 LUFS, true peak -1.5 dB. **QA every video:** render the ducked music alone and run
+`python3 channel-plan/tools/check_mix.py narration.wav ducked_music.wav [--short]`; if it says FIX, change the volume
+it suggests (every track is different). Music still rises at chapter breaks, the cold open and the climax via the
+`levels` in `explainer_music.render`.
+
 ## 5. Topic plan (next 2 weeks, facts must be checked before each video)
 **Long (10–12 min)**
 1. What If You Lived in 10x Gravity for 10 Years?  ← gravity trend + rising "for 10 years"

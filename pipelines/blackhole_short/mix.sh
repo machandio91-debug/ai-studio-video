@@ -5,6 +5,6 @@
 set -e
 cd "$(dirname "$0")"
 ffmpeg -loglevel error -y -i ../../remotion/out/blackhole_short_raw.mp4 -i narration.wav -i music.wav -i sfx.wav -filter_complex \
- "[1:a]aformat=channel_layouts=stereo,asplit=2[v][sc];[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[v][md][3:a]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+ "[1:a]aformat=channel_layouts=stereo,asplit=2[v][sc];[2:a]volume=0.3[m];[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[md];[v][md][3:a]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
  -map 0:v -map "[a]" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4
 ls -la final.mp4
