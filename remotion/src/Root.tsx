@@ -4,6 +4,7 @@ import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
 import { BlackHole, BlackHoleProps, BlackHoleThumbArt } from './videos/BlackHole';
 import { BlackHoleShort, BlackHoleShortProps, BlackHoleShortCover } from './videos/BlackHoleShort';
 import { Shrink, ShrinkProps, ShrinkThumbArt } from './videos/Shrink';
+import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -27,6 +28,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Shrink" component={Shrink} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'shrink', timeline: [] } as ShrinkProps} calculateMetadata={fromTimeline} />
     <Still id="ShrinkThumbArt" component={ShrinkThumbArt} width={1920} height={1080} />
+    <Composition id="ShrinkShort" component={ShrinkShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'shrink_short', timeline: [] } as ShrinkShortProps} calculateMetadata={fromTimeline} />
+    <Still id="ShrinkShortCover" component={ShrinkShortCover} width={1080} height={1920} />
     <Still id="BlackHoleThumbArt" component={BlackHoleThumbArt} width={1920} height={1080} />
   </>
 );
