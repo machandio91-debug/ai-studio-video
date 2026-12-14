@@ -46,3 +46,18 @@ greenhouse-in-desert, solar pumps, salt-tolerant crops, Saudi circle farms and w
 1. Connect the channel at app.vidiq.com (only the owner can) so retention and CTR can be checked.
 2. YouTube Studio → Settings → Upload defaults: category Education, AI disclosure on.
 3. Reply to the first comments in the first hour.
+
+## 7. Rule: every video follows what is viral right now (owner's instruction, 15 Dec)
+Before every new batch of jobs, run vidIQ `vidiq_outliers` (Shorts, publishedWithin thisMonth, minViews 1,000,000,
+keyword about farming / desert / water methods). Copy the *format* of the fastest-growing channels, never their script or footage.
+
+Research 15 Dec (Shorts with 1M+ views this month):
+- Lazy Motion (45K subs): "Infinite Food Source" 14.5M, "Why these 1,300 year old rice terraces never run dry" 5.5M
+- Mildly Elsewhere (131K): "How a Hole in the Desert Becomes an Oasis" 1.8M, "He Filled a Pool in the Desert for 6,000 Thirsty Camels" 1.6M (2 days)
+- The Impossible Meter (2.2K subs!): "The Pots That Were Meant to Leak" 1.6M (same idea as our clay pots: demand proven)
+- CuriousCutscenes (6.9K): "Feed the Termites First" 1.8M · factfactores: "Why Do Farmers Bend Guava Branches?" 1.4M
+- APNI MITTI (1.2K subs): Thal Desert tube well, 14 s, 2.4M
+
+Title style that wins now: short, mysterious statement or "Why ...?", 4–8 words, no hashtags in the title
+("Feed the Termites First", "Infinite Food Source"). Our titles follow this from 11-clay-pots on.
+Next to test: a 60–90 s story Short (one place or person, problem → clever fix → result), like Mildly Elsewhere / Lazy Motion.
