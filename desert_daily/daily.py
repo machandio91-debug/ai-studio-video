@@ -162,13 +162,17 @@ def cmd_build(clip_dir, out):
     k = Kokoro(*kokoro_paths())
     lines = []
     for i, t in enumerate(j['lines']):
-        a, sr = k.create(t, voice=j.get('voice', 'am_michael'), speed=0.95, lang='en-us')
+        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', 'am_michael'), speed=j.get('speed', 0.95), lang='en-us')
         p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
     font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
     # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
+    fast = j.get('format') == 'v2'
     segs, t = [], 0.0
     for i, (p, d) in enumerate(lines):
-        seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
+        if fast:   # v2: tight pace, no pause at the end so the Short loops into its first line
+            seg = max(2.4, d + 0.3)
+        else:
+            seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
         segs.append((t, seg)); t += seg
     total = t
     inputs, vf = [], []
@@ -183,7 +187,7 @@ def cmd_build(clip_dir, out):
     # news-desk look (desert_daily/newslook.py): always-on frame + a headline band for each on-screen text
     import newslook
     fr = os.path.join(tmp, 'sframe.png'); newslook.short_frame(fr, W, H)
-    ov, last, extra = [], 'vc', ['-i', fr]
+    ov, last, extra, caps = [], 'vc', ['-i', fr], []
     ov.append(f'[{last}][{n}:v]overlay[o0]'); last = 'o0'
     for m, (idx, txt) in enumerate(sorted(j.get('texts', {}).items(), key=lambda kv: int(kv[0]))):
         s, seg = segs[int(idx)]
@@ -193,9 +197,25 @@ def cmd_build(clip_dir, out):
         ov.append(f"[{n + 1 + m}:v]format=rgba,fade=t=in:st={a0:.2f}:d=0.3:alpha=1,"
                   f"fade=t=out:st={a1 - 0.3:.2f}:d=0.3:alpha=1[h{m}];[{last}][h{m}]overlay=eof_action=pass[o{m + 1}]")
         last = f'o{m + 1}'
+    if fast:   # word-chunk captions, 2-3 words at a time, timed across each spoken line
+        ci = n + 1 + len(j.get('texts', {}))
+        for i, (p, d) in enumerate(lines):
+            ws = j['lines'][i].split(); chunks = []
+            while ws:
+                take = 3 if len(ws) > 4 else len(ws) if len(ws) <= 3 else 2
+                chunks.append(' '.join(ws[:take])); ws = ws[take:]
+            t0 = segs[i][0] + 0.3; nw = sum(len(c.split()) for c in chunks)
+            for c in chunks:
+                cl = d * len(c.split()) / nw
+                cp = os.path.join(tmp, f'cap{i}_{len(caps)}.png'); newslook.short_caption(c, cp, W, H)
+                caps.append((cp, t0, t0 + cl)); t0 += cl
+        for m, (cp, a0, a1) in enumerate(caps):
+            extra += ['-loop', '1', '-t', f'{total:.2f}', '-i', cp]
+            ov_c = f"[{last}][{ci + m}:v]overlay=enable='between(t,{a0:.2f},{a1:.2f})':eof_action=pass[c{m}]"
+            ov.append(ov_c); last = f'c{m}'
     vf.append(';'.join(ov) + f';[{last}]format=yuv420p[v]')
     inputs += extra
-    na = n + 1 + len(j.get('texts', {}))          # first voice input
+    na = n + 1 + len(j.get('texts', {})) + len(caps)   # first voice input
     ai = []
     for i, (p, d) in enumerate(lines):
         inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
