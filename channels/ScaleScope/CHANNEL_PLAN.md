@@ -14,7 +14,7 @@
 Size, speed, depth, height, age, number. Ek video mein ek comparison ho jo zoom, race ya bars se dikhaya jaye.
 
 - Har video 20–30 second ki vertical Short
-- ~~Voice nahi hogi~~ **10 Dec se badla (owner: "bare youtubers jaisa kaam"):** tez English voiceover (Kokoro, free, Apache-2.0) + bolte hue captions + music/SFX. Dekho section 2g.
+- **14 Dec se: voice NAHI** (vidIQ research, section 2h). Music + SFX + bade text. 10–13 Dec ka voiceover formula (2g) band.
 - Aakhir mein twist ho ("…and this one is still growing"), aur loop ending
 - **Data 100% sahi hona chahiye.** Har number ka source note karna hai (NASA, Guinness, Britannica, Wikipedia). Ghalat number se comments mein trust jata hai.
 - Science facts wale "Why…?" explainer **nahi** banane. Woh owner ke doosre science channel ka kaam hai, aur dono channels mein takkar nahi honi chahiye.
@@ -164,7 +164,7 @@ Matlab: YouTube ne pehli 2 Shorts ko ~1,200 logon ko test ke liye dikhaya, likes
 - Har hafte vidIQ se views check (public), agar koi Short 500+ jaye to usi format ka part 2 banao.
 - **Monday 14 Dec views (vidIQ):** Stars 1,204, Race 1,198, Ocean 46, QNd8ro9wWoI 19, S4jqNVQJQZQ 18, Eyes PRO 15, r2k2PKAJzDU 13, sC_MlK8ZGW0 4, Heaviest 2, Giraffe PRO 2, Strongest 2 (abhi publish hui). Koi nayi Short 500+ nahi; PRO formula se abhi views nahi badhe → part 2 ki zaroorat nahi, formula jaari, agle Monday phir check.
 
-## 2g. PRO formula (10 Dec 2026, 3 viral comparison Shorts dekh kar: 218K, 119K, 944K views)
+## 2g. ~~PRO formula~~ (14 Dec se band, dekho 2h) (10 Dec 2026, 3 viral comparison Shorts dekh kar: 218K, 119K, 944K views)
 
 Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the tallest tree were 1 foot tall…", "Hot enough to melt lead"), (2) har 1.5–2 s naya item ya number, (3) koi dead air nahi, tez voiceover (2 mein se 3 mein), (4) 12–20 s lambai jo loop ho, (5) payoff ka tease shuru mein hi, (6) koi outro nahi.
 
@@ -176,6 +176,41 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 - Pehle poori timeline wali visual script (ss_<topic>.py) normal banao, phir `ss_<topic>_pro.py` us ko voice pe re-time karta hai.
 - Captions kisi title/label/ticker se na takrayen (contact sheet se check).
 - Voice sirf facts bole jo verified hain; "~" wale numbers voice mein "about" ke saath.
+
+## 2h. vidIQ research, 14 Dec 2026: NAYI STRATEGY (ab se yahi chalegi, 2g ki jagah)
+
+**Owner (14 Dec):** "poori strategy vidIQ research se lo, jo is waqt viral/trending hai usi tareeqe se video banao, channel jald grow ho aur monetize ho."
+
+**Hamara data (vidIQ public, 14 Dec):** 0 subscribers, kul 2,526 views, 12 Shorts. Sirf pehli 2 chalin: #1 Earth vs Biggest Star (1,204) aur #2 Fastest Animal race (1,198). Dono: **music-only, koi voice nahi, ~30 s, harkat wali (race / zoom), space ya race topic.** Uske baad sab 2–46 views. 10 Dec ka voiceover "PRO formula" (Giraffe 2, Strongest 2, Snakes 3, Eyes 18) ne kuch nahi badla.
+
+**Niche mein abhi kya viral hai (vidIQ outliers + trending, 14 Dec):**
+- **Simulation / test comparison (sab se bara signal):** "Oddly Bouncy" (50.9K subs, 2–3 mahine purana channel): bite force vs car door 61.8M, bite force vs shipping container 13.2M, paper fold to the Moon 7.7M, rock-paper-scissors 1 vs 44 13.3M, blade zoom 110,000x 2.8M, "Russia vs Pluto size" 74K sirf kuch ghanton mein. Format: ek jaani pehchaani cheez par **test / race / drop / crush / fill** chalta hai, number title mein, 16–30 s, voice nahi, satisfying physics.
+- **Space scale:** "When monster stars swallow our solar system" 1.2M (73.8K subs), "Largest stars ranked by fear" 832K, "Earth has bigger cousins" 33K ek din mein, Stephenson 2-18 vs Sun 58K (1.5K subs). Hamari best video bhi yahi thi.
+- **Prehistoric / sea monsters size** ("0.35 m to 130 m!") 30K ek din mein, planes size comparison 106K, "Things bigger than you think" 249K (10% engagement).
+- **Title pattern:** "X vs Y" + asli number / range + 1–2 emoji, jaise "(0.35m to 130m!)", "1 Paper vs 44 Pieces", "Zoomed In 110,000x". Series "Part 2/3/4" chal rahe hain.
+- Countries true-size bhi trending hai (Brazil vs USA, Australia), lekin naqshe/sarhad hamare risk rule ki wajah se **nahi** (sirf aise jahan koi sarhadi jhagra na ho, aur behtar hai na hi karo).
+
+**Naye rules (har video, 15 Dec se):**
+1. **Voice band, wapas music + SFX + bade text** (asli niche rule). Music `music.py` se, twist par drop. Har test/impact par SFX.
+2. **Format = "simulation test":** har video mein koi cheez **harkat** kare: race, girna (drop), takkar, crush, bharna (fill), zoom in/out, exponential doubling. Sirf khari lineup (static bars) nahi.
+3. **Lambai 15–25 s**, pehla frame hi action (koi title card nahi), aakhri frame pehle se jud jaye (loop).
+4. **Topic priority:** (a) space scale, (b) race / speed, (c) "what if X on every planet", (d) doubling / how many to reach, (e) prehistoric giants. Har topic ka asli, verified number.
+5. **Title:** "<cheez> vs <cheez>: <twist> <emoji>" ya "<number> ... <emoji>", 50 characters se kam, #shorts. Misaal: "Dropping a Ball on Every Planet: Jupiter Wins 🪐".
+6. **Kamyab format ka Part 2:** jo Short 500+ views le, uska part 2 agle hafte. Abhi #1 (stars) aur #2 (race) ke part 2 sab se upar hain.
+7. Har video ka visual phir bhi unique (2d rule), flat vector + glow, kisi channel ki copy nahi: sirf genre (test/simulation) lena hai, unke ideas, title ya look nahi (bite force / car door / paper fold / RPS unke hain, woh **nahi** banane).
+8. **Re-upload band:** purani videos delete karke naye version daalna band (duplicate/repetitive content signal, views zero se shuru). Ghalti ho to agli video behtar karo.
+9. Thumbnail: Shorts mein kam asar, is liye video ka climax frame + 2–3 bade lafz (`ss_news.thumbnail`) kaafi hai.
+10. Roz 1 Short, 10 PM PKT, poll 7 PM jaari.
+
+**Monetization ka raasta (YouTube Partner Program, Shorts):** 1,000 subscribers + 90 din mein 10M public Shorts views (ya 4,000 watch hours long videos se). Pehla darja (fan funding): 500 subs + 90 din mein 3M Shorts views. Abhi hum 0 par hain, is liye pehla goal: **ek Short 10K+**, phir 100 subs.
+
+**Channel ki galtiyan jo mili (14 Dec audit):**
+1. Channel finance long videos se shuru hua (Central Banks / Mortgage), phir comparison Shorts: YouTube ko audience samajh nahi aayi. Finance videos sab delete ho chuki hon (0He1L16jp08 check karo).
+2. Videos delete karke dobara upload (Eyes v1→v2, Giraffe, Tallest): repetitive signal + views reset.
+3. Voiceover formula se distribution nahi bani; asli niche rule (no voice) toot gaya tha.
+4. Khari lineup/bars format bohot saturated; trending ab simulation / test / race hai.
+5. Channel settings: country/default language khali (vidIQ ko null mila), topics "Lifestyle". Studio → Settings → Channel → Basic info mein country (owner ka asal mulk) aur Upload defaults → language English set karo; description aur keywords comparison/scale ke hisaab se.
+6. 0 comments, 0 subs: video ke aakhir mein sawal aur pinned comment roz lagana zaroori.
 
 ## 3. Schedule
 
@@ -213,6 +248,13 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 
 | # | Idea | Status |
 |---|---|---|
+| 40 | 🪐 Dropping a ball on every planet (same height, same time): kaun pehle zameen chhoota hai? (2h: space + race) | 🔥 Agla (15 Dec run). Surface gravity NASA fact sheet; Jupiter cloud tops |
+| 41 | ⭐ Part 2 of #1: Earth vs the biggest stars, sky view: agar ye stars hamare Sun ki jagah hon | 🔥 Idea (best video ka part 2). Radii NASA/Wikipedia, "~" |
+| 42 | 🏁 Part 2 of #2: 100 m race, snail → human → horse → cheetah → falcon dive → bullet | 🔥 Idea (best video ka part 2), koi asli insaan ka naam nahi |
+| 43 | 🍚 1 grain of rice doubled on each chessboard square: kab Everest se bara? | 🔥 Idea (doubling test), hisaab khud verify |
+| 44 | 🦖 Prehistoric sea giants size race (tiny → megalodon ~ → blue whale) | 🔥 Idea, disputed sizes "~ est." |
+| 45 | 🦘 Jump height on every planet (same jump as on Earth) | 🔥 Idea, gravity NASA |
+| 46 | 🔬 Zoom into a human hair until you see an atom (110x ka copy nahi, apne steps) | 🔥 Idea (#18 ka naya format) |
 | 1 | 🌍☀️ Earth vs the biggest stars (nested zoom out) | ✅ Video bani (30 Nov, 29s), `tools/ss_stars.py` |
 | 2 | 🐆 Fastest animals race → falcon dive → bars | ✅ Video + post bani (1 Dec), upload **2 Dec**. `tools/ss_race.py` |
 | 3 | 🌊 How deep is the ocean? (scroll-down dive + Everest twist) | ✅ Video + post bani (2 Dec), upload **3 Dec**. `tools/ss_depth.py` |
@@ -305,11 +347,12 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 10 Dec 2026 (pro) | Owner: "bare youtubers jaisa kaam, result aana chahiye". 3 viral Shorts ka scene-by-scene analysis, section 2g bana, `ss_pro.py` (voiceover + captions + re-time + duck mix). #30 Tallest (16 s) aur #29 Eyes (12.7 s) ke pro versions `ready/*_v2` mein. Purane scheduled versions owner delete kare to v2 upload. |
 | 10 Dec 2026 (pro upload) | Owner ki ijazat se dono PRO v2 scheduled upload: Giraffe 11 Dec 10 PM (2QVTkZhfH2Y), Eyes 12 Dec 10 PM (qLWLxVhoXx8). Owner purani ZYbIHmOQaG8 aur yuL2qOpbrYs delete karega. |
 | 10 Dec 2026 (raat) | Owner: "13 ka short bhi bana kar upload kar do". #31 Strongest for size PRO formula pe bani (21.6 s, voiceover, chalk towers + zoom-out, mite khud draw kiya). Upload 13 Dec 10 PM PKT (m78Nc7y0Ny8). Poll: Leafcutter Ant / Dung Beetle / Moss Mite. Agla subah wala run 14 Dec ke liye #20 (snakes) banaye. |
-| 10 Dec 2026 (music) | Owner: "music jo banae the wohi use karo, comparison ke hisaab se". Mix duck 0.35, har video ka music twist par drop (rule 2g). v3 folders (tallest/eyes/strength) bane, upload NAHI: delete-check mein Giraffe 2QVTkZhfH2Y public mili. Eyes/Strongest ko v3 se tabhi badlen jab owner purane delete kare (pehle `scalescope_check` chalao). |
+| 10 Dec 2026 (music) | Owner: "music jo banae the wohi use karo, comparison ke hisaab se". Mix duck 0.35, har video ka music twist par drop (rule 2g). v3 folders (tallest/eyes/strength) bane, upload NAHI: delete-check mein Giraffe 2QVTkZhfH2Y public mili. Eyes/Strongest ko v3 se tabhi badlen jab owner purane delete kare (pehle `scalescope_check` chalao). **14 Dec: CANCEL (2h rule 8, re-upload band).** |
 | 11 Dec 2026 (subah, auto-run) | #20 Biggest snakes PRO formula pe bani (20.2 s, jungle side-scroll, 7 of you twist). Upload 14 Dec 10 PM PKT (Vs6Fg6oN97k). Poll: King Cobra / Reticulated Python / Green Anaconda (sawal: aaj zinda sab se lamba?). Agla run 15 Dec ke liye ideas bank ka agla idea. |
 | 12 Dec 2026 (subah, auto-run) | Animals series poori ho gayi, is liye ideas bank ka sab se chhota number #6 Planets bana: "If Earth were a basketball" (basketball court theme, planets gend ki tarah girte hain, Sun = ~85 ft, court 94 ft). Upload 15 Dec 10 PM PKT (azgxPA7rkDE). QA fix: Sun/Earth sprites mein translucent fill ne suraakh bana diye the (neele dhabbe), overlay se theek kiya. Poll: Saturn / Jupiter / Uranus. |
 | 13 Dec 2026 (subah, auto-run) | #7 Tallest mountains bani: sunset altimeter format (live counters, Mauna Kea underwater, jet line, zoom-out). Twist: Olympus Mons ~72,000 ft, planes se ~2x. Upload 16 Dec 10 PM PKT (UilTe4eQXkI). QA fixes: jet label gauge/Mauna Kea label se takra raha tha, paani Everest par chadh raha tha, pehli cut 23 s thi to lines chhoti ki (19.4 s). Poll: Denali / Everest / Mauna Kea (base se sab se lamba: Mauna Kea). |
 | 14 Dec 2026 (subah, auto-run) | #8 Tallest trees bani: neon-sign shadow reveal (brick wall, 4 saaye ek ek jalte hain, live counters). Twist: Hyperion ~380 ft, Statue of Liberty se ~75 ft lamba. Upload 17 Dec 10 PM PKT (onq1AvB8kjs). QA fixes: titles news bar ke neeche kat rahe the (y 335, S 2.3), +75 FT label darakht par chadh raha tha (bracket x 1040). Pehla dispatch folder naam `ready/…` ki wajah se fail hua (kuch upload nahi hua), dobara sahi naam se. Poll: Statue of Liberty / Big Ben / General Sherman (sab se lamba: Big Ben ~316). |
+| 14 Dec 2026 (owner) | Owner: "vidIQ research se poori strategy, jo viral/trending hai wohi tareeqa, jald grow + monetize, galtiyan batao". vidIQ audit + outliers + trending + 2 peers (~40 credits). Nayi strategy section 2h: voice band, "simulation test" format (race/drop/crush/fill/zoom/doubling), space + race priority, 15–25 s, re-upload band. 🔥 ideas #40–#46 upar. Subah wala task 2h ke hisaab se update. Eyes/Strongest ka v3 re-upload CANCEL (owner ko delete na karne ka kaha; sirf finance 0He1L16jp08 delete). |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
