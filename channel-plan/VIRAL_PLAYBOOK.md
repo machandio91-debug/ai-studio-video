@@ -1,5 +1,7 @@
 # @explainerwithmr – Viral Playbook (10 Dec 2026)
 
+> 14 Dec: `GROWTH_STRATEGY.md` is the master plan (vidIQ audit + trends). Where they differ, the strategy wins.
+
 The owner asked for videos that work like the big YouTubers' viral videos, with a strong hook.
 This playbook comes from vidIQ breakout data (10 Dec 2026): small channels with 76–9K subscribers whose
 science "what if" Shorts got 15K–65K views (5–30x their normal), plus long videos with 2–23x breakouts.
@@ -46,6 +48,7 @@ We copy the **mechanism** (structure, pacing, title shape), never their titles, 
 | Last 30 s | Answer the opening promise, one A/B comment question, then point to the matching Short or the next video. No long goodbye (viewers leave on outros). |
 
 ## 5. Packaging (thumbnail + title together)
+- **UPDATED 14 Dec: see `GROWTH_STRATEGY.md` section 4.** Main thumbnail = BIG HERO (`heroFrame`), SCIENCE ALERT only as the Test & Compare option B. Long videos 10–12 min, no emoji in long titles.
 - Thumbnail = 1 hero object + the danger + max 3 CAPS words (SCIENCE ALERT frame). Words must **not** repeat the title; they add the emotion ("NO WAY OUT", "5 SECONDS").
 - A character in danger (our diver, small) usually helps clicks; keep it ours.
 - The first frame of a Short = the cover (same image), so a scroll-past viewer sees the hook.

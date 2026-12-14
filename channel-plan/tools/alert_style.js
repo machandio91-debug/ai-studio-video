@@ -70,3 +70,29 @@ function alertFrameV(c, W, H, o) {
   c.fillStyle = '#fff'; c.fillText(o.banner, W / 2, yb + hb / 2 + 4 * s);
 }
 if (typeof module !== 'undefined') module.exports = { alertFrame };
+// "BIG HERO" thumbnail (Dec 14 strategy, from vidIQ winners): hero art fills 60%+ of the frame,
+// ONE giant number/word (max 3 words), no badge, no bottom bar, nothing in the bottom-right corner.
+// heroFrame(ctx, W, H, { big: '100x', small: 'GRAVITY', side: 'left', color: '#ffd21f' })
+function heroFrame(c, W, H, o) {
+  const v = H > W, s = v ? W / 1080 : W / 1920, F = 'Montserrat';
+  const left = o.side !== 'right';
+  // light vignette only on the text corner so the hero stays bright
+  const g = c.createRadialGradient(left ? 0 : W, v ? H * 0.2 : 0, 0, left ? 0 : W, v ? H * 0.2 : 0, W * 0.75);
+  g.addColorStop(0, 'rgba(0,0,0,0.55)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.textBaseline = 'alphabetic'; c.lineJoin = 'round';
+  const x = v ? W / 2 : (left ? 70 * s : W - 70 * s);
+  c.textAlign = v ? 'center' : (left ? 'left' : 'right');
+  const put = (t, y, sz, col, maxW) => {
+    c.font = `900 ${sz}px ${F}`;
+    while (c.measureText(t).width > maxW) { sz -= 6; c.font = `900 ${sz}px ${F}`; }
+    c.lineWidth = sz * 0.2; c.strokeStyle = '#000'; c.strokeText(t, x, y);
+    c.fillStyle = col; c.fillText(t, x, y); return sz;
+  };
+  const maxW = v ? W * 0.9 : W * 0.5;
+  const y0 = v ? 520 * s : 330 * s;
+  const sz = put(o.big, y0, (v ? 300 : 330) * s, o.color || '#ffd21f', maxW);
+  if (o.small) put(o.small, y0 + sz * 0.72, (v ? 130 : 140) * s, '#fff', maxW);
+}
+if (typeof module !== 'undefined') module.exports.heroFrame = heroFrame;
+
