@@ -213,6 +213,27 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 5. Channel settings: country/default language khali (vidIQ ko null mila), topics "Lifestyle". Studio → Settings → Channel → Basic info mein country (owner ka asal mulk) aur Upload defaults → language English set karo; description aur keywords comparison/scale ke hisaab se.
 6. 0 comments, 0 subs: video ke aakhir mein sawal aur pinned comment roz lagana zaroori.
 
+## 2i. VIRAL MODEL RULE (owner, 15 Dec 2026): har video ek million-views Short ke format par
+
+Owner: "ab se jo bhi video bane gi wo viral channel jo abhi grow ho raha hai jo millions me views le raha ho usi hisaab se".
+**Har video se pehle (daily task step 2b):** vidIQ `vidiq_outliers` (read-only, 5 credits) chalao: contentType short, publishedWithin thisMonth/threeMonths,
+minViews 1,000,000, maxSubscribers 500,000 (chhota channel jo abhi grow ho raha hai), minEngagementRate 0.02, keyword idea ke hisaab se
+(jaise "size comparison", "race speed comparison", "what if doubled"). Ek **model Short** chuno (1M+ views, chhota/naya channel, hamare niche ke qareeb),
+uska **sirf format** lo: hook ka tareeqa, length, pacing, title ka pattern, ending. Us ka idea/script/title/characters/look/music KABHI copy nahi.
+Plan ke 2d row mein likho: "Model: <format>, <views>, <channel ka size>" (video id note, link description mein nahi).
+Risky model (war, politics, religion, real people, brand, kisi aur ka character/franchise, gaming footage) ho to agla chuno.
+
+**15 Dec research (10 credits): jo formats abhi chhote channels par millions le rahe hain**
+| Format | Misaal (sirf format) | Hamara original version |
+|---|---|---|
+| "How long would it take X to cross/reach Y, compared to Z" (time race) | 63K-sub channel, 7.3M + 3M views, ~1 min | #47 How long to reach the Moon: walking vs car vs jet vs rocket vs light |
+| "What if your speed doubled every second?" (doubling simulation) | 10.5K-sub channel, 2.7M, 95x breakout | #48 speed doubling every second: kab cheetah, jet, sound, escape velocity, light? |
+| "Could <animal> outrun a <animal>?" (speed race) | 1.1K-sub channel, 1.4M, 101x breakout | #42 race part 2 (upar le aaye) |
+| "Is a snail faster than a cheetah?" (surprise speed fact) | 20K-sub, 2.9M | #42 mein surprise twist |
+| "1 vs 1000" (count/scale) | 1.3M-sub, 15.2M | #49 1 ant vs 1,000 vs 1 million vs ... kab ek haathi ke barabar? |
+
+Nateeja: **race / time-to-reach / doubling** formats sab se tez chal rahe hain. Isi liye order: #42, #47, #48, #43, #49, phir #41, #44, #45, #46.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -250,8 +271,11 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 | # | Idea | Status |
 |---|---|---|
 | 40 | 🪐 Dropping a ball on every planet (same height, same time): kaun pehle zameen chhoota hai? (2h: space + race) | ✅ Video + post bani (14 Dec raat, owner ke kehne par), upload **18 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/2MBERhyrOFE/edit. `tools/ss_balldrop.py` (17.3 s, voice nahi, pehli 2h video) |
+| 47 | ⏱️ How long to reach the Moon? walking vs car vs jet vs rocket vs light (live clocks, 2i model: time race) | 🔥🔥 Idea (2i), distance 384,400 km avg NASA |
+| 48 | 🚀 What if your speed doubled every second? kab cheetah, jet, sound, escape velocity, light? (2i model: doubling) | 🔥🔥 Idea (2i), hisaab khud verify, 15–25 s |
+| 49 | 🐜 1 ant vs 1,000 vs 1 million...: kitni cheentiyan = 1 haathi (weight)? (2i model: 1 vs 1000) | 🔥🔥 Idea (2i), weights "~" |
 | 41 | ⭐ Part 2 of #1: Earth vs the biggest stars, sky view: agar ye stars hamare Sun ki jagah hon | 🔥 Idea (best video ka part 2). Radii NASA/Wikipedia, "~" |
-| 42 | 🏁 Part 2 of #2: 100 m race, snail → human → horse → cheetah → falcon dive → bullet | 🔥 Idea (best video ka part 2), koi asli insaan ka naam nahi |
+| 42 | 🏁 Part 2 of #2: 100 m race, snail → human → horse → cheetah → falcon dive → bullet | 🔥🔥 AGLA (2i: race format 1M+ le raha hai), koi asli insaan ka naam nahi |
 | 43 | 🍚 1 grain of rice doubled on each chessboard square: kab Everest se bara? | 🔥 Idea (doubling test), hisaab khud verify |
 | 44 | 🦖 Prehistoric sea giants size race (tiny → megalodon ~ → blue whale) | 🔥 Idea, disputed sizes "~ est." |
 | 45 | 🦘 Jump height on every planet (same jump as on Earth) | 🔥 Idea, gravity NASA |
@@ -358,6 +382,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 14 Dec 2026 (owner) | Owner: "vidIQ research se poori strategy, jo viral/trending hai wohi tareeqa, jald grow + monetize, galtiyan batao". vidIQ audit + outliers + trending + 2 peers (~40 credits). Nayi strategy section 2h: voice band, "simulation test" format (race/drop/crush/fill/zoom/doubling), space + race priority, 15–25 s, re-upload band. 🔥 ideas #40–#46 upar. Subah wala task 2h ke hisaab se update. Eyes/Strongest ka v3 re-upload CANCEL (owner ko delete na karne ka kaha; sirf finance 0He1L16jp08 delete). |
 | 14 Dec 2026 (raat) | Check run: Eyes qLWLxVhoXx8, Strongest m78Nc7y0Ny8, finance 0He1L16jp08, purani ZYbIHmOQaG8/yuL2qOpbrYs sab DELETED. Giraffe aur Snakes public; Planets/Mountains/Trees 15/16/17 Dec scheduled. (3hXgPpGipMA ab public 'zero gravity' Short hai, ScaleScope ki list mein nahi = explainerwithmr ki.) Pehli 2h video #40 Ball drop bani, upload 18 Dec (2MBERhyrOFE). Poll: Earth / Neptune / Mars (pehle kaun girta: Neptune). |
 | 14 Dec 2026 (raat, 2) | Owner: "15 aur 16 waali banao" → Planets + Mountains ke **no-voice (music + SFX)** versions `tools/ss_novoice.py` se (hook_open payoff peek + loop, -14 LUFS). Owner ne kaha "private upload karo, setup main karta hun". Upload: Planets **QvgXXW7LPq4** (15 Dec 10 PM PKT), Mountains **158JvqI7DcU** (16 Dec 10 PM PKT), dono verified channel, DONE. Purani voice versions azgxPA7rkDE + UilTe4eQXkI owner ko Studio se delete karni hain (duplicate na ho). Ab schedule: 15 Planets nv, 16 Mountains nv, 17 Trees (voice, onq1AvB8kjs), 18 Ball drop 2MBERhyrOFE. |
+| 15 Dec 2026 (owner) | Owner: "ab se har video us viral channel ke hisaab se jo abhi grow ho raha hai aur millions le raha hai" → naya **section 2i** (har video se pehle vidIQ outliers 1M+ views, chhota channel, sirf format), research 10 credits, ideas #47–#49, order #42 → #47 → #48 → #43 → #49. Daily task prompt mein step 2b add. |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
