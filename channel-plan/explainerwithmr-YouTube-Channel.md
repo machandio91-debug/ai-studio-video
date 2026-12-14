@@ -885,3 +885,20 @@ Public numbers (vidIQ, 10 Dec raat):
 - **Uploaded:** https://studio.youtube.com/video/2zQble4OlWI/edit (private, scheduled; 71 MB, -14.5 LUFS, stills + final QA ✅). SCIENCE ALERT thumbnail "THE MOON LEAVES / NO STOPPING / WHEN CAN YOU JUMP OFF?".
 - Built in Remotion (`remotion/src/videos/Shrink.tsx`), audio/script in `pipelines/shrink_long/` (mix.sh, CRF 27 to stay under 100 MB).
 - Formula: escalation "…and Couldn't Stop" with a DAY counter. Cold open = flash-forward to day 815 (you jump off a 3.5 km Earth); 3 promises (Moon leaves / Everest air everywhere / jump off); open loop "why do some small worlds keep their air?"; chapters Day 1 → 10 → 16 → 31 → 55 → 63 → 129 → 259 → 815; Version 1 (Titan, Huygens 2005) vs Version 2 (Mars, MAVEN 2018) at 74%; A/B "stay or last rocket?" + link to Spin video.
+
+
+## 📊 Weekly test 13 Dec 2026 (vidIQ public numbers)
+| Video | Type | Views / likes / comments |
+|---|---|---|
+| Magnetic shield (3 Dec, reference) | Short | 643 / 16 / 4 |
+| Mercury: Where One Day Lasts Two Years | Short | **383** / 7 / 0 |
+| The Star That Exploded in 1181 | Short | 120 / 4 / 0 |
+| Why Is the Universe Mostly Empty? | Short | 85 / 3 / 0 |
+| Zero-gravity (agent) | Short | 39 / 1 / 0 |
+| Dengue lizard | Short | 33 / 0 / 0 |
+| Geminids (1 day old) | Short | 30 / 1 / 0 |
+| Jupiter / Tunnel / Spin / Jump / Europa | Long | 18 / 12 / 3 / 3 / 2 (Europa 2 comments) |
+
+**Nateeja:** jeetne wala formula = "planet/Earth + ek ajeeb number / what-if" Short. News + biology (dengue, meteor news) + agent ke body Shorts haar gaye. Long videos ko ab bhi discovery nahi mil rahi → har Short apni long ka teaser + Related video zaroori.
+**Agle hafte:** 3 naye winner-type Short topics bank me (Venus day > year, Uranus 21-year summer, Neptune 2,000 km/h winds); news/current-event Shorts demote.
+**Owner se chahiye:** Studio → Analytics → Content → Shorts "Viewed vs swiped away" screenshot, aur long videos ka impressions CTR + average view duration screenshot.

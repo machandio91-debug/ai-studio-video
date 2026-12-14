@@ -65,6 +65,10 @@ Shorts:
 - What If Earth's Day Got 1 Hour Shorter Every Day?
 - What If Lightning Hit You From Every Cloud on Earth?
 - How Many Earths Fit Inside the Sun? (scale shock)
+- Venus: Where a Day Is Longer Than a Year (243 vs 225 Earth days) — weekly test 13 Dec winner type
+- Uranus: Where Summer Lasts 21 Years — weekly test 13 Dec winner type
+- Neptune: Where Winds Blow 2,000 km/h — weekly test 13 Dec winner type
+- ⬇ Demoted (13 Dec test): news / current-event / biology Shorts (dengue, meteor-shower news) — use only if they fit "planet + one weird number".
 
 Long:
 - Jumping on Every Planet (and Moon) in the Solar System ✅
@@ -73,5 +77,8 @@ Long:
 - What If a Black Hole Entered the Solar System? (Every planet's fate) ✅
 - Falling Into the Mariana Trench, Every 1,000 Metres ✅
 - What If Earth Shrank Every Day? ✅
+- What If the Moon Fell Toward Earth and Couldn't Stop? (every 10,000 km)
+- You Fell Into Jupiter's Great Red Spot. Every 100 km
+- What If Earth Lost Its Atmosphere One Layer at a Time?
 
 Rules stay the same as before: original only, facts checked, no other channel's names/look, honest titles (the video must answer the title).
