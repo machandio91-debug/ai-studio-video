@@ -99,7 +99,7 @@ def verdict(r):
 def to_markdown(name, ch, rows, med, now):
     s = ch.get('statistics', {})
     out = [f"# Channel stats: {name} ({ch['snippet'].get('customUrl', '')})", '',
-           f"Updated {now:%Y-%m-%d %H:%M} UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).", '',
+           f"Channel ID: `{ch['id']}` | Updated {now:%Y-%m-%d %H:%M} UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).", '',
            f"Subscribers: {s.get('subscriberCount', 'hidden')} | Total views: {s.get('viewCount', 0)} | "
            f"Videos: {s.get('videoCount', 0)} | Usual video: {med:.1f} views/hour", '',
            '"vs usual" = this video\'s views per hour / the median of recent public videos. '

@@ -118,6 +118,12 @@ def upload_tests(tmp):
         yt.verify_channel('', '@ScaleScope-l3g'); check('wrong channel blocked', False)
     except youtube.YouTubeError as e:
         check('wrong channel blocked', 'WRONG CHANNEL' in str(e))
+    me = yt.verify_channel('UCtest123', '@OldHandleRenamed')
+    check('renamed handle OK when channel ID matches', me['id'] == 'UCtest123')
+    try:
+        yt.verify_channel('UCother999', '@ExplainerWithMR'); check('wrong channel ID blocked', False)
+    except youtube.YouTubeError as e:
+        check('wrong channel ID blocked', 'WRONG CHANNEL' in str(e))
     v = yt.upload(vid, 'T', 'D', ['a'], '28', 'private')
     check('resumable upload in 3 chunks completes', v == 'VID123' and len(UPLOADED['bytes']) == os.path.getsize(vid))
     check('uploaded as private with AI disclosure', UPLOADED['meta']['status'] == {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True})
