@@ -123,7 +123,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 **Long (10–12 min)**
 1. What If You Lived in 10x Gravity for 10 Years?  ← gravity trend + rising "for 10 years"
 2. What If Mount Everest Was Dropped on a City? (scale ladder: a car → a house → Everest → the Moon)
-3. What If Earth's Gravity Doubled Every Day and Couldn't Stop?
+3. What If Earth's Gravity Doubled Every Day and Couldn't Stop? ✅ (Long #13, 18 Dec: "What If Gravity Doubled Every Day for 20 Days?")
 4. What Your Sky Would Look Like From Every Planet
 5. What If You Fell Into Jupiter's Great Red Spot? Every 100 km
 6. What If Earth Lost Its Atmosphere One Layer at a Time?
