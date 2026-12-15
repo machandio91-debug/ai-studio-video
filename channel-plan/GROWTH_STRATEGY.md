@@ -2,7 +2,7 @@
 
 Owner (14 Dec): "Build the whole channel strategy from vidIQ research. Use the setup that is going viral in our niche,
 check the whole channel for mistakes, do everything the algorithm wants, and get the channel monetized."
-**This file is the master plan.** The daily Short and Long tasks read it first, then `VIRAL_PLAYBOOK.md`.
+**This file is the master plan.** The exact daily step-by-step recipe is `DAILY_SOP.md` (locked 15 Dec). The daily Short and Long tasks read it first, then `VIRAL_PLAYBOOK.md`.
 Rule that never changes: copy the *mechanism* of viral videos (format, title shape, pacing, thumbnail layout), never
 their titles, art, characters, scripts or channel look. Facts are verified, sources go in the description.
 

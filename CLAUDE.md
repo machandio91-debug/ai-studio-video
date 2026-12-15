@@ -40,6 +40,7 @@ style, short and clear, with exact steps (they mostly use a phone).
   (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
   In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
   Older canvas pipelines (`pipelines/*`) stay as references; the daily agent keeps its own engine until it is moved.
+- **@explainerwithmr daily Short + Long (locked, owner 15 Dec):** follow `channel-plan/DAILY_SOP.md` step by step (vidIQ check + viral reference, Remotion, BIG HERO covers, mix check, caption-safe QA, upload). It overrides older notes.
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
   (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
   Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.
