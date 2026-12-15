@@ -5,6 +5,7 @@ import { BlackHole, BlackHoleProps, BlackHoleThumbArt } from './videos/BlackHole
 import { BlackHoleShort, BlackHoleShortProps, BlackHoleShortCover } from './videos/BlackHoleShort';
 import { Shrink, ShrinkProps, ShrinkThumbArt } from './videos/Shrink';
 import { MoonFall, MoonFallProps, MoonFallThumbArt } from './videos/MoonFall';
+import { Gravity, GravityProps, GravityThumbArt } from './videos/Gravity';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
 import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { Timeline, totalSeconds } from './timeline';
@@ -32,6 +33,9 @@ export const RemotionRoot: React.FC = () => (
     <Still id="ShrinkThumbArt" component={ShrinkThumbArt} width={1920} height={1080} />
     <Composition id="ShrinkShort" component={ShrinkShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'shrink_short', timeline: [] } as ShrinkShortProps} calculateMetadata={fromTimeline} />
+    <Composition id="Gravity" component={Gravity} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'gravity', timeline: [] } as GravityProps} calculateMetadata={fromTimeline} />
+    <Still id="GravityThumbArt" component={GravityThumbArt} width={1920} height={1080} />
     <Composition id="MoonFallShort" component={MoonFallShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'moonfall_short', timeline: [] } as MoonFallShortProps} calculateMetadata={fromTimeline} />
     <Still id="MoonFallShortCover" component={MoonFallShortCover} width={1080} height={1920} />

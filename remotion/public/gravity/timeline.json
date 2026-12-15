@@ -1,0 +1,853 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "It is day nineteen.",
+    "start": 0.6,
+    "end": 2.285
+   },
+   {
+    "text": "Earth is now heavier than the Sun.",
+    "start": 2.735,
+    "end": 4.826
+   },
+   {
+    "text": "It has been crushed into a glowing white ball, and its pull is half a million times stronger than the gravity you feel right now.",
+    "start": 5.276,
+    "end": 13.703
+   },
+   {
+    "text": "Nineteen days ago, everything was normal.",
+    "start": 14.153,
+    "end": 17.075
+   },
+   {
+    "text": "Then Earth's gravity started doubling every single day, and it could not stop.",
+    "start": 17.525,
+    "end": 22.667
+   },
+   {
+    "text": "Today you will see three things.",
+    "start": 23.117,
+    "end": 25.165
+   },
+   {
+    "text": "The day every satellite falls out of the sky.",
+    "start": 25.615,
+    "end": 28.729
+   },
+   {
+    "text": "The day the air you breathe turns poisonous.",
+    "start": 29.179,
+    "end": 31.654
+   },
+   {
+    "text": "And the day Earth becomes something that should not exist.",
+    "start": 32.104,
+    "end": 35.325
+   },
+   {
+    "text": "Let's start at the beginning.",
+    "start": 35.775,
+    "end": 37.567
+   }
+  ],
+  "dur": 39.417
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 39.41733333333334,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "Every twenty four hours, Earth's mass doubles.",
+    "start": 2.373,
+    "end": 5.594
+   },
+   {
+    "text": "At first its size stays the same, so the pull you feel on the ground doubles too.",
+    "start": 6.044,
+    "end": 11.399
+   },
+   {
+    "text": "Everything else follows real physics.",
+    "start": 11.849,
+    "end": 14.323
+   },
+   {
+    "text": "Two, then four, then eight, then sixteen.",
+    "start": 14.773,
+    "end": 17.483
+   },
+   {
+    "text": "Doubling looks slow at the start, and then it explodes.",
+    "start": 17.933,
+    "end": 21.282
+   },
+   {
+    "text": "And keep one question in mind.",
+    "start": 21.732,
+    "end": 23.929
+   },
+   {
+    "text": "At the very end, Earth reaches a weight where physics itself gets uncertain.",
+    "start": 24.379,
+    "end": 29.435
+   },
+   {
+    "text": "There is a number scientists still argue about, and we will find out which side of it Earth lands on.",
+    "start": 29.885,
+    "end": 36.2
+   }
+  ],
+  "dur": 38.05
+ },
+ {
+  "key": "today",
+  "title": "Day 0 \u00b7 1 g",
+  "start": 77.46733333333337,
+  "sents": [
+   {
+    "text": "Day zero.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "This is the gravity you have known your whole life.",
+    "start": 2.181,
+    "end": 5.253
+   },
+   {
+    "text": "If you weigh seventy kilograms, Earth pulls on you with seventy kilograms of force.",
+    "start": 5.703,
+    "end": 11.057
+   },
+   {
+    "text": "A ball you throw up comes back in a second or two.",
+    "start": 11.507,
+    "end": 14.643
+   },
+   {
+    "text": "The air above you weighs about one kilogram on every square centimetre of your skin, and you never notice it.",
+    "start": 15.093,
+    "end": 22.219
+   },
+   {
+    "text": "And about four hundred kilometres up, the International Space Station races around Earth at seven point seven kilometres every second.",
+    "start": 22.669,
+    "end": 31.906
+   },
+   {
+    "text": "That speed is exactly fast enough to keep falling around the planet, instead of into it.",
+    "start": 32.356,
+    "end": 38.009
+   },
+   {
+    "text": "Remember that.",
+    "start": 38.459,
+    "end": 39.675
+   },
+   {
+    "text": "Then the doubling begins.",
+    "start": 40.125,
+    "end": 41.811
+   }
+  ],
+  "dur": 43.661
+ },
+ {
+  "key": "day1",
+  "title": "Day 1 \u00b7 2 g",
+  "start": 121.12800000000007,
+  "sents": [
+   {
+    "text": "Day one.",
+    "start": 0.6,
+    "end": 1.581
+   },
+   {
+    "text": "Gravity is two times stronger.",
+    "start": 2.031,
+    "end": 4.186
+   },
+   {
+    "text": "You wake up, and your body feels like it is wearing a second person.",
+    "start": 4.636,
+    "end": 9.18
+   },
+   {
+    "text": "Seventy kilograms now feel like one hundred and forty.",
+    "start": 9.63,
+    "end": 13.427
+   },
+   {
+    "text": "Climbing stairs is like carrying a friend on your back.",
+    "start": 13.877,
+    "end": 17.355
+   },
+   {
+    "text": "Your heart has to pump harder just to push blood up to your head.",
+    "start": 17.805,
+    "end": 21.666
+   },
+   {
+    "text": "A fall from a table hits like a fall from twice as high, so the hospitals fill up with broken wrists.",
+    "start": 22.116,
+    "end": 28.985
+   },
+   {
+    "text": "The air presses down twice as hard too, like standing ten metres underwater, but that's still fine.",
+    "start": 29.435,
+    "end": 36.305
+   },
+   {
+    "text": "Then look up.",
+    "start": 36.755,
+    "end": 37.928
+   },
+   {
+    "text": "The space station is no longer fast enough.",
+    "start": 38.378,
+    "end": 41.45
+   },
+   {
+    "text": "Heavier Earth needs a faster orbit, so it starts spiralling down.",
+    "start": 41.9,
+    "end": 46.444
+   },
+   {
+    "text": "Within hours, the low satellites drop into the air and burn.",
+    "start": 46.894,
+    "end": 51.054
+   },
+   {
+    "text": "G P S maps freeze.",
+    "start": 51.504,
+    "end": 53.531
+   },
+   {
+    "text": "Weather satellites go dark.",
+    "start": 53.981,
+    "end": 55.965
+   },
+   {
+    "text": "And the high satellites, far out at thirty six thousand kilometres?",
+    "start": 56.415,
+    "end": 60.98
+   },
+   {
+    "text": "They are falling too.",
+    "start": 61.43,
+    "end": 62.923
+   },
+   {
+    "text": "By day three, every satellite humans ever launched is gone.",
+    "start": 63.373,
+    "end": 67.512
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 67.962,
+    "end": 69.903
+   }
+  ],
+  "dur": 71.753
+ },
+ {
+  "key": "day2",
+  "title": "Day 2 \u00b7 4 g",
+  "start": 192.88133333333332,
+  "sents": [
+   {
+    "text": "Day two.",
+    "start": 0.6,
+    "end": 1.667
+   },
+   {
+    "text": "Four times your normal weight.",
+    "start": 2.117,
+    "end": 4.122
+   },
+   {
+    "text": "A seventy kilogram person now feels like two hundred and eighty.",
+    "start": 4.572,
+    "end": 9.052
+   },
+   {
+    "text": "Fighter pilots train for years to handle forces like this, and only for seconds.",
+    "start": 9.502,
+    "end": 15.027
+   },
+   {
+    "text": "Standing up, an ordinary heart cannot push enough blood to the brain.",
+    "start": 15.477,
+    "end": 19.936
+   },
+   {
+    "text": "Your vision turns grey, then black.",
+    "start": 20.386,
+    "end": 22.861
+   },
+   {
+    "text": "So everyone lies down, and stays down.",
+    "start": 23.311,
+    "end": 26.127
+   },
+   {
+    "text": "Old bridges and roofs were built to hold their own weight with some extra margin.",
+    "start": 26.577,
+    "end": 32.081
+   },
+   {
+    "text": "Four times is beyond many of them.",
+    "start": 32.531,
+    "end": 34.877
+   },
+   {
+    "text": "Cranes topple.",
+    "start": 35.327,
+    "end": 36.757
+   },
+   {
+    "text": "Tree branches snap under their own leaves.",
+    "start": 37.207,
+    "end": 39.98
+   },
+   {
+    "text": "And the air is now four times denser.",
+    "start": 40.43,
+    "end": 43.011
+   },
+   {
+    "text": "That is like breathing at the bottom of a thirty metre dive.",
+    "start": 43.461,
+    "end": 47.237
+   },
+   {
+    "text": "Divers know what happens there.",
+    "start": 47.687,
+    "end": 49.629
+   },
+   {
+    "text": "The nitrogen in the air starts to act like a drug.",
+    "start": 50.079,
+    "end": 53.577
+   },
+   {
+    "text": "People feel drunk, slow, confused.",
+    "start": 54.027,
+    "end": 56.459
+   },
+   {
+    "text": "And it keeps doubling.",
+    "start": 56.909,
+    "end": 58.424
+   }
+  ],
+  "dur": 60.274
+ },
+ {
+  "key": "day3",
+  "title": "Day 3 \u00b7 8 g",
+  "start": 253.15533333333315,
+  "sents": [
+   {
+    "text": "Day three.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "Eight g.",
+    "start": 2.138,
+    "end": 3.269
+   },
+   {
+    "text": "Five hundred and sixty kilograms press on a seventy kilogram body.",
+    "start": 3.719,
+    "end": 8.625
+   },
+   {
+    "text": "Even breathing is hard work now, because every breath has to lift the weight of your own chest.",
+    "start": 9.075,
+    "end": 14.985
+   },
+   {
+    "text": "But the real danger is the air.",
+    "start": 15.435,
+    "end": 17.653
+   },
+   {
+    "text": "At eight times the pressure, the oxygen you breathe becomes too strong.",
+    "start": 18.103,
+    "end": 22.925
+   },
+   {
+    "text": "Above about one and a half atmospheres of oxygen, it attacks the nervous system and can cause seizures.",
+    "start": 23.375,
+    "end": 30.201
+   },
+   {
+    "text": "Divers call it oxygen toxicity.",
+    "start": 30.651,
+    "end": 33.489
+   },
+   {
+    "text": "The air that kept you alive your whole life has turned poisonous.",
+    "start": 33.939,
+    "end": 38.056
+   },
+   {
+    "text": "Water now boils at around one hundred and seventy degrees, so a pot on the stove gets hotter than ever before it bubbles.",
+    "start": 38.506,
+    "end": 46.826
+   },
+   {
+    "text": "On the surface, nobody lasts long.",
+    "start": 47.276,
+    "end": 49.857
+   },
+   {
+    "text": "From here on, we watch from far away, from a spaceship that left before the satellites fell.",
+    "start": 50.307,
+    "end": 56.387
+   },
+   {
+    "text": "And something is coming for Earth from above.",
+    "start": 56.837,
+    "end": 59.483
+   }
+  ],
+  "dur": 61.333
+ },
+ {
+  "key": "day4",
+  "title": "Day 4 \u00b7 16 g",
+  "start": 314.48799999999954,
+  "sents": [
+   {
+    "text": "Day four.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "Sixteen g.",
+    "start": 2.138,
+    "end": 3.418
+   },
+   {
+    "text": "A seventy kilogram person would now weigh more than a tonne.",
+    "start": 3.868,
+    "end": 7.772
+   },
+   {
+    "text": "No one could survive this for long, not even lying down.",
+    "start": 8.222,
+    "end": 12.233
+   },
+   {
+    "text": "Tall buildings were designed to carry their own weight with a safety margin, often around two times.",
+    "start": 12.683,
+    "end": 19.339
+   },
+   {
+    "text": "Not sixteen.",
+    "start": 19.789,
+    "end": 21.133
+   },
+   {
+    "text": "One by one, towers fold and sink into their own floors.",
+    "start": 21.583,
+    "end": 25.529
+   },
+   {
+    "text": "Forests lie flat.",
+    "start": 25.979,
+    "end": 27.601
+   },
+   {
+    "text": "Rivers still run, but waterfalls now slam into the rocks below like hammers.",
+    "start": 28.051,
+    "end": 33.32
+   },
+   {
+    "text": "Even the ocean changes.",
+    "start": 33.77,
+    "end": 35.69
+   },
+   {
+    "text": "Waves still roll, but they move faster, and every splash falls back almost at once.",
+    "start": 36.14,
+    "end": 42.007
+   },
+   {
+    "text": "Earth is starting to look like a different kind of world.",
+    "start": 42.457,
+    "end": 45.614
+   },
+   {
+    "text": "And that is only day four.",
+    "start": 46.064,
+    "end": 48.091
+   }
+  ],
+  "dur": 49.941
+ },
+ {
+  "key": "day5",
+  "title": "Day 5 \u00b7 32 g",
+  "start": 364.42866666666606,
+  "sents": [
+   {
+    "text": "Day five.",
+    "start": 0.6,
+    "end": 1.667
+   },
+   {
+    "text": "Thirty two g.",
+    "start": 2.117,
+    "end": 3.439
+   },
+   {
+    "text": "The atmosphere has been squashed into a thin, heavy skin.",
+    "start": 3.889,
+    "end": 7.367
+   },
+   {
+    "text": "Today, air thins out by about two thirds every eight kilometres you climb.",
+    "start": 7.817,
+    "end": 12.766
+   },
+   {
+    "text": "At thirty two g, that happens every two hundred and seventy metres.",
+    "start": 13.216,
+    "end": 17.931
+   },
+   {
+    "text": "The top of Mount Everest now sticks out into almost empty space.",
+    "start": 18.381,
+    "end": 22.711
+   },
+   {
+    "text": "Deep under the mountains, rock is pushed far past what it was built for, and slopes start to slide.",
+    "start": 23.161,
+    "end": 29.732
+   },
+   {
+    "text": "Meanwhile the Moon is in trouble.",
+    "start": 30.182,
+    "end": 32.315
+   },
+   {
+    "text": "It takes a whole month to go around Earth, far too slow to adjust to a planet that doubles every day.",
+    "start": 32.765,
+    "end": 39.805
+   },
+   {
+    "text": "So its orbit stretches into a long oval that dives closer and closer.",
+    "start": 40.255,
+    "end": 45.077
+   },
+   {
+    "text": "And Earth's tidal reach grows with its mass.",
+    "start": 45.527,
+    "end": 48.257
+   },
+   {
+    "text": "A rough estimate: within about a week, the Moon dives inside the zone where Earth's pull stretches it apart.",
+    "start": 48.707,
+    "end": 55.726
+   },
+   {
+    "text": "The Moon that lit every night of human history breaks into a ring of rubble.",
+    "start": 56.176,
+    "end": 61.019
+   },
+   {
+    "text": "But Earth is only getting started.",
+    "start": 61.469,
+    "end": 63.794
+   }
+  ],
+  "dur": 65.644
+ },
+ {
+  "key": "day10",
+  "title": "Day 10 \u00b7 1,024 g",
+  "start": 430.07266666666595,
+  "sents": [
+   {
+    "text": "Day ten.",
+    "start": 0.6,
+    "end": 1.603
+   },
+   {
+    "text": "One thousand and twenty four times Earth's normal pull.",
+    "start": 2.053,
+    "end": 5.935
+   },
+   {
+    "text": "Earth now weighs more than three Jupiters, packed into a ball the size of Earth.",
+    "start": 6.385,
+    "end": 11.804
+   },
+   {
+    "text": "Its own weight starts crushing it smaller, and all that squeezing heats the inside.",
+    "start": 12.254,
+    "end": 17.587
+   },
+   {
+    "text": "To escape from this world, a rocket would need around three hundred and sixty kilometres per second.",
+    "start": 18.037,
+    "end": 24.309
+   },
+   {
+    "text": "That is more than twenty times faster than any spacecraft has ever left Earth.",
+    "start": 24.759,
+    "end": 29.794
+   },
+   {
+    "text": "The planet starts to glow dull red, then orange.",
+    "start": 30.244,
+    "end": 33.721
+   },
+   {
+    "text": "And the doubling does not care.",
+    "start": 34.171,
+    "end": 36.027
+   }
+  ],
+  "dur": 37.877
+ },
+ {
+  "key": "day17",
+  "title": "Day 17 \u00b7 131,072 g",
+  "start": 467.9499999999992,
+  "sents": [
+   {
+    "text": "Day seventeen.",
+    "start": 0.6,
+    "end": 1.859
+   },
+   {
+    "text": "Earth now weighs about four tenths of the Sun.",
+    "start": 2.309,
+    "end": 5.253
+   },
+   {
+    "text": "Rock cannot hold this.",
+    "start": 5.703,
+    "end": 7.324
+   },
+   {
+    "text": "Atoms are squeezed so tightly that their electrons are packed shoulder to shoulder.",
+    "start": 7.774,
+    "end": 13.001
+   },
+   {
+    "text": "This is exactly what a white dwarf is: the dead core of a star, as heavy as a Sun, but only as big as Earth.",
+    "start": 13.451,
+    "end": 21.536
+   },
+   {
+    "text": "Our planet has become one, a white hot ball, with a teaspoon of its matter weighing as much as an elephant.",
+    "start": 21.986,
+    "end": 29.389
+   },
+   {
+    "text": "And the Sun?",
+    "start": 29.839,
+    "end": 31.033
+   },
+   {
+    "text": "It is no longer the boss of the solar system.",
+    "start": 31.483,
+    "end": 34.555
+   },
+   {
+    "text": "Two days from now, Earth outweighs it.",
+    "start": 35.005,
+    "end": 37.565
+   },
+   {
+    "text": "The Sun and Earth pull on each other almost equally, and start swinging around a shared point between them.",
+    "start": 38.015,
+    "end": 44.65
+   },
+   {
+    "text": "Which brings us back to day nineteen.",
+    "start": 45.1,
+    "end": 47.489
+   }
+  ],
+  "dur": 49.339
+ },
+ {
+  "key": "versions",
+  "title": "Version 1 vs Version 2",
+  "start": 517.2893333333325,
+  "sents": [
+   {
+    "text": "Day nineteen.",
+    "start": 0.6,
+    "end": 1.837
+   },
+   {
+    "text": "Earth weighs one and a half Suns.",
+    "start": 2.287,
+    "end": 4.357
+   },
+   {
+    "text": "In nineteen thirty one, a young physicist named Subrahmanyan Chandrasekhar worked out that a white dwarf cannot be heavier than about one point four Suns.",
+    "start": 4.807,
+    "end": 15.665
+   },
+   {
+    "text": "Past that, nothing can hold it up.",
+    "start": 16.115,
+    "end": 18.419
+   },
+   {
+    "text": "So in a fraction of a second, Earth collapses.",
+    "start": 18.869,
+    "end": 22.027
+   },
+   {
+    "text": "Its electrons are forced into its protons.",
+    "start": 22.477,
+    "end": 25.485
+   },
+   {
+    "text": "What is left is a neutron star, about twenty kilometres across, spinning wildly.",
+    "start": 25.935,
+    "end": 31.908
+   },
+   {
+    "text": "Now the question from the start.",
+    "start": 32.358,
+    "end": 34.513
+   },
+   {
+    "text": "Day twenty: Earth weighs over three Suns.",
+    "start": 34.963,
+    "end": 37.864
+   },
+   {
+    "text": "Can a neutron star hold that?",
+    "start": 38.314,
+    "end": 40.533
+   },
+   {
+    "text": "Version one comes from nineteen thirty nine.",
+    "start": 40.983,
+    "end": 43.905
+   },
+   {
+    "text": "Robert Oppenheimer and George Volkoff calculated that neutron stars top out at less than one Sun.",
+    "start": 44.355,
+    "end": 51.566
+   },
+   {
+    "text": "By that answer, Earth should have collapsed already.",
+    "start": 52.016,
+    "end": 55.024
+   },
+   {
+    "text": "Version two comes from real measurements.",
+    "start": 55.474,
+    "end": 58.29
+   },
+   {
+    "text": "In twenty twenty two, astronomers weighed the heaviest neutron star ever found, at about two point three five Suns.",
+    "start": 58.74,
+    "end": 67.124
+   },
+   {
+    "text": "Most scientists now think the limit is somewhere between two and two and a half, but nobody knows the exact number.",
+    "start": 67.574,
+    "end": 75.062
+   },
+   {
+    "text": "Either way, three Suns is too much.",
+    "start": 75.512,
+    "end": 77.816
+   },
+   {
+    "text": "On day twenty, Earth becomes a black hole, about nineteen kilometres across.",
+    "start": 78.266,
+    "end": 83.919
+   },
+   {
+    "text": "Smaller than a city.",
+    "start": 84.369,
+    "end": 85.841
+   }
+  ],
+  "dur": 87.691
+ },
+ {
+  "key": "end",
+  "title": "Your Pick",
+  "start": 604.9806666666668,
+  "sents": [
+   {
+    "text": "So here is what we saw.",
+    "start": 0.6,
+    "end": 2.477
+   },
+   {
+    "text": "On day one, every satellite starts to fall.",
+    "start": 2.927,
+    "end": 6.127
+   },
+   {
+    "text": "On day three, the air turns poisonous.",
+    "start": 6.577,
+    "end": 9.031
+   },
+   {
+    "text": "And by day twenty, the planet you are standing on has become a black hole that could fit inside a city.",
+    "start": 9.481,
+    "end": 15.987
+   },
+   {
+    "text": "All from one rule that doubles every day.",
+    "start": 16.437,
+    "end": 19.317
+   },
+   {
+    "text": "Now your pick.",
+    "start": 19.767,
+    "end": 21.047
+   },
+   {
+    "text": "If you could watch just one day of this from a safe spaceship, which would it be?",
+    "start": 21.497,
+    "end": 26.276
+   },
+   {
+    "text": "A, the day the Moon breaks into a ring.",
+    "start": 26.726,
+    "end": 29.243
+   },
+   {
+    "text": "Or B, the day Earth collapses into a black hole.",
+    "start": 29.693,
+    "end": 33.021
+   },
+   {
+    "text": "Tell me in the comments, A or B.",
+    "start": 33.471,
+    "end": 35.797
+   }
+  ],
+  "dur": 37.647
+ }
+]
