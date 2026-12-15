@@ -33,7 +33,7 @@ def parse_time(s):
 
 
 def fetch(yt, n=N_VIDEOS):
-    ch = _get(yt, 'channels?part=snippet,statistics,contentDetails&mine=true')['items'][0]
+    ch = _get(yt, 'channels?part=snippet,statistics,contentDetails,brandingSettings&mine=true')['items'][0]
     uploads = ch['contentDetails']['relatedPlaylists']['uploads']
     items = _get(yt, f'playlistItems?part=contentDetails&maxResults={n}&playlistId={uploads}').get('items', [])
     ids = [i['contentDetails']['videoId'] for i in items]
@@ -96,12 +96,34 @@ def verdict(r):
     return 'normal'
 
 
+def branding(ch):
+    """Profile picture + banner URLs, so a logo/banner change can be checked."""
+    th = ch.get('snippet', {}).get('thumbnails', {})
+    avatar = (th.get('high') or th.get('medium') or th.get('default') or {}).get('url', '')
+    banner = ch.get('brandingSettings', {}).get('image', {}).get('bannerExternalUrl', '')
+    return avatar, (banner + '=w2560' if banner else '')
+
+
+def save_branding(name, ch, folder):
+    import urllib.request
+    os.makedirs(folder, exist_ok=True)
+    for kind, url in zip(('avatar', 'banner'), branding(ch)):
+        if url:
+            try:
+                urllib.request.urlretrieve(url, os.path.join(folder, f'{name}_{kind}.jpg'))
+            except Exception as e:
+                print(f'  could not download {kind}: {e}')
+
+
 def to_markdown(name, ch, rows, med, now):
     s = ch.get('statistics', {})
+    avatar, banner = branding(ch)
     out = [f"# Channel stats: {name} ({ch['snippet'].get('customUrl', '')})", '',
            f"Channel ID: `{ch['id']}` | Updated {now:%Y-%m-%d %H:%M} UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).", '',
            f"Subscribers: {s.get('subscriberCount', 'hidden')} | Total views: {s.get('viewCount', 0)} | "
            f"Videos: {s.get('videoCount', 0)} | Usual video: {med:.1f} views/hour", '',
+           f"Name: {ch['snippet'].get('title', '')} | Profile picture: {f'[link]({avatar})' if avatar else 'none'} | "
+           f"Banner: {f'[link]({banner})' if banner else 'none'}", '',
            '"vs usual" = this video\'s views per hour / the median of recent public videos. '
            'Read it after 48 h (roadmap step 10).', '',
            '| Published (UTC) | Title | Length | Privacy | Age h | Views | Likes | Comments | Views/h | vs usual | Verdict |',
@@ -147,6 +169,8 @@ def main(argv=None):
             md = to_markdown(name, ch, rows, med, now)
             open(os.path.join(OUT_DIR, f'{name}.md'), 'w', encoding='utf-8').write(md)
             summary.append(md)
+            if os.environ.get('BRANDING_DIR'):
+                save_branding(name, ch, os.environ['BRANDING_DIR'])
             print(f'ok {name}: {len(rows)} videos')
         except Exception as e:  # keep going with the other channels
             failed += 1
