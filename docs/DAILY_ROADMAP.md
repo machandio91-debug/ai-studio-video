@@ -21,10 +21,12 @@ package it for the YouTube algorithm.** Take the idea and format; never take a s
 | 6 | **Script + facts** | Our own script in the channel's format. Verify every number, hedge when unsure, list sources | 0 |
 | 7 | **Packaging (algorithm)** | 3 title options → `vidiq_score_title` on the best 1-2 → pick. Thumbnail 2-3 words, NOT repeating the title. Description: hook line, chapters from 0:00, sources. 8-15 honest tags, ≤3 hashtags. Check with `python skills/youtube-video-packager/scripts/check_package.py package.json` (format in that skill's SKILL.md) | 5-10 |
 | 8 | **Make the video** | **Remotion** (`remotion/`, see README) + Kokoro voice + the channel's style. Show stills first, then the full render | 0 |
-| 9 | **Upload private** | `ready/<name>/` + **Upload Ready Video** workflow (or the Studio Agent). The user reviews and publishes. AI-realistic clips → tell the user to turn on "altered or synthetic" | 0 |
+| 9 | **Upload private (Claude does it)** | Claude itself pushes `ready/<name>/` (mp4 on its own branch) and starts **Upload Ready Video** (or the Studio Agent) with `gh api .../actions/workflows/<file>/dispatches`, then watches the run until it finishes and checks the log: right channel, privacy = private, video link. On failure: read the log, fix, run again. The user only reviews and publishes. AI-realistic clips → tell the user to turn on "altered or synthetic" | 0 |
 | 10 | **Log it** | Add one line to `research/<channel>.md`: date, topic, keyword, outlier it was inspired by (link), title, result later | 0 |
 
-**Before step 8 ask the user to OK the topic.** They said: no video until they say so.
+**Claude does the checks itself:** vidIQ research and credits (steps 1-4, 7), GitHub (workflow runs, logs, upload result).
+Don't ask the user to check these. **Only one question to the user:** OK the topic before step 8 (they said: no video until they say so).
+After upload, give them the private video link + title/description/tags to review.
 
 Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to refresh the competitor list,
 `vidiq_title_thumbnail_wins` for packaging lessons. After 48 h on each upload: check its views vs channel average
@@ -84,3 +86,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 
 ## Change log
 - 2026-12-15: Roadmap created (vidIQ plan active, 2,000 credits/month).
+- 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
