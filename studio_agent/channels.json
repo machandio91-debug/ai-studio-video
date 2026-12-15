@@ -5,7 +5,7 @@
     "explainerwithmr": {
       "enabled": false,
       "handle": "@explainerwithmr",
-      "expected_channel_id": "",
+      "expected_channel_id": "UCaX29IYNyTNYiLIyiwRW2Ug",
       "token_secret": "YT_REFRESH_TOKEN_EXPLAINERWITHMR",
       "niche": "science and 'what if' explainers: space, planet Earth, nature, the human body, strange physics and big thought experiments",
       "audience": "curious viewers aged 13+ who like clear, surprising science stories",
@@ -43,7 +43,7 @@
       "queue": "explainerwithmr_shorts",
       "_note": "Daily YouTube Short on the same channel as explainerwithmr (same token). Topics: queue/explainerwithmr_shorts.txt",
       "handle": "@explainerwithmr",
-      "expected_channel_id": "",
+      "expected_channel_id": "UCaX29IYNyTNYiLIyiwRW2Ug",
       "token_secret": "YT_REFRESH_TOKEN_EXPLAINERWITHMR",
       "niche": "science and 'what if' explainers: space, planet Earth, nature, the human body, strange physics and big thought experiments",
       "audience": "curious viewers aged 13+ who like clear, surprising science stories",
@@ -81,7 +81,7 @@
     "scalescope": {
       "enabled": false,
       "handle": "@ScaleScope-l3g",
-      "expected_channel_id": "",
+      "expected_channel_id": "UCncG-tosd2QkbQSULij7VmA",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
       "niche": "money at scale: big money numbers (debt, wealth, wages, prices) shown as visual size comparisons",
       "audience": "adults 18-45 who want to understand money without jargon",

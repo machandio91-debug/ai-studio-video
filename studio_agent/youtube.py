@@ -72,6 +72,11 @@ class YouTube:
         ok_id = not expected_id or ch['id'] == expected_id
         h = (ch['handle'] or '').lstrip('@').lower()
         ok_handle = not expected_handle or h == expected_handle.lstrip('@').lower()
+        if expected_id and ok_id and not ok_handle:
+            # The channel ID never changes; a handle can be renamed. Trust the ID.
+            self.log(f"note: handle is now {ch['handle']} (config says {expected_handle}); "
+                     'channel ID matches, continuing. Update "handle" in channels.json.')
+            ok_handle = True
         if not (ok_id and ok_handle):
             raise YouTubeError(f"WRONG CHANNEL: token belongs to {ch['title']} ({ch['handle']}, {ch['id']}), "
                                f"expected {expected_handle or ''} {expected_id or ''}. Nothing was uploaded.")
