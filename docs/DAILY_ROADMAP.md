@@ -30,7 +30,7 @@ After upload, give them the private video link + title/description/tags to revie
 
 Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to refresh the competitor list,
 `vidiq_title_thumbnail_wins` for packaging lessons. After 48 h on each upload: check its views vs channel average
-(`vidiq_video_stats` / channel analytics, if the channel is connected in vidIQ) and write the result in the log.
+(free **Channel Stats** workflow → `research/stats/<channel>.md`, runs daily for every channel; vidIQ analytics only for the one channel connected there) and write the result in the log.
 
 ### Credit budget
 2,000 credits / month (renews on the 14th) ≈ **65 a day**. Most research calls cost 5.
@@ -86,4 +86,5 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 
 ## Change log
 - 2026-12-15: Roadmap created (vidIQ plan active, 2,000 credits/month).
+- 2026-12-15: vidIQ plan covers 1 connected channel; research works for all. Free Channel Stats workflow added for every channel's own numbers.
 - 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
