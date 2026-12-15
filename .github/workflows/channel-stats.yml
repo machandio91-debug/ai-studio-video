@@ -37,7 +37,15 @@ jobs:
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
           YT_REFRESH_TOKEN_CYBERSAFE: ${{ secrets.YT_REFRESH_TOKEN_CYBERSAFE }}
           CHANNEL: ${{ inputs.channel }}
+          BRANDING_DIR: branding
         run: python studio_agent/channel_stats.py ${CHANNEL:+--channel "$CHANNEL"}
+      - name: Keep profile pictures + banners (download from the run page)
+        uses: actions/upload-artifact@v4
+        with:
+          name: branding
+          path: branding
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Save to repo
         run: |
           git config user.name "github-actions[bot]"
