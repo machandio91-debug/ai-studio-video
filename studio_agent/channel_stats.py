@@ -60,11 +60,16 @@ def build_rows(vids, now):
     return rows, med
 
 
+MIN_VIEWS = 30  # below this the numbers are too small to judge
+
+
 def verdict(r):
     if r['privacy'] != 'public':
         return 'not public yet'
     if r['hours'] < 48:
         return 'wait (under 48h)'
+    if r['views'] < MIN_VIEWS and (r['vs'] or 0) >= 0.5:
+        return 'too few views to judge'
     if r['vs'] is None or r['hours'] > 14 * 24:
         return '-'  # older videos naturally slow down; judge only 2-14 days old
     if r['vs'] >= 1.5:
