@@ -1,7 +1,7 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: comparison / scale Shorts, NOT finance)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: "Money at Scale" Shorts since 15 Dec 2026)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
@@ -58,7 +58,10 @@ style, short and clear, with exact steps (they mostly use a phone).
 
 ## ScaleScope Shorts plan (from the ScaleScope chat, 30 Nov – 3 Dec 2026)
 
-> ✅ **Decided 3 Dec 2026:** ScaleScope is comparison Shorts only, **not finance**. The Studio Agent no longer makes or
+> ✅ **Decided 15 Dec 2026:** ScaleScope is now **"Money at Scale"** Shorts (money numbers shown at scale; keeps its
+> name and format; old comparison videos stay). No financial advice or get-rich claims, add the line "This is just math
+> for fun, not financial advice.", every number with source + year, no real people/brands/politics.
+> (3 Dec decision "comparison only, not finance" is replaced.) The Studio Agent no longer makes or
 > uploads ScaleScope videos (`enabled: false` in `studio_agent/channels.json`). ScaleScope Shorts are built by the daily
 > ScaleScope task and uploaded private with `ready/<name>/` + `.github/workflows/upload-ready.yml`.
 
@@ -70,7 +73,7 @@ The owner runs this channel and comes back to ask for new videos. The full plan 
 
 When the owner asks for a video:
 - Reply in Roman Urdu. Write on-screen text, titles and descriptions in English.
-- Stay in the niche: comparison / scale animations ("The world, compared"). No voiceover; music, SFX and big on-screen text. 20–30 second vertical Shorts with a loop ending.
+- Stay in the niche: "Money at Scale" (since 15 Dec): one money number shown at scale against something familiar. No voiceover; music, SFX and big on-screen text. 20–30 second vertical Shorts with a loop ending.
 - Every number must be correct. Note its source in the plan.
 - Avoid anything risky (owner's standing request): no politics, religion, war, disputed borders/maps, real people, brand logos or other people's footage/music; drop or mark "~ estimated" any disputed number. When unsure, skip the item and tell the owner.
 - Do not make "Why…?" science-fact explainers here: that is the owner's other science channel.

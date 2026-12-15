@@ -10,14 +10,17 @@
 
 ## 1. Niche
 
-**Comparison / Scale animations: "The world, compared."**
-Size, speed, depth, height, age, number. Ek video mein ek comparison ho jo zoom, race ya bars se dikhaya jaye.
+**15 Dec 2026 se: "MONEY AT SCALE"** (owner: "money at scale per topic per switch kar do").
+Ek paisay ka number (trillion, billionaire ki kamai, gold, minimum wage...) ko kisi jaani pehchani cheez se size mein dikhana: football field, tower, insaan, saal.
+Channel ka naam aur scale format wahi; purani comparison videos channel par rehti hain. Purane comparison ideas (#41–#49) **pause**.
 
-- Har video 20–30 second ki vertical Short
-- **14 Dec se: voice NAHI** (vidIQ research, section 2h). Music + SFX + bade text. 10–13 Dec ka voiceover formula (2g) band.
-- Aakhir mein twist ho ("…and this one is still growing"), aur loop ending
-- **Data 100% sahi hona chahiye.** Har number ka source note karna hai (NASA, Guinness, Britannica, Wikipedia). Ghalat number se comments mein trust jata hai.
-- Science facts wale "Why…?" explainer **nahi** banane. Woh owner ke doosre science channel ka kaam hai, aur dono channels mein takkar nahi honi chahiye.
+- Har video 20–30 second ki vertical Short. Formula: ek money number → familiar cheez ke saath scale → aakhri surprising comparison → comments ke liye sawal. Loop ending.
+- **Voice NAHI** (14 Dec se): music + SFX + bade text.
+- **Financial advice NAHI**, get-rich / invest / crypto / stock tips NAHI. Sirf math aur scale. Har description mein: "This is just math for fun, not financial advice."
+- **Har number ka source aur saal** description mein (BLS, US Treasury/BEP, US Mint, World Gold Council, Federal Reserve...). Estimate ho to "about" / "~".
+- Real log (billionaires ke naam/chehre), politics, brands, logos NAHI. "A billionaire" generic chalega, naam nahi.
+- Tag "MONEY AT SCALE", green/gold theme, coins halkay.
+- Science "Why…?" explainer **nahi** (owner ka doosra channel).
 
 ## 2. Branding (`branding/`)
 
@@ -240,9 +243,10 @@ Har subah video banane se PEHLE (daily task step 1b), ~7 vidIQ credits/din (sirf
 1. **Channel check:** `vidiq_channel_videos` UCncG-tosd2QkbQSULij7VmA (Shorts): kal/parson wali video ke views, channel ka average, sab se achhi aur sab se kamzor.
    Plan ke "Daily check log" (neeche) mein ek row. Koi Short 500+ → uska Part 2 ideas bank mein sab se upar. 3 videos lagatar < 50 views → format badlo (2i table ka agla format) aur owner ko batao.
 2. **Niche gate (har idea ke liye, sab HAAN hon tabhi video bane):**
-   - Comparison / scale / simulation test hai? ("The world, compared")
-   - Finance NAHI, "Why…?" science explainer NAHI (woh doosra channel), voice NAHI.
-   - Risk-free: war, politics, religion, maps/borders, real people, brands, kisi aur ka footage/music/character NAHI.
+   - Money at Scale hai? (paisay ka number, size/time se dikhaya, 15 Dec se)
+   - Financial advice / get-rich / crypto / stock tip NAHI, disclaimer line description mein, "Why…?" science explainer NAHI, voice NAHI.
+   - Har number ka source + saal description mein.
+   - Risk-free: war, politics, religion, maps/borders, real people (koi billionaire ka naam/chehra nahi), brands, kisi aur ka footage/music/character NAHI.
    - Har number source ke saath sahi, disputed ho to "~".
    - Model format (2i) 1M+ views wala aur hamare niche ke qareeb; sirf format liya, copy nahi.
    - Visual pichhli videos (2d table) se alag.
@@ -287,6 +291,22 @@ Daily check log:
 - Studio Agent mein ScaleScope **band** hai (`enabled: false`): ScaleScope finance channel nahi hai (owner ne 3 Dec ko kaha). Ye badlav main branch par merge hone ke baad hi schedule par lagu hoga.
 
 ## 4. Ideas bank
+
+### 4a. MONEY AT SCALE ideas (15 Dec se, isi order mein; numbers banane se pehle dobara verify)
+
+| # | Idea | Status |
+|---|---|---|
+| M2 | 💰 $1 every second: $1M = 11.6 days, $1B = 31.7 yrs, $1T = 31,700 yrs | ✅ Upload **20 Dec** 10 PM PKT: https://studio.youtube.com/video/vK17xBMeAPs/edit (`tools/ss_seconds.py`) |
+| M1 | 💵 $1 million vs $1 billion vs $1 trillion in $100 bills: stack height. $100 note ~0.0043 in (0.109 mm, BEP) → $1M ≈ 1.09 m (aadmi ke kandhe), $1B ≈ 1.09 km (Burj-type tower 828 m se ooncha, brand naam nahi), $1T ≈ 1,090 km (space station ~400 km se upar) | 🔥🔥 Agla (21 Dec). Verify BEP note thickness |
+| M3 | ⏳ US federal minimum wage $7.25/h par $1 million kamane mein kitne saal? 137,931 h ≈ 66 saal full-time (2,080 h/saal). Phir "$1 billion: ~66,300 saal" | 🔥 Idea. Verify DOL $7.25 |
+| M4 | 🥇 Duniya ka saara gold jo kabhi nikla: ek cube mein (~22 m side, tennis court ke qareeb) + aaj ki keemat | 🔥 Idea. World Gold Council total (~216,000 t, 2024) + gold density 19.32 g/cm³ verify |
+| M5 | 🏈 $1 trillion in $100 bills football field par (pallets, kitni oonchi tah) | Idea. Hisaab dobara (research/scalescope.md: RE-CHECK) |
+| M6 | 🛍️ Roz $1 million kharch karo: $1 billion = ~2.7 saal, $1 trillion = ~2,740 saal (kab shuru karna padta?) | Idea |
+| M7 | 🪙 Penny double every day for 30 days vs $1 million today | Idea. 2^29 × $0.01 = $5,368,709.12 (day 30) |
+| M8 | 🧾 Price then vs now (CPI): $1 of 1970 aaj kitna? | Idea. BLS CPI calculator, saal likhna |
+| M9 | ⚖️ $1 million in pennies ka wazan: 100M × 2.5 g = 250 tonnes (~2 blue whales? verify) | Idea. US Mint 2.5 g |
+
+### 4b. Purane comparison ideas (15 Dec se PAUSE, channel money par hai)
 
 | # | Idea | Status |
 |---|---|---|
@@ -391,6 +411,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 15 Dec 2026 (switch) | Owner: "money at scale per topic per switch kar do". Niche ab **Money at Scale** (sec 1), niche gate (2i-b) update, money ideas bank 4a (agla M1, 21 Dec). Purane comparison ideas pause. Daily task ka prompt bhi money par. |
 | 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
 | 10 Dec 2026 (audit) | Owner ne poocha views kyun nahi. vidIQ audit: pehli 2 Shorts ~1.2K, baaqi 4–46, 0 subs. Asal wajah: static pehla second + payoff akhir mein + generic titles. Section 2f bana, `hook_open` tool, #30/#29 ke v2 (payoff pehle) `ready/scalescope_tallest_v2`, `ready/scalescope_eyes_v2` tayyar. Purani 0.5s cover rule band. |
 | 10 Dec 2026 (pro) | Owner: "bare youtubers jaisa kaam, result aana chahiye". 3 viral Shorts ka scene-by-scene analysis, section 2g bana, `ss_pro.py` (voiceover + captions + re-time + duck mix). #30 Tallest (16 s) aur #29 Eyes (12.7 s) ke pro versions `ready/*_v2` mein. Purane scheduled versions owner delete kare to v2 upload. |
