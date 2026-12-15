@@ -51,12 +51,17 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 
-### @ScaleScope-l3g: money & economics explained (long)
-- **Seeds:** how money works, inflation, why X is so expensive, economy explained, history of money, billionaires, stock market basics, Pakistan / world economy.
-- **Format:** 8-10 min explainer: question hook → 4-6 chapters with charts → "what it means for your wallet" → question for comments.
-- **Rules:** no financial advice, add the disclaimer (`finance_disclaimer`), real data with sources and dates.
-- **Thumbnail:** 1 big number or chart arrow + 2-3 words.
-- **Publish:** 20:00 PKT.
+### @ScaleScope-l3g: "Money at Scale" Shorts (name stays ScaleScope)
+- **Why:** all its early videos are size-comparison Shorts and the best ones got ~1,200 views (Earth vs biggest star, fastest animal).
+  Keep that format and move the topic to money (higher RPM). Old scale Shorts stay public; nothing gets deleted.
+- **Seeds:** how big is a trillion dollars, billionaire earns per second, national debt in cash, price of X then vs now,
+  minimum wage vs CEO pay, how much gold exists, Pakistan / world economy in numbers.
+- **Format:** 20-30 s vertical Short: one money number → shown at scale against something familiar (football field, tower,
+  people, years of work) → surprising last comparison → question for comments. Clean flat-vector, Remotion.
+- **Rules:** real numbers with source and year (in the description), "about" when estimated, no financial advice, no
+  get-rich claims. Add the finance disclaimer line.
+- **Thumbnail / title:** the number + the comparison ("$1 Trillion vs a Football Field").
+- **Publish:** 10:00 PM PKT, one a day (the slot it already uses). Long 8-10 min money explainers later, once Shorts bring subscribers.
 
 ### @DesertCropsWorld: desert farming Shorts (hand-made)
 - vidIQ is connected to this channel, so channel analytics and `vidiq_youtube_video_idea` work for it.
@@ -88,3 +93,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-15: Roadmap created (vidIQ plan active, 2,000 credits/month).
 - 2026-12-15: vidIQ plan covers 1 connected channel; research works for all. Free Channel Stats workflow added for every channel's own numbers.
 - 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
+- 2026-12-15: ScaleScope moved to "Money at Scale" Shorts (keeps its scale format and name; old videos stay).
