@@ -49,6 +49,15 @@ def dur_text(iso):
     return f'{h}:{mi:02d}:{se:02d}' if h else f'{mi}:{se:02d}'
 
 
+def privacy_text(st):
+    p = st.get('privacyStatus', '?')
+    if p == 'private' and st.get('publishAt'):
+        t = parse_time(st['publishAt'].replace('.000Z', 'Z'))
+        pkt = t.timestamp() + 5 * 3600
+        return 'scheduled ' + datetime.fromtimestamp(pkt, timezone.utc).strftime('%d %b %I:%M %p PKT')
+    return p
+
+
 def build_rows(vids, now):
     rows = []
     for v in vids:
@@ -56,7 +65,7 @@ def build_rows(vids, now):
         pub = parse_time(sn['publishedAt'])
         hours = max((now - pub).total_seconds() / 3600, 1)
         views = int(st.get('viewCount', 0))
-        rows.append({'id': v['id'], 'title': sn['title'], 'privacy': v.get('status', {}).get('privacyStatus', '?'),
+        rows.append({'id': v['id'], 'title': sn['title'], 'privacy': privacy_text(v.get('status', {})),
                      'published': pub, 'hours': hours, 'dur': dur_text(v.get('contentDetails', {}).get('duration')), 'views': views,
                      'likes': int(st.get('likeCount', 0)), 'comments': int(st.get('commentCount', 0)),
                      'vph': views / hours})
