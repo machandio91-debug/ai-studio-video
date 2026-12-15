@@ -1,7 +1,7 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: "Money at Scale" Shorts, money numbers shown as size comparisons)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScopeShort**: "Money at Scale" Shorts, money numbers shown as size comparisons)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
