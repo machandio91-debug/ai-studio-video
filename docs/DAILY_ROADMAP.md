@@ -51,7 +51,7 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 
-### @ScaleScope-l3g: "Money at Scale" Shorts (name stays ScaleScope)
+### @ScaleScopeShort: "Money at Scale" Shorts (name stays ScaleScope)
 - **Why:** all its early videos are size-comparison Shorts and the best ones got ~1,200 views (Earth vs biggest star, fastest animal).
   Keep that format and move the topic to money (higher RPM). Old scale Shorts stay public; nothing gets deleted.
 - **Seeds:** how big is a trillion dollars, billionaire earns per second, national debt in cash, price of X then vs now,

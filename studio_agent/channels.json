@@ -80,7 +80,7 @@
     },
     "scalescope": {
       "enabled": false,
-      "handle": "@ScaleScope-l3g",
+      "handle": "@ScaleScopeShort",
       "expected_channel_id": "UCncG-tosd2QkbQSULij7VmA",
       "token_secret": "YT_REFRESH_TOKEN_SCALESCOPE",
       "niche": "money at scale: big money numbers (debt, wealth, wages, prices) shown as visual size comparisons",
