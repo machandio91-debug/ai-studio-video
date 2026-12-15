@@ -1,207 +1,601 @@
 {
-  "_help": "One job = one Short. 7 lines (Kokoro voice) and 7 prompts (one AI clip per line, Wan on Kaggle). text = on-screen text for that line index (0-6). The daily workflow takes the first job whose id is not in state.json 'done'.",
-  "style": "realistic documentary video, natural bright sunlight, handheld phone camera, sharp detail, real textures, no text",
-  "negative": "worst quality, low quality, blurry, jittery, distorted, deformed, watermark, text, logo, subtitles, cartoon, illustration, 3d render, extra limbs, bad hands, extra fingers, morphing, static image",
-  "jobs": [
-    {
-      "id": "03-watermelon",
-      "title": "How Is Watermelon Growing in Pure Sand? 🍉",
-      "tags": ["watermelon", "watermelon farming", "drip irrigation", "desert farming", "farming in sand", "agriculture", "harvesting"],
-      "description": "Watermelons growing in pure desert sand, watered drop by drop. 🍉\nDrip irrigation puts water right at the roots, so far less is lost to the sun.\n\nWould you eat a desert watermelon? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\n\n#shorts #desertfarming #watermelon #dripirrigation #agriculture",
-      "lines": [
-        "How can a watermelon grow in pure sand?",
-        "Farmers lay thin black pipes along every row.",
-        "Each pipe drips water right at the roots, drop by drop.",
-        "Almost nothing is lost to the hot desert sun.",
-        "Drip irrigation can use far less water than flooding a field.",
-        "And when the knife goes in, it's red, sweet and full of juice.",
-        "Would you eat a watermelon grown in the desert? Tell me in the comments."
-      ],
-      "texts": {"0": "Watermelon in pure sand?", "2": "Drip irrigation", "4": "Far less water", "6": "Would you eat it?"},
-      "prompts": [
-        "a big striped green watermelon lying on bare golden desert sand among green vines, sand dunes in the background, slow camera push-in",
-        "a farmer in a cloth turban kneeling in a sandy field, unrolling a thin black drip irrigation pipe along a row of young watermelon plants",
-        "close-up of a black drip irrigation pipe on sand, a water drop falls from the emitter and darkens the sand at the base of a green watermelon plant",
-        "wide view of long straight rows of green watermelon vines on pale desert sand under a hot blue sky, heat haze, slow pan",
-        "aerial drone view slowly flying over a green watermelon farm with drip lines surrounded by empty desert sand",
-        "a knife cuts a ripe watermelon in half on a wooden board outdoors, bright red juicy flesh with black seeds is revealed, juice drips",
-        "a farmer in a cloth turban holds up a slice of red watermelon in a desert field and smiles at the camera, golden hour light"
-      ]
-    },
-    {
-      "id": "04-circle-farms",
-      "title": "Why Do Desert Farms Look Like Circles?",
-      "tags": ["center pivot irrigation", "circle farms", "desert farming", "desert agriculture", "farming", "agriculture", "drone"],
-      "description": "From the sky, some desert farms look like giant green circles. Here's why! 🟢\nA long sprinkler arm turns around a water pipe in the center, so crops only grow where it reaches.\n\nHave you seen these circles from a plane? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\n\n#shorts #desertfarming #centerpivot #agriculture #farming",
-      "lines": [
-        "Why do desert farms look like giant green circles?",
-        "From the ground, it's just one long metal arm on wheels.",
-        "It slowly turns around a water pipe in the center.",
-        "Water sprays down as it moves, round and round.",
-        "So crops only grow where the arm can reach, in a perfect circle.",
-        "The corners stay dry and empty sand.",
-        "Have you ever seen these circles from a plane? Tell me in the comments."
-      ],
-      "texts": {"0": "Green circles in the desert?", "2": "Center-pivot irrigation", "4": "A perfect circle", "6": "Seen them from a plane?"},
-      "prompts": [
-        "aerial drone view high above a desert with several perfectly round green crop circles surrounded by brown sand, slow descent",
-        "ground level view of a long metal center pivot irrigation arm on tall wheels standing in a green field in the desert",
-        "the center tower of a center pivot irrigation system with a thick water pipe in the middle of a green field, slow orbit",
-        "close-up of center pivot sprinkler nozzles spraying water down onto green crops, water droplets glittering in the sun",
-        "aerial drone view of one round green crop field with a pivot arm as its radius, bordered by dry desert sand",
-        "drone view of the dry sandy corner between two round green fields in the desert, slow pan",
-        "view from an airplane window looking down at many green circular farms in a brown desert"
-      ]
-    },
-    {
-      "id": "05-pomegranate",
-      "title": "What's Inside a Desert Pomegranate?",
-      "tags": ["pomegranate", "pomegranate harvest", "desert fruits", "desert farming", "farming", "agriculture", "harvesting"],
-      "description": "Pomegranate trees love hot, dry summers and need less water than many fruit trees. ❤️\nInside each fruit: hundreds of juicy red seeds.\n\nHave you tasted fresh pomegranate? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #pomegranate #harvesting #agriculture",
-      "lines": [
-        "This fruit loves hot, dry summers.",
-        "Pomegranate trees need less water than many fruit trees.",
-        "Farmers pick them when the skin turns deep red.",
-        "From the outside, it looks like a hard red ball.",
-        "But inside, there are hundreds of seeds, shining like rubies.",
-        "Each seed is full of sweet and tangy juice.",
-        "Have you tasted fresh pomegranate? Tell me in the comments."
-      ],
-      "texts": {"0": "Loves hot, dry summers", "4": "Hundreds of seeds", "6": "Have you tasted it?"},
-      "prompts": [
-        "ripe red pomegranates hanging on a small tree in a dry sunny orchard, leaves moving in a light wind",
-        "rows of small pomegranate trees in a dry sandy orchard under strong sun, slow dolly forward",
-        "a farmer's hand twists a ripe red pomegranate off a branch and places it in a woven basket",
-        "close-up of a woven basket full of shiny red pomegranates on dry ground, slow push-in",
-        "a knife cuts a pomegranate open on a wooden board, revealing glistening ruby red seeds",
-        "macro of hands breaking a pomegranate apart, juicy red seeds falling into a bowl",
-        "a farmer in a cloth turban holds a broken-open pomegranate toward the camera in the orchard, warm light"
-      ]
-    },
-    {
-      "id": "06-fig",
-      "title": "Fig Harvest From a Desert Tree",
-      "tags": ["fig harvest", "figs", "desert fruits", "desert farming", "dried figs", "agriculture", "harvesting"],
-      "description": "Fig trees handle heat and dry soil surprisingly well. 🌳\nRipe figs are picked by hand, and many are dried in the sun to last for months.\n\nFresh or dried, which do you like? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #figs #harvesting #agriculture",
-      "lines": [
-        "This tree keeps fruiting where many trees give up.",
-        "Fig trees handle heat and dry soil surprisingly well.",
-        "Farmers pick the figs by hand when they turn soft and purple.",
-        "They must be gentle, because ripe figs bruise easily.",
-        "Cut one open, and it's pink inside and full of tiny seeds.",
-        "Many are dried in the sun, so they last for months.",
-        "Fresh or dried, which do you like? Tell me in the comments."
-      ],
-      "texts": {"1": "Loves heat and dry soil", "3": "Handle with care", "5": "Sun-dried figs", "6": "Fresh or dried?"},
-      "prompts": [
-        "a green fig tree with large leaves standing in dry rocky desert soil under a bright sun, slow push-in",
-        "close-up of ripe purple figs hanging among big green fig leaves, light wind",
-        "a farmer's hand gently picks a soft purple fig from the branch",
-        "hands carefully placing ripe purple figs into a shallow woven tray",
-        "a knife cuts a purple fig in half, revealing pink flesh full of tiny seeds, macro",
-        "rows of figs drying on mats in the hot sun on a flat roof, slow pan",
-        "a farmer in a cloth turban holds a fresh fig and a dried fig toward the camera, warm light"
-      ]
-    },
-    {
-      "id": "07-melon",
-      "title": "Melon Harvest in the Desert 🍈",
-      "tags": ["melon harvest", "melon", "cantaloupe", "desert farming", "desert fruits", "agriculture", "harvesting"],
-      "description": "Rows of melons growing right on the hot sand. 🍈\nFarmers pick them by smell and color, then carry them out by hand.\n\nMelon or watermelon, which is your favorite? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #melon #harvesting #agriculture",
-      "lines": [
-        "Rows of melons, growing right on the hot sand.",
-        "Their big leaves shade the fruit from the burning sun.",
-        "Farmers check each one by its smell and its color.",
-        "Then they cut the stem and carry them out by hand.",
-        "Warm, sunny days help melons become sweet.",
-        "Slice one open, and it's orange, juicy and fragrant.",
-        "Melon or watermelon, which one is your favorite? Tell me in the comments."
-      ],
-      "texts": {"0": "Melons on hot sand", "2": "Ripe = sweet smell", "6": "Melon or watermelon?"},
-      "prompts": [
-        "rows of netted cantaloupe melons on green vines lying on golden desert sand, low angle, slow push-in",
-        "close-up of a melon resting in the shade of large green leaves on hot sand",
-        "a farmer in a cloth turban crouches and smells a ripe netted melon in a sandy field",
-        "a farmer cuts a melon stem with a small knife and lifts the melon into a basket",
-        "a farmer carries a basket of melons on his shoulder across a sunny sandy field",
-        "a knife slices a cantaloupe melon on a wooden board, juicy orange flesh revealed",
-        "a farmer holds a melon in one hand and a small watermelon in the other in a desert field, smiling"
-      ]
-    },
-    {
-      "id": "08-jojoba",
-      "title": "How Jojoba Oil Comes From a Desert Plant",
-      "tags": ["jojoba", "jojoba oil", "desert plants", "desert farming", "agriculture", "harvesting"],
-      "description": "Jojoba is a desert shrub that survives on very little water. 🌵\nIts seeds are pressed to make jojoba oil, used in many skin and hair products.\n\nDid you know this oil came from the desert? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #jojoba #desertplants #agriculture",
-      "lines": [
-        "This desert plant makes an oil you may have on your shelf.",
-        "It's called jojoba, and it grows in hot, dry deserts.",
-        "It can survive on very little water.",
-        "Farmers collect its small brown seeds by hand.",
-        "The seeds are pressed, and a golden liquid comes out.",
-        "Jojoba oil is used in many skin and hair products.",
-        "Did you know this oil came from the desert? Tell me in the comments."
-      ],
-      "texts": {"1": "Jojoba", "2": "Very little water", "4": "Pressed seeds", "5": "Skin & hair care"},
-      "prompts": [
-        "a small glass bottle of golden oil on a bathroom shelf, slow push-in, soft light",
-        "rows of grey-green jojoba shrubs growing in a dry sandy desert farm under a bright sun",
-        "close-up of a tough jojoba shrub in cracked dry desert soil, leaves moving in a hot wind",
-        "a farmer's hands pick small brown acorn-like seeds from a jojoba shrub into a cloth bag",
-        "a simple press squeezing brown seeds, golden oil slowly flowing out into a glass bowl",
-        "golden oil dripping from a dropper into a small glass bottle, macro, bright light",
-        "a farmer in a cloth turban holds a small bottle of golden oil in front of jojoba shrubs, smiling"
-      ]
-    },
-    {
-      "id": "09-sand-to-farm",
-      "title": "Before vs After: Turning Sand Into a Farm",
-      "tags": ["desert farming", "desert to farm", "desert agriculture", "before and after", "farming", "agriculture"],
-      "description": "From empty sand to green crops. 🌱\nFarmers flatten the dunes, lay water pipes, and wait for the first shoots.\n\nWould you farm in the desert? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #beforeandafter #agriculture #farming",
-      "lines": [
-        "This land was nothing but sand.",
-        "First, farmers flatten the dunes with tractors.",
-        "Then they lay water pipes along every row.",
-        "Soon, small green shoots start to appear.",
-        "A few months later, the same sand is full of crops.",
-        "With water and hard work, even a desert can be farmed.",
-        "Would you farm in the desert? Tell me in the comments."
-      ],
-      "texts": {"0": "Before: only sand", "4": "After: green crops", "6": "Would you farm here?"},
-      "prompts": [
-        "wide view of empty rolling sand dunes under a clear sky, wind blowing sand, slow pan",
-        "a tractor with a blade flattening sand dunes, dust rising in the sun",
-        "farm workers laying long black water pipes in straight lines across flat sand",
-        "macro of small green seedlings sprouting from wet sand next to a drip pipe",
-        "aerial drone view of lush green crop rows on flattened sand, desert dunes at the edges",
-        "a farmer in a cloth turban walks between tall green crop rows with desert dunes behind",
-        "a farmer kneels and lets sand run through his fingers next to green plants, golden hour"
-      ]
-    },
-    {
-      "id": "10-two-fruits",
-      "title": "Two Desert Fruits, Which Would You Eat?",
-      "tags": ["dates", "pomegranate", "desert fruits", "desert farming", "fruit", "agriculture"],
-      "description": "Two desert fruits: soft sweet dates, or juicy pomegranate? 🌴❤️\nComment 1 or 2 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #dates #pomegranate #desertfruits",
-      "lines": [
-        "Two desert fruits. Which one would you eat?",
-        "Number one: fresh dates, soft and sweet like caramel.",
-        "They grow in heavy bunches on tall palm trees.",
-        "Number two: pomegranate, full of juicy red seeds.",
-        "It grows on small, tough trees that handle the heat.",
-        "Both are loved across hot, dry countries.",
-        "Comment one or two, and tell me why!"
-      ],
-      "texts": {"0": "1 or 2?", "1": "1: Dates", "3": "2: Pomegranate", "6": "Comment 1 or 2"},
-      "prompts": [
-        "a plate of fresh golden dates next to a cut-open red pomegranate on a wooden table outdoors in the desert",
-        "macro of soft shiny brown dates, a hand picks one and breaks it open",
-        "low angle view of heavy golden date bunches hanging under the leaves of a tall date palm, sun flare",
-        "macro of a pomegranate broken open, glistening ruby red seeds",
-        "a small pomegranate tree with red fruits standing in a dry sunny orchard",
-        "a market stall with piles of dates and pomegranates, warm sunlight",
-        "a farmer in a cloth turban holds dates in one hand and a pomegranate in the other, smiling at the camera"
-      ]
-    }
-  ]
+ "_help": "One job = one Short. 7 lines (Kokoro voice) and 7 prompts (one AI clip per line, Wan on Kaggle). text = on-screen text for that line index (0-6). The daily workflow takes the first job whose id is not in state.json 'done'. format 'v2' = fast pace + word captions + loop ending (see desert_daily/STRATEGY.md).",
+ "style": "realistic documentary video, natural bright sunlight, handheld phone camera, sharp detail, real textures, no text",
+ "negative": "worst quality, low quality, blurry, jittery, distorted, deformed, watermark, text, logo, subtitles, cartoon, illustration, 3d render, extra limbs, bad hands, extra fingers, morphing, static image",
+ "jobs": [
+  {
+   "id": "11-clay-pots",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Farmers Bury Leaking Pots on Purpose",
+   "lines": [
+    "Why do farmers bury *clay pots* in the desert?",
+    "The clay has tiny pores.",
+    "Fill it with water, cover the top.",
+    "Water seeps out, right to the roots.",
+    "Dry soil pulls it faster. Wet soil, slower.",
+    "Almost nothing is lost to the sun.",
+    "Two thousand years old, and still the best trick."
+   ],
+   "prompts": [
+    "a farmer in a cloth turban lowers an unglazed round clay pot into a hole next to young green plants in dry sandy soil, slow push-in",
+    "macro close-up of the rough porous surface of an unglazed terracotta pot, warm sunlight",
+    "a farmer pours water from a metal can into the neck of a buried clay pot in a sandy garden, then puts a flat stone on top",
+    "cross-section view of soil showing a buried clay pot with dark moist soil spreading around it toward plant roots",
+    "close-up of dry cracked soil next to a buried clay pot neck, with dark damp soil in a ring around the pot",
+    "green vegetable plants growing in a circle around a buried clay pot in a sunny desert garden, heat haze",
+    "a farmer in a cloth turban kneels beside a row of buried clay pots among green plants, golden hour"
+   ],
+   "texts": {
+    "0": "Clay pots in sand?"
+   },
+   "cover_text": "Clay pots in sand?",
+   "description": "Unglazed clay pots (ollas) buried by plants let water seep slowly to the roots, so very little evaporates. The idea is described in Chinese farming texts over 2,000 years old.\n\nWould you try this in your garden? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Ancient Chinese agricultural text Fan Sheng-chih shu; University of Arizona Cooperative Extension on olla irrigation.\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "olla irrigation",
+    "clay pot irrigation",
+    "desert farming",
+    "water saving",
+    "gardening hack",
+    "farming"
+   ]
+  },
+  {
+   "id": "12-straw-squares",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Why China Covers Its Dunes in Straw",
+   "lines": [
+    "Why are these dunes covered in *straw squares*?",
+    "This is China's Tengger Desert.",
+    "Workers push straw into the sand, one meter apart.",
+    "Each square slows the wind.",
+    "So the sand stops moving.",
+    "Then shrubs grow inside and hold the dune.",
+    "Since the 1950s, it has guarded a railway."
+   ],
+   "prompts": [
+    "aerial drone view over golden sand dunes covered with a huge checkerboard grid of straw squares, slow forward flight",
+    "wide view of rolling yellow desert dunes under a pale blue sky, wind blowing sand",
+    "workers in hats press bundles of wheat straw into sand with flat shovels, forming a square, dust in the sun",
+    "low close-up of a straw square on a dune, wind blows sand that stops at the straw wall",
+    "a train passes along a railway at the edge of desert dunes covered with straw grid squares, wide shot",
+    "small green desert shrubs growing inside straw squares on a sand dune, slow pan",
+    "drone shot rising above endless straw checkerboard squares on dunes, green shrubs inside, golden hour"
+   ],
+   "texts": {
+    "0": "Straw squares?"
+   },
+   "cover_text": "Straw squares?",
+   "description": "In China's Tengger Desert, straw checkerboards slow the wind and stop dunes from moving. Since the 1950s they have helped protect the Baotou–Lanzhou railway near Shapotou, and shrubs planted inside hold the sand.\n\nHave you seen this before? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Shapotou Desert Research Station (Chinese Academy of Sciences); UNEP Global 500 Roll of Honour 1994 (Shapotou).\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "straw checkerboard",
+    "tengger desert",
+    "desert greening",
+    "sand dunes",
+    "china desert",
+    "desert farming"
+   ]
+  },
+  {
+   "id": "13-half-moons",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Why Farmers Dig Half Moons in the Desert",
+   "lines": [
+    "Why are farmers digging *half moons* in the desert?",
+    "In the Sahel, rain runs away fast.",
+    "So they dig curved pits across the slope.",
+    "The wall traps the rain.",
+    "Add manure, plant seeds.",
+    "Bare land turns green again.",
+    "From above: hundreds of half moons."
+   ],
+   "prompts": [
+    "aerial drone view of a dry brown hillside covered with hundreds of half-moon shaped earth pits in rows, slow pan",
+    "heavy rain falling on hard dry cracked ground, muddy water running quickly downhill",
+    "farmers in colorful clothes dig a half-moon shaped pit in hard dry soil with hoes, bright sun",
+    "rainwater pooling inside a half-moon earth pit while water flows around it, close view",
+    "a farmer drops dark manure and seeds into a half-moon pit with damp soil",
+    "green sorghum plants growing inside half-moon pits on dry land, slow dolly",
+    "drone rising over rows of green half-moon pits on brown dry land, golden hour"
+   ],
+   "texts": {
+    "0": "Half moons?"
+   },
+   "cover_text": "Half moons?",
+   "description": "In the Sahel (e.g. Niger, Burkina Faso), farmers dig half-moon pits (demi-lunes) that trap rain and soil, so crops and trees can grow on degraded land.\n\nWould this work where you live? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: FAO; World Resources Institute on Sahel land restoration; UNCCD.\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "half moon pits",
+    "demi lune",
+    "sahel",
+    "land restoration",
+    "desert farming",
+    "rainwater harvesting"
+   ]
+  },
+  {
+   "id": "14-ash-vines",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Grapes That Grow in Volcanic Ash",
+   "lines": [
+    "Why do grapes grow in *holes in black ash*?",
+    "This is Lanzarote, a dry volcanic island.",
+    "Farmers dig pits through the ash to the soil.",
+    "The ash helps hold moisture in.",
+    "A small stone wall blocks the wind.",
+    "Almost no rain, yet grapes grow.",
+    "One vine, one hole, one wall."
+   ],
+   "prompts": [
+    "wide view of a black volcanic landscape with many round pits, each holding one green grapevine and a small curved stone wall, slow push-in",
+    "aerial view of a dark volcanic island with black ash fields and green vines in pits, blue sky",
+    "a farmer in a straw hat digs a deep round pit in black volcanic gravel with a shovel",
+    "macro close-up of small black volcanic gravel with dew drops on it in early morning light",
+    "a low curved wall of black lava stones beside a green grapevine in a pit, wind moving the leaves",
+    "close-up of a bunch of green grapes hanging on a vine inside a black ash pit, sunlight",
+    "a farmer in a straw hat stands among vines in black ash pits holding a bunch of grapes, golden hour"
+   ],
+   "texts": {
+    "0": "Grapes in ash?"
+   },
+   "cover_text": "Grapes in ash?",
+   "description": "In La Geria on Lanzarote (Canary Islands), vines grow in pits dug through volcanic ash (picón), which helps hold moisture; small stone walls protect them from the trade winds.\n\nWould you taste wine from a volcano? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Lanzarote Cabildo / La Geria protected landscape; Canary Islands wine D.O. Lanzarote.\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "lanzarote",
+    "la geria",
+    "volcanic vineyard",
+    "grapes",
+    "desert farming",
+    "dry farming"
+   ]
+  },
+  {
+   "id": "15-qanat",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "This Ancient Tunnel Still Waters the Desert",
+   "lines": [
+    "How did deserts get water *with no pumps*?",
+    "A tunnel called a qanat.",
+    "It starts underground, at the groundwater.",
+    "Then slopes gently down for kilometers.",
+    "Gravity moves the water. No pump.",
+    "From above, just a line of holes.",
+    "Some in Iran still flow today."
+   ],
+   "prompts": [
+    "aerial drone view of a desert plain with a long straight line of round holes leading toward a green village, slow flight",
+    "inside a narrow hand-dug underground tunnel with clear water flowing along the floor, lamp light",
+    "brown desert hills with a dry valley, morning light, slow pan",
+    "a narrow stream of clear water flowing out of a tunnel mouth into a green field with date palms",
+    "close-up of clear water running in a small stone channel through a green orchard in the desert",
+    "looking down a round vertical shaft hole in the desert ground, rope and wooden frame at the top",
+    "a farmer in a cloth turban kneels at a stone channel and lets water run over his hand, green trees behind"
+   ],
+   "texts": {
+    "0": "No pumps?"
+   },
+   "cover_text": "No pumps?",
+   "description": "A qanat is a gently sloping underground tunnel that brings groundwater to the surface by gravity. The Persian Qanat is a UNESCO World Heritage Site, and some qanats in Iran are still in use.\n\nDid you know about qanats? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: UNESCO World Heritage: The Persian Qanat (2016).\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "qanat",
+    "karez",
+    "ancient engineering",
+    "irrigation",
+    "desert farming",
+    "iran"
+   ]
+  },
+  {
+   "id": "16-date-climb",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Why Date Farmers Climb Every Palm",
+   "lines": [
+    "Why do farmers *climb every date palm*?",
+    "Palms are male or female.",
+    "Only females grow dates.",
+    "Wind alone often isn't enough.",
+    "So farmers carry male flowers to the top.",
+    "They tie them into the female flowers.",
+    "No climb, fewer dates."
+   ],
+   "prompts": [
+    "a farmer in a cloth turban climbs a tall date palm trunk using a rope belt, low angle, blue sky",
+    "close-up of date palm flowers: creamy white male flower strands and pale yellow female flower stalks",
+    "rows of tall female date palms in a desert farm, a few different palms at the edge, slow pan",
+    "palm leaves moving in a dry desert wind, dust in the air, slow pan up",
+    "a farmer holds cut white male date palm flower strands in his hand at the top of a palm",
+    "a farmer at the top of a date palm ties a string around female flower stalks, close view",
+    "heavy bunches of golden dates hanging under palm leaves, low angle, sun flare"
+   ],
+   "texts": {
+    "0": "Climb every palm?"
+   },
+   "cover_text": "Climb every palm?",
+   "description": "Date palms are male or female, and only females bear fruit. Farmers usually hand-pollinate: they place male flower strands inside the female flowers to get a full crop.\n\nDid you know dates need a helper? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: FAO Date Palm Cultivation (Plant Production and Protection Paper 156).\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "date palm",
+    "date palm pollination",
+    "dates",
+    "date farming",
+    "desert farming",
+    "agriculture"
+   ]
+  },
+  {
+   "id": "17-fog-nets",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "They Drink Water Pulled From Fog",
+   "lines": [
+    "Can you catch *water from fog*?",
+    "On dry coastal mountains, fog rolls in.",
+    "People hang big mesh nets in its path.",
+    "Tiny droplets join into big drops.",
+    "They drip into a gutter and a pipe.",
+    "One net can fill hundreds of liters a day.",
+    "No rain needed. Only fog."
+   ],
+   "prompts": [
+    "large rectangular mesh fog nets on a dry mountain ridge with thick white fog blowing through them, slow push-in",
+    "thick white fog rolling over a dry rocky mountain near the ocean, timelapse feel",
+    "workers stretch a large black mesh net between two tall poles on a dry hilltop",
+    "macro close-up of a fine mesh net covered in tiny water droplets that merge into bigger drops",
+    "water drops running down a mesh into a plastic gutter, then into a pipe, close view",
+    "a woman fills a jug from a tap fed by a fog collection pipe in a dry village",
+    "wide shot of a row of fog nets on a dry mountain at sunset, fog drifting through"
+   ],
+   "texts": {
+    "0": "Water from fog?"
+   },
+   "cover_text": "Water from fog?",
+   "description": "Fog collectors are mesh nets that capture fog droplets, which drip into gutters and pipes. Projects in Morocco (Anti-Atlas) and Chile supply water to dry villages; yields depend on fog and net size.\n\nWould you drink fog water? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Dar Si Hmad fog-water project, Morocco; FogQuest; UN Momentum for Change.\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "fog nets",
+    "fog harvesting",
+    "water from air",
+    "desert water",
+    "desert farming",
+    "morocco"
+   ]
+  },
+  {
+   "id": "18-sand-dam",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "Why Build a Wall Across a Dry River?",
+   "lines": [
+    "Why build a wall across a *dry river*?",
+    "In Kenya, some rivers flow only after rain.",
+    "Villagers build a wall across the riverbed.",
+    "Floods drop sand behind it.",
+    "The sand holds water like a sponge.",
+    "Shaded by sand, it doesn't dry up.",
+    "Months later, the dry river still gives water."
+   ],
+   "prompts": [
+    "a low concrete wall across a wide dry sandy riverbed in a dry African landscape, slow push-in",
+    "a dry sandy riverbed with acacia trees on the banks under a hot sun, slow pan",
+    "villagers carrying stones and mixing concrete to build a wall across a sandy riverbed",
+    "a brown flood rushing over a low concrete wall in a river, carrying sand",
+    "close-up of wet sand with water seeping into a small hole dug by hand",
+    "a riverbed full of sand behind a concrete wall, green plants along the edges, dry hills behind",
+    "a woman fills a yellow jerrycan from a hand pump next to a dry sandy river, smiling"
+   ],
+   "texts": {
+    "0": "Wall on a dry river?"
+   },
+   "cover_text": "Wall on a dry river?",
+   "description": "A sand dam is a concrete wall across a seasonal river. Floods leave sand behind it, and water stored in the sand is shaded from evaporation, so communities can use it in the dry season.\n\nSmart or not? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Excellent Development (sand dams); FAO notes on sand-dam water harvesting in Kenya.\n\n#shorts #desertfarming #farming",
+   "tags": [
+    "sand dam",
+    "kenya",
+    "water harvesting",
+    "dry river",
+    "desert farming",
+    "farming"
+   ]
+  },
+  {
+   "id": "03-watermelon",
+   "title": "How Is Watermelon Growing in Pure Sand? 🍉",
+   "tags": [
+    "watermelon",
+    "watermelon farming",
+    "drip irrigation",
+    "desert farming",
+    "farming in sand",
+    "agriculture",
+    "harvesting"
+   ],
+   "description": "Watermelons growing in pure desert sand, watered drop by drop. 🍉\nDrip irrigation puts water right at the roots, so far less is lost to the sun.\n\nWould you eat a desert watermelon? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\n\n#shorts #desertfarming #watermelon #dripirrigation #agriculture",
+   "lines": [
+    "How can a watermelon grow in pure sand?",
+    "Farmers lay thin black pipes along every row.",
+    "Each pipe drips water right at the roots, drop by drop.",
+    "Almost nothing is lost to the hot desert sun.",
+    "Drip irrigation can use far less water than flooding a field.",
+    "And when the knife goes in, it's red, sweet and full of juice.",
+    "Would you eat a watermelon grown in the desert? Tell me in the comments."
+   ],
+   "texts": {
+    "0": "Watermelon in pure sand?",
+    "2": "Drip irrigation",
+    "4": "Far less water",
+    "6": "Would you eat it?"
+   },
+   "prompts": [
+    "a big striped green watermelon lying on bare golden desert sand among green vines, sand dunes in the background, slow camera push-in",
+    "a farmer in a cloth turban kneeling in a sandy field, unrolling a thin black drip irrigation pipe along a row of young watermelon plants",
+    "close-up of a black drip irrigation pipe on sand, a water drop falls from the emitter and darkens the sand at the base of a green watermelon plant",
+    "wide view of long straight rows of green watermelon vines on pale desert sand under a hot blue sky, heat haze, slow pan",
+    "aerial drone view slowly flying over a green watermelon farm with drip lines surrounded by empty desert sand",
+    "a knife cuts a ripe watermelon in half on a wooden board outdoors, bright red juicy flesh with black seeds is revealed, juice drips",
+    "a farmer in a cloth turban holds up a slice of red watermelon in a desert field and smiles at the camera, golden hour light"
+   ]
+  },
+  {
+   "id": "04-circle-farms",
+   "title": "Why Do Desert Farms Look Like Circles?",
+   "tags": [
+    "center pivot irrigation",
+    "circle farms",
+    "desert farming",
+    "desert agriculture",
+    "farming",
+    "agriculture",
+    "drone"
+   ],
+   "description": "From the sky, some desert farms look like giant green circles. Here's why! 🟢\nA long sprinkler arm turns around a water pipe in the center, so crops only grow where it reaches.\n\nHave you seen these circles from a plane? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\n\n#shorts #desertfarming #centerpivot #agriculture #farming",
+   "lines": [
+    "Why do desert farms look like giant green circles?",
+    "From the ground, it's just one long metal arm on wheels.",
+    "It slowly turns around a water pipe in the center.",
+    "Water sprays down as it moves, round and round.",
+    "So crops only grow where the arm can reach, in a perfect circle.",
+    "The corners stay dry and empty sand.",
+    "Have you ever seen these circles from a plane? Tell me in the comments."
+   ],
+   "texts": {
+    "0": "Green circles in the desert?",
+    "2": "Center-pivot irrigation",
+    "4": "A perfect circle",
+    "6": "Seen them from a plane?"
+   },
+   "prompts": [
+    "aerial drone view high above a desert with several perfectly round green crop circles surrounded by brown sand, slow descent",
+    "ground level view of a long metal center pivot irrigation arm on tall wheels standing in a green field in the desert",
+    "the center tower of a center pivot irrigation system with a thick water pipe in the middle of a green field, slow orbit",
+    "close-up of center pivot sprinkler nozzles spraying water down onto green crops, water droplets glittering in the sun",
+    "aerial drone view of one round green crop field with a pivot arm as its radius, bordered by dry desert sand",
+    "drone view of the dry sandy corner between two round green fields in the desert, slow pan",
+    "view from an airplane window looking down at many green circular farms in a brown desert"
+   ]
+  },
+  {
+   "id": "05-pomegranate",
+   "title": "What's Inside a Desert Pomegranate?",
+   "tags": [
+    "pomegranate",
+    "pomegranate harvest",
+    "desert fruits",
+    "desert farming",
+    "farming",
+    "agriculture",
+    "harvesting"
+   ],
+   "description": "Pomegranate trees love hot, dry summers and need less water than many fruit trees. ❤️\nInside each fruit: hundreds of juicy red seeds.\n\nHave you tasted fresh pomegranate? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #pomegranate #harvesting #agriculture",
+   "lines": [
+    "This fruit loves hot, dry summers.",
+    "Pomegranate trees need less water than many fruit trees.",
+    "Farmers pick them when the skin turns deep red.",
+    "From the outside, it looks like a hard red ball.",
+    "But inside, there are hundreds of seeds, shining like rubies.",
+    "Each seed is full of sweet and tangy juice.",
+    "Have you tasted fresh pomegranate? Tell me in the comments."
+   ],
+   "texts": {
+    "0": "Loves hot, dry summers",
+    "4": "Hundreds of seeds",
+    "6": "Have you tasted it?"
+   },
+   "prompts": [
+    "ripe red pomegranates hanging on a small tree in a dry sunny orchard, leaves moving in a light wind",
+    "rows of small pomegranate trees in a dry sandy orchard under strong sun, slow dolly forward",
+    "a farmer's hand twists a ripe red pomegranate off a branch and places it in a woven basket",
+    "close-up of a woven basket full of shiny red pomegranates on dry ground, slow push-in",
+    "a knife cuts a pomegranate open on a wooden board, revealing glistening ruby red seeds",
+    "macro of hands breaking a pomegranate apart, juicy red seeds falling into a bowl",
+    "a farmer in a cloth turban holds a broken-open pomegranate toward the camera in the orchard, warm light"
+   ]
+  },
+  {
+   "id": "06-fig",
+   "title": "Fig Harvest From a Desert Tree",
+   "tags": [
+    "fig harvest",
+    "figs",
+    "desert fruits",
+    "desert farming",
+    "dried figs",
+    "agriculture",
+    "harvesting"
+   ],
+   "description": "Fig trees handle heat and dry soil surprisingly well. 🌳\nRipe figs are picked by hand, and many are dried in the sun to last for months.\n\nFresh or dried, which do you like? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #figs #harvesting #agriculture",
+   "lines": [
+    "This tree keeps fruiting where many trees give up.",
+    "Fig trees handle heat and dry soil surprisingly well.",
+    "Farmers pick the figs by hand when they turn soft and purple.",
+    "They must be gentle, because ripe figs bruise easily.",
+    "Cut one open, and it's pink inside and full of tiny seeds.",
+    "Many are dried in the sun, so they last for months.",
+    "Fresh or dried, which do you like? Tell me in the comments."
+   ],
+   "texts": {
+    "1": "Loves heat and dry soil",
+    "3": "Handle with care",
+    "5": "Sun-dried figs",
+    "6": "Fresh or dried?"
+   },
+   "prompts": [
+    "a green fig tree with large leaves standing in dry rocky desert soil under a bright sun, slow push-in",
+    "close-up of ripe purple figs hanging among big green fig leaves, light wind",
+    "a farmer's hand gently picks a soft purple fig from the branch",
+    "hands carefully placing ripe purple figs into a shallow woven tray",
+    "a knife cuts a purple fig in half, revealing pink flesh full of tiny seeds, macro",
+    "rows of figs drying on mats in the hot sun on a flat roof, slow pan",
+    "a farmer in a cloth turban holds a fresh fig and a dried fig toward the camera, warm light"
+   ]
+  },
+  {
+   "id": "07-melon",
+   "title": "Melon Harvest in the Desert 🍈",
+   "tags": [
+    "melon harvest",
+    "melon",
+    "cantaloupe",
+    "desert farming",
+    "desert fruits",
+    "agriculture",
+    "harvesting"
+   ],
+   "description": "Rows of melons growing right on the hot sand. 🍈\nFarmers pick them by smell and color, then carry them out by hand.\n\nMelon or watermelon, which is your favorite? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #melon #harvesting #agriculture",
+   "lines": [
+    "Rows of melons, growing right on the hot sand.",
+    "Their big leaves shade the fruit from the burning sun.",
+    "Farmers check each one by its smell and its color.",
+    "Then they cut the stem and carry them out by hand.",
+    "Warm, sunny days help melons become sweet.",
+    "Slice one open, and it's orange, juicy and fragrant.",
+    "Melon or watermelon, which one is your favorite? Tell me in the comments."
+   ],
+   "texts": {
+    "0": "Melons on hot sand",
+    "2": "Ripe = sweet smell",
+    "6": "Melon or watermelon?"
+   },
+   "prompts": [
+    "rows of netted cantaloupe melons on green vines lying on golden desert sand, low angle, slow push-in",
+    "close-up of a melon resting in the shade of large green leaves on hot sand",
+    "a farmer in a cloth turban crouches and smells a ripe netted melon in a sandy field",
+    "a farmer cuts a melon stem with a small knife and lifts the melon into a basket",
+    "a farmer carries a basket of melons on his shoulder across a sunny sandy field",
+    "a knife slices a cantaloupe melon on a wooden board, juicy orange flesh revealed",
+    "a farmer holds a melon in one hand and a small watermelon in the other in a desert field, smiling"
+   ]
+  },
+  {
+   "id": "08-jojoba",
+   "title": "How Jojoba Oil Comes From a Desert Plant",
+   "tags": [
+    "jojoba",
+    "jojoba oil",
+    "desert plants",
+    "desert farming",
+    "agriculture",
+    "harvesting"
+   ],
+   "description": "Jojoba is a desert shrub that survives on very little water. 🌵\nIts seeds are pressed to make jojoba oil, used in many skin and hair products.\n\nDid you know this oil came from the desert? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #jojoba #desertplants #agriculture",
+   "lines": [
+    "This desert plant makes an oil you may have on your shelf.",
+    "It's called jojoba, and it grows in hot, dry deserts.",
+    "It can survive on very little water.",
+    "Farmers collect its small brown seeds by hand.",
+    "The seeds are pressed, and a golden liquid comes out.",
+    "Jojoba oil is used in many skin and hair products.",
+    "Did you know this oil came from the desert? Tell me in the comments."
+   ],
+   "texts": {
+    "1": "Jojoba",
+    "2": "Very little water",
+    "4": "Pressed seeds",
+    "5": "Skin & hair care"
+   },
+   "prompts": [
+    "a small glass bottle of golden oil on a bathroom shelf, slow push-in, soft light",
+    "rows of grey-green jojoba shrubs growing in a dry sandy desert farm under a bright sun",
+    "close-up of a tough jojoba shrub in cracked dry desert soil, leaves moving in a hot wind",
+    "a farmer's hands pick small brown acorn-like seeds from a jojoba shrub into a cloth bag",
+    "a simple press squeezing brown seeds, golden oil slowly flowing out into a glass bowl",
+    "golden oil dripping from a dropper into a small glass bottle, macro, bright light",
+    "a farmer in a cloth turban holds a small bottle of golden oil in front of jojoba shrubs, smiling"
+   ]
+  },
+  {
+   "id": "09-sand-to-farm",
+   "title": "Before vs After: Turning Sand Into a Farm",
+   "tags": [
+    "desert farming",
+    "desert to farm",
+    "desert agriculture",
+    "before and after",
+    "farming",
+    "agriculture"
+   ],
+   "description": "From empty sand to green crops. 🌱\nFarmers flatten the dunes, lay water pipes, and wait for the first shoots.\n\nWould you farm in the desert? Comment below 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #beforeandafter #agriculture #farming",
+   "lines": [
+    "This land was nothing but sand.",
+    "First, farmers flatten the dunes with tractors.",
+    "Then they lay water pipes along every row.",
+    "Soon, small green shoots start to appear.",
+    "A few months later, the same sand is full of crops.",
+    "With water and hard work, even a desert can be farmed.",
+    "Would you farm in the desert? Tell me in the comments."
+   ],
+   "texts": {
+    "0": "Before: only sand",
+    "4": "After: green crops",
+    "6": "Would you farm here?"
+   },
+   "prompts": [
+    "wide view of empty rolling sand dunes under a clear sky, wind blowing sand, slow pan",
+    "a tractor with a blade flattening sand dunes, dust rising in the sun",
+    "farm workers laying long black water pipes in straight lines across flat sand",
+    "macro of small green seedlings sprouting from wet sand next to a drip pipe",
+    "aerial drone view of lush green crop rows on flattened sand, desert dunes at the edges",
+    "a farmer in a cloth turban walks between tall green crop rows with desert dunes behind",
+    "a farmer kneels and lets sand run through his fingers next to green plants, golden hour"
+   ]
+  },
+  {
+   "id": "10-two-fruits",
+   "title": "Two Desert Fruits, Which Would You Eat?",
+   "tags": [
+    "dates",
+    "pomegranate",
+    "desert fruits",
+    "desert farming",
+    "fruit",
+    "agriculture"
+   ],
+   "description": "Two desert fruits: soft sweet dates, or juicy pomegranate? 🌴❤️\nComment 1 or 2 👇\n\nVisuals are AI-generated. Voice: Kokoro TTS.\n\n#shorts #desertfarming #dates #pomegranate #desertfruits",
+   "lines": [
+    "Two desert fruits. Which one would you eat?",
+    "Number one: fresh dates, soft and sweet like caramel.",
+    "They grow in heavy bunches on tall palm trees.",
+    "Number two: pomegranate, full of juicy red seeds.",
+    "It grows on small, tough trees that handle the heat.",
+    "Both are loved across hot, dry countries.",
+    "Comment one or two, and tell me why!"
+   ],
+   "texts": {
+    "0": "1 or 2?",
+    "1": "1: Dates",
+    "3": "2: Pomegranate",
+    "6": "Comment 1 or 2"
+   },
+   "prompts": [
+    "a plate of fresh golden dates next to a cut-open red pomegranate on a wooden table outdoors in the desert",
+    "macro of soft shiny brown dates, a hand picks one and breaks it open",
+    "low angle view of heavy golden date bunches hanging under the leaves of a tall date palm, sun flare",
+    "macro of a pomegranate broken open, glistening ruby red seeds",
+    "a small pomegranate tree with red fruits standing in a dry sunny orchard",
+    "a market stall with piles of dates and pomegranates, warm sunlight",
+    "a farmer in a cloth turban holds dates in one hand and a pomegranate in the other, smiling at the camera"
+   ]
+  }
+ ]
 }

@@ -204,6 +204,17 @@ def short_headline(text, out, W=1080, H=1920):
     im.save(out)
 
 
+def short_caption(text, out, W=1080, H=1920, y_center=1180):
+    """Big spoken-word caption chunk for a Short (white caps, black outline; *key* words yellow)."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    words = text.upper().split()
+    plain = ' '.join(w.strip('*') for w in words)
+    f = fit(d, plain, ANTON, 108, W - 140)
+    lw, lh, top = tw(d, plain, f)
+    draw_words(d, (W - lw) / 2, y_center - lh / 2 - top, words, f, stroke=9)
+    im.save(out)
+
+
 def short_cover(bg, headline, out, W=1080, H=1920, tag=DESK):
     """9:16 cover / thumbnail for a Short: photo + red tag + big navy headline band + brand strip."""
     im = ImageOps.fit(Image.open(bg).convert('RGB'), (W, H), Image.LANCZOS)

@@ -162,13 +162,17 @@ def cmd_build(clip_dir, out):
     k = Kokoro(*kokoro_paths())
     lines = []
     for i, t in enumerate(j['lines']):
-        a, sr = k.create(t, voice=j.get('voice', 'am_michael'), speed=0.95, lang='en-us')
+        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', 'am_michael'), speed=j.get('speed', 0.95), lang='en-us')
         p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
     font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
     # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
+    fast = j.get('format') == 'v2'
     segs, t = [], 0.0
     for i, (p, d) in enumerate(lines):
-        seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
+        if fast:   # v2: tight pace, no pause at the end so the Short loops into its first line
+            seg = max(2.4, d + 0.3)
+        else:
+            seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
         segs.append((t, seg)); t += seg
     total = t
     inputs, vf = [], []
@@ -183,7 +187,7 @@ def cmd_build(clip_dir, out):
     # news-desk look (desert_daily/newslook.py): always-on frame + a headline band for each on-screen text
     import newslook
     fr = os.path.join(tmp, 'sframe.png'); newslook.short_frame(fr, W, H)
-    ov, last, extra = [], 'vc', ['-i', fr]
+    ov, last, extra, caps = [], 'vc', ['-i', fr], []
     ov.append(f'[{last}][{n}:v]overlay[o0]'); last = 'o0'
     for m, (idx, txt) in enumerate(sorted(j.get('texts', {}).items(), key=lambda kv: int(kv[0]))):
         s, seg = segs[int(idx)]
@@ -193,14 +197,46 @@ def cmd_build(clip_dir, out):
         ov.append(f"[{n + 1 + m}:v]format=rgba,fade=t=in:st={a0:.2f}:d=0.3:alpha=1,"
                   f"fade=t=out:st={a1 - 0.3:.2f}:d=0.3:alpha=1[h{m}];[{last}][h{m}]overlay=eof_action=pass[o{m + 1}]")
         last = f'o{m + 1}'
+    if fast:   # word-chunk captions, 2-3 words at a time, timed across each spoken line
+        ci = n + 1 + len(j.get('texts', {}))
+        for i, (p, d) in enumerate(lines):
+            ws = j['lines'][i].split(); chunks = []
+            while ws:
+                take = 3 if len(ws) > 4 else len(ws) if len(ws) <= 3 else 2
+                chunks.append(' '.join(ws[:take])); ws = ws[take:]
+            t0 = segs[i][0] + 0.3; nw = sum(len(c.split()) for c in chunks)
+            for c in chunks:
+                cl = d * len(c.split()) / nw
+                cp = os.path.join(tmp, f'cap{i}_{len(caps)}.png'); newslook.short_caption(c, cp, W, H)
+                caps.append((cp, t0, t0 + cl)); t0 += cl
+        for m, (cp, a0, a1) in enumerate(caps):
+            extra += ['-loop', '1', '-t', f'{total:.2f}', '-i', cp]
+            ov_c = f"[{last}][{ci + m}:v]overlay=enable='between(t,{a0:.2f},{a1:.2f})':eof_action=pass[c{m}]"
+            ov.append(ov_c); last = f'c{m}'
     vf.append(';'.join(ov) + f';[{last}]format=yuv420p[v]')
     inputs += extra
-    na = n + 1 + len(j.get('texts', {}))          # first voice input
+    na = n + 1 + len(j.get('texts', {})) + len(caps)   # first voice input
     ai = []
     for i, (p, d) in enumerate(lines):
         inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
         ai.append(f'[{na + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
     ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
+    mus = short_music(j, total, tmp) if fast else None
+    if mus:   # v2: light music bed, ~18-20 dB under the voice, ducked further while the voice speaks
+        inputs += ['-i', mus]; mi = na + n
+        save(os.path.join(WORK, 'job.json'), j)          # keeps music_credit for `ready`
+        ai.append('[vo]asplit=2[vo1][key]')
+        ai.append(f'[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,highpass=f=60,loudnorm=I=-16:TP=-2,'
+                  f'volume=0.13,afade=t=in:d=0.3,afade=t=out:st={total - 1.0:.2f}:d=1.0[m0]')
+        ai.append('[m0][key]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350:makeup=1[mus]')
+        ai.append('[vo1][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
+                  'aformat=channel_layouts=stereo[a]')
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error'] + inputs +
+            ['-filter_complex', ';'.join(vf + ai), '-map', '[v]', '-map', '[a]', '-t', f'{total:.2f}',
+             '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
+             '-movflags', '+faststart', out])
+        print(f'built {out} ({total:.1f}s, music)')
+        return
     ai.append(f"anoisesrc=color=brown:amplitude=0.6:duration={total:.2f}:sample_rate=44100,lowpass=f=500,highpass=f=60,"
               f"volume='0.07+0.03*sin(2*PI*t/6)':eval=frame,afade=t=in:d=1.2,afade=t=out:st={total - 1.2:.2f}:d=1.2[wind]")
     ai.append('[vo][wind]amix=inputs=2:duration=shortest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
@@ -210,6 +246,32 @@ def cmd_build(clip_dir, out):
          '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
          '-movflags', '+faststart', out])
     print(f'built {out} ({total:.1f}s)')
+
+
+SHORT_TRACKS = ['Inspired', 'Wholesome', 'Ascending the Vale', 'Clean Soul', 'Floating Cities']
+KM_URL = 'https://incompetech.com/music/royalty-free/mp3-royaltyfree/'
+KM_CREDIT = ('"{t}" Kevin MacLeod (incompetech.com)\n'
+             'Licensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/')
+
+
+def short_music(j, seconds, tmp):
+    """One Kevin MacLeod track (CC BY 4.0) for a Short; credit saved in the job. None if it can't be fetched."""
+    import urllib.parse, urllib.request
+    tracks = j.get('music_tracks') or SHORT_TRACKS
+    t = tracks[sum(map(ord, j['id'])) % len(tracks)]
+    cache = os.path.join(WORK, 'music'); os.makedirs(cache, exist_ok=True)
+    f = os.path.join(cache, t.replace(' ', '_') + '.mp3')
+    try:
+        if not os.path.exists(f):
+            urllib.request.urlretrieve(KM_URL + urllib.parse.quote(t) + '.mp3', f)
+        if dur(f) < seconds:
+            raise ValueError('track too short')
+    except Exception as e:  # noqa: BLE001
+        print(f'music download failed for {t}: {e} (wind bed instead)', flush=True)
+        return None
+    j['music_credit'] = KM_CREDIT.format(t=t)
+    print('music:', t, flush=True)
+    return f
 
 
 # ------------------------------------------------------------------ ready / done
@@ -230,7 +292,8 @@ def cmd_ready(video, date, clip_dir=None):
     if clip_dir:
         cmd_cover(clip_dir, os.path.join(folder, 'thumbnail.jpg'))
     save(os.path.join(folder, 'info.json'), {
-        'channel': 'desertcropsworld', 'title': j['title'], 'description': j['description'],
+        'channel': 'desertcropsworld', 'title': j['title'],
+        'description': j['description'] + ('\n\nMusic:\n' + j['music_credit'] if j.get('music_credit') else ''),
         'tags': j['tags'], 'ai_disclosure': True,
         'publish_at': publish_time(date)})          # 8 PM Pakistan time; stays private until then
     print(f'ready/desert-{j["id"]}')
