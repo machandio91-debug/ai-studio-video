@@ -81,6 +81,7 @@ Long:
 - Falling Into the Mariana Trench, Every 1,000 Metres ✅
 - What If Earth Shrank Every Day? ✅
 - What If the Moon Fell Toward Earth and Couldn't Stop? (every 10,000 km) ✅
+- What If the Moon Came 20x Closer? (Short teaser, 18 Dec) ✅
 - You Fell Into Jupiter's Great Red Spot. Every 100 km
 - What If Earth Lost Its Atmosphere One Layer at a Time?
 
