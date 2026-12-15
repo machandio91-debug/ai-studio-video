@@ -10,6 +10,10 @@ on:
         type: choice
         options: [YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE, YT_REFRESH_TOKEN_DESERTCROPSWORLD]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
+      check_only:
+        description: 'Only show the video status (change nothing)'
+        type: boolean
+        default: false
 jobs:
   unschedule:
     runs-on: ubuntu-latest
@@ -21,4 +25,4 @@ jobs:
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
-        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}"
+        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" ${{ inputs.check_only && 'check' || '' }}
