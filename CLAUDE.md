@@ -36,6 +36,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
+- **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change. Ask the user to OK the topic before rendering.
 - **Remotion first (all chats):** for every NEW hand-made video, short, intro, thumbnail animation or motion graphic, build it in `remotion/`
   (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
   In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
