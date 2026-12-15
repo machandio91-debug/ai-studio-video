@@ -108,6 +108,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 7 | Tallest mountains | Height gauge (altimeter) + live foot counters: pahar zameen se uthte hain, Mauna Kea pani mein doobta hai, jet 35,000 ft par guzarta hai, phir sky zoom-out | Sunset sky (purple → orange, upar taare) | Mars ka pahar jet ki line se do guna upar |
 | 8 | Tallest trees | 🌑 Shadow reveal: 4 kaale saaye ("?"), ek ek neon sign ki tarah neeche se upar jalta hai + live foot counter, floor par reflection | Neon sign on dark brick wall | Aakhri saaya ek darakht: Hyperion ~380 ft, Liberty se +75 ft |
 | 40 | Ball drop on 6 worlds | 🧪 Simulation test: 6 sheeshe ki drop tubes, sab balls ek saath girti hain, slow-mo + real-time clock, impact + rank medals | Deep space navy, har tube apne planet ke rang mein | Neptune, Earth se pehle girta hai; Pluto 6x dheema |
+| 42 | 100 m race at top speed (Part 2) | 🏁 Top-down 6 vertical dirt lanes, live lane timers, medals + mph at finish, phir TIME SKIP (khud bana clock dial ghoomta hai, din → raat → din) jab snail chalta hai. Model (2i): "Could X outrun Y?" / "fastest breeds, #1 faster than you think" speed-race Shorts, 1.4M–3.9M views, 1K–108K-sub channels | Savanna dirt track (ret rang, sookhi ghaas) | House cat fastest human ko harati hai; snail ~10 ghante |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -251,6 +252,7 @@ Har subah video banane se PEHLE (daily task step 1b), ~7 vidIQ credits/din (sirf
 Daily check log:
 | Date | Kal ki video views | Channel avg | Niche gate | Aaj ka model | Note |
 |---|---|---|---|---|---|
+| 15 Dec 2026 | 19 (Snake, ~10 ghante) | ~2–46 (sirf Stars 1,204 + Fastest 1,198 upar) | ✅ pass (comparison race, finance/Why/voice nahi, bullet hataya, numbers sourced, visual naya) | Speed race: "Could X outrun Y?" (1.4M, 1.1K subs) + "fastest breeds #1" (3.9M, 108K subs) | Pehli daily check. Abhi 3 lagatar <50 wala rule lagu nahi (naya format 18 Dec se shuru) |
 
 ## 3. Schedule
 
@@ -293,7 +295,7 @@ Daily check log:
 | 48 | 🚀 What if your speed doubled every second? kab cheetah, jet, sound, escape velocity, light? (2i model: doubling) | 🔥🔥 Idea (2i), hisaab khud verify, 15–25 s |
 | 49 | 🐜 1 ant vs 1,000 vs 1 million...: kitni cheentiyan = 1 haathi (weight)? (2i model: 1 vs 1000) | 🔥🔥 Idea (2i), weights "~" |
 | 41 | ⭐ Part 2 of #1: Earth vs the biggest stars, sky view: agar ye stars hamare Sun ki jagah hon | 🔥 Idea (best video ka part 2). Radii NASA/Wikipedia, "~" |
-| 42 | 🏁 Part 2 of #2: 100 m race, snail → human → horse → cheetah → falcon dive → bullet | 🔥🔥 AGLA (2i: race format 1M+ le raha hai), koi asli insaan ka naam nahi |
+| 42 | 🏁 Part 2 of #2: 100 m race at top speed: snail, human, house cat, horse, cheetah, falcon dive | ✅ Video bani (15 Dec subah), upload **19 Dec** 10 PM PKT: https://studio.youtube.com/video/eGcMvBPhoD0/edit. `tools/ss_race2.py` (19.7 s, voice nahi). Bullet hata diya (weapon = risk), house cat daali (twist) |
 | 43 | 🍚 1 grain of rice doubled on each chessboard square: kab Everest se bara? | 🔥 Idea (doubling test), hisaab khud verify |
 | 44 | 🦖 Prehistoric sea giants size race (tiny → megalodon ~ → blue whale) | 🔥 Idea, disputed sizes "~ est." |
 | 45 | 🦘 Jump height on every planet (same jump as on Earth) | 🔥 Idea, gravity NASA |
@@ -348,6 +350,7 @@ Daily check log:
 
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
+**#42 Race at top speed** (100 m, constant top speed): Falcon dive 389 km/h = 242 mph (Wikipedia/National Geographic) → 0.93 s; Cheetah ~100 km/h = 62 mph (Wikipedia 93–104) → 3.60 s; Racehorse 70.8 km/h = 44 mph (Guinness, Winning Brew) → 5.08 s; House cat ~48 km/h = ~30 mph (pet/vet sites, informal, isi liye "~") → 7.50 s; Fastest human 44.72 km/h = 27.8 mph (Wikipedia "Footspeed", peak) → 8.05 s; Record snail 13 in (33 cm) in 2 min (Guinness 1995, "Archie"; kuch sources 2:20 kehte hain) = 0.00275 m/s → 36,342 s ≈ 10.1 h ("~10 hours"). Description mein note: sab top speed par, falcon sirf dive mein.
 **#2 Fastest animals** (km/h): Human 44.7 (Usain Bolt peak, Berlin 2009, Wikipedia "Footspeed"), Horse 70.8 (Guinness: Winning Brew, 2008), Greyhound ~72 (Britannica ~45 mph), Pronghorn ~88 (~55 mph, Britannica/Wikipedia), Cheetah ~100 (measured 93–104 km/h, Wikipedia), Peregrine falcon dive ~389 (Wikipedia/National Geographic). Falcon/cheetah = 3.9 ("almost 4x"), falcon/human = 8.7 ("almost 9x"). Sailfish jaan boojh kar nahi liya (speed disputed). Note: video mein falcon ke liye 🦅 emoji hai, jo asal mein eagle hai.
 
 **#3 Ocean depth** (m | ft): Recreational scuba limit 40 m | 130 ft (PADI). Sunlight zone ends 200 m | 656 ft (NOAA). Deepest scuba dive record 332 m | 1,090 ft (Guinness, 2014). Midnight zone/total darkness 1,000 m | 3,281 ft (NOAA). Sperm whale dives ~2,250 m | ~7,400 ft (Wikipedia). Average ocean depth ~3,700 m | ~12,100 ft (NOAA). Titanic wreck ~3,800 m | ~12,500 ft (NOAA). Challenger Deep ~10,935 m | ~35,876 ft (NOAA; estimates 10,902–10,994 m). Everest 8,849 m | 29,032 ft, so ~2,086 m (1.3 mi) to spare.
@@ -404,6 +407,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 | 15 Dec 2026 (check) | Check run: purani voice versions azgxPA7rkDE + UilTe4eQXkI DELETED ✅ (duplicate nahi). Channel: 10 public Shorts (Stars, Fastest, Ocean, Buildings, Biggest animal, Lifespan, Wings, Elephant, Giraffe, Snake), 5 private scheduled (15 Planets nv QvgXXW7LPq4, 16 Mountains nv 158JvqI7DcU, 17 Trees onq1AvB8kjs, 18 Ball drop 2MBERhyrOFE). Finance/Eyes/Strongest/3hXgPpGipMA sab deleted. vidIQ: 0 subs, 2,526 views (Stars 1,204 + Fastest 1,198, baaqi 2–46). YPP abhi door: 500 subs + 3M Shorts views/90 din chahiye. |
 | 15 Dec 2026 (owner setup) | Owner ne confirm kiya: "Saare setup ok hai" → Earn "Get notified", channel description (finance lafz hata diye), country, 2-Step Verification, strikes check: sab done (owner ke mutabiq). Ab sirf growth: 500 subs + 3M Shorts views/90 din. |
 | 15 Dec 2026 (owner) | Owner: "Poll wala setup rahne do filhal" → daily task mein poll images + community post BAND (jab tak owner dobara na kahe). |
+| 15 Dec 2026 (subah auto) | #42 Race (top speed, 6 lanes, cat > human, snail ~10 h) → upload **19 Dec** 10 PM PKT eGcMvBPhoD0 (verified channel, DONE). vidIQ 10 credits (channel check + outliers). Poll nahi (band). |
 | 9 Dec 2026 | Owner: news channel jaisa thumbnail + template har video mein (apna). `tools/ss_news.py` banaya (bar + ticker + thumbnail), section 2e. Subah wala task update |
 | 9 Dec 2026 | Finance long video phir ScaleScope par upload hui (3hXgPpGipMA, owner ne delete ki). Wajah: 3 Dec ko Desert Crops wale commit bbf4856 ne `scalescope.enabled` ghalti se true kar diya tha. Owner ne main par dobara false kiya (5c94ca9). **Koi bhi chat main par channels.json badle to scalescope false hi rehna chahiye** |
 | 9 Dec 2026 (subah, auto-run) | #30 Tallest animals Short bani: naya format elevator + blueprint (2d rule ke mutabiq). Upload 11 Dec, 10 PM PKT scheduled. Poll: Ostrich / African Elephant / Giraffe (ostrich ki image khud banai, Fluent mein nahi) |
