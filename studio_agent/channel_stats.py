@@ -9,7 +9,7 @@ channel's usual video (median views/hour of the last uploads). Writes research/s
   python studio_agent/channel_stats.py --channel scalescope
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_* (from channels.json token_secret).
 """
-import argparse, json, os, statistics, sys
+import argparse, json, os, re, statistics, sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,6 +41,14 @@ def fetch(yt, n=N_VIDEOS):
     return ch, vids
 
 
+def dur_text(iso):
+    m = re.match(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', iso or '')
+    if not m:
+        return '?'
+    h, mi, se = (int(x or 0) for x in m.groups())
+    return f'{h}:{mi:02d}:{se:02d}' if h else f'{mi}:{se:02d}'
+
+
 def build_rows(vids, now):
     rows = []
     for v in vids:
@@ -49,7 +57,7 @@ def build_rows(vids, now):
         hours = max((now - pub).total_seconds() / 3600, 1)
         views = int(st.get('viewCount', 0))
         rows.append({'id': v['id'], 'title': sn['title'], 'privacy': v.get('status', {}).get('privacyStatus', '?'),
-                     'published': pub, 'hours': hours, 'views': views,
+                     'published': pub, 'hours': hours, 'dur': dur_text(v.get('contentDetails', {}).get('duration')), 'views': views,
                      'likes': int(st.get('likeCount', 0)), 'comments': int(st.get('commentCount', 0)),
                      'vph': views / hours})
     public = [r['vph'] for r in rows if r['privacy'] == 'public']
@@ -87,12 +95,12 @@ def to_markdown(name, ch, rows, med, now):
            f"Videos: {s.get('videoCount', 0)} | Usual video: {med:.1f} views/hour", '',
            '"vs usual" = this video\'s views per hour / the median of recent public videos. '
            'Read it after 48 h (roadmap step 10).', '',
-           '| Published (UTC) | Title | Privacy | Age h | Views | Likes | Comments | Views/h | vs usual | Verdict |',
-           '|---|---|---|---|---|---|---|---|---|---|']
+           '| Published (UTC) | Title | Length | Privacy | Age h | Views | Likes | Comments | Views/h | vs usual | Verdict |',
+           '|---|---|---|---|---|---|---|---|---|---|---|']
     for r in rows:
         title = r['title'].replace('|', '/')
         vs = f"{r['vs']:.1f}x" if r['vs'] is not None else '-'
-        out.append(f"| {r['published']:%Y-%m-%d %H:%M} | [{title}](https://youtu.be/{r['id']}) | {r['privacy']} | "
+        out.append(f"| {r['published']:%Y-%m-%d %H:%M} | [{title}](https://youtu.be/{r['id']}) | {r['dur']} | {r['privacy']} | "
                    f"{r['hours']:.0f} | {r['views']} | {r['likes']} | {r['comments']} | {r['vph']:.1f} | {vs} | {verdict(r)} |")
     return '\n'.join(out) + '\n'
 
