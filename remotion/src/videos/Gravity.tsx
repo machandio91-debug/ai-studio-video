@@ -111,7 +111,7 @@ const HookArt: React.FC<{ t: number; still?: boolean }> = ({ t, still }) => {
       <T x={CX + 430} y={680} s={34} c={C.gold} anchor="middle" ls={4}>SUN</T>
     </g>
     {!still && <><T x={CX} y={150} s={120} c={C.red} anchor="middle" a={pop(t, 2.2)}>524,288 g</T>
-      <Tag x={CX - 330} y={1010} text="HEAVIER THAN THE SUN" a={pop(t, 4.0)} /></>}</g>;
+      <Tag x={CX - 330} y={900} text="HEAVIER THAN THE SUN" a={pop(t, 4.0)} /></>}</g>;
 };
 const Hook: React.FC<SP> = ({ t, w }) => {
   const promises = w('three things'); const k1 = fade(t, w('satellite')), k2 = fade(t, w('poisonous')), k3 = fade(t, w('should not exist'));
@@ -140,7 +140,7 @@ const Rules: React.FC<SP> = ({ t, w }) => {
         return shown ? <g key={d}><rect x={d * 70} y={-hh} width={52} height={hh} fill={d === Math.floor(grow * 20) ? C.red : C.ink} />
           <T x={d * 70 + 26} y={40} s={22} anchor="middle" c={C.ink}>{d}</T></g> : null; })}
       <T x={0} y={-720} s={46} a={fade(t, chart + 1)} c={C.red}>{`DAY ${Math.floor(grow * 20)}: ${fmt(Math.pow(2, Math.floor(grow * 20)))} g`}</T></g>}
-    <Tag x={980} y={1010} text="ONE NUMBER SCIENTISTS STILL ARGUE ABOUT" a={pop(t, q)} c={C.blue} s={34} /></g>;
+    <Tag x={980} y={175} text="ONE NUMBER SCIENTISTS STILL ARGUE ABOUT" a={pop(t, q)} c={C.blue} s={34} /></g>;
 };
 
 // TODAY: 70 kg, 1 kg/cm² of air, ISS 7.7 km/s
@@ -251,7 +251,7 @@ const Day3: React.FC<SP> = ({ t, w }) => {
       <rect x={300} y={0} width={1620} height={H} fill={C.ink} />
       <Earth x={1500} y={760} r={lerp(380, 160, fade(t, ship, 3))} rot={t * 3} />
       <g transform={`translate(${lerp(1200, 700, fade(t, ship, 3))},${lerp(500, 300, fade(t, ship, 3))})`}><path d="M -90 0 L 60 -34 L 110 0 L 60 34 Z" fill={C.white} /><rect x={-130} y={-12} width={40} height={24} fill={C.red} /></g>
-      <Tag x={420} y={1000} text="WE WATCH FROM A SHIP" a={pop(t, ship + 0.6)} c={C.blue} />
+      <Tag x={420} y={170} text="WE WATCH FROM A SHIP" a={pop(t, ship + 0.6)} c={C.blue} />
     </g>}
     <Hud day={3} /></g>;
 };
@@ -300,7 +300,7 @@ const Day5: React.FC<SP> = ({ t, w }) => {
       : <g>{[...Array(60)].map((_, i) => { const b = i / 60 * Math.PI * 2 + t * 0.3; const f = fade(t, ring, 2); const r2 = lerp(230 + rnd(i) * 30, 270 + rnd(i) * 40, f);
         return <rect key={i} x={CX + Math.cos(b) * r2 * 1.3} y={560 + Math.sin(b) * r2 * 0.45} width={10} height={10} fill={C.grey} />; })}</g>}
     <Tag x={1290} y={220} text="ROUGH ESTIMATE: ~1 WEEK" a={pop(t, w('rough estimate'))} c={C.blue} s={36} />
-    <Tag x={1390} y={940} text="THE MOON BREAKS" a={pop(t, ring)} />
+    <Tag x={1390} y={880} text="THE MOON BREAKS" a={pop(t, ring)} />
     <Hud day={5} /></g>;
 };
 
@@ -322,7 +322,7 @@ const Day10: React.FC<SP> = ({ t, w }) => {
           <T x={0} y={-90} s={34} c={C.white} ls={3}>{lab as string}</T><T x={wd + 20} y={0} s={54} c={C.white}>{`${v} KM/S`}</T></g>; })}
     </g> : <g>
       <Earth x={CX} y={560} r={260} glow={fade(t, glow, 3)} hot={lerp(0.2, 0.5, fade(t, glow, 4))} />
-      <Tag x={420} y={1000} text="CRUSHED + HEATING UP" a={pop(t, glow + 0.5)} />
+      <Tag x={420} y={170} text="CRUSHED + HEATING UP" a={pop(t, glow + 0.5)} />
     </g>}
     <Hud day={10} /></g>;
 };
@@ -361,15 +361,15 @@ const Versions: React.FC<SP> = ({ t, w }) => {
     {t < v1 ? <g>
       <T x={CX} y={190} s={64} c={C.white} anchor="middle" a={fade(t, w('In nineteen'))}>CHANDRASEKHAR, 1931</T>
       <T x={CX} y={300} s={110} c={C.gold} anchor="middle" a={pop(t, w('one point four'))}>LIMIT: 1.4 SUNS</T>
-      <Earth x={CX} y={680} r={lerp(220, 26, fade(t, collapse, 0.8))} glow={1} hot={1} />
-      <Tag x={CX - 300} y={1000} text="NEUTRON STAR · ~20 KM" a={pop(t, w('neutron star'))} c={C.blue} />
+      <Earth x={CX} y={630} r={lerp(200, 26, fade(t, collapse, 0.8))} glow={1} hot={1} />
+      <Tag x={CX - 300} y={900} text="NEUTRON STAR · ~20 KM" a={pop(t, w('neutron star'))} c={C.blue} />
     </g> : t < bh ? <g>
       {[['VERSION 1', 'OPPENHEIMER & VOLKOFF, 1939', 'MAX < 1 SUN', v1, C.ink], ['VERSION 2', 'HEAVIEST MEASURED, 2022', '2.35 SUNS', v2, C.blue]].map(([h, who, num, at, col], i) =>
         <g key={i} opacity={fade(t, at as number)} transform={`translate(${380 + i * 780},260)`}>
           <rect width={720} height={600} fill={col as string} />
           <T x={40} y={110} s={70} c={C.white}>{h as string}</T><T x={40} y={190} s={32} c={C.grey}>{who as string}</T>
           <T x={40} y={380} s={90} c={i ? C.gold : C.red}>{num as string}</T></g>)}
-      <Tag x={1160} y={960} text="LIMIT ≈ 2 – 2.5 SUNS (NOBODY KNOWS EXACTLY)" a={pop(t, w('Most scientists'))} c={C.red} s={32} />
+      <Tag x={1160} y={925} text="LIMIT ≈ 2 – 2.5 SUNS (NOBODY KNOWS EXACTLY)" a={pop(t, w('Most scientists'))} c={C.red} s={32} />
       <T x={380} y={215} s={54} c={C.red} a={pop(t, w('Day twenty'))}>DAY 20: EARTH = 3.15 SUNS</T>
     </g> : <g>
       {/* black hole next to a city skyline for scale */}
