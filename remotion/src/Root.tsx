@@ -1,5 +1,6 @@
 import React from 'react';
 import { Composition, Still, staticFile } from 'remotion';
+import { ScaleScopeBanner, ScaleScopeLogo } from './videos/ScaleScopeBrand';
 import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
 import { BlackHole, BlackHoleProps, BlackHoleThumbArt } from './videos/BlackHole';
 import { BlackHoleShort, BlackHoleShortProps, BlackHoleShortCover } from './videos/BlackHoleShort';
@@ -44,5 +45,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'moonfall', timeline: [] } as MoonFallProps} calculateMetadata={fromTimeline} />
     <Still id="MoonFallThumbArt" component={MoonFallThumbArt} width={1920} height={1080} />
     <Still id="BlackHoleThumbArt" component={BlackHoleThumbArt} width={1920} height={1080} />
+    <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
+    <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>
 );

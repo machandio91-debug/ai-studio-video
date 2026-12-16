@@ -1,6 +1,6 @@
 # Studio Agent: do YouTube channels, bilkul free, khud-ba-khud
 
-Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScope-l3g** dono ko sambhalta hai.
+Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScopeShort** dono ko sambhalta hai.
 
 ```
 roz subha ~9 AM (PK) banti hai, private upload, raat 8 PM khud Public (schedule)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
@@ -45,7 +45,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 ### Step 3: OAuth consent screen
 1. **APIs & Services → OAuth consent screen** (ya "Google Auth Platform") → **External** → Create.
 2. App name: `Studio Agent`, support email: apna email, developer email: apna email → Save.
-3. **Audience / Test users** mein dono Gmail add karein: @explainerwithmr wala aur @ScaleScope-l3g wala.
+3. **Audience / Test users** mein dono Gmail add karein: @explainerwithmr wala aur @ScaleScopeShort wala.
 4. Phir **Publish app → In production** dabayein. Verification ki zaroorat nahi, kyunke yeh sirf aap khud use karenge.
 
 ### Step 4: OAuth client + refresh tokens
@@ -64,7 +64,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 4. **Authorize APIs** → **@explainerwithmr wala Gmail** chunein → channel list aaye to **explainerwithmr** chunein.
    "Google hasn't verified this app" aaye to **Advanced → Go to Studio Agent (unsafe)** → Allow (yeh aap ki apni app hai).
 5. **Exchange authorization code for tokens** → **Refresh token** copy karein. Yeh explainerwithmr ka token hai.
-6. Ab **incognito/private window** mein yahi steps dobara, is baar **@ScaleScope-l3g wala Gmail** aur channel. Yeh ScaleScope ka token hai.
+6. Ab **incognito/private window** mein yahi steps dobara, is baar **@ScaleScopeShort wala Gmail** aur channel. Yeh ScaleScope ka token hai.
 
 (PC hai to: `python studio_agent/get_refresh_token.py --client-id ... --client-secret ...` bhi chalta hai.)
 

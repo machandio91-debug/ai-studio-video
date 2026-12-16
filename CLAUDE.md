@@ -1,7 +1,7 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: money & economics explained)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScopeShort**: "Money at Scale" Shorts, money numbers shown as size comparisons)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
@@ -31,11 +31,13 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `projects/<name>/` | One folder per photo-to-video project: `photos/`, `prompts.txt`, `labels.txt`, `music.mp3`, caption. See `projects/README.md` |
 | `pipelines/` | Hand-made animated videos (canvas + Playwright renderers) from earlier chats, reusable as references |
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
+| `studio_agent/channel_stats.py` + `.github/workflows/channel-stats.yml` | Free daily stats for every channel (YouTube Data API, existing tokens): views/hour and "vs usual" per video → `research/stats/<channel>.md` |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
+- **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change. Ask the user to OK the topic before rendering.
 - **Remotion first (all chats):** for every NEW hand-made video, short, intro, thumbnail animation or motion graphic, build it in `remotion/`
   (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
   In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).

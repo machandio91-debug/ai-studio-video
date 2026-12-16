@@ -5,7 +5,9 @@
     "03-watermelon",
     "04-circle-farms",
     "05-pomegranate",
-    "06-fig"
+    "06-fig",
+    "11-clay-pots",
+    "12-straw-squares"
   ],
   "log": [
     {
@@ -31,6 +33,18 @@
       "id": "06-fig",
       "title": "Fig Harvest From a Desert Tree",
       "video": "https://studio.youtube.com/video/joccGs01zVI/edit"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "11-clay-pots",
+      "title": "Farmers Bury Leaking Pots on Purpose",
+      "video": "https://studio.youtube.com/video/lI5Pind9gfk/edit"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "12-straw-squares",
+      "title": "Why China Covers Its Dunes in Straw",
+      "video": "https://studio.youtube.com/video/BFv4_MMbJAw/edit"
     }
   ],
   "long_done": [
