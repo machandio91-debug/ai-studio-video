@@ -1,0 +1,868 @@
+[
+ {
+  "key": "hook",
+  "title": "COLD OPEN",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "A mountain is falling toward a city.",
+    "start": 0.6,
+    "end": 3.181
+   },
+   {
+    "text": "Not a rock.",
+    "start": 3.631,
+    "end": 4.89
+   },
+   {
+    "text": "A whole mountain, as big as the top of Mount Everest.",
+    "start": 5.34,
+    "end": 9.116
+   },
+   {
+    "text": "It was dropped from the edge of space, and in two and a half minutes it hits.",
+    "start": 9.566,
+    "end": 14.067
+   },
+   {
+    "text": "Today we drop eight things from space onto a city, one after another, each one heavier than the last, from a tiny coin to this mountain.",
+    "start": 14.517,
+    "end": 24.053
+   },
+   {
+    "text": "You will find out which ordinary object can actually kill you, and which one can't.",
+    "start": 24.503,
+    "end": 29.986
+   },
+   {
+    "text": "Which one hits like a nuclear bomb.",
+    "start": 30.436,
+    "end": 32.825
+   },
+   {
+    "text": "And whether this mountain explodes like a bomb, or does something much stranger.",
+    "start": 33.275,
+    "end": 38.374
+   }
+  ],
+  "dur": 40.224
+ },
+ {
+  "key": "rules",
+  "title": "THE RULES",
+  "start": 40.224000000000004,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "Every object starts at rest, one hundred kilometers up.",
+    "start": 2.543,
+    "end": 6.639
+   },
+   {
+    "text": "That's the Karman line, where space officially begins.",
+    "start": 7.089,
+    "end": 10.631
+   },
+   {
+    "text": "Ten times higher than a passenger jet flies, and a quarter of the way up to the space station.",
+    "start": 11.081,
+    "end": 17.203
+   },
+   {
+    "text": "From there, the city looks like a gray smudge on the ground.",
+    "start": 17.653,
+    "end": 21.28
+   },
+   {
+    "text": "We let go, and it falls straight down.",
+    "start": 21.73,
+    "end": 24.333
+   },
+   {
+    "text": "The city below is empty, so nobody gets hurt.",
+    "start": 24.783,
+    "end": 28.132
+   },
+   {
+    "text": "Up there the air is so thin, almost nothing slows you down.",
+    "start": 28.582,
+    "end": 32.827
+   },
+   {
+    "text": "Down here the air is thick, and it brakes small things hard.",
+    "start": 33.277,
+    "end": 37.267
+   },
+   {
+    "text": "But big heavy things barely notice it.",
+    "start": 37.717,
+    "end": 40.042
+   },
+   {
+    "text": "That one rule decides everything today.",
+    "start": 40.492,
+    "end": 43.244
+   },
+   {
+    "text": "And at the end, there's a question scientists who study impacts answer in a way you won't expect.",
+    "start": 43.694,
+    "end": 49.795
+   }
+  ],
+  "dur": 51.645
+ },
+ {
+  "key": "penny",
+  "title": "#1 A COIN",
+  "start": 91.86933333333337,
+  "sents": [
+   {
+    "text": "Object number one.",
+    "start": 0.6,
+    "end": 2.285
+   },
+   {
+    "text": "A coin.",
+    "start": 2.735,
+    "end": 3.759
+   },
+   {
+    "text": "Two and a half grams.",
+    "start": 4.209,
+    "end": 5.895
+   },
+   {
+    "text": "In the thin air up high, it falls faster and faster.",
+    "start": 6.345,
+    "end": 10.057
+   },
+   {
+    "text": "After twenty kilometers, it's moving at around six hundred meters per second.",
+    "start": 10.507,
+    "end": 15.776
+   },
+   {
+    "text": "As fast as a rifle bullet.",
+    "start": 16.226,
+    "end": 18.466
+   },
+   {
+    "text": "But then it reaches the thick air.",
+    "start": 18.916,
+    "end": 20.9
+   },
+   {
+    "text": "And the air wins.",
+    "start": 21.35,
+    "end": 22.843
+   },
+   {
+    "text": "A flat coin flips and tumbles like a leaf, and it slows down to about forty to eighty kilometers per hour.",
+    "start": 23.293,
+    "end": 30.824
+   },
+   {
+    "text": "It lands with a little sting, like a flicked fingertip.",
+    "start": 31.274,
+    "end": 34.794
+   },
+   {
+    "text": "That's it.",
+    "start": 35.244,
+    "end": 36.247
+   },
+   {
+    "text": "You could catch it in your hand, if you could see it coming.",
+    "start": 36.697,
+    "end": 40.281
+   },
+   {
+    "text": "The old story that a coin dropped from a tall building can kill someone?",
+    "start": 40.731,
+    "end": 45.061
+   },
+   {
+    "text": "It's a myth.",
+    "start": 45.511,
+    "end": 46.706
+   },
+   {
+    "text": "It can't.",
+    "start": 47.156,
+    "end": 48.201
+   },
+   {
+    "text": "Not from a building, and not even from space.",
+    "start": 48.651,
+    "end": 51.51
+   },
+   {
+    "text": "But that's not true for every small object.",
+    "start": 51.96,
+    "end": 54.755
+   }
+  ],
+  "dur": 56.605
+ },
+ {
+  "key": "bowling",
+  "title": "#2 BOWLING BALL",
+  "start": 148.474,
+  "sents": [
+   {
+    "text": "Object number two.",
+    "start": 0.6,
+    "end": 2.2
+   },
+   {
+    "text": "A bowling ball.",
+    "start": 2.65,
+    "end": 3.93
+   },
+   {
+    "text": "Seven kilograms, round and dense.",
+    "start": 4.38,
+    "end": 6.855
+   },
+   {
+    "text": "The air still slows it, but not nearly as much.",
+    "start": 7.305,
+    "end": 10.377
+   },
+   {
+    "text": "It hits at around eighty meters per second.",
+    "start": 10.827,
+    "end": 13.536
+   },
+   {
+    "text": "Almost three hundred kilometers per hour.",
+    "start": 13.986,
+    "end": 16.653
+   },
+   {
+    "text": "That's about twenty two thousand joules.",
+    "start": 17.103,
+    "end": 19.471
+   },
+   {
+    "text": "Enough to punch straight through a roof, and the floor under it.",
+    "start": 19.921,
+    "end": 23.739
+   },
+   {
+    "text": "If it hit a person, they would not survive.",
+    "start": 24.189,
+    "end": 27.283
+   },
+   {
+    "text": "And from the ground, you wouldn't see it at all.",
+    "start": 27.733,
+    "end": 30.463
+   },
+   {
+    "text": "You'd just hear a whistle for half a second, and then a crash.",
+    "start": 30.913,
+    "end": 34.497
+   },
+   {
+    "text": "Small, heavy and round is dangerous.",
+    "start": 34.947,
+    "end": 37.379
+   },
+   {
+    "text": "The air can only push on its front, and there's a lot of mass behind it.",
+    "start": 37.829,
+    "end": 42.48
+   },
+   {
+    "text": "So what happens when the object is big and heavy?",
+    "start": 42.93,
+    "end": 46.002
+   }
+  ],
+  "dur": 47.852
+ },
+ {
+  "key": "car",
+  "title": "#3 A CAR",
+  "start": 196.32599999999982,
+  "sents": [
+   {
+    "text": "Object number three.",
+    "start": 0.6,
+    "end": 2.264
+   },
+   {
+    "text": "A car.",
+    "start": 2.714,
+    "end": 3.759
+   },
+   {
+    "text": "One and a half tonnes.",
+    "start": 4.209,
+    "end": 5.809
+   },
+   {
+    "text": "A car is not shaped to fall.",
+    "start": 6.259,
+    "end": 8.563
+   },
+   {
+    "text": "It tumbles, it catches the air, and it settles at around two hundred and thirty kilometers per hour.",
+    "start": 9.013,
+    "end": 15.605
+   },
+   {
+    "text": "When it lands on a house, it's like a crash at more than twice highway speed, straight down.",
+    "start": 16.055,
+    "end": 22.349
+   },
+   {
+    "text": "The roof folds, the walls give way, and the car ends up in the basement.",
+    "start": 22.799,
+    "end": 27.407
+   },
+   {
+    "text": "About three million joules.",
+    "start": 27.857,
+    "end": 29.734
+   },
+   {
+    "text": "People on the next street would feel the ground thump, like a truck dropped from a crane.",
+    "start": 30.184,
+    "end": 35.517
+   },
+   {
+    "text": "Scary, but still just one house.",
+    "start": 35.967,
+    "end": 38.229
+   },
+   {
+    "text": "To really hurt a city, we need something much denser.",
+    "start": 38.679,
+    "end": 42.135
+   }
+  ],
+  "dur": 43.985
+ },
+ {
+  "key": "iron",
+  "title": "#4 IRON BALL",
+  "start": 240.31066666666635,
+  "sents": [
+   {
+    "text": "Object number four.",
+    "start": 0.6,
+    "end": 2.328
+   },
+   {
+    "text": "A solid ball of iron, one meter wide.",
+    "start": 2.778,
+    "end": 5.914
+   },
+   {
+    "text": "It weighs about four tonnes.",
+    "start": 6.364,
+    "end": 8.433
+   },
+   {
+    "text": "Now the air barely matters.",
+    "start": 8.883,
+    "end": 10.782
+   },
+   {
+    "text": "It reaches around fifteen hundred kilometers per hour, faster than sound.",
+    "start": 11.232,
+    "end": 16.203
+   },
+   {
+    "text": "You hear the sonic boom after it hits.",
+    "start": 16.653,
+    "end": 19.298
+   },
+   {
+    "text": "The energy is like ninety kilograms of explosive.",
+    "start": 19.748,
+    "end": 23.503
+   },
+   {
+    "text": "It goes through a building like it isn't there, and digs into the ground below, leaving a hole you could stand in.",
+    "start": 23.953,
+    "end": 31.227
+   },
+   {
+    "text": "Windows on the whole block crack from the shock.",
+    "start": 31.677,
+    "end": 34.792
+   },
+   {
+    "text": "And this is where an old military idea comes in.",
+    "start": 35.242,
+    "end": 38.549
+   }
+  ],
+  "dur": 40.399
+ },
+ {
+  "key": "rod",
+  "title": "#5 TUNGSTEN ROD",
+  "start": 280.7093333333329,
+  "sents": [
+   {
+    "text": "Object number five.",
+    "start": 0.6,
+    "end": 2.349
+   },
+   {
+    "text": "A rod of tungsten, six meters long and as thick as a tree trunk.",
+    "start": 2.799,
+    "end": 7.343
+   },
+   {
+    "text": "About eight tonnes.",
+    "start": 7.793,
+    "end": 9.308
+   },
+   {
+    "text": "In the Cold War, engineers imagined weapons like this, called rods from God.",
+    "start": 9.758,
+    "end": 15.625
+   },
+   {
+    "text": "The idea was simple.",
+    "start": 16.075,
+    "end": 17.76
+   },
+   {
+    "text": "No explosive at all, just a heavy metal stick falling from very high up.",
+    "start": 18.21,
+    "end": 23.33
+   },
+   {
+    "text": "Falling point first, the air can barely touch it.",
+    "start": 23.78,
+    "end": 26.767
+   },
+   {
+    "text": "From our height it keeps almost all of its speed, around one point three kilometers per second.",
+    "start": 27.217,
+    "end": 33.574
+   },
+   {
+    "text": "The hit is like one and a half tonnes of explosive, focused on one spot the size of a dinner plate.",
+    "start": 34.024,
+    "end": 40.765
+   },
+   {
+    "text": "It drills down many meters before it stops.",
+    "start": 41.215,
+    "end": 44.159
+   },
+   {
+    "text": "On the surface, you'd see a small, deep hole, and a ring of shattered pavement.",
+    "start": 44.609,
+    "end": 49.516
+   },
+   {
+    "text": "Deadly for one building.",
+    "start": 49.966,
+    "end": 51.651
+   },
+   {
+    "text": "But a city is much bigger than one building.",
+    "start": 52.101,
+    "end": 54.917
+   },
+   {
+    "text": "So let's drop a building.",
+    "start": 55.367,
+    "end": 57.095
+   }
+  ],
+  "dur": 58.945
+ },
+ {
+  "key": "tower",
+  "title": "#6 SKYSCRAPER",
+  "start": 339.654666666666,
+  "sents": [
+   {
+    "text": "Object number six.",
+    "start": 0.6,
+    "end": 2.221
+   },
+   {
+    "text": "The Empire State Building.",
+    "start": 2.671,
+    "end": 4.463
+   },
+   {
+    "text": "Four hundred meters tall, a hundred and two floors.",
+    "start": 4.913,
+    "end": 8.583
+   },
+   {
+    "text": "About three hundred and thirty thousand tonnes of steel and stone.",
+    "start": 9.033,
+    "end": 13.001
+   },
+   {
+    "text": "It tumbles sideways, and the air fights back, but it still hits at around sixteen hundred kilometers per hour.",
+    "start": 13.451,
+    "end": 20.875
+   },
+   {
+    "text": "Now the numbers jump.",
+    "start": 21.325,
+    "end": 23.074
+   },
+   {
+    "text": "The energy is about eight kilotons.",
+    "start": 23.524,
+    "end": 26.063
+   },
+   {
+    "text": "Roughly half of the bomb that hit Hiroshima.",
+    "start": 26.513,
+    "end": 29.137
+   },
+   {
+    "text": "Think about it.",
+    "start": 29.587,
+    "end": 30.824
+   },
+   {
+    "text": "A building that took more than a year to build, gone in a single second.",
+    "start": 31.274,
+    "end": 35.839
+   },
+   {
+    "text": "A whole neighborhood is flattened, and a cloud of dust rolls across the city, turning day into night for hours.",
+    "start": 36.289,
+    "end": 43.777
+   },
+   {
+    "text": "And we're only at number six.",
+    "start": 44.227,
+    "end": 46.211
+   }
+  ],
+  "dur": 48.061
+ },
+ {
+  "key": "pyramid",
+  "title": "#7 GREAT PYRAMID",
+  "start": 387.7159999999991,
+  "sents": [
+   {
+    "text": "Object number seven.",
+    "start": 0.6,
+    "end": 2.349
+   },
+   {
+    "text": "The Great Pyramid of Giza.",
+    "start": 2.799,
+    "end": 4.613
+   },
+   {
+    "text": "About six million tonnes of stone.",
+    "start": 5.063,
+    "end": 7.409
+   },
+   {
+    "text": "A pyramid is compact, so the air can't slow it much.",
+    "start": 7.859,
+    "end": 11.635
+   },
+   {
+    "text": "It hits at more than four thousand kilometers per hour.",
+    "start": 12.085,
+    "end": 15.627
+   },
+   {
+    "text": "The energy is about one megaton.",
+    "start": 16.077,
+    "end": 18.658
+   },
+   {
+    "text": "That's like seventy Hiroshima bombs.",
+    "start": 19.108,
+    "end": 21.497
+   },
+   {
+    "text": "A fireball of crushed hot rock, a shock wave that breaks windows for kilometers, and an earthquake the whole city feels.",
+    "start": 21.947,
+    "end": 30.694
+   },
+   {
+    "text": "Anyone watching from twenty kilometers away would see a flash, then a mushroom of dust rising higher than the clouds, and a whole minute later, the roar would reach them.",
+    "start": 31.144,
+    "end": 42.472
+   },
+   {
+    "text": "Bigger than almost every nuclear weapon in the world's arsenals today.",
+    "start": 42.922,
+    "end": 47.189
+   },
+   {
+    "text": "But the last object is in a completely different league.",
+    "start": 47.639,
+    "end": 51.223
+   }
+  ],
+  "dur": 53.073
+ },
+ {
+  "key": "everest",
+  "title": "#8 EVEREST",
+  "start": 440.7886666666657,
+  "sents": [
+   {
+    "text": "Object number eight.",
+    "start": 0.6,
+    "end": 2.221
+   },
+   {
+    "text": "The top of Mount Everest.",
+    "start": 2.671,
+    "end": 4.527
+   },
+   {
+    "text": "Just the part above Base Camp, three and a half kilometers tall and about eight kilometers wide.",
+    "start": 4.977,
+    "end": 11.313
+   },
+   {
+    "text": "A rough estimate is one hundred and sixty billion tonnes.",
+    "start": 11.763,
+    "end": 15.582
+   },
+   {
+    "text": "It's wider than the whole island of Manhattan.",
+    "start": 16.032,
+    "end": 18.997
+   },
+   {
+    "text": "When it's still fifty kilometers up, it already blocks out half the sky.",
+    "start": 19.447,
+    "end": 24.183
+   },
+   {
+    "text": "The air in front of it is squeezed so hard that it may start to glow, and the whole city is in shadow.",
+    "start": 24.633,
+    "end": 31.311
+   },
+   {
+    "text": "All the air under it weighs almost nothing in comparison, so it falls like there's no air at all.",
+    "start": 31.761,
+    "end": 38.139
+   },
+   {
+    "text": "Two and a half minutes later, it touches the ground at five thousand kilometers per hour.",
+    "start": 38.589,
+    "end": 44.179
+   },
+   {
+    "text": "The energy is around thirty six thousand megatons.",
+    "start": 44.629,
+    "end": 48.17
+   },
+   {
+    "text": "About seven hundred times the biggest bomb ever tested, the Tsar Bomba.",
+    "start": 48.62,
+    "end": 53.761
+   },
+   {
+    "text": "The ground shakes like a magnitude seven earthquake, maybe more.",
+    "start": 54.211,
+    "end": 58.393
+   },
+   {
+    "text": "But what does the mountain itself do?",
+    "start": 58.843,
+    "end": 61.083
+   },
+   {
+    "text": "That's where scientists split.",
+    "start": 61.533,
+    "end": 63.431
+   }
+  ],
+  "dur": 65.281
+ },
+ {
+  "key": "versions",
+  "title": "TWO VERSIONS",
+  "start": 506.0699999999988,
+  "sents": [
+   {
+    "text": "Version one.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "The bomb view.",
+    "start": 2.202,
+    "end": 3.397
+   },
+   {
+    "text": "Put that much energy in one place, and you get a giant explosion.",
+    "start": 3.847,
+    "end": 8.412
+   },
+   {
+    "text": "A fireball, a deep crater, rock turned to vapor.",
+    "start": 8.862,
+    "end": 12.467
+   },
+   {
+    "text": "That's how we usually think about anything falling from space.",
+    "start": 12.917,
+    "end": 16.971
+   },
+   {
+    "text": "Version two.",
+    "start": 17.421,
+    "end": 18.594
+   },
+   {
+    "text": "The landslide view.",
+    "start": 19.044,
+    "end": 20.473
+   },
+   {
+    "text": "Scientists who study impacts point out something important.",
+    "start": 20.923,
+    "end": 24.827
+   },
+   {
+    "text": "Real meteorites hit at around twenty kilometers per second, faster than sound can travel through rock.",
+    "start": 25.277,
+    "end": 32.232
+   },
+   {
+    "text": "That's what makes them explode and dig bowl shaped craters.",
+    "start": 32.682,
+    "end": 36.458
+   },
+   {
+    "text": "Geologist Jay Melosh described this in his book on impact cratering in nineteen eighty nine.",
+    "start": 36.908,
+    "end": 43.735
+   },
+   {
+    "text": "But our mountain hits at only one point four kilometers per second.",
+    "start": 44.185,
+    "end": 49.027
+   },
+   {
+    "text": "Slower than sound in rock.",
+    "start": 49.477,
+    "end": 51.355
+   },
+   {
+    "text": "So it doesn't vaporize.",
+    "start": 51.805,
+    "end": 53.469
+   },
+   {
+    "text": "It shatters, and it flows.",
+    "start": 53.919,
+    "end": 55.817
+   },
+   {
+    "text": "Like the Saidmarreh landslide in Iran, about ten thousand years ago, when somewhere between twenty and forty cubic kilometers of rock broke off a mountain and ran for more than fourteen kilometers.",
+    "start": 56.267,
+    "end": 70.283
+   },
+   {
+    "text": "So the best answer is version two.",
+    "start": 70.733,
+    "end": 72.909
+   },
+   {
+    "text": "No crater.",
+    "start": 73.359,
+    "end": 74.554
+   },
+   {
+    "text": "A mountain sized river of broken rock pours across the city, pushed by a giant blast of air, with an earthquake underneath it all.",
+    "start": 75.004,
+    "end": 84.497
+   }
+  ],
+  "dur": 86.347
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 592.4173333333327,
+  "sents": [
+   {
+    "text": "So, the coin can't kill you.",
+    "start": 0.6,
+    "end": 2.392
+   },
+   {
+    "text": "The bowling ball can.",
+    "start": 2.842,
+    "end": 4.335
+   },
+   {
+    "text": "The Empire State Building is half a Hiroshima, the pyramid is seventy, and Everest doesn't explode at all.",
+    "start": 4.785,
+    "end": 12.252
+   },
+   {
+    "text": "It becomes a landslide bigger than any in human history.",
+    "start": 12.702,
+    "end": 16.329
+   },
+   {
+    "text": "Small, dense things beat the air.",
+    "start": 16.779,
+    "end": 18.848
+   },
+   {
+    "text": "Big things ignore the air.",
+    "start": 19.298,
+    "end": 21.133
+   },
+   {
+    "text": "And the biggest thing of all ignores the rules of explosions, because it's simply too slow.",
+    "start": 21.583,
+    "end": 27.577
+   },
+   {
+    "text": "Now it's your turn.",
+    "start": 28.027,
+    "end": 29.627
+   },
+   {
+    "text": "If you could watch one of these from a safe hill, which would it be?",
+    "start": 30.077,
+    "end": 33.896
+   },
+   {
+    "text": "A, the Great Pyramid.",
+    "start": 34.346,
+    "end": 36.031
+   },
+   {
+    "text": "Or B, Mount Everest.",
+    "start": 36.481,
+    "end": 38.188
+   },
+   {
+    "text": "Tell me in the comments.",
+    "start": 38.638,
+    "end": 40.153
+   }
+  ],
+  "dur": 42.003
+ }
+]
