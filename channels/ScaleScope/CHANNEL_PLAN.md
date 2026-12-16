@@ -112,6 +112,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | 8 | Tallest trees | 🌑 Shadow reveal: 4 kaale saaye ("?"), ek ek neon sign ki tarah neeche se upar jalta hai + live foot counter, floor par reflection | Neon sign on dark brick wall | Aakhri saaya ek darakht: Hyperion ~380 ft, Liberty se +75 ft |
 | 40 | Ball drop on 6 worlds | 🧪 Simulation test: 6 sheeshe ki drop tubes, sab balls ek saath girti hain, slow-mo + real-time clock, impact + rank medals | Deep space navy, har tube apne planet ke rang mein | Neptune, Earth se pehle girta hai; Pluto 6x dheema |
 | 42 | 100 m race at top speed (Part 2) | 🏁 Top-down 6 vertical dirt lanes, live lane timers, medals + mph at finish, phir TIME SKIP (khud bana clock dial ghoomta hai, din → raat → din) jab snail chalta hai. Model (2i): "Could X outrun Y?" / "fastest breeds, #1 faster than you think" speed-race Shorts, 1.4M–3.9M views, 1K–108K-sub channels | Savanna dirt track (ret rang, sookhi ghaas) | House cat fastest human ko harati hai; snail ~10 ghante |
+| M1 | $100-bill stack: $1M → $100M → $1B → $1T | 📈 Ek green stack badhta hai, camera LOG zoom-out karta hai: insaan → football field (khada) → tallest building → jahaz → space station; live $ counter + m/ft tag, har goal par stamp, aakhir mein 4 rows + sawal, loop (zoom wapas neeche). Model (2i): "How Big Is a Trillion?" (2.7M views, 31.6K subs) + "Big Numbers Explained" (4M, 399K): escalating money vs familiar cheezen | Dark money green → raat ka space (stars) | $1T = 679 miles, space station se 2.7x ooncha |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -256,6 +257,7 @@ Har subah video banane se PEHLE (daily task step 1b), ~7 vidIQ credits/din (sirf
 Daily check log:
 | Date | Kal ki video views | Channel avg | Niche gate | Aaj ka model | Note |
 |---|---|---|---|---|---|
+| 16 Dec 2026 | Planets nv 3 (~10 ghante); Snake ab 54 | ~233 avg (11 Shorts), median ~13; Stars 1,204 + Fastest 1,198 best, Elephant/Giraffe 2 kamzor | ✅ pass (Money at Scale, advice nahi, real log/brand nahi, har number source + saal, visual naya: log zoom-out stack) | "How Big Is a Trillion?" (2.7M views, 31.6K subs) + "Big Numbers Explained" (4M, 399K) | 3 lagatar <50 nahi (Snake 54). vidIQ 10 credits |
 | 15 Dec 2026 | 19 (Snake, ~10 ghante) | ~2–46 (sirf Stars 1,204 + Fastest 1,198 upar) | ✅ pass (comparison race, finance/Why/voice nahi, bullet hataya, numbers sourced, visual naya) | Speed race: "Could X outrun Y?" (1.4M, 1.1K subs) + "fastest breeds #1" (3.9M, 108K subs) | Pehli daily check. Abhi 3 lagatar <50 wala rule lagu nahi (naya format 18 Dec se shuru) |
 
 ## 3. Schedule
@@ -297,7 +299,7 @@ Daily check log:
 | # | Idea | Status |
 |---|---|---|
 | M2 | 💰 $1 every second: $1M = 11.6 days, $1B = 31.7 yrs, $1T = 31,700 yrs | ✅ Upload **20 Dec** 10 PM PKT: https://studio.youtube.com/video/vK17xBMeAPs/edit (`tools/ss_seconds.py`) |
-| M1 | 💵 $1 million vs $1 billion vs $1 trillion in $100 bills: stack height. $100 note ~0.0043 in (0.109 mm, BEP) → $1M ≈ 1.09 m (aadmi ke kandhe), $1B ≈ 1.09 km (Burj-type tower 828 m se ooncha, brand naam nahi), $1T ≈ 1,090 km (space station ~400 km se upar) | 🔥🔥 Agla (21 Dec). Verify BEP note thickness |
+| M1 | 💵 $1 million vs $1 billion vs $1 trillion in $100 bills: stack height. $100 note ~0.0043 in (0.109 mm, BEP) → $1M ≈ 1.09 m (aadmi ke kandhe), $1B ≈ 1.09 km (Burj-type tower 828 m se ooncha, brand naam nahi), $1T ≈ 1,090 km (space station ~400 km se upar) | ⚠️ Video bani (16 Dec subah), `tools/ss_stack.py` (25.5 s), `ready/scalescope_stack` (21 Dec 10 PM PKT). **Upload ruki: WRONG CHANNEL check** (channel ka handle ab @scalescopeshort hai, ID wahi UCncG-tosd2QkbQSULij7VmA). Owner ke OK ke baad dobara chalana |
 | M3 | ⏳ US federal minimum wage $7.25/h par $1 million kamane mein kitne saal? 137,931 h ≈ 66 saal full-time (2,080 h/saal). Phir "$1 billion: ~66,300 saal" | 🔥 Idea. Verify DOL $7.25 |
 | M4 | 🥇 Duniya ka saara gold jo kabhi nikla: ek cube mein (~22 m side, tennis court ke qareeb) + aaj ki keemat | 🔥 Idea. World Gold Council total (~216,000 t, 2024) + gold density 19.32 g/cm³ verify |
 | M5 | 🏈 $1 trillion in $100 bills football field par (pallets, kitni oonchi tah) | Idea. Hisaab dobara (research/scalescope.md: RE-CHECK) |
@@ -371,6 +373,8 @@ Daily check log:
 **#1 Stars** (radius; Earth = 6,371 km, Sun = 696,340 km, NASA): Jupiter 69,911 km (NASA), so 11x Earth. Sun is 109x Earth. Pollux 9.06 R☉, Arcturus 25.4 R☉, Rigel 78.9 R☉, Betelgeuse 764 R☉ (estimates 640–764), UY Scuti 909 R☉, Stephenson 2-18 ~2,150 R☉ (estimate is uncertain, so "~" lagaya hai). Stephenson 2-18 radius ≈ 10 AU, jabke Saturn ka orbit 9.5 AU hai (Wikipedia). Description mein "estimates vary" likhna hai.
 
 **#42 Race at top speed** (100 m, constant top speed): Falcon dive 389 km/h = 242 mph (Wikipedia/National Geographic) → 0.93 s; Cheetah ~100 km/h = 62 mph (Wikipedia 93–104) → 3.60 s; Racehorse 70.8 km/h = 44 mph (Guinness, Winning Brew) → 5.08 s; House cat ~48 km/h = ~30 mph (pet/vet sites, informal, isi liye "~") → 7.50 s; Fastest human 44.72 km/h = 27.8 mph (Wikipedia "Footspeed", peak) → 8.05 s; Record snail 13 in (33 cm) in 2 min (Guinness 1995, "Archie"; kuch sources 2:20 kehte hain) = 0.00275 m/s → 36,342 s ≈ 10.1 h ("~10 hours"). Description mein note: sab top speed par, falcon sirf dive mein.
+**Money M1 $100 stack:** note 0.0043 in = 0.10922 mm (BEP, archived FAQ; ~1 g per note). $1M = 10,000 notes = 1.092 m (3.58 ft); $100M = 109.2 m (358 ft); NFL field incl. end zones 120 yd = 360 ft (109.7 m); $1B = 1,092 m (3,583 ft) > tallest building 828 m / 2,717 ft (CTBUH Skyscraper Center, 2026); $10B ≈ 10.9 km ≈ jahaz ki cruising height ~35,000 ft; $1T = 1,092 km (679 mi); space station ~400 km / ~250 mi (NASA) → ~2.7x.
+
 **Money #2 $1 every second:** 1e6 s / 86,400 = 11.574 din; 1e9 s / (365.25 × 86,400) = 31.69 saal; 1e12 s = 31,688 saal. Last glacial period ~115,000–11,700 saal pehle (NOAA/NCEI), Great Pyramid ~4,500 saal (Britannica). Disclaimer: "just math, not financial advice".
 **#2 Fastest animals** (km/h): Human 44.7 (Usain Bolt peak, Berlin 2009, Wikipedia "Footspeed"), Horse 70.8 (Guinness: Winning Brew, 2008), Greyhound ~72 (Britannica ~45 mph), Pronghorn ~88 (~55 mph, Britannica/Wikipedia), Cheetah ~100 (measured 93–104 km/h, Wikipedia), Peregrine falcon dive ~389 (Wikipedia/National Geographic). Falcon/cheetah = 3.9 ("almost 4x"), falcon/human = 8.7 ("almost 9x"). Sailfish jaan boojh kar nahi liya (speed disputed). Note: video mein falcon ke liye 🦅 emoji hai, jo asal mein eagle hai.
 
@@ -411,6 +415,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 16 Dec 2026 (subah auto) | M1 $100-bill stack Short bani (`ss_stack.py`, 25.5 s, -14.1 LUFS, 4.2 MB). Upload run 49712841299: **WRONG CHANNEL** — token ka channel ID sahi (UCncG-tosd2QkbQSULij7VmA, "Scale Scope Short") par handle ab @scalescopeshort, config mein @ScaleScope-l3g. Kuch upload nahi hua. Rule ke mutabiq dobara nahi chalaya; owner se poocha. Fix tayyar: channels.json mein handle + expected_channel_id. |
 | 15 Dec 2026 (switch) | Owner: "money at scale per topic per switch kar do". Niche ab **Money at Scale** (sec 1), niche gate (2i-b) update, money ideas bank 4a (agla M1, 21 Dec). Purane comparison ideas pause. Daily task ka prompt bhi money par. |
 | 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
 | 10 Dec 2026 (audit) | Owner ne poocha views kyun nahi. vidIQ audit: pehli 2 Shorts ~1.2K, baaqi 4–46, 0 subs. Asal wajah: static pehla second + payoff akhir mein + generic titles. Section 2f bana, `hook_open` tool, #30/#29 ke v2 (payoff pehle) `ready/scalescope_tallest_v2`, `ready/scalescope_eyes_v2` tayyar. Purani 0.5s cover rule band. |
