@@ -299,7 +299,7 @@ Daily check log:
 | # | Idea | Status |
 |---|---|---|
 | M2 | 💰 $1 every second: $1M = 11.6 days, $1B = 31.7 yrs, $1T = 31,700 yrs | ✅ Upload **20 Dec** 10 PM PKT: https://studio.youtube.com/video/vK17xBMeAPs/edit (`tools/ss_seconds.py`) |
-| M1 | 💵 $1 million vs $1 billion vs $1 trillion in $100 bills: stack height. $100 note ~0.0043 in (0.109 mm, BEP) → $1M ≈ 1.09 m (aadmi ke kandhe), $1B ≈ 1.09 km (Burj-type tower 828 m se ooncha, brand naam nahi), $1T ≈ 1,090 km (space station ~400 km se upar) | ⚠️ Video bani (16 Dec subah), `tools/ss_stack.py` (25.5 s), `ready/scalescope_stack` (21 Dec 10 PM PKT). **Upload ruki: WRONG CHANNEL check** (channel ka handle ab @scalescopeshort hai, ID wahi UCncG-tosd2QkbQSULij7VmA). Owner ke OK ke baad dobara chalana |
+| M1 | 💵 $1 million vs $1 billion vs $1 trillion in $100 bills: stack height. $100 note ~0.0043 in (0.109 mm, BEP) → $1M ≈ 1.09 m (aadmi ke kandhe), $1B ≈ 1.09 km (Burj-type tower 828 m se ooncha, brand naam nahi), $1T ≈ 1,090 km (space station ~400 km se upar) | ✅ Video bani (16 Dec subah), `tools/ss_stack.py` (25.5 s). Upload **21 Dec** 10 PM PKT: https://studio.youtube.com/video/UwdRWdVPEKA/edit (owner ke OK ke baad, verified @scalescopeshort) |
 | M3 | ⏳ US federal minimum wage $7.25/h par $1 million kamane mein kitne saal? 137,931 h ≈ 66 saal full-time (2,080 h/saal). Phir "$1 billion: ~66,300 saal" | 🔥 Idea. Verify DOL $7.25 |
 | M4 | 🥇 Duniya ka saara gold jo kabhi nikla: ek cube mein (~22 m side, tennis court ke qareeb) + aaj ki keemat | 🔥 Idea. World Gold Council total (~216,000 t, 2024) + gold density 19.32 g/cm³ verify |
 | M5 | 🏈 $1 trillion in $100 bills football field par (pallets, kitni oonchi tah) | Idea. Hisaab dobara (research/scalescope.md: RE-CHECK) |
@@ -415,6 +415,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 16 Dec 2026 (owner OK) | Owner: "Ok upload karo" → M1 stack upload run 49720088243: verified channel Scale Scope Short @scalescopeshort, DONE, scheduled **21 Dec** 10 PM PKT UwdRWdVPEKA. Upload check ab channel ID + naya handle dono se. |
 | 16 Dec 2026 (subah auto) | M1 $100-bill stack Short bani (`ss_stack.py`, 25.5 s, -14.1 LUFS, 4.2 MB). Upload run 49712841299: **WRONG CHANNEL** — token ka channel ID sahi (UCncG-tosd2QkbQSULij7VmA, "Scale Scope Short") par handle ab @scalescopeshort, config mein @ScaleScope-l3g. Kuch upload nahi hua. Rule ke mutabiq dobara nahi chalaya; owner se poocha. Fix tayyar: channels.json mein handle + expected_channel_id. |
 | 15 Dec 2026 (switch) | Owner: "money at scale per topic per switch kar do". Niche ab **Money at Scale** (sec 1), niche gate (2i-b) update, money ideas bank 4a (agla M1, 21 Dec). Purane comparison ideas pause. Daily task ka prompt bhi money par. |
 | 10 Dec 2026 (subah, auto-run) | #29 Biggest eyes Short bani: paper cut-out look, pehli video news template (bar + ticker) aur 0.5s cover ke saath. Upload 12 Dec, 10 PM PKT scheduled. Poll: Ostrich / Blue Whale / Colossal Squid |
