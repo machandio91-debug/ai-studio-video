@@ -122,7 +122,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 ## 5. Topic plan (next 2 weeks, facts must be checked before each video)
 **Long (10–12 min)**
 1. What If You Lived in 10x Gravity for 10 Years?  ← gravity trend + rising "for 10 years"
-2. What If Mount Everest Was Dropped on a City? (scale ladder: a car → a house → Everest → the Moon)
+2. What If Mount Everest Was Dropped on a City? (scale ladder: a car → a house → Everest → the Moon) ✅ (Long #14, 19 Dec: "What If You Dropped 8 Things From Space Onto a City?")
 3. What If Earth's Gravity Doubled Every Day and Couldn't Stop? ✅ (Long #13, 18 Dec: "What If Gravity Doubled Every Day for 20 Days?")
 4. What Your Sky Would Look Like From Every Planet
 5. What If You Fell Into Jupiter's Great Red Spot? Every 100 km
