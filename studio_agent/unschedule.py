@@ -1,5 +1,6 @@
 """Stop a scheduled YouTube video from publishing: it stays PRIVATE (nothing is deleted).
-Usage: python studio_agent/unschedule.py <video_id> <refresh-token env var name>"""
+With a 3rd argument (RFC3339 time, e.g. 2026-12-17T10:00:00Z) it is re-scheduled to publish then instead.
+Usage: python studio_agent/unschedule.py <video_id> <refresh-token env var name> [publish_at]"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from youtube import YouTube, API, _req
@@ -12,7 +13,10 @@ if not items:
     sys.exit(f'video not found on this channel (HTTP {code}): {raw[:300]!r}')
 st = items[0]['status']
 print('before:', st.get('privacyStatus'), st.get('publishAt'), '|', items[0]['snippet']['title'])
+new_at = sys.argv[3].strip() if len(sys.argv) > 3 else ''
 st.pop('publishAt', None); st['privacyStatus'] = 'private'
+if new_at:
+    st['publishAt'] = new_at
 for k in ('uploadStatus', 'failureReason', 'rejectionReason', 'madeForKids'):
     st.pop(k, None)
 body = json.dumps({'id': vid, 'status': st}).encode()
@@ -20,4 +24,4 @@ code, _, raw = _req('PUT', f'{API}/videos?part=status', body, yt._auth({'Content
 if code != 200:
     sys.exit(f'update failed (HTTP {code}): {raw[:400]!r}')
 s2 = json.loads(raw)['status']
-print('after:', s2.get('privacyStatus'), s2.get('publishAt'), '-> will NOT publish')
+print('after:', s2.get('privacyStatus'), s2.get('publishAt'), f'-> publishes at {new_at}' if new_at else '-> will NOT publish')
