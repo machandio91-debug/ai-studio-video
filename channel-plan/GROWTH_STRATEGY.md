@@ -127,6 +127,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 4. What Your Sky Would Look Like From Every Planet
 5. What If You Fell Into Jupiter's Great Red Spot? Every 100 km
 6. What If Earth Lost Its Atmosphere One Layer at a Time?
+7. What If Earth Suddenly Turned Flat? ✅ (Long #15, 20 Dec – flat-Earth trend, vidIQ reference 849K)
 
 **Shorts (35–55 s, each a teaser of a long where possible)**
 - What If Gravity Doubled for 5 Seconds? ✅ (Short #17, 19 Dec)
