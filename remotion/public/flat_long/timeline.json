@@ -1,0 +1,758 @@
+[
+ {
+  "key": "hook",
+  "title": "THE EDGE",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You are standing at the edge of the world.",
+    "start": 0.6,
+    "end": 3.203
+   },
+   {
+    "text": "Behind you, the ground ends in a cliff almost nine hundred kilometers deep.",
+    "start": 3.653,
+    "end": 8.879
+   },
+   {
+    "text": "In front of you, the whole planet is flat.",
+    "start": 9.329,
+    "end": 11.911
+   },
+   {
+    "text": "And in about two hours, it will be gone.",
+    "start": 12.361,
+    "end": 15.134
+   },
+   {
+    "text": "Today, Earth turns flat, and we watch it minute by minute.",
+    "start": 15.584,
+    "end": 19.381
+   },
+   {
+    "text": "You will find out why you can never fall off the edge.",
+    "start": 19.831,
+    "end": 23.565
+   },
+   {
+    "text": "Why the oceans run away from you.",
+    "start": 24.015,
+    "end": 26.233
+   },
+   {
+    "text": "And what happens when gravity finally gets angry.",
+    "start": 26.683,
+    "end": 30.054
+   }
+  ],
+  "dur": 31.904
+ },
+ {
+  "key": "rules",
+  "title": "THE RULES",
+  "start": 31.903999999999993,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "At minute zero, Earth keeps every rock, every drop of water and every breath of air, but it is pressed into a flat disc, like the famous flat Earth map.",
+    "start": 2.543,
+    "end": 13.231
+   },
+   {
+    "text": "The North Pole sits in the middle.",
+    "start": 13.681,
+    "end": 15.729
+   },
+   {
+    "text": "Antarctica becomes a giant ring around the rim.",
+    "start": 16.179,
+    "end": 19.529
+   },
+   {
+    "text": "The disc is forty thousand kilometers wide.",
+    "start": 19.979,
+    "end": 23.051
+   },
+   {
+    "text": "To hold all of Earth's rock, it has to be about eight hundred sixty kilometers thick.",
+    "start": 23.501,
+    "end": 29.239
+   },
+   {
+    "text": "You get a pressure suit and a camera, and you can't die until the end.",
+    "start": 29.689,
+    "end": 33.999
+   },
+   {
+    "text": "One more thing.",
+    "start": 34.449,
+    "end": 35.707
+   },
+   {
+    "text": "Remember the number eight hundred sixty.",
+    "start": 36.157,
+    "end": 38.781
+   },
+   {
+    "text": "By the end of this video, it will explain everything.",
+    "start": 39.231,
+    "end": 42.517
+   }
+  ],
+  "dur": 44.367
+ },
+ {
+  "key": "m0",
+  "title": "MINUTE 0",
+  "start": 76.27066666666668,
+  "sents": [
+   {
+    "text": "Minute zero.",
+    "start": 0.6,
+    "end": 1.88
+   },
+   {
+    "text": "You start at the North Pole, right in the middle of the disc.",
+    "start": 2.33,
+    "end": 5.85
+   },
+   {
+    "text": "And the first thing you notice is that you are light.",
+    "start": 6.3,
+    "end": 9.393
+   },
+   {
+    "text": "Very light.",
+    "start": 9.843,
+    "end": 10.931
+   },
+   {
+    "text": "On round Earth, all the rock is packed close below your feet.",
+    "start": 11.381,
+    "end": 15.371
+   },
+   {
+    "text": "On the disc, the same rock is spread out over forty thousand kilometers.",
+    "start": 15.821,
+    "end": 20.727
+   },
+   {
+    "text": "So gravity at the center drops to about one fifth.",
+    "start": 21.177,
+    "end": 24.74
+   },
+   {
+    "text": "If you weigh seventy kilos today, you now feel like fourteen.",
+    "start": 25.19,
+    "end": 29.435
+   },
+   {
+    "text": "A jump that lifts you half a meter today would carry you about two and a half meters up, and you would float down slowly, like on the Moon.",
+    "start": 29.885,
+    "end": 38.675
+   },
+   {
+    "text": "You could jump over a car.",
+    "start": 39.125,
+    "end": 41.002
+   },
+   {
+    "text": "You could throw a ball out of sight.",
+    "start": 41.452,
+    "end": 43.628
+   },
+   {
+    "text": "For a moment, the flat Earth feels amazing.",
+    "start": 44.078,
+    "end": 46.766
+   },
+   {
+    "text": "But that's not the whole story.",
+    "start": 47.216,
+    "end": 49.2
+   }
+  ],
+  "dur": 51.05
+ },
+ {
+  "key": "m1",
+  "title": "MINUTE 1",
+  "start": 127.32066666666672,
+  "sents": [
+   {
+    "text": "Minute one.",
+    "start": 0.6,
+    "end": 1.667
+   },
+   {
+    "text": "You take a breath, and nothing comes in.",
+    "start": 2.117,
+    "end": 4.57
+   },
+   {
+    "text": "Air has weight, and pressure is just that weight pushing down on you.",
+    "start": 5.02,
+    "end": 9.265
+   },
+   {
+    "text": "Now the same air is spread over a bigger area, and it weighs five times less.",
+    "start": 9.715,
+    "end": 14.857
+   },
+   {
+    "text": "The air pressure falls to about eight percent of normal.",
+    "start": 15.307,
+    "end": 18.784
+   },
+   {
+    "text": "That is like standing eighteen kilometers above the ground, higher than any passenger jet flies.",
+    "start": 19.234,
+    "end": 25.655
+   },
+   {
+    "text": "Planes in the sky suddenly have almost no air under their wings.",
+    "start": 26.105,
+    "end": 30.457
+   },
+   {
+    "text": "Without your suit, you would pass out in seconds.",
+    "start": 30.907,
+    "end": 34.043
+   },
+   {
+    "text": "Close to that pressure, water in your body starts to boil at body temperature.",
+    "start": 34.493,
+    "end": 39.549
+   },
+   {
+    "text": "So on the flat Earth, almost every person, animal and bird is in trouble in the very first minute.",
+    "start": 39.999,
+    "end": 46.57
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 47.02,
+    "end": 48.961
+   }
+  ],
+  "dur": 50.811
+ },
+ {
+  "key": "m5",
+  "title": "MINUTE 5",
+  "start": 178.13199999999995,
+  "sents": [
+   {
+    "text": "Minute five.",
+    "start": 0.6,
+    "end": 1.837
+   },
+   {
+    "text": "You start walking south, toward the rim.",
+    "start": 2.287,
+    "end": 4.89
+   },
+   {
+    "text": "The ground looks perfectly flat.",
+    "start": 5.34,
+    "end": 7.367
+   },
+   {
+    "text": "Your eyes say flat.",
+    "start": 7.817,
+    "end": 9.438
+   },
+   {
+    "text": "Your feet say something else.",
+    "start": 9.888,
+    "end": 11.829
+   },
+   {
+    "text": "Gravity doesn't pull straight down anymore.",
+    "start": 12.279,
+    "end": 14.775
+   },
+   {
+    "text": "It pulls toward the middle of the disc, where most of the mass is.",
+    "start": 15.225,
+    "end": 19.343
+   },
+   {
+    "text": "Halfway to the edge, the pull is tilted by sixteen degrees, so the flat ground feels like a steep hill climbing away from home.",
+    "start": 19.793,
+    "end": 28.71
+   },
+   {
+    "text": "Ninety percent of the way out, the tilt is around forty degrees.",
+    "start": 29.16,
+    "end": 33.384
+   },
+   {
+    "text": "Every step south feels like climbing a mountain that isn't there.",
+    "start": 33.834,
+    "end": 37.887
+   },
+   {
+    "text": "A ball you put down rolls back toward the North Pole all by itself.",
+    "start": 38.337,
+    "end": 42.796
+   },
+   {
+    "text": "Rivers that flow south today slow down, stop, and turn around.",
+    "start": 43.246,
+    "end": 47.662
+   },
+   {
+    "text": "Roads, rails and buildings all lean toward the middle.",
+    "start": 48.112,
+    "end": 51.739
+   },
+   {
+    "text": "And so does something much bigger.",
+    "start": 52.189,
+    "end": 54.279
+   }
+  ],
+  "dur": 56.129
+ },
+ {
+  "key": "m10",
+  "title": "MINUTE 10",
+  "start": 234.26133333333314,
+  "sents": [
+   {
+    "text": "Minute ten.",
+    "start": 0.6,
+    "end": 1.773
+   },
+   {
+    "text": "The oceans start to move.",
+    "start": 2.223,
+    "end": 3.994
+   },
+   {
+    "text": "Water always flows downhill, and downhill now means toward the middle.",
+    "start": 4.444,
+    "end": 9.116
+   },
+   {
+    "text": "The Atlantic, the Pacific and the Indian Ocean all begin to drain inward, rivers wider than continents, sliding across flat land.",
+    "start": 9.566,
+    "end": 19.251
+   },
+   {
+    "text": "If they had time to settle, they would pile up into one giant sea over the North Pole, roughly a hundred kilometers deep.",
+    "start": 19.701,
+    "end": 28.021
+   },
+   {
+    "text": "That is about ten times deeper than the Mariana Trench.",
+    "start": 28.471,
+    "end": 31.97
+   },
+   {
+    "text": "The coasts of every continent would be left high and dry, and the middle of the world would drown.",
+    "start": 32.42,
+    "end": 38.5
+   },
+   {
+    "text": "Ships at sea start drifting north, faster every minute, as if a giant drain had opened under the pole.",
+    "start": 38.95,
+    "end": 46.481
+   },
+   {
+    "text": "The flat Earth has a hole in the middle.",
+    "start": 46.931,
+    "end": 49.341
+   },
+   {
+    "text": "A hole made of water.",
+    "start": 49.791,
+    "end": 51.413
+   }
+  ],
+  "dur": 53.263
+ },
+ {
+  "key": "m20",
+  "title": "MINUTE 20",
+  "start": 287.52399999999966,
+  "sents": [
+   {
+    "text": "Minute twenty.",
+    "start": 0.6,
+    "end": 1.859
+   },
+   {
+    "text": "You finally reach the rim, the great ice wall of Antarctica.",
+    "start": 2.309,
+    "end": 6.725
+   },
+   {
+    "text": "This is the moment the flat Earth map promised: the edge of the world.",
+    "start": 7.175,
+    "end": 11.655
+   },
+   {
+    "text": "You look over it, and here is the strange part.",
+    "start": 12.105,
+    "end": 15.155
+   },
+   {
+    "text": "You can't fall off.",
+    "start": 15.605,
+    "end": 17.099
+   },
+   {
+    "text": "At the rim, gravity is about a third of a g, and it points straight into the disc, sideways.",
+    "start": 17.549,
+    "end": 23.65
+   },
+   {
+    "text": "So the cliff in front of you isn't a cliff at all.",
+    "start": 24.1,
+    "end": 27.172
+   },
+   {
+    "text": "To your feet, the eight hundred sixty kilometer wall is just more flat ground.",
+    "start": 27.622,
+    "end": 32.998
+   },
+   {
+    "text": "You can walk over the edge, down the side, and onto the underside of the world, and you will feel like you are walking on a floor the whole time.",
+    "start": 33.448,
+    "end": 42.792
+   },
+   {
+    "text": "Nobody falls off a flat Earth.",
+    "start": 43.242,
+    "end": 45.461
+   },
+   {
+    "text": "But the Earth itself is about to fall.",
+    "start": 45.911,
+    "end": 48.748
+   }
+  ],
+  "dur": 50.598
+ },
+ {
+  "key": "m30",
+  "title": "MINUTE 30",
+  "start": 338.1219999999995,
+  "sents": [
+   {
+    "text": "Minute thirty.",
+    "start": 0.6,
+    "end": 1.837
+   },
+   {
+    "text": "The ground starts to shake, and it doesn't stop.",
+    "start": 2.287,
+    "end": 5.402
+   },
+   {
+    "text": "Every piece of the rim is pulled toward the center, and all of that pull has to be held up by rock.",
+    "start": 5.852,
+    "end": 12.081
+   },
+   {
+    "text": "On round Earth, gravity squeezes rock evenly from every side, and a ball is the strongest shape there is.",
+    "start": 12.531,
+    "end": 20.083
+   },
+   {
+    "text": "A disc is squeezed from one direction only, from the rim toward the middle.",
+    "start": 20.533,
+    "end": 25.376
+   },
+   {
+    "text": "Add it all up, and the rock in the middle of the disc is squeezed by about a hundred billion pascals.",
+    "start": 25.826,
+    "end": 32.439
+   },
+   {
+    "text": "That is roughly a million times the air pressure you grew up with.",
+    "start": 32.889,
+    "end": 37.113
+   },
+   {
+    "text": "Granite, the hardest everyday rock, crushes at about two hundred million pascals.",
+    "start": 37.563,
+    "end": 43.11
+   },
+   {
+    "text": "The disc is asking rock to be hundreds of times stronger than it is.",
+    "start": 43.56,
+    "end": 47.741
+   },
+   {
+    "text": "Cracks run for thousands of kilometers.",
+    "start": 48.191,
+    "end": 50.687
+   },
+   {
+    "text": "The biggest earthquakes in history would feel like a gentle tap next to this.",
+    "start": 51.137,
+    "end": 56.215
+   },
+   {
+    "text": "Deep under your feet, hot rock squeezes up through the cracks, and new volcanoes open in places that never had one.",
+    "start": 56.665,
+    "end": 64.515
+   },
+   {
+    "text": "And then the rim starts to move.",
+    "start": 64.965,
+    "end": 67.099
+   }
+  ],
+  "dur": 68.949
+ },
+ {
+  "key": "m45",
+  "title": "MINUTE 45",
+  "start": 407.070666666666,
+  "sents": [
+   {
+    "text": "Minute forty-five.",
+    "start": 0.6,
+    "end": 2.2
+   },
+   {
+    "text": "You look up, and the Moon is exactly where it should be.",
+    "start": 2.65,
+    "end": 6.149
+   },
+   {
+    "text": "The Moon doesn't care about the shape of Earth.",
+    "start": 6.599,
+    "end": 9.329
+   },
+   {
+    "text": "Its orbit depends on Earth's mass, and the mass hasn't changed.",
+    "start": 9.779,
+    "end": 14.131
+   },
+   {
+    "text": "From four hundred thousand kilometers away, the disc pulls almost like a round planet would.",
+    "start": 14.581,
+    "end": 20.939
+   },
+   {
+    "text": "So the Moon keeps circling, and it watches something no one has ever seen.",
+    "start": 21.389,
+    "end": 26.082
+   },
+   {
+    "text": "Down below, the whole rim is now sliding inward, faster and faster.",
+    "start": 26.532,
+    "end": 31.225
+   },
+   {
+    "text": "Mountains, ice sheets and continents are falling toward the North Pole like water down a drain.",
+    "start": 31.675,
+    "end": 38.097
+   },
+   {
+    "text": "By now, the rim is moving at more than a kilometer every second.",
+    "start": 38.547,
+    "end": 42.984
+   },
+   {
+    "text": "And because the disc still spins once a day, the rim is also racing around at about five thousand kilometers per hour, like the edge of a giant record.",
+    "start": 43.434,
+    "end": 54.207
+   }
+  ],
+  "dur": 56.057
+ },
+ {
+  "key": "m60",
+  "title": "MINUTE 60",
+  "start": 463.1279999999992,
+  "sents": [
+   {
+    "text": "Minute sixty.",
+    "start": 0.6,
+    "end": 1.944
+   },
+   {
+    "text": "The disc is folding up.",
+    "start": 2.394,
+    "end": 4.015
+   },
+   {
+    "text": "The rim rises like the edges of a bowl, rock slamming into rock at several kilometers per second.",
+    "start": 4.465,
+    "end": 11.42
+   },
+   {
+    "text": "All that falling turns into heat.",
+    "start": 11.87,
+    "end": 14.046
+   },
+   {
+    "text": "A rough estimate: the collapse releases around one times ten to the thirty-two joules.",
+    "start": 14.496,
+    "end": 20.299
+   },
+   {
+    "text": "That is about twenty million joules for every kilogram of rock, more than ten times what it takes to melt it.",
+    "start": 20.749,
+    "end": 27.789
+   },
+   {
+    "text": "It is as much energy as the Sun gives off in almost four days, all of it released inside our planet in about two hours.",
+    "start": 28.239,
+    "end": 36.943
+   },
+   {
+    "text": "From the Moon, Earth would look like a giant flower of fire, closing its petals.",
+    "start": 37.393,
+    "end": 42.747
+   },
+   {
+    "text": "The oceans boil.",
+    "start": 43.197,
+    "end": 44.563
+   },
+   {
+    "text": "The air turns to steam.",
+    "start": 45.013,
+    "end": 46.762
+   },
+   {
+    "text": "And the rock starts to glow.",
+    "start": 47.212,
+    "end": 49.153
+   }
+  ],
+  "dur": 51.003
+ },
+ {
+  "key": "versions",
+  "title": "TWO VERSIONS",
+  "start": 514.1313333333325,
+  "sents": [
+   {
+    "text": "So what does Earth end up as?",
+    "start": 0.6,
+    "end": 2.755
+   },
+   {
+    "text": "Version one says a world could stay flat.",
+    "start": 3.205,
+    "end": 5.914
+   },
+   {
+    "text": "And for small things, that's true.",
+    "start": 6.364,
+    "end": 8.54
+   },
+   {
+    "text": "In 2019, the New Horizons probe flew past Arrokoth, a space rock thirty-six kilometers long, shaped like a flattened snowman.",
+    "start": 8.99,
+    "end": 19.55
+   },
+   {
+    "text": "Small bodies are too light for their own gravity to crush them.",
+    "start": 20.0,
+    "end": 23.733
+   },
+   {
+    "text": "Version two says big worlds can't stay flat.",
+    "start": 24.183,
+    "end": 27.298
+   },
+   {
+    "text": "Above a few hundred kilometers, gravity always wins over rock.",
+    "start": 27.748,
+    "end": 32.164
+   },
+   {
+    "text": "Scientists Lineweaver and Norman worked this out in 2010, and it is the reason the official 2006 definition of a planet says it must be round.",
+    "start": 32.614,
+    "end": 43.921
+   },
+   {
+    "text": "Our disc is eight hundred sixty kilometers thick and forty thousand wide.",
+    "start": 44.371,
+    "end": 49.64
+   },
+   {
+    "text": "It is far past that line.",
+    "start": 50.09,
+    "end": 52.138
+   },
+   {
+    "text": "So the answer is Version two.",
+    "start": 52.588,
+    "end": 54.657
+   },
+   {
+    "text": "After about two hours, the flat Earth falls back into a ball, a glowing ocean of magma, much like Earth looked after a giant crash with a planet called Theia, more than four billion years ago.",
+    "start": 55.107,
+    "end": 69.273
+   }
+  ],
+  "dur": 71.123
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 585.2539999999998,
+  "sents": [
+   {
+    "text": "So here are the answers we promised.",
+    "start": 0.6,
+    "end": 2.989
+   },
+   {
+    "text": "You can't fall off a flat Earth, because gravity bends around the edge.",
+    "start": 3.439,
+    "end": 8.026
+   },
+   {
+    "text": "The oceans run away from you, toward the middle.",
+    "start": 8.476,
+    "end": 11.505
+   },
+   {
+    "text": "And gravity gets angry because rock can't hold a world that shape, so the world melts back into a ball.",
+    "start": 11.955,
+    "end": 18.889
+   },
+   {
+    "text": "Now your turn.",
+    "start": 19.339,
+    "end": 20.768
+   },
+   {
+    "text": "Where would you rather stand when Earth turns flat?",
+    "start": 21.218,
+    "end": 23.949
+   },
+   {
+    "text": "A: at the North Pole, light as a feather, next to a sea a hundred kilometers deep.",
+    "start": 24.399,
+    "end": 29.924
+   },
+   {
+    "text": "Or B: at the rim, walking over the edge of the world.",
+    "start": 30.374,
+    "end": 34.129
+   },
+   {
+    "text": "Tell me in the comments, and I will read every answer.",
+    "start": 34.579,
+    "end": 37.971
+   }
+  ],
+  "dur": 39.821
+ }
+]
