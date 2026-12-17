@@ -78,6 +78,45 @@
    ]
   },
   {
+   "id": "19-yakhchal",
+   "format": "v2",
+   "speed": 1.1,
+   "title": "They Made Ice in the Desert 2,000 Years Ago",
+   "lines": [
+    "How did people make *ice* in the desert?",
+    "No fridge. No power.",
+    "In winter, they filled shallow pools at night.",
+    "A shade wall blocked the sun.",
+    "By morning, the water froze.",
+    "They stored it under a giant mud dome.",
+    "Ice lasted into the summer heat."
+   ],
+   "prompts": [
+    "a tall cone shaped mud brick dome standing in a hot sandy desert under blue sky, slow push in",
+    "an empty desert village at midday, heat haze over sand and mud walls",
+    "people pour water into long shallow channels in desert ground at night under a starry sky",
+    "a very tall mud brick wall casting a long shadow over a long shallow pool in a desert, early morning",
+    "close view of thin clear ice sheet on a shallow pool at dawn, frost on edges",
+    "workers carry blocks of ice into a dark doorway at the base of a huge mud brick dome",
+    "inside a cool dark domed chamber, ice blocks stacked in a deep pit with straw, soft light from above"
+   ],
+   "texts": {
+    "0": "Desert ice?"
+   },
+   "cover_text": "Desert ice?",
+   "description": "In ancient Persia (Iran), yakhchals were dome-shaped mud-brick ice houses. In winter, water froze overnight in shallow, shaded pools; the ice was cut and stored in a deep insulated pit under the dome, lasting into summer. The oldest are thought to date back around 2,400 years.\n\nWould this still work today? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Encyclopaedia Iranica; Smithsonian Magazine on yakhchals; Iran's Meybod yakhchal (cultural heritage site).\n\n#shorts #desertfarming #ancientscience",
+   "tags": [
+    "yakhchal",
+    "ancient ice house",
+    "desert ice",
+    "persia",
+    "ancient engineering",
+    "desert",
+    "shorts",
+    "ancient science"
+   ]
+  },
+  {
    "id": "13-half-moons",
    "format": "v2",
    "speed": 1.1,
