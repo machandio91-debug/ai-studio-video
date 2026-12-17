@@ -1,4 +1,4 @@
-name: YouTube - stop a scheduled video (keeps it private)
+name: YouTube - stop or re-time a scheduled video (keeps it private until then)
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +10,10 @@ on:
         type: choice
         options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
+      publish_at:
+        description: 'Optional new publish time, UTC (e.g. 2026-12-17T10:00:00Z). Empty = stop publishing.'
+        required: false
+        default: ''
 jobs:
   unschedule:
     runs-on: ubuntu-latest
@@ -19,4 +23,4 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
-        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}"
+        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.publish_at }}"
