@@ -9,6 +9,7 @@ import { MoonFall, MoonFallProps, MoonFallThumbArt } from './videos/MoonFall';
 import { Gravity, GravityProps, GravityThumbArt } from './videos/Gravity';
 import { Drop, DropProps, DropThumbArt } from './videos/Drop';
 import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/Gravity5Short';
+import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
 import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { Timeline, totalSeconds } from './timeline';
@@ -44,6 +45,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Gravity5Short" component={Gravity5Short} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'gravity5_short', timeline: [] } as Gravity5ShortProps} calculateMetadata={fromTimeline} />
     <Still id="Gravity5ShortCover" component={Gravity5ShortCover} width={1080} height={1920} />
+    <Composition id="UranusShort" component={UranusShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'uranus_short', timeline: [] } as UranusShortProps} calculateMetadata={fromTimeline} />
+    <Still id="UranusShortCover" component={UranusShortCover} width={1080} height={1920} />
     <Composition id="Drop" component={Drop} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'drop', timeline: [] } as DropProps} calculateMetadata={fromTimeline} />
     <Still id="DropThumbArt" component={DropThumbArt} width={1920} height={1080} />
