@@ -6,3 +6,4 @@ One line per video (see docs/DAILY_ROADMAP.md step 10).
 |---|---|---|---|---|---|
 | 16 Dec | What If Gravity Doubled for 5 Seconds? (Short #17) | what if gravity doubled | https://www.youtube.com/shorts/W67eU6XGFDc (format only: body effects) | What If Gravity Doubled for 5 Seconds? ⏱️ | – |
 | 16 Dec | What If You Dropped 8 Things From Space Onto a City? (Long #14) | dropping things from space | https://www.youtube.com/watch?v=iYtVf4I4hHw (format only: drop ladder to Everest) | What If You Dropped 8 Things From Space Onto a City? | – |
+| 17 Dec | What If You Fell Into Uranus? (Short #18) | what if you fell into uranus | https://www.youtube.com/shorts/LUjI7-6OJf8 (format only: fall into a planet layer by layer) | What If You Fell Into Uranus? 🪐 | – |
