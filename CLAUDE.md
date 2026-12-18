@@ -34,6 +34,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `studio_agent/channel_stats.py` + `.github/workflows/channel-stats.yml` | Free daily stats for every channel (YouTube Data API, existing tokens): views/hour and "vs usual" per video → `research/stats/<channel>.md` |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
+| `channel-plan/HOOK_SYSTEM.md` + `channel-plan/tools/hook_check.py` | LOCKED hook rules for every @explainerwithmr video (5 templates, 10-point score, checker run before TTS) |
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks

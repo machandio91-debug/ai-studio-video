@@ -48,6 +48,10 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 - Not repeated within 4–5 days; check the plan file + Visual log.
 
 ## Step 3 – script (`pipelines/<topic>_short|_long/script.py`)
+- **HOOK FIRST (locked 18 Dec):** follow `channel-plan/HOOK_SYSTEM.md`: write 3 hooks from 3 different templates
+  (H1 END FIRST / H2 IMPOSSIBLE NUMBER / H3 COUNTDOWN / H4 YOU vs HUGE / H5 WRONG ANSWER, not the same as the last video),
+  run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]` → only a hook scoring ≥ 8/10 goes to TTS.
+  Frame 0 = the thumbnail moment, no fade-in on the first scene, impact on every beat, 0.4 s music drop before the premise line.
 - Short: 7 scenes ≈ hook (≤9 words, "you", danger already on screen) → 4–5 escalation steps each starting with a
   number → twist at ~70% → A/B question (= pinned comment) + loop.
 - Long: cold open (most dramatic moment + 3 promises, ≤40 s) → rules + open loop → 8–10 ladder chapters (each 45–75 s,
@@ -104,7 +108,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 - Verify any video's status later with the **YouTube – make a video private** workflow, `check_only: true` (changes nothing).
 
 ## Step 9 – log + report
-- Plan file: `### Video #N` / `### Long Video #N` entry (link, formula, reference, files, pinned comment) +
+- Plan file: `### Video #N` / `### Long Video #N` entry (link, formula, **Hook: H<n> + score**, reference, files, pinned comment) +
   Visual log row (look, heroes, HUD/transition, music style + seed). Mark the topic ✅ in GROWTH_STRATEGY §5 / playbook.
 - Commit + push (stop hook needs a clean tree). SendUserFile (Short: video + cover; Long: video + thumbnail A + B + .srt).
 - PushNotification "… upload ho gaya: <title>. <date> 8 PM / 10 PM par publish."
@@ -115,3 +119,5 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 ## Change log
 - 15 Dec: SOP created from the working run (Short #16, Long #13). Remotion for both formats; BIG HERO covers;
   long 10–12 min; mix standard; no SVG filters; concurrency 4; caption-safe zones; check_only status workflow.
+- 18 Dec: owner asked for much stronger hooks → HOOK_SYSTEM.md (5 templates from 1M+ videos, 10-point score, `tools/hook_check.py`)
+  is now part of Step 3; plan entries record the hook template + score; weekly stats rank templates by views per hour.
