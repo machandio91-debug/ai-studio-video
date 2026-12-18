@@ -931,7 +931,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Would you live under the ring (A) or by the frozen tide (B)? 👇"
 
 ### Long Video #16 – What If All 8 Planets Merged Into One? (11:56) – bana 18 Dec, publish 21 Dec 10 PM
-- **Uploaded:** LINK_PENDING (private, scheduled; QA_PENDING).
+- **Uploaded:** https://studio.youtube.com/video/qzp614GnOeU/edit (private, scheduled; 89 MB, CRF 28, -15.5 LUFS, music 20.9 dB under voice, 26 stills + final QA ✅).
 - Thumbnail A (main) = BIG HERO "447× / EARTHS" (bright stitched mega-planet made of 8 planet wedges with Saturn's ring, tiny Earth + diver in shock for scale). Option B = SCIENCE ALERT "ALL PLANETS MERGE / NEW STAR? / WHAT DO WE GET?" → `videos/merge_long_thumbnail_B.jpg` (owner: Studio → Test & Compare).
 - Built in Remotion (`remotion/src/videos/Merge.tsx`), audio/script in `pipelines/merge_long/` (mix.sh, CRF 27, `calc.py` = our mass / radius / gravity / energy estimates). No SVG filters.
 - Formula: MERGE LADDER with a weight-scale HUD (you weigh yourself after every planet: 70 → 73.5 → 95 → 96 → 70 → 110 → 90 → 250 kg). Cold open = Jupiter falling onto you + 3 promises (which planet makes you heavy / which makes you light again / does it become a star); open loop "remember 447"; cliffhangers each chapter; twist at Uranus (back to 1 g) and Saturn (heavier planet, lighter you); Version 1 (gentle merge, never happens) vs Version 2 (giant impacts: Theia, Hartmann & Davis 1975; Uranus tilt, Kegerreis et al. 2018; Jupiter fuzzy core, Liu et al. 2019) ; A/B ending.
