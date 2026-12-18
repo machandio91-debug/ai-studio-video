@@ -111,6 +111,8 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Tags:** no "shorts" tag on long videos.
 - **Footage:** only what we make (code animation, our AI clips with disclosure ON, licensed stock). Never download other people's videos.
 - Check a title first: `python studio_agent/content_rules.py "<title>" <channel> [--long] [--date YYYY-MM-DD]`.
+- **Creator standard:** each video is made one at a time with care, like a real creator would: own topic, own script, a hand-written
+  title and description for that video, stills checked before upload. If it is not good, it is not uploaded. (Full list in CLAUDE.md.)
 
 ---
 
