@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:04,056
+You are standing on Earth, and the sky is falling.
+
+2
+00:00:04,506 --> 00:00:05,807
+Not clouds.
+
+3
+00:00:06,257 --> 00:00:07,452
+Not rocks.
+
+4
+00:00:07,902 --> 00:00:09,011
+A planet.
+
+5
+00:00:09,461 --> 00:00:13,621
+Jupiter fills the whole sky above you, and it is coming down.
+
+6
+00:00:14,071 --> 00:00:20,215
+Today, every planet in the solar system merges into one, and you are there for every step.
+
+7
+00:00:20,665 --> 00:00:25,529
+You will find out which planet makes you heavy, and which one makes you light again.
+
+8
+00:00:25,979 --> 00:00:28,198
+How heavy you are at the very end.
+
+9
+00:00:28,648 --> 00:00:31,635
+And whether the final world becomes a new star.
+
+10
+00:00:34,085 --> 00:00:35,578
+Here are the rules.
+
+11
+00:00:36,028 --> 00:00:37,522
+You stay on Earth.
+
+12
+00:00:37,972 --> 00:00:45,822
+One by one, the other seven planets come to us, and each one joins our world gently, so we can see what it adds.
+
+13
+00:00:46,272 --> 00:00:51,627
+First the rocky ones, then the ice giants, then the two biggest giants of all.
+
+14
+00:00:52,077 --> 00:00:58,050
+You get a pressure suit, a balloon, a scale and a thermometer, and you can't die until the end.
+
+15
+00:00:58,500 --> 00:01:01,210
+After every step, you step on the scale.
+
+16
+00:01:01,660 --> 00:01:04,070
+Right now, you weigh seventy kilos.
+
+17
+00:01:04,520 --> 00:01:08,040
+And remember one number: four hundred forty-seven.
+
+18
+00:01:08,490 --> 00:01:12,309
+That is how many Earths you get when you add up every planet.
+
+19
+00:01:12,759 --> 00:01:16,514
+By the end, you will see why that number is still too small.
+
+20
+00:01:18,963 --> 00:01:20,008
+Step one.
+
+21
+00:01:20,458 --> 00:01:21,802
+Mars arrives.
+
+22
+00:01:22,252 --> 00:01:29,036
+It is a small world, only about a tenth of Earth's mass, so the new planet grows only a little.
+
+23
+00:01:29,486 --> 00:01:32,068
+Gravity goes up by about five percent.
+
+24
+00:01:32,518 --> 00:01:37,232
+You step on the scale, and seventy kilos becomes seventy-three and a half.
+
+25
+00:01:37,682 --> 00:01:39,261
+You would hardly notice.
+
+26
+00:01:39,711 --> 00:01:50,442
+Mars brings its red deserts, its frozen poles and the tallest volcano in the solar system, Olympus Mons, more than twenty kilometers high.
+
+27
+00:01:50,892 --> 00:01:53,110
+It also brings very little air.
+
+28
+00:01:53,560 --> 00:02:00,003
+Its atmosphere is less than one percent as thick as ours, so the sky looks almost the same.
+
+29
+00:02:00,453 --> 00:02:03,056
+So far, merging planets sounds easy.
+
+30
+00:02:03,506 --> 00:02:06,108
+A bit bigger, a bit redder, a bit heavier.
+
+31
+00:02:06,558 --> 00:02:09,801
+But the next planet brings something you really don't want.
+
+32
+00:02:12,251 --> 00:02:13,296
+Step two.
+
+33
+00:02:13,746 --> 00:02:15,176
+Venus arrives.
+
+34
+00:02:15,626 --> 00:02:21,684
+Venus is almost a twin of Earth, a bit smaller, and now our world nearly doubles.
+
+35
+00:02:22,134 --> 00:02:25,292
+Gravity climbs to about one and a third g.
+
+36
+00:02:25,742 --> 00:02:29,006
+On the scale, you weigh about ninety-five kilos.
+
+37
+00:02:29,456 --> 00:02:32,485
+But the real problem is the air Venus brings.
+
+38
+00:02:32,935 --> 00:02:38,930
+Venus is wrapped in carbon dioxide, about ninety times more air than Earth has.
+
+39
+00:02:39,380 --> 00:02:44,820
+Spread over our bigger world, it presses down at around ninety times today's pressure.
+
+40
+00:02:45,270 --> 00:02:48,534
+That is like standing nearly a kilometer under the sea.
+
+41
+00:02:48,984 --> 00:02:57,218
+The sky turns yellow and orange behind thick clouds of sulfuric acid, and the greenhouse effect starts to trap heat.
+
+42
+00:02:57,668 --> 00:03:06,095
+Over time, the oceans would boil away, and the surface would head toward Venus-like heat, more than four hundred degrees.
+
+43
+00:03:06,545 --> 00:03:08,764
+And we are only on planet three.
+
+44
+00:03:11,214 --> 00:03:12,302
+Step three.
+
+45
+00:03:12,752 --> 00:03:15,355
+Mercury arrives, the smallest planet.
+
+46
+00:03:15,805 --> 00:03:17,511
+It is mostly metal.
+
+47
+00:03:17,961 --> 00:03:25,940
+About seventy percent of Mercury is iron, so it sinks straight down into the core, and our world gets a heavier heart.
+
+48
+00:03:26,390 --> 00:03:31,105
+Gravity rises a little more, to about one point three seven g.
+
+49
+00:03:31,555 --> 00:03:33,944
+You weigh around ninety-six kilos.
+
+50
+00:03:34,394 --> 00:03:41,007
+All four rocky planets are now one world, about twice Earth's mass and twenty percent wider.
+
+51
+00:03:41,457 --> 00:03:45,681
+Astronomers have a name for planets like this: a super Earth.
+
+52
+00:03:46,131 --> 00:03:49,203
+They have found many of them around other stars.
+
+53
+00:03:49,653 --> 00:03:53,835
+This is the biggest our world will ever be as a rocky planet.
+
+54
+00:03:54,285 --> 00:04:01,794
+Because the next guest is made of ice and gas, and it is about seven times heavier than everything we have so far.
+
+55
+00:04:04,244 --> 00:04:05,375
+Step four.
+
+56
+00:04:05,825 --> 00:04:08,875
+Uranus arrives, and the ground disappears.
+
+57
+00:04:09,325 --> 00:04:17,176
+Uranus is fourteen and a half Earths of water, ammonia and methane ices, wrapped in hydrogen and helium.
+
+58
+00:04:17,626 --> 00:04:20,485
+All of it settles on top of our rocky world.
+
+59
+00:04:20,935 --> 00:04:27,484
+The surface you stood on is now buried thousands of kilometers deep, under hot, crushing fluid.
+
+60
+00:04:27,934 --> 00:04:29,833
+There is no ground anymore.
+
+61
+00:04:30,283 --> 00:04:37,152
+So you switch to your balloon and float up to the cloud tops, where the pressure is the same as on Earth today.
+
+62
+00:04:37,602 --> 00:04:39,650
+And now, something strange.
+
+63
+00:04:40,100 --> 00:04:44,047
+You step on the scale, and you weigh about seventy kilos again.
+
+64
+00:04:44,497 --> 00:04:46,971
+Almost exactly what you weighed at home.
+
+65
+00:04:47,421 --> 00:04:56,040
+The planet is now sixteen times heavier than Earth, but it is also four times wider, and you are much farther from the center.
+
+66
+00:04:56,490 --> 00:04:58,879
+Gravity is back to about one g.
+
+67
+00:04:59,329 --> 00:05:03,553
+But at minus two hundred degrees, it does not feel like home.
+
+68
+00:05:06,003 --> 00:05:07,155
+Step five.
+
+69
+00:05:07,605 --> 00:05:11,082
+Neptune arrives, the twin of Uranus, but a bit heavier.
+
+70
+00:05:11,532 --> 00:05:14,903
+Now our world has about thirty-four Earths of mass.
+
+71
+00:05:15,353 --> 00:05:24,910
+It does not grow much wider, because the ices squeeze each other, so gravity at the cloud tops rises to about one point six g.
+
+72
+00:05:25,360 --> 00:05:28,006
+You weigh around one hundred ten kilos.
+
+73
+00:05:28,456 --> 00:05:30,440
+And Neptune brings its weather.
+
+74
+00:05:30,890 --> 00:05:37,695
+Neptune has the fastest winds in the solar system, up to about two thousand kilometers per hour.
+
+75
+00:05:38,145 --> 00:05:40,961
+That is faster than the speed of sound on Earth.
+
+76
+00:05:41,411 --> 00:05:44,739
+Your balloon would be flung around the planet like a leaf.
+
+77
+00:05:45,189 --> 00:05:54,042
+Down below, pressure and heat may squeeze carbon into diamonds, a deep rain that scientists have even recreated with lasers.
+
+78
+00:05:54,492 --> 00:05:57,735
+And next comes the planet that is lighter than water.
+
+79
+00:06:00,185 --> 00:06:01,230
+Step six.
+
+80
+00:06:01,680 --> 00:06:02,982
+Saturn arrives.
+
+81
+00:06:03,432 --> 00:06:13,650
+It is ninety-five Earths of mass, but it is mostly hydrogen and helium, so light that, on average, Saturn is less dense than water.
+
+82
+00:06:14,100 --> 00:06:17,812
+Our world jumps to about one hundred twenty-nine Earths.
+
+83
+00:06:18,262 --> 00:06:20,161
+But here is the surprise.
+
+84
+00:06:20,611 --> 00:06:26,563
+When all that gas wraps around us, the planet puffs up to about ten times Earth's width.
+
+85
+00:06:27,013 --> 00:06:33,242
+You are so far from the center that gravity actually drops, to about one point three g.
+
+86
+00:06:33,692 --> 00:06:35,698
+You weigh around ninety kilos.
+
+87
+00:06:36,148 --> 00:06:37,982
+Heavier planet, lighter you.
+
+88
+00:06:38,432 --> 00:06:39,563
+And look up.
+
+89
+00:06:40,013 --> 00:06:42,040
+Saturn's rings came along too.
+
+90
+00:06:42,490 --> 00:06:50,362
+For now, a giant set of rings circles the new world, made of ice chunks from dust grains to the size of houses.
+
+91
+00:06:50,812 --> 00:06:53,777
+It is the most beautiful view of the whole trip.
+
+92
+00:06:54,227 --> 00:06:56,531
+Enjoy it, because the king is coming.
+
+93
+00:06:58,981 --> 00:07:00,112
+Step seven.
+
+94
+00:07:00,562 --> 00:07:02,034
+Jupiter arrives.
+
+95
+00:07:02,484 --> 00:07:08,542
+Jupiter alone is heavier than all the other planets put together, more than twice over.
+
+96
+00:07:08,992 --> 00:07:14,240
+Three hundred eighteen Earths, falling onto a world of one hundred twenty-nine.
+
+97
+00:07:14,690 --> 00:07:21,154
+Now our planet has all four hundred forty-seven Earths, about one point four Jupiters.
+
+98
+00:07:21,604 --> 00:07:23,802
+And here is the strangest part.
+
+99
+00:07:24,252 --> 00:07:27,345
+It is about the same size as Jupiter is today.
+
+100
+00:07:27,795 --> 00:07:35,880
+Add forty percent more mass, and it barely grows, because the gas inside is squeezed so hard that it pushes back.
+
+101
+00:07:36,330 --> 00:07:40,213
+So all that extra mass pulls on you from the same distance.
+
+102
+00:07:40,663 --> 00:07:44,396
+Gravity at the cloud tops is about three and a half g.
+
+103
+00:07:44,846 --> 00:07:47,150
+You step on the scale one last time.
+
+104
+00:07:47,600 --> 00:07:51,014
+Seventy kilos is now about two hundred fifty.
+
+105
+00:07:51,464 --> 00:07:52,893
+You can't stand.
+
+106
+00:07:53,343 --> 00:07:55,455
+You can barely lift your arms.
+
+107
+00:07:55,905 --> 00:07:58,764
+And the planet under you is starting to glow.
+
+108
+00:08:01,214 --> 00:08:02,238
+Step eight.
+
+109
+00:08:02,688 --> 00:08:03,669
+The heat.
+
+110
+00:08:04,119 --> 00:08:10,583
+Every planet that fell in released energy, the way a falling rock gets hot when it hits the ground.
+
+111
+00:08:11,033 --> 00:08:17,007
+Add it all up, and a rough estimate is close to two times ten to the thirty-six joules.
+
+112
+00:08:17,457 --> 00:08:24,027
+That is about one hundred fifty years of the Sun's entire output, all dumped into one planet.
+
+113
+00:08:24,477 --> 00:08:29,939
+Jupiter is already warm inside; it gives off more heat than it gets from the Sun.
+
+114
+00:08:30,389 --> 00:08:32,586
+Our new world would be far hotter.
+
+115
+00:08:33,036 --> 00:08:39,159
+Its cloud tops could glow deep red, around two thousand degrees, like a cooling ember.
+
+116
+00:08:39,609 --> 00:08:44,750
+And it would keep glowing for a very long time, very roughly a million years.
+
+117
+00:08:45,200 --> 00:08:48,613
+From far away, it would look like a dim red star.
+
+118
+00:08:49,063 --> 00:08:50,898
+So is it a real star?
+
+119
+00:08:53,348 --> 00:08:54,500
+Step nine.
+
+120
+00:08:54,950 --> 00:08:56,294
+The big question.
+
+121
+00:08:56,744 --> 00:08:58,536
+Is our planet a star?
+
+122
+00:08:58,986 --> 00:09:02,442
+Stars shine because hydrogen fuses in their cores.
+
+123
+00:09:02,892 --> 00:09:12,215
+For that, you need crushing pressure and millions of degrees, and that takes mass, about seventy-five to eighty times the mass of Jupiter.
+
+124
+00:09:12,665 --> 00:09:14,457
+We have one point four.
+
+125
+00:09:14,907 --> 00:09:17,000
+Remember the number four hundred forty-seven?
+
+126
+00:09:18,450 --> 00:09:22,973
+To make a real star, you would need about fifty-seven times more.
+
+127
+00:09:23,423 --> 00:09:31,081
+There is a smaller step called a brown dwarf, which can burn a rare kind of hydrogen called deuterium for a while.
+
+128
+00:09:31,531 --> 00:09:39,510
+Even that needs about thirteen Jupiters, around nine times more than every planet in our solar system combined.
+
+129
+00:09:39,960 --> 00:09:41,688
+So the answer is no.
+
+130
+00:09:42,138 --> 00:09:46,426
+All the planets together make a giant, hot planet, not a star.
+
+131
+00:09:46,876 --> 00:09:52,636
+The Sun holds more than ninety-nine point eight percent of all the mass in the solar system.
+
+132
+00:09:53,086 --> 00:09:55,049
+The planets are just crumbs.
+
+133
+00:09:57,499 --> 00:09:59,931
+But could planets really merge like this?
+
+134
+00:10:00,381 --> 00:10:05,394
+Version one is our gentle merge, planets placed together one by one.
+
+135
+00:10:05,844 --> 00:10:07,807
+That never happens in nature.
+
+136
+00:10:08,257 --> 00:10:12,673
+Version two is what real merges look like, and they are violent.
+
+137
+00:10:13,123 --> 00:10:23,256
+Scientists Hartmann and Davis proposed in 1975 that a Mars-sized planet, now called Theia, crashed into the young Earth.
+
+138
+00:10:23,706 --> 00:10:28,485
+The crash melted our surface and threw out the rock that became the Moon.
+
+139
+00:10:28,935 --> 00:10:41,223
+In 2018, Kegerreis and his team ran computer simulations showing that Uranus was probably knocked on its side by a world one to three times Earth's mass.
+
+140
+00:10:41,673 --> 00:10:54,964
+And in 2019, Liu and colleagues suggested in the journal Nature that Jupiter's strange, fuzzy core could come from a head-on hit by a planet about ten times Earth's mass.
+
+141
+00:10:55,414 --> 00:10:57,142
+So planets do merge.
+
+142
+00:10:57,592 --> 00:11:00,472
+Just not gently, and never all at once.
+
+143
+00:11:00,922 --> 00:11:03,354
+Today, our solar system is calm.
+
+144
+00:11:03,804 --> 00:11:06,086
+Every planet keeps its own path.
+
+145
+00:11:08,536 --> 00:11:10,925
+So here are the answers we promised.
+
+146
+00:11:11,375 --> 00:11:14,874
+Venus makes you heavy first, and drowns you in air.
+
+147
+00:11:15,324 --> 00:11:20,423
+Uranus makes you light again, because the world grows wider than it grows heavier.
+
+148
+00:11:20,873 --> 00:11:24,905
+At the very end, you weigh about two hundred fifty kilos.
+
+149
+00:11:25,355 --> 00:11:28,555
+And no, all the planets together are not a star.
+
+150
+00:11:29,005 --> 00:11:31,522
+They are fifty-seven times too small.
+
+151
+00:11:31,972 --> 00:11:33,401
+Now your turn.
+
+152
+00:11:33,851 --> 00:11:38,609
+If you had to stop the merge at one step and live there, which would you pick?
+
+153
+00:11:39,059 --> 00:11:44,221
+A: the super Earth, with all four rocky planets and ninety times the air.
+
+154
+00:11:44,671 --> 00:11:50,517
+Or B: the ice giant world, floating in a balloon at exactly your normal weight.
+
+155
+00:11:50,967 --> 00:11:54,359
+Tell me in the comments, and I will read every answer.

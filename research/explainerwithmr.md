@@ -9,3 +9,4 @@ One line per video (see docs/DAILY_ROADMAP.md step 10).
 | 17 Dec | What If You Fell Into Uranus? (Short #18) | what if you fell into uranus | https://www.youtube.com/shorts/LUjI7-6OJf8 (format only: fall into a planet layer by layer) | What If You Fell Into Uranus? 🪐 | – |
 | 17 Dec | What If Earth Suddenly Turned Flat? The First 2 Hours (Long #15) | what if earth was flat | https://www.youtube.com/watch?v=SgHKrR-PfFY (format only: flat Earth answered with physics) | What If Earth Suddenly Turned Flat? The First 2 Hours | – |
 | 18 Dec | 5 Steps to the Edge of a Flat Earth (Short #19) | flat earth | https://www.youtube.com/watch?v=SgHKrR-PfFY (format only: flat Earth answered with physics) | 5 Steps to the Edge of a Flat Earth 🌍 | – |
+| 18 Dec | What If All 8 Planets Merged Into One? (Long #16) | what if all planets merged | https://www.youtube.com/watch?v=odzaYhOIKyw (format only: planets merging into one, step by step) | What If All 8 Planets Merged Into One? | – |

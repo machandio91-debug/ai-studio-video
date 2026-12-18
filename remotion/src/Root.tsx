@@ -12,6 +12,7 @@ import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/
 import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
 import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/FlatEdgeShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
+import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
 import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { Timeline, totalSeconds } from './timeline';
@@ -56,6 +57,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
+    <Composition id="Merge" component={Merge} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'merge_long', timeline: [] } as MergeProps} calculateMetadata={fromTimeline} />
+    <Still id="MergeThumbArt" component={MergeThumbArt} width={1920} height={1080} />
     <Composition id="Drop" component={Drop} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'drop', timeline: [] } as DropProps} calculateMetadata={fromTimeline} />
     <Still id="DropThumbArt" component={DropThumbArt} width={1920} height={1080} />

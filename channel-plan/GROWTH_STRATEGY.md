@@ -128,6 +128,8 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 5. What If You Fell Into Jupiter's Great Red Spot? Every 100 km
 6. What If Earth Lost Its Atmosphere One Layer at a Time?
 7. What If Earth Suddenly Turned Flat? ✅ (Long #15, 20 Dec – flat-Earth trend, vidIQ reference 849K)
+8. What If All 8 Planets Merged Into One? ✅ (Long #16, 21 Dec – planet-merge trend, vidIQ reference OrbitRot 86K in 1 day)
+9. What If You Grew Up in 10x Gravity? (Miko 100x gravity 4.5M in 7 days – after 23 Dec, gravity repeat rule)
 
 **Shorts (35–55 s, each a teaser of a long where possible)**
 - What If Gravity Doubled for 5 Seconds? ✅ (Short #17, 19 Dec)
