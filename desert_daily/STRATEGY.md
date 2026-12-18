@@ -60,6 +60,9 @@ Research 15 Dec (Shorts with 1M+ views this month):
 
 Title style that wins now: short, mysterious statement or "Why ...?", 4–8 words, no hashtags in the title
 ("Feed the Termites First", "Infinite Food Source"). Our titles follow this from 11-clay-pots on.
+
+**Rule (18 Dec audit):** no clickbait in titles: no emoji, no #shorts, no "Everyone laughed / You won't believe / 😱".
+A plain "Why / How ...?" question about the real method. Old 11-second clickbait Shorts were made private on 18 Dec.
 Next to test: a 60–90 s story Short (one place or person, problem → clever fix → result), like Mildly Elsewhere / Lazy Motion.
 
 ## 8. Audio rule (15 Dec, from the viral Shorts vidIQ analysed: "clear voice over subtle background music")
