@@ -60,7 +60,7 @@ def cmd_next():
     for j in all_jobs['jobs']:
         if j['id'] not in st['done']:
             j = dict(j, style=all_jobs['style'], negative=all_jobs['negative'])
-            assert len(j['lines']) == len(j['prompts']) == 7, j['id']
+            assert len(j['lines']) == len(j['prompts']) and 6 <= len(j['lines']) <= 10, j['id']
             save(os.path.join(WORK, 'job.json'), j)
             print(j['id'])
             return
@@ -120,15 +120,17 @@ def cmd_kernel(out_dir, user, shape='NvidiaTeslaT4'):
 def cmd_dummy(out_dir):
     os.makedirs(out_dir, exist_ok=True)
     cols = ['0x6b8e4e', '0xc9a46b', '0x4f7ea8', '0x8a5a3b', '0xd9b97a', '0x7a4b8e', '0x3b8a7a']
-    for i, c in enumerate(cols, 1):
+    n = len(current_job()['prompts'])
+    for i, c in enumerate((cols * 2)[:n], 1):
         run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'lavfi', '-i', f'color=c={c}:s=480x832:r=16:d=5.06',
              '-vf', "drawbox=x='mod(t*90,480)':y=300:w=60:h=60:color=white@0.8:t=fill", '-pix_fmt', 'yuv420p',
              os.path.join(out_dir, f'clip{i}.mp4')])
 
 
 def cmd_check(clip_dir):
-    miss = [n for n in range(1, 8) if not os.path.getsize(os.path.join(clip_dir, f'clip{n}.mp4'))
-            ] if all(os.path.exists(os.path.join(clip_dir, f'clip{n}.mp4')) for n in range(1, 8)) else ['some']
+    want = range(1, len(current_job()['prompts']) + 1)
+    miss = [n for n in want if not os.path.exists(os.path.join(clip_dir, f'clip{n}.mp4'))
+            or not os.path.getsize(os.path.join(clip_dir, f'clip{n}.mp4'))]
     if miss:
         sys.exit(f'clips missing in {clip_dir}')
     print('all clips present')
@@ -166,7 +168,7 @@ def cmd_build(clip_dir, out):
         p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
     font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
     # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
-    fast = j.get('format') == 'v2'
+    fast = j.get('format') in ('v2', 'v3')
     segs, t = [], 0.0
     for i, (p, d) in enumerate(lines):
         if fast:   # v2: tight pace, no pause at the end so the Short loops into its first line
