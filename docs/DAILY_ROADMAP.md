@@ -76,9 +76,9 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Publish:** 10:00 PM PKT, one a day.
 
 ### @DesertCropsWorld: desert farming Shorts (hand-made)
-- **PAUSED 2026-12-18:** Shorts views fell from 4,000 (18 Nov-1 Dec) to 15 (2-15 Dec), new format too. The daily workflow
-  schedule is off. Make nothing for it until the owner has checked YouTube Studio (Content → Restrictions, Settings → Channel →
-  Feature eligibility, policy emails). Restart plan: 1 Short every 2 days, in the style of the dates-harvest Short (495 views).
+- **Since 2026-12-18: 1 Short every 2 days** (odd dates, `desert-daily.yml`), in the style of the dates-harvest Short (495 views,
+  question title, real process). Views had fallen from 4,000 (18 Nov-1 Dec) to 15 (2-15 Dec); the owner checked Studio and
+  found no restriction. Long videos off until 2027-03-01, then weekly (`desert_daily/long_jobs.json`): they got 0-4 views.
 - vidIQ is connected to this channel, so channel analytics and `vidiq_youtube_video_idea` work for it.
 - **Seeds:** desert farming, how X is grown, harvest, date palm, watermelon in desert, greenhouse desert, drip irrigation.
 - **Format:** 20-40 s vertical, real process, one true fact per shot, question at the end (`channels.json` style_rules).
@@ -110,4 +110,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
 - 2026-12-15: ScaleScope moved to "Money at Scale" Shorts (keeps its scale format and name; old videos stay).
 - 2026-12-18: @explainerwithmr Shorts use the "Doubles Every Second" counter format (vidIQ: fastest-growing what-if Shorts on small channels).
-- 2026-12-18: vidIQ audit (research/AUDIT_2026-12-18.md), owner approved: DesertCropsWorld daily uploads paused until Studio is checked; @explainerwithmr long video weekly instead of daily; ScaleScope becomes the "X vs Y: who wins?" series.
+- 2026-12-18: vidIQ audit (research/AUDIT_2026-12-18.md), owner approved: DesertCropsWorld 1 Short every 2 days and no long videos until 2027-03-01 (Studio checked, no restriction); @explainerwithmr long video weekly instead of daily; ScaleScope becomes the "X vs Y: who wins?" series.
