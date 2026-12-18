@@ -6,12 +6,13 @@ name: Desert Daily Short
 # Every day after the Short: one long video (8-10 min), public at 10 PM Pakistan time.
 # Scripts come from desert_daily/jobs.json (first job not in desert_daily/state.json).
 on:
-  schedule:
-    # Work starts 8 AM Pakistan time. GitHub sometimes drops or delays scheduled runs,
-    # so two backups follow; a backup that sees today's video done skips.
-    - cron: '13 3 * * *'     # 8:13 AM Pakistan time
-    - cron: '43 4 * * *'     # 9:43 AM Pakistan time (backup)
-    - cron: '13 6 * * *'     # 11:13 AM Pakistan time (last backup)
+  # PAUSED 2026-12-18 (vidIQ audit, research/AUDIT_2026-12-18.md): Shorts views fell from 4,000 to 15
+  # in 14 days, so the owner first checks YouTube Studio for a restriction. To restart, put these lines back
+  # under "schedule:" (one Short every 2 days is the plan):
+  # schedule:
+  #   - cron: '13 3 * * *'     # 8:13 AM Pakistan time
+  #   - cron: '43 4 * * *'     # 9:43 AM Pakistan time (backup)
+  #   - cron: '13 6 * * *'     # 11:13 AM Pakistan time (last backup)
   workflow_dispatch:
     inputs:
       dry_run:
