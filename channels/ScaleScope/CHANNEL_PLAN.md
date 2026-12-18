@@ -264,6 +264,22 @@ Daily check log:
 | 16 Dec 2026 | Planets nv 3 (~10 ghante); Snake ab 54 | ~233 avg (11 Shorts), median ~13; Stars 1,204 + Fastest 1,198 best, Elephant/Giraffe 2 kamzor | ✅ pass (Money at Scale, advice nahi, real log/brand nahi, har number source + saal, visual naya: log zoom-out stack) | "How Big Is a Trillion?" (2.7M views, 31.6K subs) + "Big Numbers Explained" (4M, 399K) | 3 lagatar <50 nahi (Snake 54). vidIQ 10 credits |
 | 15 Dec 2026 | 19 (Snake, ~10 ghante) | ~2–46 (sirf Stars 1,204 + Fastest 1,198 upar) | ✅ pass (comparison race, finance/Why/voice nahi, bullet hataya, numbers sourced, visual naya) | Speed race: "Could X outrun Y?" (1.4M, 1.1K subs) + "fastest breeds #1" (3.9M, 108K subs) | Pehli daily check. Abhi 3 lagatar <50 wala rule lagu nahi (naya format 18 Dec se shuru) |
 
+## 2j. HOOK PLAYBOOK (owner, 18 Dec 2026: "hook bahtreen karo", ab se HAR video par laazmi)
+vidIQ se 3 viral money Shorts ke pehle 3 second dekhe: "One in a billion…" (3.4M views, 44.9K subs, 1,287x breakout),
+"How Big Is a Trillion?" (2.7M, 32.3K), "In My World, $1 Makes Your Bridge One Metre Longer" (1.8M, 21K). Sirf FORMAT liya:
+1. **Frame 0 = sawal + harkat.** Pehle hi frame mein bada sawal (red box, ≤7 lafz) aur peeche cheez pehle se hil rahi ho. Title card / khaali frame / fade-in kabhi nahi.
+2. **Viewer se guess karwao** (`tools/ss_hook.py` → `guess_hook`): 3 jawab A/B/C, highlight roulette ki tarah ghoomta hai (tick SFX), timer bar, "GUESS NOW!". Viewer 1 second mein ek jawab chun leta hai, phir sahi jawab dekhne ke liye rukta hai. Jawab jaan-boojh kar "chhota" wala sahi ho jahan mumkin ho (log bara sochte hain → hairani).
+3. **Counter frame 0 se chal raha ho** (tonnes / $ / saal), kabhi 0 par ruka hua nahi.
+4. **Escalation:** har 4–5 s naya level (level 1 → 2 → 3), har level par stamp + SFX + white flash. Sab se bari hairani aakhri level par.
+5. **Rule premise** (jab fit ho): "If $1 = 1 inch…" / "Every $1 adds 1 m…" ek line ka game rule, pehle 1.5 s mein.
+6. **Jawab ~5–6 s par** ("✓" chip + ding), phir aage aur bari baat ("but wait…" level).
+7. **Loop:** aakhri frame pehle frame jaisa (wahi counter/scene), taake dobara chale.
+8. **Title = sawal ya hairani wala number**, thumbnail par 2–3 bade lafz, video ke pehle frame se match.
+9. **Mana:** jhoota sawal/clickbait jo video mein na ho, real log/brand, "BREAKING/LIVE", kisi aur ka video/music.
+
+Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at, [q1, q2], [a, b, c], answer=i, reveal_t=T, reveal_y=Y)`;
+`news_wrap(hooked, ...)`; SFX mein `fx += hook_sfx(total, reveal_t=T)`. QA: frame 0, 0.5 s, 1.3 s, 2.25 s aur reveal ka still dekho (sawal screen se bahar na ho, kuch na takraye).
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -403,6 +419,7 @@ Daily check log:
 **#4 Tallest buildings** (architectural height, CTBUH/Wikipedia "List of tallest buildings" record holders): Philadelphia City Hall 1901, 167 m | 548 ft. Woolworth Building 1913, 241 m | 791 ft. Chrysler Building 1930, 319 m | 1,046 ft. Empire State Building 1931, 381 m | 1,250 ft. Willis Tower 1974, 442 m | 1,450 ft. Petronas Towers 1998, 452 m | 1,483 ft. Taipei 101 2004, 508 m | 1,667 ft. Burj Khalifa 2010, 828 m | 2,717 ft. Jeddah Tower planned 1,000+ m | 3,281+ ft (under construction). Statue of Liberty 93 m | 305 ft (with pedestal). **Jaan boojh kar chhore gaye:** 40 Wall Street (1930, sirf kuch mahine) aur World Trade Center (1972–74, 9/11 ki wajah se sensitive). Is liye video mein "Selected record-holders" likha hai.
 
 ## 5. QA checklist
+- [ ] (18 Dec, 2j) Frame 0 par sawal + 3 guess chips (`guess_hook`), peeche harkat, counter chal raha, jawab ~5–6 s par ding ke saath, loop end?
 - [ ] (10 Dec) Pehla frame static nahi: `hook_open` se payoff pehle 1.2 s mein? Title twist ka bayan hai? Koi text 34 px se chhota nahi? Akhir mein comment wala sawal?
 
 **Risk rules:**
@@ -423,6 +440,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 18 Dec 2026 (owner) | Owner: "hook bahtreen karo". vidIQ: 3 viral money Shorts ke hooks dekhe (3.4M, 2.7M, 1.8M; 5+30 credits). Section 2j HOOK PLAYBOOK + naya `tools/ss_hook.py` (guess_hook: frame 0 sawal + A/B/C roulette + timer + ding reveal). Daily task mein laazmi. Pehli video is hook ke saath: M5 (24 Dec). 19–23 Dec ki videos pehle se upload hain, unhe dobara upload nahi kiya (rule). |
 | 18 Dec 2026 (subah auto) | M4 gold cube Short (`ss_gold.py`, 25.5 s, -14.0 LUFS, 4.5 MB) → upload **23 Dec** 10 PM PKT PhIG_3yjL00 (verified @scalescopeshort, DONE). 3 lagatar <50 warning owner ko. Agla: M5 $1T in $100 bills on a football field (24 Dec). |
 | 17 Dec 2026 (subah auto) | M3 minimum wage Short (`ss_wage.py`, 25.5 s, -14.1 LUFS, 3.9 MB) → upload **22 Dec** 10 PM PKT HaYoKeWl0mA (verified @scalescopeshort, DONE). Agla: M4 gold cube (23 Dec). |
 | 16 Dec 2026 (owner OK) | Owner: "Ok upload karo" → M1 stack upload run 49720088243: verified channel Scale Scope Short @scalescopeshort, DONE, scheduled **21 Dec** 10 PM PKT UwdRWdVPEKA. Upload check ab channel ID + naya handle dono se. |
