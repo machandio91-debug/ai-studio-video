@@ -85,6 +85,7 @@ Long:
 - What If Gravity Doubled for 5 Seconds? (Short teaser of Long #13, 19 Dec) ✅
 - What If You Fell Into Uranus? (Short #18, planet-fall trend, 20 Dec) ✅
 - What If Earth Suddenly Turned Flat? The First 2 Hours (Long #15, 20 Dec) ✅
+- 5 Steps to the Edge of a Flat Earth (Short #19, teaser of Long #15, 21 Dec) ✅
 - What If You Dropped 8 Things From Space Onto a City? (Long #14, 19 Dec) ✅
 - What If Gravity Doubled Every Day for 20 Days? (Long #13, 18 Dec) ✅
 - You Fell Into Jupiter's Great Red Spot. Every 100 km
