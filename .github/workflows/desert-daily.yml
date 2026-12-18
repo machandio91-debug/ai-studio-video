@@ -3,15 +3,15 @@ name: Desert Daily Short
 # @DesertCropsWorld: one Short every day, fully free.
 # Kaggle free GPU makes 7 AI clips (Wan) -> Kokoro voice + text + ambience -> PRIVATE upload,
 # scheduled by YouTube to go public at 8 PM Pakistan time the same day.
-# Every day after the Short: one long video (8-10 min), public at 10 PM Pakistan time.
+# Long video (8-10 min) only when long_jobs.json says it is due (off until 2027-03-01: longs got 0-4 views).
 # Scripts come from desert_daily/jobs.json (first job not in desert_daily/state.json).
 on:
+  # Since 2026-12-18 (vidIQ audit, research/AUDIT_2026-12-18.md): one Short every 2 days (odd dates), not daily.
+  # Owner checked Studio: no restriction. Two backups follow; a backup that sees today's video done skips.
   schedule:
-    # Work starts 8 AM Pakistan time. GitHub sometimes drops or delays scheduled runs,
-    # so two backups follow; a backup that sees today's video done skips.
-    - cron: '13 3 * * *'     # 8:13 AM Pakistan time
-    - cron: '43 4 * * *'     # 9:43 AM Pakistan time (backup)
-    - cron: '13 6 * * *'     # 11:13 AM Pakistan time (last backup)
+    - cron: '13 3 */2 * *'   # 8:13 AM Pakistan time
+    - cron: '43 4 */2 * *'   # 9:43 AM Pakistan time (backup)
+    - cron: '13 6 */2 * *'   # 11:13 AM Pakistan time (last backup)
   workflow_dispatch:
     inputs:
       dry_run:
