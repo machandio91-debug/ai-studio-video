@@ -75,3 +75,12 @@ Next to test: a 60–90 s story Short (one place or person, problem → clever f
 | Shorts views, last 90 days | ~6,200 | 10M |
 | Public watch hours, 365 days | ~0 | 4,000 |
 From 1 Feb 2027, new applicants need 8,000 watch hours or 20M Shorts views (vidIQ). Apply before then if possible.
+
+## 10. Hook formula v3: story hook (18 Dec)
+Studied two viral Shorts this week (desert camel pool, 1.9M; desert ice, 907K). Both open with a **person doing something that sounds crazy in an impossible place**, then doubters, then the method step by step, then the payoff and a callback ending.
+- Line 1 (0–3 s): "[Someone] did [crazy thing]… and everyone laughed / so they [did X]". The first frame shows that action, not a calm landscape.
+- Hook text on screen: 2–3 words ("They laughed", "Catching clouds").
+- Middle: one step per line, each a small reveal. Keep the "why" open until the payoff.
+- End: the payoff shot, then a callback line that echoes the doubt ("So… who's crazy now?").
+- Title: same story line + emoji + #shorts. Length ~25–30 s, 9 shots. Same character description in every prompt.
+- Description says "Dramatized story based on a real farming method" and lists sources.
