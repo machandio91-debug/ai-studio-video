@@ -7,7 +7,8 @@
     "05-pomegranate",
     "06-fig",
     "11-clay-pots",
-    "12-straw-squares"
+    "12-straw-squares",
+    "19-yakhchal"
   ],
   "log": [
     {
@@ -45,6 +46,12 @@
       "id": "12-straw-squares",
       "title": "Why China Covers Its Dunes in Straw",
       "video": "https://studio.youtube.com/video/BFv4_MMbJAw/edit"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "19-yakhchal",
+      "title": "They Made Ice in the Desert 2,000 Years Ago",
+      "video": "https://studio.youtube.com/video/NSO3U1SXcW8/edit"
     }
   ],
   "long_done": [
