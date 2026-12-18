@@ -93,13 +93,13 @@ def unit_tests(tmp):
     check('Short is due every day', all(agent.due_reason('explainerwithmr_shorts', sh, tue + dt.timedelta(days=i)) is None for i in range(7)))
     check('Shorts use the same channel token', sh['token_secret'] == ch['token_secret'] and sh['aspect'] == '9:16')
     agent.save_state('explainerwithmr_shorts', {'videos': []})
-    check('a Short may share a long video subject', not agent.too_similar('What if the Moon vanished', agent.all_used_topics(cfg, 'short')))
+    check('a Short may NOT repeat a long video subject', agent.too_similar('What if the Moon vanished', agent.all_used_topics(cfg, 'short')))
     open(os.path.join(agent.QUEUE, 'explainerwithmr_shorts.txt'), 'w').write('# x\nWhat if you stayed awake 3 days?\n')
     check('Short topic comes from its own queue', agent.choose_topic('explainerwithmr_shorts', sh, cfg, 'auto', '')[0] == 'What if you stayed awake 3 days?')
     ps = {'title': 'What If You Stayed Awake 3 Days?', 'description': 'D', 'hashtags': ['#Science'],
           'scenes': [{'title': 'A', 'narration': 'word ' * 100}, {'title': 'B', 'narration': 'end.'}]}
     ok, _ = agent.quality_check(ps, sh)
-    check('Short title gets #Shorts', ok and ps['title'].endswith('#Shorts'))
+    check('Short title has no #Shorts (description only)', ok and '#' not in ps['title'])
     ds = agent.build_description(ps, sh, [{'start': 0, 'title': 'A'}])
     check('Short description has no chapters, has #Shorts', 'Chapters' not in ds and '#Shorts' in ds)
     check('morning run schedules public at 20:00 PKT same day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 4, 0)) == '2026-12-09T15:00:00Z')
@@ -291,10 +291,27 @@ def omniroute_tests():
         srv.shutdown()
 
 
+def rules_tests():
+    import agent
+    import content_rules as cr
+    check('every channel has its own voice', cr.voice_problems() == [])
+    check('shared voice is caught', cr.voice_problems({'a': {'handle': '@a', 'voice': 'x'}, 'b': {'handle': '@b', 'voice': 'x'}}) != [])
+    check('same channel (long + Shorts) may share its voice', cr.voice_problems({'a': {'handle': '@a', 'voice': 'x'}, 'b': {'handle': '@a', 'voice': 'x'}}) == [])
+    check('emoji + #shorts + clickbait caught', len(cr.title_problems("Everyone Laughed at His Holes 🌳😱 #shorts")) == 3)
+    check('plain question title passes', cr.title_problems('How Did One Farmer Turn Dead Land Into a Forest?') == [])
+    rows = [('2026-12-16', 'What If Earth Shrank 1% Every Day?'), ('2026-12-16', 'What If a Black Hole Came for Earth?')]
+    check('same topic (Short + long) caught', cr.repeat_problems('What If Earth Shrank Every Day and Couldn\'t Stop?', 'x', '2026-12-17', rows) != [])
+    check('different topic passes', cr.repeat_problems('What If the Moon Came 20x Closer?', 'x', '2026-12-17', rows) == [])
+    check('3rd upload on one day caught', any('a day' in p for p in cr.repeat_problems('Why Do Cats Purr?', 'x', '2026-12-16', rows)))
+    check('shorts tag on a long video caught', cr.tag_problems(['farming', 'shorts'], is_short=False) != [])
+    check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
+
+
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
     start_mock()
     unit_tests(tmp)
+    rules_tests()
     upload_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()

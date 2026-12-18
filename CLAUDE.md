@@ -15,6 +15,11 @@ style, short and clear, with exact steps (they mostly use a phone).
 - **AI disclosure:** realistic AI clips/images → tell the user to turn on YouTube "altered or synthetic" / Facebook "AI info".
 - **Secrets:** never ask for keys or tokens in chat. They go in GitHub / Kaggle / Colab Secrets.
 - Uploads are **private** by default; the user reviews and publishes.
+- **Never mass-produced / repetitive (owner, 18 Dec 2026):** every channel has its OWN narrator voice
+  (`voice` in `studio_agent/channels.json`: explainerwithmr `am_michael`, ScaleScope `bm_george`, Desert `af_heart`; get it with
+  `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
+  per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
+  `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
 
 ## Map of the repo
 | Path | What it is |

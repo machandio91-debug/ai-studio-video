@@ -102,6 +102,16 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - End screen + "comment your answer" question → engagement + session time.
 - Same daily time; consistency over volume. No re-uploads, no copied content, no misleading tags (old channels were removed for spam).
 
+### Anti mass-produced rules (owner, 18 Dec 2026; checked by `studio_agent/content_rules.py`, enforced in `upload_ready.py`)
+- **One voice per channel**, never shared: explainerwithmr `am_michael`, ScaleScope `bm_george`, DesertCropsWorld `af_heart` (channels.json `voice`).
+- **No same topic twice in 14 days** on a channel, Short and long video included (e.g. no "Earth Shrank" Short + "Earth Shrank" long).
+- **Max 2 uploads a day per channel.** Fewer, better videos beat daily template videos.
+- **Titles:** no emoji, no hashtags (3 hashtags go in the description), no clickbait ("you won't believe", "everyone laughed", "world's rarest"...),
+  max 70 characters. Don't start 3 of 5 titles the same way ("What If..." every day): mix questions, numbers, statements.
+- **Tags:** no "shorts" tag on long videos.
+- **Footage:** only what we make (code animation, our AI clips with disclosure ON, licensed stock). Never download other people's videos.
+- Check a title first: `python studio_agent/content_rules.py "<title>" <channel> [--long] [--date YYYY-MM-DD]`.
+
 ---
 
 ## Change log
@@ -111,3 +121,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-15: ScaleScope moved to "Money at Scale" Shorts (keeps its scale format and name; old videos stay).
 - 2026-12-18: @explainerwithmr Shorts use the "Doubles Every Second" counter format (vidIQ: fastest-growing what-if Shorts on small channels).
 - 2026-12-18: vidIQ audit (research/AUDIT_2026-12-18.md), owner approved: DesertCropsWorld 1 Short every 2 days and no long videos until 2027-03-01 (Studio checked, no restriction); @explainerwithmr long video weekly instead of daily; ScaleScope becomes the "X vs Y: who wins?" series.
+- 2026-12-18: Owner: anti mass-produced rules (section 3) + one voice per channel (Desert moves to `af_heart`). Old clickbait 11 s Desert Shorts and 2 duplicate explainer longs made private.

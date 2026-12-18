@@ -123,15 +123,14 @@
       "style_rules": "Realistic 20-40 second Shorts, real harvest process, one true fact per shot, question at the end.",
       "minutes": 0.6,
       "aspect": "9:16",
-      "voice": "am_michael",
+      "voice": "af_heart",
       "engine": "anim2d",
       "category_id": "27",
       "base_tags": [
         "desert farming",
         "agriculture",
         "harvesting",
-        "farming",
-        "shorts"
+        "farming"
       ],
       "upload_days": [],
       "max_per_week": 7,

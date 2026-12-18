@@ -157,7 +157,7 @@ def cmd_build(shot_dir, out):
     SPEED = 140                                        # ticker pixels per second, continuous across parts
     parts, total, last_sec = [], 0.0, -1
     for n, (si, text, _, kind) in enumerate(shots(j)):
-        a, sr = k.create(text, voice=j.get('voice', 'am_michael'), speed=0.95, lang='en-us')
+        a, sr = k.create(text, voice=j.get('voice', 'af_heart')   # Desert's own voice (studio_agent/channels.json), speed=0.95, lang='en-us')
         wav = os.path.join(tmp, f'v{n:03d}.wav'); sf.write(wav, a, sr)
         d = len(a) / sr
         chapter = si != last_sec and si > 0

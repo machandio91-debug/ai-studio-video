@@ -1,4 +1,7 @@
-import re, json, soundfile as sf, numpy as np
+import os, re, sys, json, soundfile as sf, numpy as np
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'studio_agent'))
+import content_rules  # each channel has its own voice: CHANNEL=desertcropsworld python tts.py
+VOICE = content_rules.voice_for(os.environ.get('CHANNEL', 'explainerwithmr'))
 from kokoro_onnx import Kokoro
 k = Kokoro('models/kokoro-v1.0.onnx', 'models/voices-v1.0.bin')
 exec(open('script.py').read())
@@ -10,7 +13,7 @@ for key, title, text in SCENES:
     sc = {'key': key, 'title': title, 'start': t, 'sents': []}
     out.append(sil(LEAD)); t += LEAD
     for s in sents:
-        a, sr = k.create(s, voice='am_michael', speed=0.92, lang='en-us'); a = a.astype(np.float32)
+        a, sr = k.create(s, voice=VOICE, speed=0.92, lang='en-us'); a = a.astype(np.float32)
         sc['sents'].append({'text': s, 'start': round(t - sc['start'], 3), 'end': round(t - sc['start'] + len(a) / SR, 3)})
         out.append(a); t += len(a) / SR
         out.append(sil(GAP)); t += GAP
