@@ -19,7 +19,7 @@ Remotion downloads its own browser from remotion.media. In the Claude cloud sand
 On GitHub Actions no flag is needed (workflow **Remotion Render**).
 
 ## How a video is made
-1. Write `script.py` and run Kokoro `tts.py` (same as `pipelines/venus_video/`). This gives `timeline.json` + `narration.wav`.
+1. Write `script.py` and run Kokoro `tts.py` (same as `pipelines/venus_video/`; set `CHANNEL=<channel key>` so it uses that channel's own voice). This gives `timeline.json` + `narration.wav`.
 2. Copy them to `public/<name>/` (`ffmpeg -i narration.wav -b:a 128k public/<name>/narration.mp3`).
 3. Add `src/videos/<Name>.tsx`: one React component per scene key. Use sentence times through `s(i)`.
    Use `<Captions>` and the mascots in `src/components/`.

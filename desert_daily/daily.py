@@ -11,6 +11,9 @@ import json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, 'studio_agent'))
+import content_rules  # noqa: E402  anti mass-produced rules (titles, tags)
+VOICE = content_rules.voice_for('desertcropsworld')   # Desert's own narrator voice, never shared with another channel
 WORK = os.path.join(ROOT, 'work')
 FONT_CANDIDATES = ['/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',
                    '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']
@@ -164,7 +167,7 @@ def cmd_build(clip_dir, out):
     k = Kokoro(*kokoro_paths())
     lines = []
     for i, t in enumerate(j['lines']):
-        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', 'am_michael'), speed=j.get('speed', 0.95), lang='en-us')
+        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', VOICE), speed=j.get('speed', 0.95), lang='en-us')
         p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
     font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
     # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
@@ -288,6 +291,9 @@ def publish_time(date):
 def cmd_ready(video, date, clip_dir=None):
     import shutil
     j = current_job()
+    probs = content_rules.title_problems(j['title']) + content_rules.tag_problems(j['tags'], True)
+    if probs:
+        raise SystemExit(f'{j["id"]}: title/tags break the anti mass-produced rules: {probs}')
     folder = os.path.join(ROOT, 'ready', f'desert-{j["id"]}')
     os.makedirs(folder, exist_ok=True)
     shutil.copy(video, os.path.join(folder, 'video.mp4'))

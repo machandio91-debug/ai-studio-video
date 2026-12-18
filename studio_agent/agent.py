@@ -24,6 +24,7 @@ ROOT = os.path.dirname(HERE)
 NS = os.path.join(ROOT, 'night_studio')
 sys.path.insert(0, NS); sys.path.insert(0, HERE)
 import script_writer as sw          # noqa: E402
+import content_rules              # noqa: E402
 
 CONFIG = os.path.join(HERE, 'channels.json')
 STATE = os.path.join(HERE, 'state')
@@ -66,12 +67,11 @@ def is_short(ch):
 
 
 def all_used_topics(cfg, fmt=None):
-    """Topics used by every channel of the same format (long videos and Shorts are checked
-    separately, so a Short may cover the same subject as a long video)."""
+    """Topics used by every channel. Long videos and Shorts are checked together (owner's rule,
+    18 Dec 2026: a Short and a long video on the same topic looks repetitive / mass-produced).
+    fmt is kept for old callers and ignored."""
     out = []
     for k, c in cfg['channels'].items():
-        if fmt is not None and is_short(c) != (fmt == 'short'):
-            continue
         for v in load_state(k)['videos']:
             out += [v.get('topic', ''), v.get('title', '')]
     return [t for t in out if t]
@@ -183,6 +183,7 @@ def write_script(topic, ch, backend, model):
 
 
 def clean_title(t):
+    t = content_rules.EMOJI.sub('', re.sub(r'#\w+', '', t))      # no emoji or hashtags in titles
     t = re.sub(r'\s+', ' ', t).strip().strip('"')
     t = ' '.join(w.capitalize() if (w.isupper() and len(w) > 3) else w for w in t.split())
     return t[:95]
@@ -192,12 +193,12 @@ def quality_check(p, ch):
     """Fix what can be fixed, return (ok, notes)."""
     notes = []
     options = [clean_title(x) for x in (p.get('youtube_title_options') or []) + [p.get('title', '')] if x]
-    good = [t for t in options if len(t) <= 70 and not any(b in t.lower() for b in BANNED_TITLE)]
+    good = [t for t in options if len(t) <= 70 and not any(b in t.lower() for b in BANNED_TITLE)
+            and not content_rules.title_problems(t)]
     if not good:
         return False, ['no honest title under 70 characters']
     p['title'] = good[0]
-    if is_short(ch) and '#shorts' not in p['title'].lower():
-        p['title'] += ' #Shorts'
+    # '#Shorts' goes in the description only (build_description), never in the title
     desc = re.sub(r'https?://\S+', '', p.get('description', '')).strip()
     if desc != p.get('description', ''):
         notes.append('removed links from description')
