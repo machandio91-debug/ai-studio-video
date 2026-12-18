@@ -48,6 +48,13 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Channel keywords (already set on YouTube):** Science, universe, space, black hole, life, virus, climate, history, education, evolution, biology, humanism.
 - **Format:** "What If / Journey Down", 7-9 min, house style in `docs/EXPLAINERWITHMR_STYLE.md` (flat vector, dark space, glowing object, bubble-diver mascot).
 - **Short:** one 30-50 s vertical "what if" per day from the same research (`contentType: short` in outliers). Queue `studio_agent/queue/explainerwithmr_shorts.txt`.
+- **Short format = "Doubles Every Second" (chosen 2026-12-18 from vidIQ outliers):** one thing doubles (or halves) every
+  second / day, and a big on-screen **counter** ticks with it (`×2`, `SEC 13`, the real size or speed). Every stage names a real,
+  checkable milestone ("13 s: escape velocity"). Hook = the start value + the rule in the first 2 s; payoff = the impossible last
+  step and what physics says really stops it. Inspired by the genre only: Shorts like "2× longer every second" (1.6M views,
+  6.5K-sub channel) and "100x gravity for 10 years" (23K views in a day, 84 subs). Never reuse their subject, words or look.
+  Our winners so far fit this (sink 11 km: 503 views, Earth shrank 1%/day: 95 views in 10 h). Topics with checked numbers
+  are at the top of the Shorts queue.
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 
@@ -94,3 +101,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-15: vidIQ plan covers 1 connected channel; research works for all. Free Channel Stats workflow added for every channel's own numbers.
 - 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
 - 2026-12-15: ScaleScope moved to "Money at Scale" Shorts (keeps its scale format and name; old videos stay).
+- 2026-12-18: @explainerwithmr Shorts use the "Doubles Every Second" counter format (vidIQ: fastest-growing what-if Shorts on small channels).
