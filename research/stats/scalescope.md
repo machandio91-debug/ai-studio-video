@@ -1,6 +1,6 @@
 # Channel stats: scalescope (@scalescopeshort)
 
-Channel ID: `UCncG-tosd2QkbQSULij7VmA` | Updated 2026-12-19 13:12 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
+Channel ID: `UCncG-tosd2QkbQSULij7VmA` | Updated 2026-12-19 13:14 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
 
 Subscribers: 0 | Total views: 2585 | Videos: 16 | Usual video: 0.0 views/hour
 

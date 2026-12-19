@@ -1,6 +1,6 @@
 # Channel stats: desertcropsworld (@desertcropsworld)
 
-Channel ID: `UCEUVs65OLNVwxOvy8XppXbA` | Updated 2026-12-19 13:12 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
+Channel ID: `UCEUVs65OLNVwxOvy8XppXbA` | Updated 2026-12-19 13:14 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
 
 Subscribers: 13 | Total views: 6007 | Videos: 13 | Usual video: 0.0 views/hour
 
