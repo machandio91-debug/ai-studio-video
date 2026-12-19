@@ -117,225 +117,258 @@
    ]
   },
   {
-   "id": "13-half-moons",
-   "format": "v2",
+   "id": "13-zai",
+   "format": "v3",
    "speed": 1.1,
-   "title": "How Are Half Moons Turning the Desert Green?! 🌙🌱 #shorts",
+   "title": "How Did One Farmer Turn Dead Land Into a Forest?",
    "lines": [
-    "Why are farmers digging *half moons* in the desert?",
-    "In the Sahel, rain runs away fast.",
-    "So they dig curved pits across the slope.",
-    "The wall traps the rain.",
-    "Add manure, plant seeds.",
-    "Bare land turns green again.",
-    "From above: hundreds of half moons."
+    "This farmer dug holes in *dead* land… and everyone laughed.",
+    "The rains had failed. The fields turned hard as stone.",
+    "So in the dry season, he dug small pits.",
+    "His neighbours called him crazy.",
+    "He filled every pit with manure.",
+    "Termites came, and broke the hard soil.",
+    "Then the rain fell… and stayed in the pits.",
+    "Years later, his dead land was a *forest.*",
+    "So… who's crazy now?"
    ],
    "prompts": [
-    "aerial drone view of a dry brown hillside covered with hundreds of half-moon shaped earth pits in rows, slow pan",
-    "heavy rain falling on hard dry cracked ground, muddy water running quickly downhill",
-    "farmers in colorful clothes dig a half-moon shaped pit in hard dry soil with hoes, bright sun",
-    "rainwater pooling inside a half-moon earth pit while water flows around it, close view",
-    "a farmer drops dark manure and seeds into a half-moon pit with damp soil",
-    "green sorghum plants growing inside half-moon pits on dry land, slow dolly",
-    "drone rising over rows of green half-moon pits on brown dry land, golden hour"
+    "an old West African farmer with a grey beard, white cap and faded blue robe swings a hoe into hard cracked bare earth under a harsh sun, villagers laughing in the background",
+    "aerial view of cracked grey barren farmland in the Sahel, dust blowing, no plants",
+    "an old West African farmer with a grey beard, white cap and faded blue robe digs a small round pit in hard dry ground with a short hoe, rows of pits behind him",
+    "a group of villagers pointing and laughing under a tree in a dry African village",
+    "an old West African farmer with a grey beard, white cap and faded blue robe drops dark manure into a small pit in dry ground, close view",
+    "macro view of termites crawling through dry soil, tunnels opening in the earth",
+    "rain falling on rows of small pits, water pooling inside each pit on dry land",
+    "drone shot rising over a green forest of trees surrounded by bare brown land, golden hour",
+    "an old West African farmer with a grey beard, white cap and faded blue robe stands smiling in the shade of tall green trees, looking at camera"
    ],
    "texts": {
-    "0": "Half moons?"
+    "0": "They laughed"
    },
-   "cover_text": "Half moons?",
-   "description": "In the Sahel (e.g. Niger, Burkina Faso), farmers dig half-moon pits (demi-lunes) that trap rain and soil, so crops and trees can grow on degraded land.\n\nWould this work where you live? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: FAO; World Resources Institute on Sahel land restoration; UNCCD.\n\n#shorts #desertfarming #farming",
+   "cover_text": "They laughed",
+   "description": "In Burkina Faso, farmer Yacouba Sawadogo revived the traditional zaï method: small pits filled with manure that catch rain and draw termites, which loosen the crusted soil. Over decades he grew a forest of about 40 hectares on degraded land (Right Livelihood Award 2018).\n\nWould this work where you live? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: Right Livelihood Foundation; FAO on zaï pits; World Resources Institute.\n\n#shorts #desertfarming #regreening",
    "tags": [
-    "half moon pits",
-    "demi lune",
-    "sahel",
-    "land restoration",
+    "zai pits",
+    "yacouba sawadogo",
+    "the man who stopped the desert",
+    "burkina faso",
+    "regreening",
     "desert farming",
-    "rainwater harvesting"
+    "sahel",
+    "shorts"
    ]
   },
   {
    "id": "14-ash-vines",
-   "format": "v2",
+   "format": "v3",
    "speed": 1.1,
-   "title": "How Are Grapes Growing in Black Volcanic Ash?! 🍇🌋 #shorts",
+   "title": "Why Do Farmers Grow Grapes in Volcanic Ash?",
    "lines": [
-    "Why do grapes grow in *holes in black ash*?",
-    "This is Lanzarote, a dry volcanic island.",
-    "Farmers dig pits through the ash to the soil.",
-    "The ash helps hold moisture in.",
-    "A small stone wall blocks the wind.",
-    "Almost no rain, yet grapes grow.",
-    "One vine, one hole, one wall."
+    "A volcano buried their farms… so they grew grapes in the *ash.*",
+    "In 1730, the volcanoes of Lanzarote erupted for six years.",
+    "Fields vanished under black ash.",
+    "People said nothing would grow here again.",
+    "But farmers dug deep pits, down to the old soil.",
+    "One vine in each pit. A low stone wall against the wind.",
+    "The black ash holds night moisture like a sponge.",
+    "Today, thousands of these pits grow grapes.",
+    "Not bad for *dead* land."
    ],
    "prompts": [
-    "wide view of a black volcanic landscape with many round pits, each holding one green grapevine and a small curved stone wall, slow push-in",
-    "aerial view of a dark volcanic island with black ash fields and green vines in pits, blue sky",
-    "a farmer in a straw hat digs a deep round pit in black volcanic gravel with a shovel",
-    "macro close-up of small black volcanic gravel with dew drops on it in early morning light",
-    "a low curved wall of black lava stones beside a green grapevine in a pit, wind moving the leaves",
-    "close-up of a bunch of green grapes hanging on a vine inside a black ash pit, sunlight",
-    "a farmer in a straw hat stands among vines in black ash pits holding a bunch of grapes, golden hour"
+    "wide view of black volcanic ash fields with green grape vines growing in round pits, volcano behind",
+    "a volcano erupting at night with glowing lava and ash clouds over an island",
+    "farmland and stone houses half buried under thick black volcanic ash",
+    "endless black ash landscape with no plants under grey sky, wind blowing ash",
+    "farmers digging a wide round pit in black volcanic ash with shovels, brown soil at the bottom",
+    "a single green grape vine inside a round ash pit with a curved low stone wall around it",
+    "close view of dew drops on black volcanic gravel at dawn, a green vine leaf",
+    "drone flying over hundreds of round pits with green vines in black ash, sunny day",
+    "a hand picking a bunch of green grapes from a vine growing in black ash"
    ],
    "texts": {
     "0": "Grapes in ash?"
    },
    "cover_text": "Grapes in ash?",
-   "description": "In La Geria on Lanzarote (Canary Islands), vines grow in pits dug through volcanic ash (picón), which helps hold moisture; small stone walls protect them from the trade winds.\n\nWould you taste wine from a volcano? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Lanzarote Cabildo / La Geria protected landscape; Canary Islands wine D.O. Lanzarote.\n\n#shorts #desertfarming #farming",
+   "description": "On Lanzarote (Canary Islands), the Timanfaya eruptions of 1730–1736 buried farmland under ash. In La Geria, farmers dig pits through the ash to the old soil and protect each vine with a low stone wall; the ash layer helps keep moisture in.\n\nWould you taste this wine? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: Lanzarote Biosphere Reserve; Timanfaya National Park; Canary Islands government (La Geria).\n\n#shorts #desertfarming #volcano",
    "tags": [
     "lanzarote",
     "la geria",
-    "volcanic vineyard",
+    "volcanic ash farming",
     "grapes",
+    "vineyard",
+    "volcano",
     "desert farming",
-    "dry farming"
+    "shorts"
    ]
   },
   {
    "id": "15-qanat",
-   "format": "v2",
+   "format": "v3",
    "speed": 1.1,
-   "title": "How Does This Ancient Tunnel Still Water the Desert? 💧😱 #shorts",
+   "title": "How Did Ancient Tunnels Bring Water to the Desert?",
    "lines": [
-    "How did deserts get water *with no pumps*?",
-    "A tunnel called a qanat.",
-    "It starts underground, at the groundwater.",
-    "Then slopes gently down for kilometers.",
-    "Gravity moves the water. No pump.",
-    "From above, just a line of holes.",
-    "Some in Iran still flow today."
+    "Their river was underground… so they dug a *tunnel* to reach it.",
+    "In Iran's deserts, rain barely falls.",
+    "But water hides deep under the mountains.",
+    "Diggers sank a long line of wells across the desert.",
+    "Then joined them with a tunnel, sloping gently down.",
+    "Gravity pulled the water for kilometres. No pumps.",
+    "It came out in the village, cool and clean.",
+    "Some of these tunnels are thousands of years old…",
+    "…and the water is *still* flowing."
    ],
    "prompts": [
-    "aerial drone view of a desert plain with a long straight line of round holes leading toward a green village, slow flight",
-    "inside a narrow hand-dug underground tunnel with clear water flowing along the floor, lamp light",
-    "brown desert hills with a dry valley, morning light, slow pan",
-    "a narrow stream of clear water flowing out of a tunnel mouth into a green field with date palms",
-    "close-up of clear water running in a small stone channel through a green orchard in the desert",
-    "looking down a round vertical shaft hole in the desert ground, rope and wooden frame at the top",
-    "a farmer in a cloth turban kneels at a stone channel and lets water run over his hand, green trees behind"
+    "a man with a lamp walking inside a narrow dark mud tunnel with a stream of water at his feet",
+    "dry desert plain with dusty mountains in the distance under harsh sun",
+    "cross-section view of underground water layer beneath desert mountains, glowing blue water",
+    "aerial view of a long straight line of round well holes in the desert like craters",
+    "a worker with a small lamp digging inside a narrow earth tunnel",
+    "clear water flowing fast along the floor of an underground tunnel, lamp light",
+    "cool water pouring out of a tunnel mouth into a channel in a green desert village garden",
+    "old mud-brick village in the desert with ancient well shafts, golden hour",
+    "children splashing hands in clear water flowing in a village channel"
    ],
    "texts": {
-    "0": "No pumps?"
+    "0": "Hidden river"
    },
-   "cover_text": "No pumps?",
-   "description": "A qanat is a gently sloping underground tunnel that brings groundwater to the surface by gravity. The Persian Qanat is a UNESCO World Heritage Site, and some qanats in Iran are still in use.\n\nDid you know about qanats? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: UNESCO World Heritage: The Persian Qanat (2016).\n\n#shorts #desertfarming #farming",
+   "cover_text": "Hidden river",
+   "description": "Qanats are gently sloping underground tunnels that carry groundwater by gravity from the foothills to villages and fields. Iran's qanat system goes back roughly 3,000 years, and many still work; 'The Persian Qanat' is a UNESCO World Heritage site (2016).\n\nHave you seen one? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: UNESCO World Heritage Centre (The Persian Qanat); Encyclopaedia Iranica.\n\n#shorts #desertfarming #ancientscience",
    "tags": [
     "qanat",
-    "karez",
+    "kariz",
+    "persian qanat",
+    "ancient water tunnel",
+    "iran",
+    "desert water",
     "ancient engineering",
-    "irrigation",
-    "desert farming",
-    "iran"
+    "shorts"
    ]
   },
   {
    "id": "16-date-climb",
-   "format": "v2",
+   "format": "v3",
    "speed": 1.1,
-   "title": "Why Do Farmers Climb Every Date Palm by Hand? 🌴🤯 #shorts",
+   "title": "Why Do Farmers Climb Date Palms by Hand?",
    "lines": [
-    "Why do farmers *climb every date palm*?",
-    "Palms are male or female.",
-    "Only females grow dates.",
-    "Wind alone often isn't enough.",
-    "So farmers carry male flowers to the top.",
-    "They tie them into the female flowers.",
-    "No climb, fewer dates."
+    "He climbs a palm as tall as a *six-storey building*… with just a rope.",
+    "Date palms come as male and female trees.",
+    "Wind alone can't pollinate enough flowers.",
+    "So every spring, farmers climb up…",
+    "…and tie male flowers into every female cluster. By hand.",
+    "Skip it, and the tree gives far less fruit.",
+    "Months later, he climbs again.",
+    "This time to cut down heavy bunches of dates.",
+    "Next time you eat a date… remember this climb."
    ],
    "prompts": [
-    "a farmer in a cloth turban climbs a tall date palm trunk using a rope belt, low angle, blue sky",
-    "close-up of date palm flowers: creamy white male flower strands and pale yellow female flower stalks",
-    "rows of tall female date palms in a desert farm, a few different palms at the edge, slow pan",
-    "palm leaves moving in a dry desert wind, dust in the air, slow pan up",
-    "a farmer holds cut white male date palm flower strands in his hand at the top of a palm",
-    "a farmer at the top of a date palm ties a string around female flower stalks, close view",
-    "heavy bunches of golden dates hanging under palm leaves, low angle, sun flare"
+    "a man in a white shirt climbing a very tall date palm trunk using only a rope belt, low angle, blue sky",
+    "two date palm trees side by side in a desert farm, sunny",
+    "palm flower clusters swaying in the wind, pollen drifting",
+    "a farmer climbing a date palm with a rope belt, hands gripping the trunk",
+    "close view of hands tying a small strand of male palm flowers into a female flower cluster at the top of a palm",
+    "a date palm top with only a few small fruits",
+    "a farmer climbing a date palm again, heavy orange date bunches above him",
+    "a farmer cutting a heavy bunch of ripe brown dates at the top of a palm, dates falling into a basket below",
+    "close view of a hand holding fresh shiny dates, desert palm grove behind"
    ],
    "texts": {
-    "0": "Climb every palm?"
+    "0": "Just a rope"
    },
-   "cover_text": "Climb every palm?",
-   "description": "Date palms are male or female, and only females bear fruit. Farmers usually hand-pollinate: they place male flower strands inside the female flowers to get a full crop.\n\nDid you know dates need a helper? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: FAO Date Palm Cultivation (Plant Production and Protection Paper 156).\n\n#shorts #desertfarming #farming",
+   "cover_text": "Just a rope",
+   "description": "Date palms are male or female, and growers hand-pollinate the female flowers to get a good crop; climbers often use a rope or belt. Palms can grow to around 20 metres.\n\nWould you climb one? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: FAO, Date palm cultivation (Plant Production and Protection Paper 156).\n\n#shorts #desertfarming #dates",
    "tags": [
     "date palm",
-    "date palm pollination",
-    "dates",
-    "date farming",
+    "palm climbing",
+    "date pollination",
+    "dates harvest",
     "desert farming",
-    "agriculture"
+    "farming",
+    "shorts"
    ]
   },
   {
    "id": "17-fog-nets",
-   "format": "v2",
+   "format": "v3",
    "speed": 1.1,
-   "title": "How Are Farmers Pulling Water Out of Fog?! 🌫️💧 #shorts",
+   "title": "How Do People Catch Water From Fog in the Desert?",
    "lines": [
-    "Can you catch *water from fog*?",
-    "On dry coastal mountains, fog rolls in.",
-    "People hang big mesh nets in its path.",
-    "Tiny droplets join into big drops.",
-    "They drip into a gutter and a pipe.",
-    "One net can fill hundreds of liters a day.",
-    "No rain needed. Only fog."
+    "No rain for years… so they started catching *clouds.*",
+    "In Chile's Atacama, some places get almost no rain.",
+    "But many mornings, thick fog rolls in from the sea.",
+    "So villagers put up giant mesh nets on the hills.",
+    "Tiny fog drops hit the mesh and join together.",
+    "They drip into a gutter… then a pipe.",
+    "One big net can catch hundreds of litres on a foggy day.",
+    "Enough to grow gardens in the driest desert on Earth.",
+    "Water… from thin air."
    ],
    "prompts": [
-    "large rectangular mesh fog nets on a dry mountain ridge with thick white fog blowing through them, slow push-in",
-    "thick white fog rolling over a dry rocky mountain near the ocean, timelapse feel",
-    "workers stretch a large black mesh net between two tall poles on a dry hilltop",
-    "macro close-up of a fine mesh net covered in tiny water droplets that merge into bigger drops",
-    "water drops running down a mesh into a plastic gutter, then into a pipe, close view",
-    "a woman fills a jug from a tap fed by a fog collection pipe in a dry village",
-    "wide shot of a row of fog nets on a dry mountain at sunset, fog drifting through"
+    "large black mesh fog nets standing on a dry hilltop with thick fog drifting through, dawn",
+    "dry rocky Atacama desert with no plants under clear sky",
+    "thick white fog rolling in from the ocean over coastal desert hills",
+    "villagers raising a big rectangular mesh net between two poles on a dry hill",
+    "macro view of water droplets forming and growing on black mesh threads",
+    "water dripping from a mesh net into a gutter and flowing into a pipe",
+    "water pouring from a pipe into a big blue tank on a hill",
+    "a small green vegetable garden in a dry desert village",
+    "fog nets silhouetted on a hill with sun breaking through fog"
    ],
    "texts": {
-    "0": "Water from fog?"
+    "0": "Catching clouds"
    },
-   "cover_text": "Water from fog?",
-   "description": "Fog collectors are mesh nets that capture fog droplets, which drip into gutters and pipes. Projects in Morocco (Anti-Atlas) and Chile supply water to dry villages; yields depend on fog and net size.\n\nWould you drink fog water? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Dar Si Hmad fog-water project, Morocco; FogQuest; UN Momentum for Change.\n\n#shorts #desertfarming #farming",
+   "cover_text": "Catching clouds",
+   "description": "Fog collectors are fine mesh nets that catch droplets from coastal fog; the water drips into gutters and pipes. In Chile's Atacama, projects like those near Chungungo and Peña Blanca have supplied water for homes and gardens. Yields depend on fog and net size; a large net can collect hundreds of litres on a good fog day.\n\nWould this work where you live? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: FogQuest; Pontifical Catholic University of Chile (Atacama fog research); UN Climate Change (Momentum for Change).\n\n#shorts #desertfarming #water",
    "tags": [
     "fog nets",
     "fog harvesting",
+    "atacama",
+    "chile",
     "water from air",
     "desert water",
-    "desert farming",
-    "morocco"
+    "shorts"
    ]
   },
   {
    "id": "18-sand-dam",
-   "format": "v2",
+   "format": "v3",
    "speed": 1.1,
-   "title": "Why Build a Wall Across a Dry River?! 🏜️😱 #shorts",
+   "title": "Why Do Farmers Build Walls Across Dry Rivers?",
    "lines": [
-    "Why build a wall across a *dry river*?",
-    "In Kenya, some rivers flow only after rain.",
-    "Villagers build a wall across the riverbed.",
-    "Floods drop sand behind it.",
-    "The sand holds water like a sponge.",
-    "Shaded by sand, it doesn't dry up.",
-    "Months later, the dry river still gives water."
+    "They built a wall across a *dry* river… and everyone said it was mad.",
+    "In Kenya's drylands, many rivers flow only a few days a year.",
+    "Then the water vanishes into the sand.",
+    "So villagers built a concrete wall across the riverbed.",
+    "The next flood dumped sand behind it.",
+    "And that sand holds water like a giant sponge.",
+    "Months later, the river looks dry…",
+    "…but dig a little, and there's water.",
+    "A dam made of *sand.*"
    ],
    "prompts": [
-    "a low concrete wall across a wide dry sandy riverbed in a dry African landscape, slow push-in",
-    "a dry sandy riverbed with acacia trees on the banks under a hot sun, slow pan",
-    "villagers carrying stones and mixing concrete to build a wall across a sandy riverbed",
-    "a brown flood rushing over a low concrete wall in a river, carrying sand",
-    "close-up of wet sand with water seeping into a small hole dug by hand",
-    "a riverbed full of sand behind a concrete wall, green plants along the edges, dry hills behind",
-    "a woman fills a yellow jerrycan from a hand pump next to a dry sandy river, smiling"
+    "villagers building a low concrete wall across a wide dry sandy riverbed, people watching doubtfully",
+    "a wide dry sandy riverbed in African dry land, thorn trees on the banks",
+    "a brown flood rushing down a riverbed then sinking into sand",
+    "villagers carrying stones and mixing cement to build a wall across a dry river",
+    "a brown flood pouring over a low concrete wall in a river, sand piling up behind it",
+    "cross-section view of wet sand full of water behind a dam wall",
+    "a dry sandy riverbed with a low wall across it, sunny, no water visible",
+    "a woman digging a shallow hole in river sand and clear water filling it",
+    "drone view of a green strip of trees and gardens along a sandy river with a small wall"
    ],
    "texts": {
-    "0": "Wall on a dry river?"
+    "0": "Wall of sand?"
    },
-   "cover_text": "Wall on a dry river?",
-   "description": "A sand dam is a concrete wall across a seasonal river. Floods leave sand behind it, and water stored in the sand is shaded from evaporation, so communities can use it in the dry season.\n\nSmart or not? Comment below 👇\n\nVisuals are AI-generated to show the method. Voice: Kokoro TTS.\nSources: Excellent Development (sand dams); FAO notes on sand-dam water harvesting in Kenya.\n\n#shorts #desertfarming #farming",
+   "cover_text": "Wall of sand?",
+   "description": "Sand dams are concrete walls built across seasonal sand rivers. Floods drop sand behind the wall, and the sand stores water underground, where less evaporates; communities draw it through scoop holes or wells. They are widely used in Kenya.\n\nHave you seen a sand dam? 👇\n\nDramatized story based on a real farming method. Visuals are AI-generated. Voice: Kokoro TTS.\nSources: Excellent Development (Sand Dams Worldwide); Africa Sand Dam Foundation; FAO.\n\n#shorts #desertfarming #water",
    "tags": [
     "sand dam",
     "kenya",
-    "water harvesting",
     "dry river",
-    "desert farming",
-    "farming"
+    "water harvesting",
+    "desert water",
+    "drylands",
+    "shorts"
    ]
   },
   {
@@ -491,7 +524,7 @@
   },
   {
    "id": "07-melon",
-   "title": "Melon Harvest in the Desert 🍈",
+   "title": "Melon Harvest in the Desert",
    "tags": [
     "melon harvest",
     "melon",

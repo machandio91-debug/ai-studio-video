@@ -15,6 +15,19 @@ style, short and clear, with exact steps (they mostly use a phone).
 - **AI disclosure:** realistic AI clips/images → tell the user to turn on YouTube "altered or synthetic" / Facebook "AI info".
 - **Secrets:** never ask for keys or tokens in chat. They go in GitHub / Kaggle / Colab Secrets.
 - Uploads are **private** by default; the user reviews and publishes.
+- **Never mass-produced / repetitive (owner, 18 Dec 2026):** every channel has its OWN narrator voice
+  (`voice` in `studio_agent/channels.json`: explainerwithmr `am_michael`, ScaleScope `bm_george`, Desert `af_heart`; get it with
+  `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
+  per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
+  `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
+- **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
+  1. Topic: check the channel's last 14 days (`research/stats/<channel>.md`) so it is new for this channel; check it fits the channel's niche.
+  2. Script: written for this one video, facts checked, sources listed; no copy-paste lines from earlier videos.
+  3. Title: written by hand for a viewer, plain words, no emoji, no `#shorts`, no clickbait; it must match what the video shows.
+     Run `python studio_agent/content_rules.py "<title>" <channel>` before you put it in `info.json`.
+  4. Description: what this video is about in 2 lines, sources, AI note, max 3 hashtags at the end. Not a template pasted for every video.
+  5. Video: watch the stills / a preview yourself before upload (wrong text, broken frames, bad audio = fix first).
+  6. Fewer, better videos: if a video is not good enough, do not upload it. Never batch-make several videos on one template in one go.
 
 ## Map of the repo
 | Path | What it is |

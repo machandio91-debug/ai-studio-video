@@ -1,5 +1,12 @@
 # Topics for @explainerwithmr Shorts (vertical, ~45 s), one per line. The agent makes one Short a day from here.
 # Lines starting with # are ignored; used topics get marked "# done". When empty, the agent asks the AI for new ideas.
+# --- "Doubles Every Second" format (2026-12-18). Numbers checked; say "about" in the script. ---
+What if you shrank to half your size every second? (1.7 m to atom size takes about 34 halvings = 34 s; cells at ~17 s, virus at ~24 s)
+What if your speed doubled every second, starting at walking pace 1.4 m/s? (sound 343 m/s at ~8 s, escape velocity 11.2 km/s at ~13 s, light speed would need ~28 s but relativity forbids it)
+What if the ocean rose 1 cm and then doubled every day? (covers Mount Everest 8,849 m on about day 20)
+What if Earth spun 2x faster every hour? (a day of about 1.4 h, ~17x faster, makes you weightless at the equator: 4 doublings almost, 5th too far)
+What if you folded paper in half 42 times? (0.1 mm x 2^42 = about 440,000 km, past the Moon at 384,400 km)
+What if one bacterium doubled every 20 minutes for a whole day? (72 doublings = about 4.7 x 10^21 cells, roughly 4,700 tonnes at ~1 picogram each; food runs out first in real life)
 # done 2026-12-09: What happens to your body in your first 24 hours in zero gravity?
 What if you stayed in space for 1 year? Your bones would lose this much
 What if you stood on a planet with 2x Earth's gravity?

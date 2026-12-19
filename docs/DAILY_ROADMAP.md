@@ -43,27 +43,42 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 
 ## 2. Channel playbooks (each runs on its own niche)
 
-### @explainerwithmr: science / "What If" (long, daily) + daily Short
+### @explainerwithmr: science / "What If" (daily Short + 1 long a week)
 - **Seeds for outliers/keywords:** what if, space, planets, black hole, universe, human body, virus, evolution, biology, climate, history of science.
 - **Channel keywords (already set on YouTube):** Science, universe, space, black hole, life, virus, climate, history, education, evolution, biology, humanism.
+- **Long = 1 a week only (since 2026-12-18).** Daily longs got 0-74 views while Shorts got 100-1,300. The weekly long takes the
+  topic of that week's best Short, never the same day and never the same topic as a Short that week.
 - **Format:** "What If / Journey Down", 7-9 min, house style in `docs/EXPLAINERWITHMR_STYLE.md` (flat vector, dark space, glowing object, bubble-diver mascot).
-- **Short:** one 30-50 s vertical "what if" per day from the same research (`contentType: short` in outliers). Queue `studio_agent/queue/explainerwithmr_shorts.txt`.
+- **Short (the main engine):** one 30-50 s vertical "what if" per day. Winners so far: "How High Can You Jump on Every World" 1.3K,
+  "Why Do We Get Goosebumps" 1.2K, "Why Do We Yawn" 841, "1 Hour Near a Black Hole" 816, "Your Brain Paralyzes You Every Night" 773:
+  body-curiosity "Why do we...?" and "every world / every layer" lists. Mix those in with the counter format from the same research (`contentType: short` in outliers). Queue `studio_agent/queue/explainerwithmr_shorts.txt`.
+- **Short format = "Doubles Every Second" (chosen 2026-12-18 from vidIQ outliers):** one thing doubles (or halves) every
+  second / day, and a big on-screen **counter** ticks with it (`×2`, `SEC 13`, the real size or speed). Every stage names a real,
+  checkable milestone ("13 s: escape velocity"). Hook = the start value + the rule in the first 2 s; payoff = the impossible last
+  step and what physics says really stops it. Inspired by the genre only: Shorts like "2× longer every second" (1.6M views,
+  6.5K-sub channel) and "100x gravity for 10 years" (23K views in a day, 84 subs). Never reuse their subject, words or look.
+  Our winners so far fit this (sink 11 km: 503 views, Earth shrank 1%/day: 95 views in 10 h). Topics with checked numbers
+  are at the top of the Shorts queue.
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 
-### @ScaleScopeShort: "Money at Scale" Shorts (name stays ScaleScope)
-- **Why:** all its early videos are size-comparison Shorts and the best ones got ~1,200 views (Earth vs biggest star, fastest animal).
-  Keep that format and move the topic to money (higher RPM). Old scale Shorts stay public; nothing gets deleted.
-- **Seeds:** how big is a trillion dollars, billionaire earns per second, national debt in cash, price of X then vs now,
-  minimum wage vs CEO pay, how much gold exists, Pakistan / world economy in numbers.
-- **Format:** 20-30 s vertical Short: one money number → shown at scale against something familiar (football field, tower,
-  people, years of work) → surprising last comparison → question for comments. Clean flat-vector, Remotion.
-- **Rules:** real numbers with source and year (in the description), "about" when estimated, no financial advice, no
-  get-rich claims. Add the finance disclaimer line.
-- **Thumbnail / title:** the number + the comparison ("$1 Trillion vs a Football Field").
-- **Publish:** 10:00 PM PKT, one a day (the slot it already uses). Long 8-10 min money explainers later, once Shorts bring subscribers.
+### @ScaleScopeShort: "X vs Y: who wins?" scale battles (since 2026-12-18)
+- **Why:** its only hits were battles with a twist: "Who's The Fastest Animal? The Answer Isn't The Cheetah" 1.2K and
+  "Earth vs The Biggest Star Ever Found" 1.2K. Flat statement titles ("A Tree 75 Ft Taller Than...") got 1-5 views, and mixed
+  topics left it with 0 subscribers. One series lets the algorithm learn the audience.
+- **Format:** ~30 s vertical. Two things side by side → the obvious guess → the scale reveal shows the guess is wrong (twist)
+  → one last even bigger comparison. Clean flat-vector, Remotion, same look every time.
+- **Topics:** animals, space, buildings, nature, and money battles ("$1 trillion vs ...") as part of the same series.
+- **Title:** a question or "X vs Y" with a hint of the twist, ≤50 characters ("Blue Whale vs Megalodon: Who's Bigger?").
+  Never a flat statement. Queue `studio_agent/queue/scalescope.txt`.
+- **Rules:** real numbers with source and year in the description, "about" when estimated. Money ones: no financial advice,
+  add the finance disclaimer line.
+- **Publish:** 10:00 PM PKT, one a day.
 
 ### @DesertCropsWorld: desert farming Shorts (hand-made)
+- **Since 2026-12-18: 1 Short every 2 days** (odd dates, `desert-daily.yml`), in the style of the dates-harvest Short (495 views,
+  question title, real process). Views had fallen from 4,000 (18 Nov-1 Dec) to 15 (2-15 Dec); the owner checked Studio and
+  found no restriction. Long videos off until 2027-03-01, then weekly (`desert_daily/long_jobs.json`): they got 0-4 views.
 - vidIQ is connected to this channel, so channel analytics and `vidiq_youtube_video_idea` work for it.
 - **Seeds:** desert farming, how X is grown, harvest, date palm, watermelon in desert, greenhouse desert, drip irrigation.
 - **Format:** 20-40 s vertical, real process, one true fact per shot, question at the end (`channels.json` style_rules).
@@ -87,6 +102,18 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - End screen + "comment your answer" question → engagement + session time.
 - Same daily time; consistency over volume. No re-uploads, no copied content, no misleading tags (old channels were removed for spam).
 
+### Anti mass-produced rules (owner, 18 Dec 2026; checked by `studio_agent/content_rules.py`, enforced in `upload_ready.py`)
+- **One voice per channel**, never shared: explainerwithmr `am_michael`, ScaleScope `bm_george`, DesertCropsWorld `af_heart` (channels.json `voice`).
+- **No same topic twice in 14 days** on a channel, Short and long video included (e.g. no "Earth Shrank" Short + "Earth Shrank" long).
+- **Max 2 uploads a day per channel.** Fewer, better videos beat daily template videos.
+- **Titles:** no emoji, no hashtags (3 hashtags go in the description), no clickbait ("you won't believe", "everyone laughed", "world's rarest"...),
+  max 70 characters. Don't start 3 of 5 titles the same way ("What If..." every day): mix questions, numbers, statements.
+- **Tags:** no "shorts" tag on long videos.
+- **Footage:** only what we make (code animation, our AI clips with disclosure ON, licensed stock). Never download other people's videos.
+- Check a title first: `python studio_agent/content_rules.py "<title>" <channel> [--long] [--date YYYY-MM-DD]`.
+- **Creator standard:** each video is made one at a time with care, like a real creator would: own topic, own script, a hand-written
+  title and description for that video, stills checked before upload. If it is not good, it is not uploaded. (Full list in CLAUDE.md.)
+
 ---
 
 ## Change log
@@ -94,3 +121,6 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-15: vidIQ plan covers 1 connected channel; research works for all. Free Channel Stats workflow added for every channel's own numbers.
 - 2026-12-15: User asked Claude to check vidIQ and GitHub itself and do the upload (private).
 - 2026-12-15: ScaleScope moved to "Money at Scale" Shorts (keeps its scale format and name; old videos stay).
+- 2026-12-18: @explainerwithmr Shorts use the "Doubles Every Second" counter format (vidIQ: fastest-growing what-if Shorts on small channels).
+- 2026-12-18: vidIQ audit (research/AUDIT_2026-12-18.md), owner approved: DesertCropsWorld 1 Short every 2 days and no long videos until 2027-03-01 (Studio checked, no restriction); @explainerwithmr long video weekly instead of daily; ScaleScope becomes the "X vs Y: who wins?" series.
+- 2026-12-18: Owner: anti mass-produced rules (section 3) + one voice per channel (Desert moves to `af_heart`). Old clickbait 11 s Desert Shorts and 2 duplicate explainer longs made private.
