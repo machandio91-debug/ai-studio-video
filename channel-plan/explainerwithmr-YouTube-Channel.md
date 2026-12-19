@@ -758,6 +758,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | Long #7 Jump | comic POP-ART: halftone, sunburst rays, bold primaries | every planet's ground + comet 67P | thick ink outlines, stopwatch + ruler HUD, "space" music |
 | #11 Jump (Short) | same pop-art (teaser of Long #7) | Earth, Mars, Moon, Pluto, comet | vertical, loop ending |
 | Long #8 Sun | PAPER CUT-OUT: cream card + red/orange/plum | Sun layers: corona → core | torn-paper transitions, paper-card LAYERS HUD, "mystery" music |
+| Long #17 Skies | LOW-POLY faceted meshes, real sky colour per world (butterscotch Venus, blue Mars sunset, orange Titan haze) | 9 worlds: Moon → Pluto | FACET SHATTER transitions, WORLD n/9 + SUN WIDTH HUD, "mystery" music seed 97 + glass/whoosh sfx |
 | #12 Sunfall (Short) | THERMAL-CAMERA false colour (black→violet→magenta→orange→white) | Earth → Sun layers → core | isotherm contour lines, scanlines, heat-scale legend bar, bottom readout HUD, "space" music |
 | Long #9 Trench | NEON BIOLUMINESCENT LINE-ART + SONAR: deep blue → black, glowing outline creatures | Surface → Challenger Deep (10,935 m) | right-side DEPTH/PRESSURE/ZONE ruler HUD, scrolling sonar grid, marine snow, lamp cone, "space" music (seed 7) + sonar pings |
 | #13 Sink (Short) | WATERCOLOUR WASH (peach-gold → turquoise → indigo → ink) + paper grain | Surface → Challenger Deep, one continuous fall | flat SILHOUETTES (ink in light, cream in dark), yellow MEASURING-TAPE depth HUD + analog PRESSURE GAUGE, streak transitions, "mystery" music (seed 11) + splash/pings |
@@ -930,6 +931,16 @@ Public numbers (vidIQ, 10 Dec raat):
 - Reference: Snack Explained – "Can The MOON Protect Earth?" (5.3M views, 9 Dec) – mechanism copied: one giant Moon hero + an escalating status bar (their HP bar → our "MOON LOOKS ×N WIDER" ruler), short punchy steps. Our own topic, script, art, diver.
 - Template `pipelines/moonfall_short/` + `remotion/src/videos/MoonFallShort.tsx` · `videos/moonfall_short.mp4` (1080×1920, -15.8 LUFS, music 16 dB under voice, stills + final QA ✅).
 - Pinned comment: "Would you live under the ring (A) or by the frozen tide (B)? 👇"
+
+### Long Video #17 – The Sky You'd See From 9 Other Worlds (10:58) – bana 19 Dec, publish 22 Dec 10 PM
+- **Uploaded:** https://studio.youtube.com/video/pwQZsFUmxY4/edit (private, scheduled; 58 MB, CRF 28, -15.4 LUFS, music 19.7 dB under voice, stills + final contact sheet QA ✅).
+- Thumbnail A (main) = BIG HERO "36× / THE MOON" (giant Jupiter over Io's low-poly ground, astronaut from behind for scale). Option B = SCIENCE ALERT "JUPITER, SEEN FROM ITS MOON / NEVER SETS? / AND A BLUE SUNSET ON MARS" → `videos/skies_long_thumbnail_B.jpg` (owner: Studio → Test & Compare).
+- Built in Remotion (`remotion/src/videos/Skies.tsx`), audio/script in `pipelines/skies_long/` (mix.sh, CRF 28). No SVG filters.
+- Formula: WORLD LADDER with a "WORLD n/9 + SUN WIDTH" HUD (Moon → Mercury → Venus → Mars → Io → Titan → Uranus → Neptune → Pluto). Cold open on Io (Jupiter 36× wider than our Moon looks, never moves) + promises; the Io chapter pays it off ("This is where we started."); "The last stop." at Pluto; Version 1 (Voyager 2: deep blue Neptune) vs Version 2 (Irwin et al. 2024: Uranus and Neptune both pale greenish-blue); A/B ending.
+- **Hook: H4 YOU vs HUGE, score 9/10** (hook_check auto 6/7, number in sentence 3).
+- Reference: Reality Glitch – "What If You Trained for 10,000 Years on the Planet of Gods?" (362K in ~2 days, 26.8K-sub channel, 17 Dec) – mechanism only: "What If You" extreme premise + cold open. Plus our own winning "every world" Short format (Jump on Every World). Our own script, facts (NASA fact sheets, Curiosity Mars sunset, NASA Pluto Time, New Horizons, Cassini-Huygens, Irwin 2024), art, diver, voice.
+- `videos/skies_long.mp4`, `videos/skies_long_subtitles_en.srt`. Chapters in description.
+- Pinned comment: "Jupiter over Io (A) or fly on Titan (B)? 👇"
 
 ### Long Video #16 – What If All 8 Planets Merged Into One? (11:56) – bana 18 Dec, publish 21 Dec 10 PM
 - **Uploaded:** https://studio.youtube.com/video/qzp614GnOeU/edit (private, scheduled; 89 MB, CRF 28, -15.5 LUFS, music 20.9 dB under voice, 26 stills + final QA ✅).
