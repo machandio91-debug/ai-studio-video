@@ -173,6 +173,8 @@ def upload_folder(folder, dry_run=False):
     ts = publish_time(info['publish_at']) if info.get('publish_at') else None
     if ts:
         print(f"scheduled for {info['publish_at']} (UTC)")
+    if info.get('replaces'):
+        print(f"after upload, will delete older upload {info['replaces']}")
     if dry_run:
         print('dry run: nothing uploaded'); return
     if ts:
@@ -182,6 +184,10 @@ def upload_folder(folder, dry_run=False):
     else:
         vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc)
         print(f'uploaded as DRAFT, video id {vid}. Review and publish in Meta Business Suite -> Content.')
+    old = str(info.get('replaces', '')).strip()
+    if old and old != vid:
+        _call('DELETE', f'{GRAPH}/{old}', {'access_token': pages[key]['token']})
+        print(f'removed the older upload {old} (replaced by {vid})')
     if info.get('ai_disclosure'):
         print('REMINDER: turn on "AI info" for this Reel before publishing.')
 
