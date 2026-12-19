@@ -58,6 +58,10 @@ def main(argv):
         keep = {k: sn[k] for k in ('description', 'tags', 'categoryId', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}
         body = json.dumps({'id': fx['id'], 'snippet': dict(keep, title=title)}).encode()
         code, _, raw = _req('PUT', f'{API}/videos?part=snippet', body, yt._auth({'Content-Type': 'application/json'}))
+        if code == 403 and b'insufficient' in raw.lower():
+            print(f'   STOP: the {tok} token may only upload, not edit. Make a new token with '
+                  'studio_agent/get_refresh_token.py (it now asks for edit permission), save it in that secret, run again.')
+            return 1
         if code != 200:
             print(f'   FAILED (HTTP {code}): {raw[:300]!r}'); failed += 1
     return 1 if failed else 0
