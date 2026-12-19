@@ -4,13 +4,17 @@ name: Facebook Pages
 #          (name, followers, token never expires, permissions); saves studio_agent/facebook_pages.json (names only)
 # upload = upload ready/<folder>/video.mp4 as a Reel DRAFT to the Page in info.json ("facebook_page": "1", "2" or "3").
 #          Run it from the branch that holds the video. You publish it yourself in Meta Business Suite.
+# stats  = every Page: followers + each Reel's plays / reach / avg watch / likes -> research/stats/facebook.md
+#          (also runs by itself every morning, before the daily Reels are made)
 on:
+  schedule:
+    - cron: '47 2 * * *'   # every day ~7:47 AM PKT
   workflow_dispatch:
     inputs:
       action:
-        description: 'check or upload'
+        description: 'check, upload or stats'
         type: choice
-        options: [check, upload]
+        options: [check, upload, stats]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -64,3 +68,22 @@ jobs:
           FOLDER: ${{ inputs.folder }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/facebook.py upload "ready/$FOLDER" $DRY
+      - name: Page + Reel stats
+        if: github.event_name == 'schedule' || inputs.action == 'stats'
+        env:
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
+        run: python studio_agent/facebook.py stats
+      - name: Save stats
+        if: (github.event_name == 'schedule' || inputs.action == 'stats') && always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/stats/facebook.md 2>/dev/null || exit 0
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Facebook stats $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
