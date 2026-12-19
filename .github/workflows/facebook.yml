@@ -1,8 +1,8 @@
 name: Facebook Pages
 
-# check  = find every Page from the FB_PAGE_ID_<KEY> / FB_PAGE_TOKEN_<KEY> secrets and test them
+# check  = test every Page from the secrets FB_PAGE_ID_1..3 / FB_PAGE_TOKEN_1..3
 #          (name, followers, token never expires, permissions); saves studio_agent/facebook_pages.json (names only)
-# upload = upload ready/<folder>/video.mp4 as a Reel DRAFT to the Page in info.json ("facebook_page": "<KEY>").
+# upload = upload ready/<folder>/video.mp4 as a Reel DRAFT to the Page in info.json ("facebook_page": "1", "2" or "3").
 #          Run it from the branch that holds the video. You publish it yourself in Meta Business Suite.
 on:
   workflow_dispatch:
@@ -36,7 +36,12 @@ jobs:
       - name: Check Pages
         if: inputs.action == 'check'
         env:
-          FB_SECRETS: ${{ toJSON(secrets) }}
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
         run: python studio_agent/facebook.py check
       - name: Save Page names
         if: inputs.action == 'check' && always()
@@ -50,7 +55,12 @@ jobs:
       - name: Upload Reel (draft)
         if: inputs.action == 'upload'
         env:
-          FB_SECRETS: ${{ toJSON(secrets) }}
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
           FOLDER: ${{ inputs.folder }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/facebook.py upload "ready/$FOLDER" $DRY

@@ -2,9 +2,9 @@
 Facebook Pages: find the connected Pages, check their tokens, upload a Reel as a DRAFT.
 
 Secrets (GitHub -> Settings -> Secrets -> Actions), one pair per Page:
-  FB_PAGE_ID_<KEY>      the Page ID (number)
-  FB_PAGE_TOKEN_<KEY>   a Page access token that never expires (from me/accounts with a long-lived user token)
-The workflows pass all secrets as JSON in FB_SECRETS; only FB_PAGE_ID_* / FB_PAGE_TOKEN_* are read.
+  FB_PAGE_ID_1..3      the Page ID (number)
+  FB_PAGE_TOKEN_1..3   a Page access token that never expires (from me/accounts with a long-lived user token)
+The workflow passes them as env vars (FB_SECRETS JSON also works locally).
 
   python studio_agent/facebook.py check                       # every Page: name, followers, token expiry, permissions
   python studio_agent/facebook.py upload ready/<name> [--dry-run]
