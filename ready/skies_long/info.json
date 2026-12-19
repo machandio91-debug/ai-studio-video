@@ -1,0 +1,21 @@
+{
+  "channel": "explainerwithmr",
+  "title": "The Sky You'd See From 9 Other Worlds",
+  "description": "What would the sky look like if you stood on other worlds? We visit 9 of them, from the Sun outward, and compare the Sun with the Sun you know from Earth: a black sky at noon on the Moon, two sunrises on Mercury, no Sun at all on Venus, a blue sunset on Mars, Jupiter filling the sky over Io, flying with wings on Titan, 42 years of daylight on Uranus, the fastest winds on Neptune, and reading by a star-sized Sun on Pluto.\n\nSky on other planets, what the Sun looks like from every planet, and the true colour of Neptune (a 2024 study).\n\nChapters\n0:00 Jupiter never sets here\n0:40 The rules (the Sun from Earth = 1x)\n1:14 World 1: The Moon, a black sky at noon\n2:10 World 2: Mercury, two sunrises\n2:58 World 3: Venus, no Sun at all\n3:53 World 4: Mars, a blue sunset\n4:51 World 5: Io, Jupiter 36x the Moon\n5:52 World 6: Titan, fly with wings\n6:48 World 7: Uranus, 42 years of day\n7:38 World 8: Neptune, 2,000 km/h winds\n8:21 World 9: Pluto, reading by starlight\n9:16 Version 1 vs 2: Neptune's true colour\n10:15 Your pick\n\nWould you rather stand under Jupiter on Io (A) or fly through the orange sky of Titan (B)? Comment below!\n\nHow we got the numbers: the Sun's width shrinks with distance (1 / distance in AU) and its brightness with distance squared; a full Moon is about 1/400,000 of sunlight. Jupiter's width from Io is our own calculation (about 19 degrees). Numbers are rounded.\n\nSources:\n- NASA planetary fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\n- NASA, Curiosity photographs a blue sunset on Mars (2015): https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity/\n- NASA, Pluto Time: https://science.nasa.gov/dwarf-planets/pluto/plutotime/\n- NASA New Horizons, Pluto's blue haze (2015): https://science.nasa.gov/mission/new-horizons/\n- ESA/NASA Cassini-Huygens, Titan's surface (2005): https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens\n- Irwin et al. (2024), Modelling the seasonal cycle of Uranus's colour and magnitude, and comparison with Neptune, MNRAS 527: https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0\n\nAnimation, script, voice and music made by Explainer with MR. Voice: Kokoro TTS (Apache-2.0). Original music made with code.\n\n#space #planets #science",
+  "tags": [
+    "sky on other planets",
+    "what the sky looks like on other planets",
+    "sun from every planet",
+    "blue sunset on mars",
+    "jupiter from io",
+    "titan sky",
+    "neptune true color",
+    "pluto time",
+    "what if you stood on every planet",
+    "solar system explained",
+    "space documentary",
+    "planets explained"
+  ],
+  "ai_disclosure": false,
+  "publish_at": "2026-12-22T17:00:00Z"
+}
