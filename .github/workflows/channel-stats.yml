@@ -39,6 +39,18 @@ jobs:
           CHANNEL: ${{ inputs.channel }}
           BRANDING_DIR: branding
         run: python studio_agent/channel_stats.py ${CHANNEL:+--channel "$CHANNEL"}
+      - name: Title check (auto-fix emoji / #hashtags, list the rest in research/stats/title_audit.md)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+        run: |
+          python studio_agent/title_audit.py
+          python studio_agent/retitle.py research/stats/title_fixes_auto.json
       - name: Keep profile pictures + banners (download from the run page)
         uses: actions/upload-artifact@v4
         with:
