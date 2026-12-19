@@ -11,6 +11,7 @@ import { Drop, DropProps, DropThumbArt } from './videos/Drop';
 import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/Gravity5Short';
 import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
 import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/FlatEdgeShort';
+import { TunnelShort, TunnelShortProps, TunnelShortCover } from './videos/TunnelShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
@@ -54,6 +55,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FlatEdgeShort" component={FlatEdgeShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flatedge_short', timeline: [] } as FlatEdgeShortProps} calculateMetadata={fromTimeline} />
     <Still id="FlatEdgeShortCover" component={FlatEdgeShortCover} width={1080} height={1920} />
+    <Composition id="TunnelShort" component={TunnelShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'tunnel_short', timeline: [] } as TunnelShortProps} calculateMetadata={fromTimeline} />
+    <Still id="TunnelShortCover" component={TunnelShortCover} width={1080} height={1920} />
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
