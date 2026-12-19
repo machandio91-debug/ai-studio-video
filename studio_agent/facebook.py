@@ -25,7 +25,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PAGES_FILE = os.path.join(HERE, 'facebook_pages.json')
 STATS_FILE = os.path.join(HERE, '..', 'research', 'stats', 'facebook.md')
 # Reel insights (need read_insights; if missing, plays/reach show '-' and the reason is printed)
-REEL_METRICS = ['blue_reels_play_count', 'post_impressions_unique', 'post_video_avg_time_watched']
+# each value: metric names to try in order (Facebook renames them now and then)
+REEL_METRICS = {'plays': ['blue_reels_play_count', 'fb_reels_total_plays'],
+                'reach': ['post_impressions_unique', 'post_video_reach'],
+                'avg_ms': ['post_video_avg_time_watched']}
 
 
 class FacebookError(Exception):
@@ -198,17 +201,20 @@ def _count(obj, edge):
 
 
 def reel_insights(vid, token):
-    """{metric: value} for one Reel; a metric Facebook refuses is left out. Returns (values, problem)."""
-    try:
-        data = _call('GET', f'{GRAPH}/{vid}/video_insights',
-                     {'metric': ','.join(REEL_METRICS), 'access_token': token}).get('data', [])
-    except FacebookError as e:
-        return {}, str(e)
-    out = {}
-    for row in data:
-        vals = row.get('values') or [{}]
-        out[row.get('name')] = vals[0].get('value')
-    return out, None
+    """{plays, reach, avg_ms} for one Reel, trying each metric name on its own. Returns (values, last problem)."""
+    out, problem = {}, None
+    for field, names in REEL_METRICS.items():
+        for name in names:
+            try:
+                data = _call('GET', f'{GRAPH}/{vid}/video_insights',
+                             {'metric': name, 'access_token': token}).get('data', [])
+            except FacebookError as e:
+                problem = f'{name}: {e}'
+                continue
+            if data:
+                out[field] = (data[0].get('values') or [{}])[0].get('value')
+                break
+    return out, problem
 
 
 def page_stats(key, p, limit=25):
@@ -225,15 +231,16 @@ def page_stats(key, p, limit=25):
         rows.append({
             'id': r['id'], 'date': (r.get('created_time') or '')[:10],
             'topic': re.sub(r'\s+', ' ', (r.get('description') or '').split('\n')[0])[:70],
-            'plays': ins.get('blue_reels_play_count'), 'reach': ins.get('post_impressions_unique'),
-            'avg_watch_s': round(ins['post_video_avg_time_watched'] / 1000, 1)
-                           if isinstance(ins.get('post_video_avg_time_watched'), (int, float)) else None,
+            'plays': ins.get('plays'), 'reach': ins.get('reach'),
+            'avg_watch_s': round(ins['avg_ms'] / 1000, 1) if isinstance(ins.get('avg_ms'), (int, float)) else None,
             'length_s': round(float(r['length']), 1) if r.get('length') else None,
             'likes': _count(r, 'likes'), 'comments': _count(r, 'comments'),
-            'link': r.get('permalink_url', ''),
+            'link': ('https://www.facebook.com' + r['permalink_url']) if str(r.get('permalink_url', '')).startswith('/')
+                    else r.get('permalink_url', ''),
         })
     if rows and problem and all(x['plays'] is None for x in rows):
-        problem = 'plays/reach need the read_insights permission (' + problem[:120] + ')'
+        problem = ('Facebook gave no plays/reach (' + problem[:140] + ')'
+                   + ('; the token may need the read_insights permission' if 'ermission' in problem else ''))
     else:
         problem = None
     return {'key': key, 'name': (page.get('name') or '').strip(), 'followers': page.get('followers_count'),
