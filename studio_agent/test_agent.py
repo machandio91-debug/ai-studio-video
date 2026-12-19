@@ -316,6 +316,12 @@ def facebook_tests():
                                                                     'NATURE': {'id': '222', 'token': 'tok2'}})
     check('facebook: missing token reported', 'missing' in fb.check_page('X', {'id': '1'})['problem'])
     check('facebook: >3 hashtags refused', fb.description_problems('a #a #b #c #d') != [])
+    check('facebook: schedule time in range ok', fb.publish_time('2026-12-20T14:00:00Z', now=1797660000) > 0)
+    try:
+        fb.publish_time('2026-12-19T00:00:00Z', now=1797660000); ok = False
+    except SystemExit:
+        ok = True
+    check('facebook: schedule time in the past refused', ok)
     check('facebook: normal description ok', fb.description_problems('Candle from jar wax. #diy #candle') == [])
 
 

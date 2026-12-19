@@ -2,6 +2,9 @@ import React from 'react';
 import { Composition, Still, staticFile } from 'remotion';
 import { ScaleScopeBanner, ScaleScopeLogo } from './videos/ScaleScopeBrand';
 import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
+import { NightSky } from './videos/fb/NightSky';
+import { Octopus } from './videos/fb/Octopus';
+import { DatePalm } from './videos/fb/DatePalm';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -17,6 +20,12 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="CyberDemo" component={CyberDemo} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'demo', timeline: [] } as CyberDemoProps} calculateMetadata={fromTimeline} />
+    <Composition id="FbNightSky" component={NightSky} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_night_sky', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbOctopus" component={Octopus} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>

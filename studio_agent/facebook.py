@@ -10,7 +10,8 @@ The workflow passes them as env vars (FB_SECRETS JSON also works locally).
   python studio_agent/facebook.py upload ready/<name> [--dry-run]
 
 ready/<name>/info.json for Facebook:
-  {"facebook_page": "<KEY>", "description": "...", "ai_disclosure": false}
+  {"facebook_page": "1", "description": "...", "ai_disclosure": false,
+   "publish_at": "2026-12-20T14:00:00Z"}     # optional: schedule instead of draft (10 min to 29 days ahead)
 Reels are uploaded as DRAFT: the owner reviews, turns on "AI info" if needed, and publishes in Meta Business Suite.
 """
 import argparse, json, os, re, sys, urllib.error, urllib.parse, urllib.request
@@ -117,18 +118,30 @@ def check_all(pages=None, write=True):
     return rows
 
 
-def upload_reel(page_id, token, video, description, state='DRAFT'):
-    """Reels API: start -> upload bytes -> finish. Returns the video id."""
+def upload_reel(page_id, token, video, description, state='DRAFT', publish_ts=None):
+    """Reels API: start -> upload bytes -> finish. Returns the video id.
+    state SCHEDULED needs publish_ts (unix seconds, 10 min to 29 days ahead)."""
     start = _call('POST', f'{GRAPH}/{page_id}/video_reels', {'upload_phase': 'start', 'access_token': token})
     vid = start['video_id']
     size = os.path.getsize(video)
     with open(video, 'rb') as f:
         _call('POST', f'{RUPLOAD}/{vid}', data=f.read(),
               headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)})
-    _call('POST', f'{GRAPH}/{page_id}/video_reels',
-          {'upload_phase': 'finish', 'video_id': vid, 'video_state': state,
-           'description': description, 'access_token': token})
+    fin = {'upload_phase': 'finish', 'video_id': vid, 'video_state': state,
+           'description': description, 'access_token': token}
+    if state == 'SCHEDULED':
+        fin['scheduled_publish_time'] = str(int(publish_ts))
+    _call('POST', f'{GRAPH}/{page_id}/video_reels', fin)
     return vid
+
+
+def publish_time(value, now=None):
+    """'2026-12-20T14:00:00Z' -> unix seconds; must be 10 minutes to 29 days from now."""
+    ts = datetime.strptime(value, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp()
+    now = datetime.now(timezone.utc).timestamp() if now is None else now
+    if not (now + 600 <= ts <= now + 29 * 86400):
+        raise SystemExit(f'publish_at {value} must be between 10 minutes and 29 days from now')
+    return ts
 
 
 def description_problems(text):
@@ -157,10 +170,18 @@ def upload_folder(folder, dry_run=False):
     if not page['ok']:
         raise SystemExit(f"Page {key} not ready: {page['problem']}")
     print(f"page: {page['name']} ({key})\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
+    ts = publish_time(info['publish_at']) if info.get('publish_at') else None
+    if ts:
+        print(f"scheduled for {info['publish_at']} (UTC)")
     if dry_run:
         print('dry run: nothing uploaded'); return
-    vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc)
-    print(f'uploaded as DRAFT, video id {vid}. Review and publish in Meta Business Suite -> Content.')
+    if ts:
+        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc, 'SCHEDULED', ts)
+        print(f"uploaded and SCHEDULED for {info['publish_at']} UTC, video id {vid}. "
+              'You can change or cancel it in Meta Business Suite -> Content -> Scheduled.')
+    else:
+        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc)
+        print(f'uploaded as DRAFT, video id {vid}. Review and publish in Meta Business Suite -> Content.')
     if info.get('ai_disclosure'):
         print('REMINDER: turn on "AI info" for this Reel before publishing.')
 
