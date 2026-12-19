@@ -41,6 +41,19 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 - **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
   "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
 
+## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
+| When (PKT) | Job | What it does + which rules it applies |
+|---|---|---|
+| Every day ~7:47 AM | **Facebook Pages** workflow (`stats`) | Page + Reel numbers → `research/stats/facebook.md` |
+| Every day 8:39 AM | **"Daily Facebook Reels"** scheduled task (Claude session) | 1 new Reel per Page (own voice, new topic from `reels/LOG.md`, facts checked, stills checked) → scheduled 7 PM. Branch `fb-reels-videos`. Don't make a second one in another chat |
+| Odd dates ~8:13 AM | **Desert Daily Short** | `content_rules.check` (full rules) before upload, else it stops |
+| Every day ~8:17 PM | **Channel Stats** + **title check** | stats → `research/stats/<channel>.md`; `title_audit.py` removes emoji / #hashtags from titles by itself and lists titles that need a hand-written fix in `research/stats/title_audit.md` |
+| Every upload | **Upload Ready Video** / Studio Agent | `content_rules.check` blocks a title or upload that breaks the rules |
+- **Start of every YouTube chat:** read `research/stats/title_audit.md`; if it lists titles, write new ones (for the viewer), add them to
+  `research/title_fixes.json` and run the "YouTube - stop or re-time" workflow with `fixes_file` (dry run first).
+- **YouTube tokens** need the scopes `youtube.upload youtube.readonly youtube.force-ssl` (force-ssl = edit titles). New tokens on
+  19 Dec 2026 for all 3 channels. If a job says `invalid_grant`, the user makes a new token (`studio_agent/README.md` step 4B).
+
 ## Map of the repo
 | Path | What it is |
 |---|---|
