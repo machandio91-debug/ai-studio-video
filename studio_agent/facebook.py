@@ -8,6 +8,7 @@ The workflow passes them as env vars (FB_SECRETS JSON also works locally).
 
   python studio_agent/facebook.py check                       # every Page: name, followers, token expiry, permissions
   python studio_agent/facebook.py upload ready/<name> [--dry-run]
+  python studio_agent/facebook.py stats                       # every Page: followers + each Reel's plays/reach/likes -> research/stats/facebook.md
 
 ready/<name>/info.json for Facebook:
   {"facebook_page": "1", "description": "...", "ai_disclosure": false,
@@ -22,6 +23,12 @@ RUPLOAD = 'https://rupload.facebook.com/video-upload/v21.0'
 NEEDED = {'pages_show_list', 'pages_manage_posts', 'pages_read_engagement'}
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGES_FILE = os.path.join(HERE, 'facebook_pages.json')
+STATS_FILE = os.path.join(HERE, '..', 'research', 'stats', 'facebook.md')
+# Reel insights (need read_insights; if missing, plays/reach show '-' and the reason is printed)
+# each value: metric names to try in order (Facebook renames them now and then)
+REEL_METRICS = {'plays': ['blue_reels_play_count', 'fb_reels_total_plays'],
+                'reach': ['post_impressions_unique', 'post_video_reach'],
+                'avg_ms': ['post_video_avg_time_watched']}
 
 
 class FacebookError(Exception):
@@ -186,10 +193,117 @@ def upload_folder(folder, dry_run=False):
         print('REMINDER: turn on "AI info" for this Reel before publishing.')
 
 
+def _count(obj, edge):
+    try:
+        return int(obj[edge]['summary']['total_count'])
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def reel_insights(vid, token):
+    """{plays, reach, avg_ms} for one Reel, trying each metric name on its own. Returns (values, last problem)."""
+    out, problem = {}, None
+    for field, names in REEL_METRICS.items():
+        for name in names:
+            try:
+                data = _call('GET', f'{GRAPH}/{vid}/video_insights',
+                             {'metric': name, 'access_token': token}).get('data', [])
+            except FacebookError as e:
+                problem = f'{name}: {e}'
+                continue
+            if data:
+                out[field] = (data[0].get('values') or [{}])[0].get('value')
+                break
+    return out, problem
+
+
+def page_stats(key, p, limit=25):
+    page = _call('GET', f"{GRAPH}/{p['id']}", {'fields': 'name,followers_count,fan_count,link',
+                                              'access_token': p['token']})
+    reels = _call('GET', f"{GRAPH}/{p['id']}/video_reels", {
+        'fields': 'id,description,created_time,permalink_url,length,likes.summary(true).limit(0),'
+                  'comments.summary(true).limit(0)',
+        'limit': str(limit), 'access_token': p['token']}).get('data', [])
+    rows, problem = [], None
+    for r in reels:
+        ins, err = reel_insights(r['id'], p['token'])
+        problem = problem or err
+        rows.append({
+            'id': r['id'], 'date': (r.get('created_time') or '')[:10],
+            'topic': re.sub(r'\s+', ' ', (r.get('description') or '').split('\n')[0])[:70],
+            'plays': ins.get('plays'), 'reach': ins.get('reach'),
+            'avg_watch_s': round(ins['avg_ms'] / 1000, 1) if isinstance(ins.get('avg_ms'), (int, float)) else None,
+            'length_s': round(float(r['length']), 1) if r.get('length') else None,
+            'likes': _count(r, 'likes'), 'comments': _count(r, 'comments'),
+            'link': ('https://www.facebook.com' + r['permalink_url']) if str(r.get('permalink_url', '')).startswith('/')
+                    else r.get('permalink_url', ''),
+        })
+    if rows and problem and all(x['plays'] is None for x in rows):
+        problem = ('Facebook gave no plays/reach (' + problem[:140] + ')'
+                   + ('; the token may need the read_insights permission' if 'ermission' in problem else ''))
+    else:
+        problem = None
+    return {'key': key, 'name': (page.get('name') or '').strip(), 'followers': page.get('followers_count'),
+            'likes': page.get('fan_count'), 'link': page.get('link', ''), 'reels': rows, 'problem': problem}
+
+
+def _v(x):
+    return '-' if x is None else str(x)
+
+
+def stats_markdown(results, today=None):
+    today = today or datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    out = [f'# Facebook Pages stats ({today} UTC)', '',
+           'Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).',
+           'Use it when picking the next topics: more of what is watched longest, less of what is skipped.', '']
+    for p in results:
+        if p.get('error'):
+            out += [f"## Page {p['key']}", '', f"Could not read this Page: {p['error']}", '']
+            continue
+        link = f" | [Page]({p['link']})" if p.get('link') else ''
+        out += [f"## {p['name']} (Page {p['key']})", '',
+                f"Followers: {_v(p['followers'])} | Page likes: {_v(p['likes'])}{link}", '']
+        if p.get('problem'):
+            out += [f"Note: {p['problem']}", '']
+        if not p['reels']:
+            out += ['No published Reels yet.', '']
+            continue
+        out += ['| Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |',
+                '|---|---|---|---|---|---|---|']
+        for r in p['reels']:
+            topic = r['topic'].replace('|', '/') or r['id']
+            name = f"[{topic}]({r['link']})" if r['link'] else topic
+            out.append(f"| {r['date']} | {name} | {_v(r['plays'])} | {_v(r['reach'])} | "
+                       f"{_v(r['avg_watch_s'])} / {_v(r['length_s'])} | {_v(r['likes'])} | {_v(r['comments'])} |")
+        out.append('')
+    return '\n'.join(out)
+
+
+def stats_all(pages=None, path=STATS_FILE):
+    pages = pages if pages is not None else pages_from_env()
+    results = []
+    for key in sorted(pages):
+        try:
+            results.append(page_stats(key, pages[key]))
+        except FacebookError as e:
+            results.append({'key': key, 'error': str(e)})
+    md = stats_markdown(results)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(md + '\n')
+    print(md)
+    summ = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summ:
+        with open(summ, 'a', encoding='utf-8') as f:
+            f.write(md + '\n')
+    return results
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest='cmd', required=True)
     sub.add_parser('check')
+    sub.add_parser('stats')
     up = sub.add_parser('upload')
     up.add_argument('folder')
     up.add_argument('--dry-run', action='store_true')
@@ -197,6 +311,9 @@ def main(argv=None):
     if a.cmd == 'check':
         rows = check_all()
         return 0 if rows and all(r['ok'] for r in rows) else 1
+    if a.cmd == 'stats':
+        res = stats_all()
+        return 0 if res and not all(r.get('error') for r in res) else 1
     upload_folder(a.folder, a.dry_run)
     return 0
 

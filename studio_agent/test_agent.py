@@ -323,6 +323,30 @@ def facebook_tests():
         ok = True
     check('facebook: schedule time in the past refused', ok)
     check('facebook: normal description ok', fb.description_problems('Candle from jar wax. #diy #candle') == [])
+    # stats with a fake Graph API (no network)
+    def fake(method, url, params=None, data=None, headers=None):
+        if url.endswith('/video_reels'):
+            return {'data': [{'id': '9', 'description': 'Why is the sky dark?\nSources...', 'created_time': '2026-12-19T14:00:00+0000',
+                              'permalink_url': '/reel/9/', 'length': 29.97, 'likes': {'summary': {'total_count': 4}},
+                              'comments': {'summary': {'total_count': 1}}}]}
+        if url.endswith('/video_insights'):
+            m = params['metric']
+            if m == 'blue_reels_play_count':
+                raise fb.FacebookError('HTTP 400: (#100) The value must be a valid insights metric')
+            vals = {'fb_reels_total_plays': 120, 'post_video_avg_time_watched': 12400}
+            return {'data': [{'name': m, 'values': [{'value': vals[m]}]}]} if m in vals else {'data': []}
+        return {'name': 'Science Wonders ', 'followers_count': 3, 'fan_count': 2, 'link': 'https://fb/p'}
+    real, fb._call = fb._call, fake
+    try:
+        r = fb.page_stats('1', {'id': '5', 'token': 't'})
+        md = fb.stats_markdown([r, {'key': '2', 'error': 'HTTP 400: bad'}], today='2026-12-20')
+    finally:
+        fb._call = real
+    check('facebook stats: reel plays, avg watch, likes read',
+          r['reels'][0]['plays'] == 120 and r['reels'][0]['avg_watch_s'] == 12.4 and r['reels'][0]['likes'] == 4
+          and r['reels'][0]['link'] == 'https://www.facebook.com/reel/9/')
+    check('facebook stats: markdown has page + reel row + error',
+          'Science Wonders (Page 1)' in md and '| 120 |' in md and 'Could not read this Page' in md)
 
 
 if __name__ == '__main__':
