@@ -307,11 +307,24 @@ def rules_tests():
     check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
 
 
+def facebook_tests():
+    import facebook as fb
+    env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
+                                     'YT_CLIENT_ID': 'x'}), 'FB_PAGE_TOKEN_NATURE': 'tok2'}
+    pages = fb.pages_from_env(env)
+    check('facebook: pages found from secrets JSON + env', pages == {'DIY': {'id': '111', 'token': 'tok'},
+                                                                    'NATURE': {'id': '222', 'token': 'tok2'}})
+    check('facebook: missing token reported', 'missing' in fb.check_page('X', {'id': '1'})['problem'])
+    check('facebook: >3 hashtags refused', fb.description_problems('a #a #b #c #d') != [])
+    check('facebook: normal description ok', fb.description_problems('Candle from jar wax. #diy #candle') == [])
+
+
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
     start_mock()
     unit_tests(tmp)
     rules_tests()
+    facebook_tests()
     upload_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()

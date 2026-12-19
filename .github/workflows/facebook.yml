@@ -1,0 +1,56 @@
+name: Facebook Pages
+
+# check  = find every Page from the FB_PAGE_ID_<KEY> / FB_PAGE_TOKEN_<KEY> secrets and test them
+#          (name, followers, token never expires, permissions); saves studio_agent/facebook_pages.json (names only)
+# upload = upload ready/<folder>/video.mp4 as a Reel DRAFT to the Page in info.json ("facebook_page": "<KEY>").
+#          Run it from the branch that holds the video. You publish it yourself in Meta Business Suite.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'check or upload'
+        type: choice
+        options: [check, upload]
+        default: check
+      folder:
+        description: 'upload only: folder name inside ready/'
+        type: string
+        default: ''
+      dry_run:
+        description: 'upload only: check, do NOT upload'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  facebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check Pages
+        if: inputs.action == 'check'
+        env:
+          FB_SECRETS: ${{ toJSON(secrets) }}
+        run: python studio_agent/facebook.py check
+      - name: Save Page names
+        if: inputs.action == 'check' && always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add studio_agent/facebook_pages.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Facebook Pages list"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Upload Reel (draft)
+        if: inputs.action == 'upload'
+        env:
+          FB_SECRETS: ${{ toJSON(secrets) }}
+          FOLDER: ${{ inputs.folder }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/facebook.py upload "ready/$FOLDER" $DRY
