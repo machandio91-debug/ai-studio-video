@@ -304,6 +304,13 @@ def rules_tests():
     check('different topic passes', cr.repeat_problems('What If the Moon Came 20x Closer?', 'x', '2026-12-17', rows) == [])
     check('3rd upload on one day caught', any('a day' in p for p in cr.repeat_problems('Why Do Cats Purr?', 'x', '2026-12-16', rows)))
     check('shorts tag on a long video caught', cr.tag_problems(['farming', 'shorts'], is_short=False) != [])
+    wi = [('2026-12-18', 'What If the Moon Came 20x Closer?'), ('2026-12-17', 'What If Earth Shrank 1% Every Day?'),
+          ('2026-12-16', 'What If a Black Hole Came for Earth?')]
+    check('same title opening 3 of 5 times blocked', cr.shape_problems('What If You Fell Into Uranus?', 'explainerwithmr', wi) != [])
+    check('a different opening passes', cr.shape_problems('Why Do Astronauts Grow Taller in Space?', 'explainerwithmr', wi) == [])
+    check('ScaleScope flat statement blocked', cr.shape_problems('A Tree 75 Ft Taller Than the Statue of Liberty', 'scalescope', []) != [])
+    check('ScaleScope battle title passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', []) == [])
+    check('clock emoji caught', cr.title_problems('What If Gravity Doubled? ⏱') != [])
     check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
 
 

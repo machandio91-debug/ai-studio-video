@@ -29,6 +29,18 @@ style, short and clear, with exact steps (they mostly use a phone).
   5. Video: watch the stills / a preview yourself before upload (wrong text, broken frames, bad audio = fix first).
   6. Fewer, better videos: if a video is not good enough, do not upload it. Never batch-make several videos on one template in one go.
 
+## YouTube algorithm fixes (owner, 19 Dec 2026): apply to EVERY new video, in every chat
+From the channel review (`research/stats/*.md`): Shorts get the views, long videos and look-alike titles do not.
+- **Check every title first:** `python studio_agent/content_rules.py "<title>" <channel> [--long]` must say OK.
+  It now BLOCKS: emoji (also ⏱ ⏳), `#` in titles, clickbait, the same topic as a Short or long in the last 14 days,
+  the same opening as 3 of the last 5 titles ("What If..." every day), and ScaleScope titles that are not a question or "X vs Y".
+- **@explainerwithmr:** Shorts are the engine. Long video max 1 a week, on a topic with NO Short in the last 14 days
+  (no Black Hole Short + Black Hole long). Mix title openings: Why / How / a number / "X vs Y" / What If.
+- **@ScaleScopeShort:** one series, "X vs Y: who wins?" scale battles (animals, space, buildings, money). Title = question or "vs", ≤50 characters.
+- **Desert Crops World:** 1 Short every 2 days, question title, real process (see roadmap). Views fell to ~0 since 3 Dec: fewer, better Shorts.
+- **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
+  "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
+
 ## Map of the repo
 | Path | What it is |
 |---|---|

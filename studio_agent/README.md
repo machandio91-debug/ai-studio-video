@@ -60,7 +60,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 1. https://developers.google.com/oauthplayground kholein.
 2. Upar daayein **⚙ (gear)** → **Use your own OAuth credentials** ✓ → Client ID aur Secret paste karein.
 3. Baayein neeche "Input your own scopes" mein yeh paste karein:
-   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl` (force-ssl = edit titles of uploaded videos)
 4. **Authorize APIs** → **@explainerwithmr wala Gmail** chunein → channel list aaye to **explainerwithmr** chunein.
    "Google hasn't verified this app" aaye to **Advanced → Go to Studio Agent (unsafe)** → Allow (yeh aap ki apni app hai).
 5. **Exchange authorization code for tokens** → **Refresh token** copy karein. Yeh explainerwithmr ka token hai.
