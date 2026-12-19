@@ -1,6 +1,6 @@
 # Channel stats: explainerwithmr (@explainerwithmr)
 
-Channel ID: `UCaX29IYNyTNYiLIyiwRW2Ug` | Updated 2026-12-19 13:10 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
+Channel ID: `UCaX29IYNyTNYiLIyiwRW2Ug` | Updated 2026-12-19 13:12 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
 
 Subscribers: 19 | Total views: 7443 | Videos: 30 | Usual video: 2.2 views/hour
 
@@ -10,7 +10,7 @@ Name: Explainer With MR | Profile picture: [link](https://yt3.ggpht.com/LWT6LUOQ
 
 | Published (UTC) | Title | Length | Privacy | Age h | Views | Likes | Comments | Views/h | vs usual | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-19 10:00 | [What If Gravity Doubled for 5 Seconds?](https://youtu.be/fzcX-XI_tug) | 0:53 | public | 3 | 134 | 2 | 0 | 42.2 | 19.6x | wait (under 48h) |
+| 2026-12-19 10:00 | [What If Gravity Doubled for 5 Seconds?](https://youtu.be/fzcX-XI_tug) | 0:53 | public | 3 | 144 | 2 | 0 | 44.9 | 20.9x | wait (under 48h) |
 | 2026-12-19 03:43 | [The Sky You'd See From 9 Other Worlds](https://youtu.be/pwQZsFUmxY4) | 10:58 | scheduled 22 Dec 10:00 PM PKT | 9 | 0 | 0 | 0 | 0.0 | - | not public yet |
 | 2026-12-19 03:11 | [You Fell 12,742 km Through Earth](https://youtu.be/v467MacuT_I) | 0:54 | scheduled 20 Dec 03:00 PM PKT | 10 | 0 | 0 | 0 | 0.0 | - | not public yet |
 | 2026-12-18 10:00 | [What If the Moon Came 20x Closer?](https://youtu.be/TssYRBFT7Sk) | 0:47 | public | 27 | 216 | 0 | 0 | 7.9 | 3.7x | wait (under 48h) |
