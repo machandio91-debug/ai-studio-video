@@ -141,6 +141,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 - Venus: Where a Day Is Longer Than a Year
 - Uranus: The 21-Year Summer
 - Neptune's 2,000 km/h Winds
+- You Fell 12,742 km Through Earth ✅ (Short #20, 22 Dec – hole-through-Earth trend, H3 countdown hook)
 
 ## 6. Algorithm checklist (every upload)
 1. Hook in the first 1.5 s (Short) / cold open in 30 s (long). No intro, no logo, no "hi guys".
