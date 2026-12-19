@@ -291,7 +291,8 @@ def publish_time(date):
 def cmd_ready(video, date, clip_dir=None):
     import shutil
     j = current_job()
-    probs = content_rules.title_problems(j['title']) + content_rules.tag_problems(j['tags'], True)
+    # full rules (owner, 19 Dec 2026): title, tags, same topic in 14 days, max 2 a day, title shape
+    probs = content_rules.check(j['title'], 'desertcropsworld', j['tags'], True, day=date)
     if probs:
         raise SystemExit(f'{j["id"]}: title/tags break the anti mass-produced rules: {probs}')
     folder = os.path.join(ROOT, 'ready', f'desert-{j["id"]}')

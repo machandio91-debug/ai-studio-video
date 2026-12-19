@@ -311,6 +311,18 @@ def rules_tests():
     check('ScaleScope flat statement blocked', cr.shape_problems('A Tree 75 Ft Taller Than the Statue of Liberty', 'scalescope', []) != [])
     check('ScaleScope battle title passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', []) == [])
     check('clock emoji caught', cr.title_problems('What If Gravity Doubled? ⏱') != [])
+    import title_audit as ta
+    old_rows = ta.rows
+    ta.rows = lambda k: {'scalescope': [('2026-12-18', 'A Cat Beats a Human 🐈 #shorts', 'a1', 'public'),
+                                        ('2026-12-18', 'Gold Fits in One Cube', 'a2', 'scheduled 22 Dec 10:00 PM PKT'),
+                                        ('2026-11-01', 'Old 🐍', 'a3', 'public'),
+                                        ('2026-12-18', "You Won't Believe This", 'a4', 'private')]}.get(k, [])
+    try:
+        fx, rep = ta.audit(today=__import__('datetime').date(2026, 12, 19))
+    finally:
+        ta.rows = old_rows
+    check('title audit: emoji title auto-fixed, old + private skipped', [f['id'] for f in fx] == ['a1'])
+    check('title audit: flat scheduled ScaleScope title reported', len(rep) == 1 and 'a2' in rep[0])
     check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
 
 
