@@ -1,0 +1,946 @@
+[
+ {
+  "key": "hook",
+  "title": "Cold open",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're on a beach, and the ocean is boiling.",
+    "start": 0.6,
+    "end": 3.565
+   },
+   {
+    "text": "At 25 degrees.",
+    "start": 4.015,
+    "end": 5.85
+   },
+   {
+    "text": "Nothing heated it.",
+    "start": 6.3,
+    "end": 7.58
+   },
+   {
+    "text": "The sky above you is black at noon, and there's no sound at all.",
+    "start": 8.03,
+    "end": 12.297
+   },
+   {
+    "text": "Someone took Earth's air away.",
+    "start": 12.747,
+    "end": 14.837
+   },
+   {
+    "text": "Not all at once.",
+    "start": 15.287,
+    "end": 16.802
+   },
+   {
+    "text": "Layer by layer, from the top down.",
+    "start": 17.252,
+    "end": 19.641
+   },
+   {
+    "text": "Today we do it in eight steps, and you stay here for every one of them.",
+    "start": 20.091,
+    "end": 24.593
+   },
+   {
+    "text": "Three things to watch for.",
+    "start": 25.043,
+    "end": 26.92
+   },
+   {
+    "text": "The step where every airplane on Earth has to land.",
+    "start": 27.37,
+    "end": 30.442
+   },
+   {
+    "text": "The step where your own spit starts to boil.",
+    "start": 30.892,
+    "end": 33.473
+   },
+   {
+    "text": "And what's left in the sky at the very end.",
+    "start": 33.923,
+    "end": 36.59
+   },
+   {
+    "text": "Because Earth doesn't stay empty.",
+    "start": 37.04,
+    "end": 39.173
+   }
+  ],
+  "dur": 41.023
+ },
+ {
+  "key": "rules",
+  "title": "The rules",
+  "start": 41.02333333333333,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "Earth's air has layers, like an onion.",
+    "start": 2.543,
+    "end": 5.082
+   },
+   {
+    "text": "We peel them from the outside in.",
+    "start": 5.532,
+    "end": 7.687
+   },
+   {
+    "text": "You stand on this beach the whole time, and from step five on, you get a suit.",
+    "start": 8.137,
+    "end": 13.129
+   },
+   {
+    "text": "One idea explains everything today.",
+    "start": 13.579,
+    "end": 16.267
+   },
+   {
+    "text": "The air pressing on you right now is the weight of all the air above your head.",
+    "start": 16.717,
+    "end": 21.666
+   },
+   {
+    "text": "The air above one square meter of ground weighs about ten tonnes.",
+    "start": 22.116,
+    "end": 26.361
+   },
+   {
+    "text": "You never feel it, because it pushes from every side.",
+    "start": 26.811,
+    "end": 30.31
+   },
+   {
+    "text": "Take some of it away, and the rest spreads out again, but it weighs less.",
+    "start": 30.76,
+    "end": 34.941
+   },
+   {
+    "text": "So every step, we count one number: how much air is left.",
+    "start": 35.391,
+    "end": 39.381
+   },
+   {
+    "text": "Right now, a hundred percent.",
+    "start": 39.831,
+    "end": 41.772
+   },
+   {
+    "text": "Remember the number 25.",
+    "start": 42.222,
+    "end": 44.419
+   },
+   {
+    "text": "It comes back at the end.",
+    "start": 44.869,
+    "end": 46.661
+   }
+  ],
+  "dur": 48.511
+ },
+ {
+  "key": "exo",
+  "title": "Step 1: Exosphere",
+  "start": 89.5346666666667,
+  "sents": [
+   {
+    "text": "Step one.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "The exosphere, the very top layer.",
+    "start": 2.095,
+    "end": 4.463
+   },
+   {
+    "text": "It starts about seven hundred kilometers up and fades out thousands of kilometers into space.",
+    "start": 4.913,
+    "end": 11.207
+   },
+   {
+    "text": "We remove it.",
+    "start": 11.657,
+    "end": 12.915
+   },
+   {
+    "text": "And nothing happens.",
+    "start": 13.365,
+    "end": 14.859
+   },
+   {
+    "text": "Nothing at all.",
+    "start": 15.309,
+    "end": 16.653
+   },
+   {
+    "text": "This layer is so thin that a single atom can fly hundreds of kilometers without hitting another one.",
+    "start": 17.103,
+    "end": 24.377
+   },
+   {
+    "text": "It's barely air.",
+    "start": 24.827,
+    "end": 26.299
+   },
+   {
+    "text": "The GPS satellites up there don't care.",
+    "start": 26.749,
+    "end": 29.843
+   },
+   {
+    "text": "Air left: still a hundred percent, to many decimal places.",
+    "start": 30.293,
+    "end": 34.41
+   },
+   {
+    "text": "But the next layer is where the space station lives.",
+    "start": 34.86,
+    "end": 38.103
+   }
+  ],
+  "dur": 39.953
+ },
+ {
+  "key": "thermo",
+  "title": "Step 2: Thermosphere",
+  "start": 129.48733333333337,
+  "sents": [
+   {
+    "text": "Step two.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "The thermosphere, from about eighty-five to seven hundred kilometers.",
+    "start": 2.095,
+    "end": 6.405
+   },
+   {
+    "text": "The International Space Station flies through it, about four hundred kilometers up.",
+    "start": 6.855,
+    "end": 12.316
+   },
+   {
+    "text": "Strangely, this layer can be over a thousand degrees.",
+    "start": 12.766,
+    "end": 16.35
+   },
+   {
+    "text": "But it's so thin, it couldn't even warm your hand.",
+    "start": 16.8,
+    "end": 19.936
+   },
+   {
+    "text": "This thin air slowly drags the station down, so it needs a push every few months.",
+    "start": 20.386,
+    "end": 25.975
+   },
+   {
+    "text": "Now that drag is gone.",
+    "start": 26.425,
+    "end": 28.196
+   },
+   {
+    "text": "Good news for the astronauts.",
+    "start": 28.646,
+    "end": 30.523
+   },
+   {
+    "text": "Bad news for you tonight.",
+    "start": 30.973,
+    "end": 32.723
+   },
+   {
+    "text": "This is where the northern lights glow.",
+    "start": 33.173,
+    "end": 35.498
+   },
+   {
+    "text": "No air, no auroras, anywhere on Earth.",
+    "start": 35.948,
+    "end": 38.828
+   },
+   {
+    "text": "And this layer was soaking up the Sun's harshest X-rays.",
+    "start": 39.278,
+    "end": 43.033
+   },
+   {
+    "text": "Now the layer below has to take them.",
+    "start": 43.483,
+    "end": 45.979
+   },
+   {
+    "text": "Air left: ninety-nine point nine percent.",
+    "start": 46.429,
+    "end": 49.266
+   },
+   {
+    "text": "Still, you feel nothing.",
+    "start": 49.716,
+    "end": 51.295
+   }
+  ],
+  "dur": 53.145
+ },
+ {
+  "key": "meso",
+  "title": "Step 3: Mesosphere",
+  "start": 182.6319999999999,
+  "sents": [
+   {
+    "text": "Step three.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "The mesosphere, from about fifty to eighty-five kilometers.",
+    "start": 2.138,
+    "end": 6.127
+   },
+   {
+    "text": "It's the coldest place in Earth's air, around minus ninety degrees.",
+    "start": 6.577,
+    "end": 11.249
+   },
+   {
+    "text": "And this is where shooting stars die.",
+    "start": 11.699,
+    "end": 14.195
+   },
+   {
+    "text": "Every day, tens of tons of space dust and pebbles hit our air, and most of them burn up right here.",
+    "start": 14.645,
+    "end": 21.579
+   },
+   {
+    "text": "Remove this layer, and they just fall deeper.",
+    "start": 22.029,
+    "end": 24.866
+   },
+   {
+    "text": "They burn up a little lower, in the next layer down.",
+    "start": 25.316,
+    "end": 28.537
+   },
+   {
+    "text": "You'd still see shooting stars tonight.",
+    "start": 28.987,
+    "end": 31.27
+   },
+   {
+    "text": "So, three layers gone.",
+    "start": 31.72,
+    "end": 33.363
+   },
+   {
+    "text": "Together they held less than a thousandth of all the air.",
+    "start": 33.813,
+    "end": 37.375
+   },
+   {
+    "text": "That's the surprise.",
+    "start": 37.825,
+    "end": 39.297
+   },
+   {
+    "text": "Almost all of the air is squeezed into the bottom few kilometers.",
+    "start": 39.747,
+    "end": 44.185
+   },
+   {
+    "text": "And that's where we go next.",
+    "start": 44.635,
+    "end": 46.405
+   }
+  ],
+  "dur": 48.255
+ },
+ {
+  "key": "strato",
+  "title": "Step 4: Stratosphere",
+  "start": 230.88733333333306,
+  "sents": [
+   {
+    "text": "Step four.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "The stratosphere, from about twelve to fifty kilometers.",
+    "start": 2.181,
+    "end": 5.786
+   },
+   {
+    "text": "This one hurts.",
+    "start": 6.236,
+    "end": 7.537
+   },
+   {
+    "text": "It holds about ninety percent of all the ozone on Earth, the shield against the Sun's ultraviolet light.",
+    "start": 7.987,
+    "end": 15.305
+   },
+   {
+    "text": "Airliners cruise just under it, so now they're flying at the very top of the sky.",
+    "start": 15.755,
+    "end": 21.472
+   },
+   {
+    "text": "We remove it.",
+    "start": 21.922,
+    "end": 23.181
+   },
+   {
+    "text": "Air left: about eighty percent.",
+    "start": 23.631,
+    "end": 25.7
+   },
+   {
+    "text": "At your beach, breathing feels like a mountain town two kilometers up.",
+    "start": 26.15,
+    "end": 30.886
+   },
+   {
+    "text": "A bit harder on the stairs, nothing worse.",
+    "start": 31.336,
+    "end": 34.237
+   },
+   {
+    "text": "But the sunlight changes.",
+    "start": 34.687,
+    "end": 36.33
+   },
+   {
+    "text": "Scientists think a sunburn could start in minutes, and crops and plankton would be hit hard.",
+    "start": 36.78,
+    "end": 42.348
+   },
+   {
+    "text": "You put on a hat.",
+    "start": 42.798,
+    "end": 44.206
+   },
+   {
+    "text": "Then you notice the sky.",
+    "start": 44.656,
+    "end": 46.448
+   },
+   {
+    "text": "It's a little darker.",
+    "start": 46.898,
+    "end": 48.455
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 48.905,
+    "end": 50.847
+   }
+  ],
+  "dur": 52.697
+ },
+ {
+  "key": "half",
+  "title": "Step 5: Half the air",
+  "start": 283.58399999999955,
+  "sents": [
+   {
+    "text": "Step five.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "Now we cut into the bottom layer, the one with all the weather.",
+    "start": 2.202,
+    "end": 6.149
+   },
+   {
+    "text": "We remove the top half of all the air left on Earth.",
+    "start": 6.599,
+    "end": 10.076
+   },
+   {
+    "text": "Air left: fifty percent.",
+    "start": 10.526,
+    "end": 12.425
+   },
+   {
+    "text": "Your beach now feels like Everest Base Camp, five and a half kilometers up.",
+    "start": 12.875,
+    "end": 18.037
+   },
+   {
+    "text": "Every person on Earth gets altitude sickness at the same time.",
+    "start": 18.487,
+    "end": 23.031
+   },
+   {
+    "text": "Headaches, fast breathing, no sleep.",
+    "start": 23.481,
+    "end": 25.7
+   },
+   {
+    "text": "And the weather changes too.",
+    "start": 26.15,
+    "end": 27.985
+   },
+   {
+    "text": "The high, wispy ice clouds are gone, and storms have less room to grow.",
+    "start": 28.435,
+    "end": 33.384
+   },
+   {
+    "text": "People who live high in the Andes or Tibet are in real danger now.",
+    "start": 33.834,
+    "end": 38.506
+   },
+   {
+    "text": "Their towns feel like the top of the world.",
+    "start": 38.956,
+    "end": 41.708
+   },
+   {
+    "text": "This is where you get your oxygen mask.",
+    "start": 42.158,
+    "end": 44.739
+   },
+   {
+    "text": "And then the airports go quiet.",
+    "start": 45.189,
+    "end": 47.408
+   }
+  ],
+  "dur": 49.258
+ },
+ {
+  "key": "everest",
+  "title": "Step 6: Everest at sea level",
+  "start": 332.8419999999994,
+  "sents": [
+   {
+    "text": "Step six.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "Air left: one third.",
+    "start": 2.095,
+    "end": 3.759
+   },
+   {
+    "text": "At sea level, the air is now as thin as the top of Mount Everest.",
+    "start": 4.209,
+    "end": 8.817
+   },
+   {
+    "text": "Climbers spend weeks getting used to this.",
+    "start": 9.267,
+    "end": 11.614
+   },
+   {
+    "text": "Most people never could.",
+    "start": 12.064,
+    "end": 13.707
+   },
+   {
+    "text": "Without extra oxygen, someone who isn't used to it could pass out in just a few minutes.",
+    "start": 14.157,
+    "end": 19.874
+   },
+   {
+    "text": "Water boils at about seventy degrees, so your tea is never really hot.",
+    "start": 20.324,
+    "end": 25.273
+   },
+   {
+    "text": "Fires burn weakly.",
+    "start": 25.723,
+    "end": 27.217
+   },
+   {
+    "text": "There's less oxygen to feed them.",
+    "start": 27.667,
+    "end": 30.013
+   },
+   {
+    "text": "Airliners can still fly, but they need long runways and lots of speed.",
+    "start": 30.463,
+    "end": 35.583
+   },
+   {
+    "text": "Pilots are bringing every plane down.",
+    "start": 36.033,
+    "end": 38.593
+   },
+   {
+    "text": "They have to.",
+    "start": 39.043,
+    "end": 40.302
+   },
+   {
+    "text": "Because the next step is the one where planes stop working.",
+    "start": 40.752,
+    "end": 44.229
+   }
+  ],
+  "dur": 46.079
+ },
+ {
+  "key": "armstrong",
+  "title": "Step 7: The Armstrong limit",
+  "start": 378.9213333333327,
+  "sents": [
+   {
+    "text": "Step seven.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "Air left: six percent.",
+    "start": 2.181,
+    "end": 4.058
+   },
+   {
+    "text": "This number has a name.",
+    "start": 4.508,
+    "end": 6.108
+   },
+   {
+    "text": "The Armstrong limit, after Harry Armstrong, an air force doctor who studied it in the nineteen-forties.",
+    "start": 6.558,
+    "end": 13.705
+   },
+   {
+    "text": "With this little air pressing on you, water boils at thirty-seven degrees.",
+    "start": 14.155,
+    "end": 19.061
+   },
+   {
+    "text": "That's your body temperature.",
+    "start": 19.511,
+    "end": 21.389
+   },
+   {
+    "text": "Your spit, your tears, the wet surface of your lungs would start to boil.",
+    "start": 21.839,
+    "end": 26.596
+   },
+   {
+    "text": "That's why you're in a full pressure suit now, like an astronaut.",
+    "start": 27.046,
+    "end": 30.993
+   },
+   {
+    "text": "Wings can't grip air this thin, so no plane can fly.",
+    "start": 31.443,
+    "end": 35.325
+   },
+   {
+    "text": "No birds either.",
+    "start": 35.775,
+    "end": 37.162
+   },
+   {
+    "text": "The sky above you is a deep navy blue, almost black.",
+    "start": 37.612,
+    "end": 41.367
+   },
+   {
+    "text": "And something strange is happening at the water's edge.",
+    "start": 41.817,
+    "end": 45.145
+   }
+  ],
+  "dur": 46.995
+ },
+ {
+  "key": "boil",
+  "title": "Step 8: The last of the air",
+  "start": 425.9159999999993,
+  "sents": [
+   {
+    "text": "Step eight.",
+    "start": 0.6,
+    "end": 1.624
+   },
+   {
+    "text": "Air left: three percent.",
+    "start": 2.074,
+    "end": 3.909
+   },
+   {
+    "text": "Remember 25?",
+    "start": 4.359,
+    "end": 6.065
+   },
+   {
+    "text": "Water at 25 degrees boils when the air gets this thin.",
+    "start": 6.515,
+    "end": 10.505
+   },
+   {
+    "text": "So the sea starts to boil.",
+    "start": 10.955,
+    "end": 12.917
+   },
+   {
+    "text": "Right at beach temperature.",
+    "start": 13.367,
+    "end": 15.202
+   },
+   {
+    "text": "Bubbles everywhere, and steam pouring off the waves.",
+    "start": 15.652,
+    "end": 19.001
+   },
+   {
+    "text": "And here's the twist.",
+    "start": 19.451,
+    "end": 20.966
+   },
+   {
+    "text": "Boiling steals heat, so the water at the top gets colder and colder, until it starts to freeze.",
+    "start": 21.416,
+    "end": 28.157
+   },
+   {
+    "text": "Boiling and freezing at the same time.",
+    "start": 28.607,
+    "end": 30.997
+   },
+   {
+    "text": "Then we remove the very last of the air.",
+    "start": 31.447,
+    "end": 33.921
+   },
+   {
+    "text": "Zero.",
+    "start": 34.371,
+    "end": 35.31
+   },
+   {
+    "text": "The sky is black at noon.",
+    "start": 35.76,
+    "end": 37.659
+   },
+   {
+    "text": "You can see stars next to the Sun.",
+    "start": 38.109,
+    "end": 40.605
+   },
+   {
+    "text": "And there's no sound.",
+    "start": 41.055,
+    "end": 42.74
+   },
+   {
+    "text": "Waves crash in total silence.",
+    "start": 43.19,
+    "end": 45.451
+   },
+   {
+    "text": "Your suit radio is the only voice left.",
+    "start": 45.901,
+    "end": 48.973
+   },
+   {
+    "text": "This is the Moon, with an ocean.",
+    "start": 49.423,
+    "end": 51.493
+   }
+  ],
+  "dur": 53.343
+ },
+ {
+  "key": "after",
+  "title": "What comes back",
+  "start": 479.2586666666658,
+  "sents": [
+   {
+    "text": "But Earth doesn't stay empty.",
+    "start": 0.6,
+    "end": 2.605
+   },
+   {
+    "text": "The oceans keep steaming.",
+    "start": 3.055,
+    "end": 4.719
+   },
+   {
+    "text": "Water vapor rises and builds a new, thin sky.",
+    "start": 5.169,
+    "end": 8.647
+   },
+   {
+    "text": "It stops when the steam's own pressure is reached, roughly the same thin air as the surface of Mars.",
+    "start": 9.097,
+    "end": 15.731
+   },
+   {
+    "text": "So Earth ends up with an atmosphere again.",
+    "start": 16.181,
+    "end": 18.933
+   },
+   {
+    "text": "Made of steam, as thin as Mars.",
+    "start": 19.383,
+    "end": 21.815
+   },
+   {
+    "text": "And without the old air, there's almost no blanket to hold heat.",
+    "start": 22.265,
+    "end": 26.532
+   },
+   {
+    "text": "On average, Earth could drop from about fifteen degrees to around minus eighteen.",
+    "start": 26.982,
+    "end": 32.571
+   },
+   {
+    "text": "The sea would freeze over, with steam leaking through the cracks.",
+    "start": 33.021,
+    "end": 36.712
+   }
+  ],
+  "dur": 38.562
+ },
+ {
+  "key": "versions",
+  "title": "Version 1 vs 2",
+  "start": 517.8206666666657,
+  "sents": [
+   {
+    "text": "So could this ever really happen?",
+    "start": 0.6,
+    "end": 2.861
+   },
+   {
+    "text": "Version one.",
+    "start": 3.311,
+    "end": 4.463
+   },
+   {
+    "text": "For years, the idea was simple.",
+    "start": 4.913,
+    "end": 7.068
+   },
+   {
+    "text": "A planet needs a magnetic field to keep its air.",
+    "start": 7.518,
+    "end": 10.825
+   },
+   {
+    "text": "Mars lost its field long ago, and NASA's MAVEN spacecraft measured the Sun's wind still stripping Mars today, about a hundred grams every second.",
+    "start": 11.275,
+    "end": 21.621
+   },
+   {
+    "text": "But Venus has almost no magnetic field, and its air is about ninety times thicker than ours.",
+    "start": 22.071,
+    "end": 28.663
+   },
+   {
+    "text": "Version two.",
+    "start": 29.113,
+    "end": 30.287
+   },
+   {
+    "text": "In 2018, a team led by Herbert Gunell showed a magnetic field doesn't always protect a planet's air.",
+    "start": 30.737,
+    "end": 38.843
+   },
+   {
+    "text": "And Earth is leaking right now, about three kilograms of hydrogen every second.",
+    "start": 39.293,
+    "end": 44.776
+   },
+   {
+    "text": "That sounds bad, but our air is so heavy that at this rate, it would outlast the Sun itself.",
+    "start": 45.226,
+    "end": 51.37
+   },
+   {
+    "text": "Earth's air isn't going anywhere.",
+    "start": 51.82,
+    "end": 53.911
+   }
+  ],
+  "dur": 55.761
+ },
+ {
+  "key": "end",
+  "title": "Your pick",
+  "start": 573.581333333333,
+  "sents": [
+   {
+    "text": "So, eight steps.",
+    "start": 0.6,
+    "end": 1.944
+   },
+   {
+    "text": "The top three layers, and you feel nothing.",
+    "start": 2.394,
+    "end": 5.039
+   },
+   {
+    "text": "The stratosphere takes your ozone.",
+    "start": 5.489,
+    "end": 7.644
+   },
+   {
+    "text": "Half the air, and everyone gets altitude sickness.",
+    "start": 8.094,
+    "end": 11.529
+   },
+   {
+    "text": "Everest at sea level.",
+    "start": 11.979,
+    "end": 13.664
+   },
+   {
+    "text": "The Armstrong limit, where your spit boils and planes fall silent.",
+    "start": 14.114,
+    "end": 18.487
+   },
+   {
+    "text": "And a beach where the ocean boils and freezes at 25 degrees, under a black sky.",
+    "start": 18.937,
+    "end": 24.996
+   },
+   {
+    "text": "Now your pick.",
+    "start": 25.446,
+    "end": 26.726
+   },
+   {
+    "text": "If you had to live through one step, which would it be?",
+    "start": 27.176,
+    "end": 30.632
+   },
+   {
+    "text": "A: step four, no ozone, sunburn in minutes.",
+    "start": 31.082,
+    "end": 34.261
+   },
+   {
+    "text": "Or B: step six, Everest at sea level, with an oxygen mask.",
+    "start": 34.711,
+    "end": 39.532
+   },
+   {
+    "text": "Tell me in the comments.",
+    "start": 39.982,
+    "end": 41.497
+   }
+  ],
+  "dur": 43.347
+ }
+]
