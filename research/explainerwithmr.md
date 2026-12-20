@@ -14,3 +14,4 @@ One line per video (see docs/DAILY_ROADMAP.md step 10).
 | 19 Dec | You Fell 12,742 km Through Earth (Short #20) | hole through the earth | https://www.youtube.com/shorts/la-HW4pTwJ8 (format only: fall through Earth as a timeline) | You Fell 12,742 km Through Earth | – |
 | 19 Dec | The Sky You'd See From 9 Other Worlds (Long #17) | sky from other planets | https://www.youtube.com/watch?v=V6whsoCS9_o (mechanism only: 'What If You' extreme premise + cold open) | The Sky You'd See From 9 Other Worlds | – |
 | 20 Dec | Born on the Moon: Your First 18 Years (Short #21) | what if you were born on | https://www.youtube.com/shorts/c1kp14be-50 (format only: life told age by age) | Born on the Moon: Your First 18 Years | – |
+| 20 Dec | We Remove Earth's Air in 8 Steps (Long #18, publish 16 Jan) | what if earth lost its atmosphere | https://www.youtube.com/watch?v=16J_eBOjBKA (mechanism only: escalation ladder of steps) | We Remove Earth's Air in 8 Steps | – |

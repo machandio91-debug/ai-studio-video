@@ -126,7 +126,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 3. What If Earth's Gravity Doubled Every Day and Couldn't Stop? ✅ (Long #13, 18 Dec: "What If Gravity Doubled Every Day for 20 Days?")
 4. What Your Sky Would Look Like From Every Planet ✅ (Long #17, 22 Dec: "The Sky You'd See From 9 Other Worlds")
 5. What If You Fell Into Jupiter's Great Red Spot? Every 100 km
-6. What If Earth Lost Its Atmosphere One Layer at a Time?
+6. What If Earth Lost Its Atmosphere One Layer at a Time? ✅ (Long #18, 16 Jan: "We Remove Earth's Air in 8 Steps")
 7. What If Earth Suddenly Turned Flat? ✅ (Long #15, 20 Dec – flat-Earth trend, vidIQ reference 849K)
 8. What If All 8 Planets Merged Into One? ✅ (Long #16, 21 Dec – planet-merge trend, vidIQ reference OrbitRot 86K in 1 day)
 9. What If You Grew Up in 10x Gravity? (Miko 100x gravity 4.5M in 7 days – after 23 Dec, gravity repeat rule)
