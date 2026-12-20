@@ -49,9 +49,12 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 
 ## Step 3 – script (`pipelines/<topic>_short|_long/script.py`)
 - **HOOK FIRST (locked 18 Dec):** follow `channel-plan/HOOK_SYSTEM.md`: write 3 hooks from 3 different templates
-  (H1 END FIRST / H2 IMPOSSIBLE NUMBER / H3 COUNTDOWN / H4 YOU vs HUGE / H5 WRONG ANSWER, not the same as the last video),
+  (H1 END FIRST / H2 IMPOSSIBLE NUMBER / H3 COUNTDOWN / H4 YOU vs HUGE / H5 WRONG ANSWER / H6 BOLD CLAIM, not the same as the last video),
   run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]` → only a hook scoring ≥ 8/10 goes to TTS.
   Frame 0 = the thumbnail moment, no fade-in on the first scene, impact on every beat, 0.4 s music drop before the premise line.
+  (20 Dec study, HOOK_SYSTEM.md): narration in senses + present tense ("you hear… you feel…"), an everyday anchor for every big
+  number, Long: one "Oh. Oh no." deflate re-hook mid-video + chapter titles written as claims; Short: a new picture every 1–2 s.
+  Audio: one "sound of the place" layer per scene in audio.py (wind hiss / roar / hum), music nearly stops before the reveal line.
 - Short: 7 scenes ≈ hook (≤9 words, "you", danger already on screen) → 4–5 escalation steps each starting with a
   number → twist at ~70% → A/B question (= pinned comment) + loop.
 - Long: cold open (most dramatic moment + 3 promises, ≤40 s) → rules + open loop → 8–10 ladder chapters (each 45–75 s,

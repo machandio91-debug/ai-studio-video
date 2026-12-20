@@ -19,7 +19,7 @@ Their first 30 seconds, mechanism by mechanism:
 6. **Rewind** to the beginning ("Which is why, at five years old…"), so the rest of the video is the answer.
 7. Short sentences (avg ≤ 10 words), "you" in almost every line, zero "today we will learn", zero intro, zero logo.
 
-## The 5 hook templates (pick ONE per video, never the same twice in a row)
+## The 6 hook templates (H6 added 20 Dec, see the study below; pick ONE per video, never the same twice in a row)
 | # | Name | Shape (Long: ≤ 40 s, Short: first line ≤ 9 words, ≤ 3 s) |
 |---|---|---|
 | H1 | **END FIRST** | Show the most extreme moment of the whole video as if it is happening now → calm wrong detail → "How did we get here? <time> ago, <premise>." |
@@ -60,6 +60,45 @@ Banned in the first 15 s: "Today", "In this video", "Let's", "Have you ever wond
 - After: "You weigh two hundred and fifty kilos, and you haven't moved an inch. The ground under you is glowing red. The sky is
   one giant striped cloud. And a minute ago, you weighed seventy. (flip) This isn't Earth anymore. (premise) Every planet in
   the solar system just landed on top of it, one by one. Rewind to the first one." + 3 promises.
+
+## Study 20 Dec: Kurzgesagt (25.8M) + Beyond the Observable Universe (2.1M, fastest-growing space Shorts) – vidIQ
+Owner (20 Dec): "Is channel ke hook, music isi tarah ke hon… isi niche ke aur channels bhi check karte raho, hook par zor do."
+Studied (genre/mechanism only – never their words, characters, art or music): Kurzgesagt "Something Is Very Wrong Inside
+Neptune" (8.4M in 19 days) and "Why Humanity Will Never Leave The Solar System" (12.2M, 2.2x breakout); Beyond the
+Observable Universe Shorts ("What Actually Rains on Each Planet?" 20.3M, "The Rarest Planet Ever Found" 30.4M).
+
+**What Kurzgesagt does in the first 20 seconds (after their ad line):**
+1. **A bold claim about YOU, as a fact, in ≤ 6 words.** "You know nothing about Neptune." / "You will never leave the solar
+   system." No question, no "imagine". It challenges the viewer, so they stay to prove it wrong.
+2. **Scope ladder in the next 2 lines:** you → nobody alive → maybe no human ever → maybe no alien either. Each line makes the
+   claim bigger.
+3. **The question the viewer now has, said out loud:** "Ok, but how can this be?" Then the promise: "today you will learn
+   something genuinely new".
+4. **Honesty line** early: "well-researched, educated speculation". It builds trust (and keeps us honest).
+5. **Senses, present tense, second person:** what you HEAR ("a hiss, like a distant highway at night"), feel (cold, wind like a
+   bullet train), see. Not facts read out: an experience.
+6. **Everyday anchors for every big number:** "around the world in 4 minutes", "like running into a grenade".
+7. **Mid-video re-hook = a deflate beat:** "We reach it in… 2,500 years. Oh. Oh no." A short emotional reaction line every
+   2–3 minutes, right where viewers usually drop.
+8. **Chapter titles are claims, not labels:** "You Don't Understand How Large Space Is." (We use them as chapter cards.)
+9. Ending: two versions of the truth + a warm wonder line ("what a gift to have so many secrets left").
+
+**Their music/sound (genre, made by us with code, never their tracks):** a soft synth pad is always under the voice; every
+action has its own sound (whoosh, hit, hiss); the bed changes texture per place (quiet and thin high up → a low roar deeper);
+music swells on a reveal and nearly stops before the key line. Our `explainer_music` + sfx + sidechain already do most of
+this. New rule: **each scene gets one "sound of the place" layer** (wind hiss, roar, crackle, hum) in `audio.py`, and the
+music drops out for ~0.5 s before the big reveal line.
+
+**What Beyond the Observable Universe does (Shorts):** 15–25 s, the comparison starts at frame 0 (no intro), one row per
+planet, big labels, strong beat, title = a question or "X vs Y" ("What Actually Rains on Each Planet?"). Their biggest Shorts
+have no voice at all; ours keep our own voice (channel rule), but the lesson is **speed: a new picture every 1–2 s and no set-up**.
+
+### New template H6 – BOLD CLAIM (Kurzgesagt-type mechanism, our words)
+Shape: "You will never <X>." (≤ 6 words, a fact about the viewer) → scope ladder (nobody alive / no human ever) → "But why?"
+/ "How can that be?" → premise + promise. Example (ours): "You will never see a sunset on Earth again. Nobody will. … But
+how?" Scores on check 1, 2, 4 and 6 by design; add a number in sentence 2 for check 3.
+Use H6 in rotation with H1–H5 (never the same template twice in a row). Every Long also gets one "Oh. Oh no." deflate
+re-hook around the middle, and chapter cards written as claims.
 
 ## How to use (every video)
 1. Write 3 hooks from 3 different templates in `script.py` as comments (`# HOOK A/B/C`).
