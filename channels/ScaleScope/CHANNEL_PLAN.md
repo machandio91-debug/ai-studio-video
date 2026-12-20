@@ -311,7 +311,7 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
 | Category | **Education** |
 | Audience | **No, it's not made for kids** |
 | Video language | English |
-| Altered or synthetic content | **No** (2D animation hai, realistic AI footage nahi) |
+| Altered or synthetic content | **Yes / ON** (owner ka faisla, 20 Dec: har upload par laazmi). `info.json` mein `"ai_disclosure": true` → API `containsSyntheticMedia: true`. API mana kare to log mein "Tick it in YouTube Studio" aayega: owner ko batao |
 | Title | Playbook ka formula, 60 characters se kam, aakhir mein `#shorts` |
 | Description | Hashtags ke saath. Books/Gumroad links NAHI |
 | Pinned comment | "What should we compare next?" wala |
@@ -462,6 +462,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 |---|---|
 | 20 Dec 2026 (owner) | Owner: hook/music viral channels jaisa, automation, niche ke aur channels bhi check karo, hook par zor. vidIQ: Tendies + PuzzleSims hooks (sound focus), Begofox + Zaylen popular (Zaylen niche se bahar, chhora); 30 credits. 2j-b SOUND + HOOK BANK + benchmark channels + weekly Monday check. `ss_hook.py`: sub-drop frame 1, ticks beat par, riser → reveal, `duck` (music chup reveal se pehle). Daily task mein laazmi. |
 | 20 Dec 2026 (subah auto) | M6 spend $1M/day Short (`ss_spend.py`, 25.5 s, -14.2 LUFS, 3.5 MB), guess hook → `ready/scalescope_spend`, scheduled **25 Dec** 10 PM PKT bdoq_VsbBnQ (verified, DONE). vidIQ: Money seconds + Stack 19 Dec ko hi live (owner ne jaldi publish kiye). Agla: M7 penny doubled 30 days (26 Dec). |
+| 20 Dec 2026 (owner, shaam) | Owner: upload ke waqt YouTube "altered or synthetic" ON karna laazmi. Ab se har `ready/scalescope_*/info.json` mein `"ai_disclosure": true`; 3b checklist aur daily task update. Pehle se scheduled videos (M4 gold, M5 field, M6 spend + baqi) owner Studio mein khud ON karega. |
 | 19 Dec 2026 (subah auto) | M5 $1T football field Short (`ss_field.py`, 25.5 s, -14.2 LUFS, 4.5 MB), pehli video `guess_hook` ke saath → `ready/scalescope_field`, scheduled **24 Dec** 10 PM PKT GSm_g9katpE (verified @scalescopeshort, DONE). Race + Ball drop dono 18 Dec ko live ho gaye (vidIQ), 19 Dec ka slot khaali: owner ko bataya. Agla: M6 spend $1M/day (25 Dec). |
 | 18 Dec 2026 (owner) | Owner: "hook bahtreen karo". vidIQ: 3 viral money Shorts ke hooks dekhe (3.4M, 2.7M, 1.8M; 5+30 credits). Section 2j HOOK PLAYBOOK + naya `tools/ss_hook.py` (guess_hook: frame 0 sawal + A/B/C roulette + timer + ding reveal). Daily task mein laazmi. Pehli video is hook ke saath: M5 (24 Dec). 19–23 Dec ki videos pehle se upload hain, unhe dobara upload nahi kiya (rule). |
 | 18 Dec 2026 (subah auto) | M4 gold cube Short (`ss_gold.py`, 25.5 s, -14.0 LUFS, 4.5 MB) → upload **23 Dec** 10 PM PKT PhIG_3yjL00 (verified @scalescopeshort, DONE). 3 lagatar <50 warning owner ko. Agla: M5 $1T in $100 bills on a football field (24 Dec). |
