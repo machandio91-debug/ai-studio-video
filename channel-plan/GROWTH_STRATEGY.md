@@ -153,7 +153,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 6. Long: end screen (subscribe + best video), playlist, pinned A/B comment, .srt subtitles.
 7. Short: Related video = matching long video; pinned A/B comment.
 8. Reply to comments in the first 24 h; one text Community poll per long video.
-9. Publish times stay fixed: Short 8 PM PKT, Long 10 PM PKT.
+9. Publish times stay fixed: Short 3 PM PKT (owner changed it from 8 PM on 20 Dec), Long 10 PM PKT.
 
 **Owner, once (5 min):** connect the channel at app.vidiq.com (same Google account), so the weekly check can read CTR,
 retention and traffic sources. **Every Sunday:** the weekly stats task compares this plan with real numbers.

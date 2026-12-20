@@ -15,7 +15,7 @@ the "Change log" at the bottom.
 ## Fixed forever
 | | Short | Long |
 |---|---|---|
-| Publish (PKT) | **8 PM** (`T15:00:00Z`) | **10 PM** (`T17:00:00Z`) |
+| Publish (PKT) | **3 PM** (`T10:00:00Z`) – owner 20 Dec (was 8 PM) | **10 PM** (`T17:00:00Z`) |
 | Length | 35–55 s | 10–12 min |
 | Size | 1080×1920 | 1920×1080, < 100 MB (CRF 27) |
 | Title | < 45 chars, max 1 emoji, a number, no hashtags | < 60 chars, **no emoji**, a number |
@@ -114,7 +114,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 - Plan file: `### Video #N` / `### Long Video #N` entry (link, formula, **Hook: H<n> + score**, reference, files, pinned comment) +
   Visual log row (look, heroes, HUD/transition, music style + seed). Mark the topic ✅ in GROWTH_STRATEGY §5 / playbook.
 - Commit + push (stop hook needs a clean tree). SendUserFile (Short: video + cover; Long: video + thumbnail A + B + .srt).
-- PushNotification "… upload ho gaya: <title>. <date> 8 PM / 10 PM par publish."
+- PushNotification "… upload ho gaya: <title>. <date> 3 PM / 10 PM par publish."
 - Report in short Roman Urdu: daily check (Short only: kal kya chala / kya nahi / aaj kya badla), what was made,
   formula + reference, new look + music, link, publish day/time, owner steps (Related video for teaser Shorts,
   pinned A/B comment, Long: .srt, Test & Compare B, end screen, playlists), one text Community poll (3 options).
