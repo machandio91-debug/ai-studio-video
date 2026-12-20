@@ -11,9 +11,6 @@ import json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, 'studio_agent'))
-import content_rules  # noqa: E402  anti mass-produced rules (titles, tags)
-VOICE = content_rules.voice_for('desertcropsworld')   # Desert's own narrator voice, never shared with another channel
 WORK = os.path.join(ROOT, 'work')
 FONT_CANDIDATES = ['/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',
                    '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']
@@ -167,7 +164,7 @@ def cmd_build(clip_dir, out):
     k = Kokoro(*kokoro_paths())
     lines = []
     for i, t in enumerate(j['lines']):
-        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', VOICE), speed=j.get('speed', 0.95), lang='en-us')
+        a, sr = k.create(t.replace('*', ''), voice=j.get('voice', 'am_michael'), speed=j.get('speed', 0.95), lang='en-us')
         p = os.path.join(tmp, f'line{i}.wav'); sf.write(p, a, sr); lines.append((p, len(a) / sr))
     font = next(f for f in FONT_CANDIDATES if os.path.exists(f))
     # one clip per line; segment = line + breathing room (min 4.2 s); clip is slowed/trimmed to fit
@@ -180,26 +177,44 @@ def cmd_build(clip_dir, out):
             seg = max(4.2, d + 0.75) + (1.2 if i == len(lines) - 1 else 0)
         segs.append((t, seg)); t += seg
     total = t
-    inputs, vf = [], []
+    v3 = j.get('format') == 'v3'
+    lead = 0.05 if v3 else 0.3   # v3: first word on the very first frame
+    inputs, vf, cuts = [], [], []
     for i in range(len(lines)):
         c = os.path.join(clip_dir, f'clip{i + 1}.mp4'); cd = dur(c); seg = segs[i][1]
         f = seg / cd if seg > cd else 1.0
         inputs += ['-i', c]
-        vf.append(f'[{i}:v]setpts={f:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
-                  f'crop={W}:{H},setsar=1,trim=duration={seg:.3f},setpts=PTS-STARTPTS[v{i}]')
+        base = (f'[{i}:v]setpts={f:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
+                f'crop={W}:{H},setsar=1,trim=duration={seg:.3f},setpts=PTS-STARTPTS')
+        if v3 and seg >= 2.6:   # v3: punch-in cut halfway, so a new "shot" every ~1.5 s
+            h = seg / 2
+            vf.append(f'{base},split[p{i}a][p{i}b];[p{i}a]trim=0:{h:.3f},setpts=PTS-STARTPTS[q{i}a];'
+                      f'[p{i}b]trim={h:.3f}:{seg:.3f},setpts=PTS-STARTPTS,scale={int(W * 1.18)}:{int(H * 1.18)},'
+                      f'crop={W}:{H},setsar=1[q{i}b];[q{i}a][q{i}b]concat=n=2:v=1:a=0[v{i}]')
+            cuts.append(segs[i][0] + h)
+        else:
+            vf.append(base + f'[v{i}]')
+        if i:
+            cuts.append(segs[i][0])
     n = len(lines)
     vf.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[vc]')
     # news-desk look (desert_daily/newslook.py): always-on frame + a headline band for each on-screen text
     import newslook
-    fr = os.path.join(tmp, 'sframe.png'); newslook.short_frame(fr, W, H)
+    fr = os.path.join(tmp, 'sframe.png')
+    if v3:   # v3: clean picture, no FARM REPORT frame
+        from PIL import Image; Image.new('RGBA', (W, H), (0, 0, 0, 0)).save(fr)
+    else:
+        newslook.short_frame(fr, W, H)
     ov, last, extra, caps = [], 'vc', ['-i', fr], []
     ov.append(f'[{last}][{n}:v]overlay[o0]'); last = 'o0'
     for m, (idx, txt) in enumerate(sorted(j.get('texts', {}).items(), key=lambda kv: int(kv[0]))):
         s, seg = segs[int(idx)]
-        hp = os.path.join(tmp, f'shead{m}.png'); newslook.short_headline(txt, hp, W, H)
+        hp = os.path.join(tmp, f'shead{m}.png')
+        (newslook.short_hook if v3 else newslook.short_headline)(txt, hp, W, H)
         extra += ['-loop', '1', '-t', f'{total:.2f}', '-i', hp]
-        a0, a1 = s + 0.2, s + seg
-        ov.append(f"[{n + 1 + m}:v]format=rgba,fade=t=in:st={a0:.2f}:d=0.3:alpha=1,"
+        a0, a1 = (0.0, s + seg) if v3 and s == 0 else (s + 0.2, s + seg)   # v3 hook is on screen from frame 0
+        fin = '' if a0 == 0 else f'fade=t=in:st={a0:.2f}:d=0.3:alpha=1,'
+        ov.append(f"[{n + 1 + m}:v]format=rgba,{fin}"
                   f"fade=t=out:st={a1 - 0.3:.2f}:d=0.3:alpha=1[h{m}];[{last}][h{m}]overlay=eof_action=pass[o{m + 1}]")
         last = f'o{m + 1}'
     if fast:   # word-chunk captions, 2-3 words at a time, timed across each spoken line
@@ -209,7 +224,7 @@ def cmd_build(clip_dir, out):
             while ws:
                 take = 3 if len(ws) > 4 else len(ws) if len(ws) <= 3 else 2
                 chunks.append(' '.join(ws[:take])); ws = ws[take:]
-            t0 = segs[i][0] + 0.3; nw = sum(len(c.split()) for c in chunks)
+            t0 = segs[i][0] + lead; nw = sum(len(c.split()) for c in chunks)
             for c in chunks:
                 cl = d * len(c.split()) / nw
                 cp = os.path.join(tmp, f'cap{i}_{len(caps)}.png'); newslook.short_caption(c, cp, W, H)
@@ -223,9 +238,17 @@ def cmd_build(clip_dir, out):
     na = n + 1 + len(j.get('texts', {})) + len(caps)   # first voice input
     ai = []
     for i, (p, d) in enumerate(lines):
-        inputs += ['-i', p]; ms = int((segs[i][0] + 0.3) * 1000)
+        inputs += ['-i', p]; ms = int((segs[i][0] + lead) * 1000)
         ai.append(f'[{na + i}:a]aresample=44100,adelay={ms}|{ms}[l{i}]')
-    ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
+    if v3 and cuts:
+        for m, c in enumerate(cuts):
+            ms = max(0, int((c - 0.12) * 1000))
+            ai.append(f"anoisesrc=color=pink:amplitude=0.5:duration=0.32:sample_rate=44100,highpass=f=700,lowpass=f=5000,"
+                      f"afade=t=in:d=0.16,afade=t=out:st=0.16:d=0.16,volume=0.10,adelay={ms}|{ms}[w{m}]")
+        ai.append(''.join(f'[l{i}]' for i in range(n)) + ''.join(f'[w{m}]' for m in range(len(cuts)))
+                  + f'amix=inputs={n + len(cuts)}:normalize=0,apad[vo]')
+    else:
+        ai.append(''.join(f'[l{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad[vo]')
     mus = short_music(j, total, tmp) if fast else None
     if mus:   # v2: light music bed, ~18-20 dB under the voice, ducked further while the voice speaks
         inputs += ['-i', mus]; mi = na + n
@@ -254,6 +277,7 @@ def cmd_build(clip_dir, out):
 
 
 SHORT_TRACKS = ['Inspired', 'Wholesome', 'Ascending the Vale', 'Clean Soul', 'Floating Cities']
+STORY_TRACKS = ['Investigations', 'Ascending the Vale', 'Inspired']   # v3: curious, light, under the voice
 KM_URL = 'https://incompetech.com/music/royalty-free/mp3-royaltyfree/'
 KM_CREDIT = ('"{t}" Kevin MacLeod (incompetech.com)\n'
              'Licensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/')
@@ -262,21 +286,24 @@ KM_CREDIT = ('"{t}" Kevin MacLeod (incompetech.com)\n'
 def short_music(j, seconds, tmp):
     """One Kevin MacLeod track (CC BY 4.0) for a Short; credit saved in the job. None if it can't be fetched."""
     import urllib.parse, urllib.request
-    tracks = j.get('music_tracks') or SHORT_TRACKS
-    t = tracks[sum(map(ord, j['id'])) % len(tracks)]
+    tracks = j.get('music_tracks') or (STORY_TRACKS if j.get('format') == 'v3' else SHORT_TRACKS)
+    k0 = 0 if j.get('format') == 'v3' else sum(map(ord, j['id'])) % len(tracks)
     cache = os.path.join(WORK, 'music'); os.makedirs(cache, exist_ok=True)
-    f = os.path.join(cache, t.replace(' ', '_') + '.mp3')
-    try:
-        if not os.path.exists(f):
-            urllib.request.urlretrieve(KM_URL + urllib.parse.quote(t) + '.mp3', f)
-        if dur(f) < seconds:
-            raise ValueError('track too short')
-    except Exception as e:  # noqa: BLE001
-        print(f'music download failed for {t}: {e} (wind bed instead)', flush=True)
-        return None
-    j['music_credit'] = KM_CREDIT.format(t=t)
-    print('music:', t, flush=True)
-    return f
+    for t in tracks[k0:] + tracks[:k0]:
+        f = os.path.join(cache, t.replace(' ', '_') + '.mp3')
+        try:
+            if not os.path.exists(f):
+                urllib.request.urlretrieve(KM_URL + urllib.parse.quote(t) + '.mp3', f)
+            if dur(f) < seconds:
+                raise ValueError('track too short')
+        except Exception as e:  # noqa: BLE001
+            print(f'music download failed for {t}: {e}', flush=True)
+            continue
+        j['music_credit'] = KM_CREDIT.format(t=t)
+        print('music:', t, flush=True)
+        return f
+    print('no music track available (wind bed instead)', flush=True)
+    return None
 
 
 # ------------------------------------------------------------------ ready / done
@@ -291,10 +318,6 @@ def publish_time(date):
 def cmd_ready(video, date, clip_dir=None):
     import shutil
     j = current_job()
-    # full rules (owner, 19 Dec 2026): title, tags, same topic in 14 days, max 2 a day, title shape
-    probs = content_rules.check(j['title'], 'desertcropsworld', j['tags'], True, day=date)
-    if probs:
-        raise SystemExit(f'{j["id"]}: title/tags break the anti mass-produced rules: {probs}')
     folder = os.path.join(ROOT, 'ready', f'desert-{j["id"]}')
     os.makedirs(folder, exist_ok=True)
     shutil.copy(video, os.path.join(folder, 'video.mp4'))

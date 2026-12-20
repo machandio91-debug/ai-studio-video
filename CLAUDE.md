@@ -20,6 +20,19 @@ style, short and clear, with exact steps (they mostly use a phone).
   `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
   per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
   `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
+- **Owner's voice on @explainerwithmr (owner, 20 Dec 2026): every @explainerwithmr video (Short AND long, any chat, any style)
+  is narrated in the OWNER'S OWN cloned voice, not Kokoro.** Everything else (style, format, schedule) stays as it is.
+  In every tts.py use `narrator.speak(CHANNEL, sentences)` (`studio_agent/narrator.py`): it gives the cloned voice where
+  `channels.json` has `"voice_clone"` (only explainerwithmr for now) and the channel's Kokoro voice everywhere else.
+  One-time setup per new chat (~5 min): download the owner's private recording from Google Drive with the Drive connector
+  (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then
+  `python studio_agent/narrator.py setup <file.mp3>`. If it can't be set up, STOP and tell the owner; never fall back to Kokoro.
+  **The repo is public: never commit, upload or share the recording, `~/.cache/voice_clone/` or any voice embedding.**
+  **Delivery style (same voice), chosen by Claude for every video:** `narrator.speak(..., style=, fmt=)`:
+  `hook` (fast, energetic), `calm` (teaching), `suspense` (slow, dramatic). Match the delivery of the vidIQ winner studied in
+  roadmap step 4 (never its voice); unsure = `hook` for Shorts, `calm` for longs. Write the style in the research log line.
+  Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
+  by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
 - **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
   1. Topic: check the channel's last 14 days (`research/stats/<channel>.md`) so it is new for this channel; check it fits the channel's niche.
   2. Script: written for this one video, facts checked, sources listed; no copy-paste lines from earlier videos.

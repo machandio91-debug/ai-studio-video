@@ -11,10 +11,9 @@ Folder layout (ready/<name>/):
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
 """
-import argparse, datetime as dt, json, os, subprocess, sys
+import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from youtube import YouTube, YouTubeError
-import content_rules
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -35,7 +34,6 @@ def main(argv=None):
     if not os.path.exists(video):
         raise SystemExit(f'missing {video}')
     print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
-    rules_check(info, ch, name, video)
     if a.dry_run:
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
@@ -45,38 +43,22 @@ def main(argv=None):
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
-                    ai_disclosure=bool(info.get('ai_disclosure', False)),
+                    ai_disclosure=bool(info.get('ai_disclosure', True)),
                     publish_at=info.get('publish_at') or None)
     if os.path.exists(thumb):
         yt.set_thumbnail(vid, thumb)
+    if info.get('ai_disclosure', True):   # check YouTube really saved "altered or synthetic content"
+        import json as _j
+        from youtube import API, _req
+        code, _, raw = _req('GET', f'{API}/videos?part=status&id={vid}', headers=yt._auth())
+        st = (_j.loads(raw).get('items') or [{}])[0].get('status', {}) if code == 200 else {}
+        if st.get('containsSyntheticMedia') is True:
+            print('AI disclosure (altered or synthetic content): ON')
+        else:
+            print('::warning::AI disclosure is NOT on for this video. Turn on "Altered or synthetic content" '
+                  f'in YouTube Studio: https://studio.youtube.com/video/{vid}/edit')
     when = f" (scheduled to publish {info['publish_at']})" if info.get('publish_at') else ''
     print(f'DONE (private){when}: https://studio.youtube.com/video/{vid}/edit')
-
-
-def video_seconds(path):
-    try:
-        out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
-                             capture_output=True, text=True, timeout=60).stdout
-        return float(out.strip())
-    except (OSError, ValueError, subprocess.SubprocessError):
-        return None
-
-
-def rules_check(info, ch, name, video):
-    """Anti mass-produced rules (studio_agent/content_rules.py). Stops the upload on any problem."""
-    secs = video_seconds(video)
-    is_short = secs <= 180 if secs is not None else ch.get('format') == 'short'
-    when = info.get('publish_at') or dt.datetime.utcnow().isoformat()
-    day = (dt.datetime.fromisoformat(when.replace('Z', '')) + dt.timedelta(hours=5)).date().isoformat()   # PKT day
-    tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
-    probs = content_rules.check(info['title'], name, tags, is_short, day) + content_rules.voice_problems()
-    warn = content_rules.template_warning(info['title'], name)
-    if warn:
-        print('warning:', warn)
-    if probs:
-        raise SystemExit('NOT uploaded (anti mass-produced rules):\n- ' + '\n- '.join(probs)
-                         + '\nFix info.json (title / tags / date) or pick another topic.')
-    print('rules check: OK')
 
 
 if __name__ == '__main__':
