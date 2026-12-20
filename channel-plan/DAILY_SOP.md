@@ -23,7 +23,7 @@ the "Change log" at the bottom.
 | Music mix | `volume=0.3`, music 14–18 dB under voice | `volume=0.2`, music 18–22 dB under voice |
 | Both | sidechain `threshold=0.02:ratio=8:attack=15:release=350`, `loudnorm=I=-14:TP=-1.5:LRA=11`, voice Kokoro `am_michael` speed 0.92 |
 
-Niche = space / physics **"What If YOU…"** only. No biology/news topics. Uploads private + scheduled. ai_disclosure false.
+Niche = space / physics **"What If YOU…"** only. No biology/news topics. Uploads private + scheduled. **ai_disclosure TRUE** (owner 20 Dec: "altered or synthetic" ON for every upload; upload_ready.py sends containsSyntheticMedia=true).
 Never: other channels' names in tags, network logos, "LIVE"/"BREAKING NEWS", false claims, Gumroad/books links,
 copying any creator's script, art, characters, thumbnail image or title word-for-word.
 
@@ -103,7 +103,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 - `ready/<f>/`: `video.mp4`, `thumbnail.jpg`, `info.json` {channel, title, description (2 keyword lines; Short teaser:
   "Full video on our channel: <long title>"; Long: chapters from timeline; A/B question; Sources; credit line
   "Animation, script, voice and music made by Explainer with MR. Voice: Kokoro TTS (Apache-2.0). Original music made with code.";
-  max 3 hashtags), tags (Short 8–12, Long 8–15, only this video), ai_disclosure false, publish_at}.
+  max 3 hashtags), tags (Short 8–12, Long 8–15, only this video), "ai_disclosure": true (owner 20 Dec, always), publish_at}.
 - Long also: `chapters.txt` + `subtitles_en.srt` from timeline (copy srt to `channel-plan/videos/`).
 - `python3 studio_agent/upload_ready.py ready/<f> --dry-run` → `git add -f ready/<f>` (+ pipeline, remotion src/public,
   channel-plan/videos) → commit → push → dispatch `upload-ready.yml` (folder, dry_run false) → wait → log must show
