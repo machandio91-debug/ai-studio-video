@@ -84,3 +84,27 @@ Studied two viral Shorts this week (desert camel pool, 1.9M; desert ice, 907K). 
 - End: the payoff shot, then a callback line that echoes the doubt ("So… who's crazy now?").
 - Title: same story line + emoji + #shorts. Length ~25–30 s, 9 shots. Same character description in every prompt.
 - Description says "Dramatized story based on a real farming method" and lists sources.
+
+## 11. Hook bank and story setup from viral niche channels (20 Dec, vidIQ)
+Watched with vidIQ: Hidden Reasons "Why Did This Man Plant His Orange Trees Underground?" (2.5M, 3.5K-sub channel, 477x), OddFrame "Why Everyone Called Him Crazy for Digging Holes in the Desert" (2M), Mildly Elsewhere camels pool (3.7M), desert ice story (907K). Others this month: "He digged 10000 holes on his land" (2.3M), "The Pots That Were Meant to Leak" (1.8M).
+
+What they all do, now built into v3 (`format: v3` in jobs.json, `daily.py build`):
+| Part | Viral channels | Our v3 |
+|---|---|---|
+| First word | spoken on frame 0, the premise in one sentence ("This man planted his orange trees underground.") | voice starts at 0.05 s, line 1 = premise |
+| First frame | the strange result itself (tree in a hole, man digging alone) | prompt 1 = the crazy act, never a calm landscape |
+| Hook text | big words, word-by-word subtitles | huge yellow 2-3 word hook from frame 0 + 2-3 word captions |
+| Cuts | a new shot every 1-2.5 s | 9 shots + a punch-in cut halfway = a cut every ~1.5 s |
+| Sound | whoosh / dig / hit on cuts | soft whoosh on every cut |
+| Music | light, curious plucked strings or soft cinematic pulse, low under the voice | "Investigations" (fallback "Ascending the Vale"), -16 LUFS bed, ducked under the voice, mix at -14 LUFS |
+| Story | doubters → steps → payoff; result often teased early | line 4 = doubters, line 8 = payoff |
+| Ending | last line echoes the first, so it loops | callback line ("So… who's crazy now?") |
+| Frame | no news template | FARM REPORT frame off for v3 |
+
+Hook templates (fill with a real, checked method; never copy a title):
+1. "This farmer [did crazy thing] in [impossible place]… and everyone laughed."
+2. "Why did this man [counterintuitive act]?"
+3. "No [rain / soil / water] for years… so they [unexpected solution]."
+4. "He [huge number] [action] on his land… here's why."
+5. "[Disaster] buried their farms… so they [grew X in it]."
+Check each new idea with vidIQ outliers (Shorts, thisMonth, 1M+) before writing it. Topics other channels already did (zaï, leaking pots) get our own angle and title.
