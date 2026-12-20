@@ -21,7 +21,7 @@ the "Change log" at the bottom.
 | Title | < 45 chars, max 1 emoji, a number, no hashtags | < 60 chars, **no emoji**, a number |
 | Cover | BIG HERO `heroFrame` (vertical) on the hook art | A = BIG HERO `heroFrame`; B = SCIENCE ALERT `alertFrame` → `channel-plan/videos/<topic>_long_thumbnail_B.jpg` |
 | Music mix | `volume=0.3`, music 14–18 dB under voice | `volume=0.2`, music 18–22 dB under voice |
-| Both | sidechain `threshold=0.02:ratio=8:attack=15:release=350`, `loudnorm=I=-14:TP=-1.5:LRA=11`, voice Kokoro `am_michael` speed 0.92 |
+| Both | sidechain `threshold=0.02:ratio=8:attack=15:release=350`, `loudnorm=I=-14:TP=-1.5:LRA=11`, voice = **owner's own cloned voice** (owner 20 Dec): `narrator.speak('explainerwithmr', sentences, style=hook|calm|suspense, fmt=short|long)` once with all lines; setup per session `python studio_agent/narrator.py setup <Drive file 1ohy_qzIQjRj_PsjQX8250zlo-GHrdeGH>`; style from the vidIQ winner's pace (unsure: Short hook, Long calm), log it; never commit the recording / ~/.cache/voice_clone; setup fails → STOP and tell owner (no Kokoro fallback) |
 
 Niche = space / physics **"What If YOU…"** only. No biology/news topics. Uploads private + scheduled. **ai_disclosure TRUE** (owner 20 Dec: "altered or synthetic" ON for every upload; upload_ready.py sends containsSyntheticMedia=true).
 Never: other channels' names in tags, network logos, "LIVE"/"BREAKING NEWS", false claims, Gumroad/books links,
@@ -102,7 +102,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 ## Step 8 – upload
 - `ready/<f>/`: `video.mp4`, `thumbnail.jpg`, `info.json` {channel, title, description (2 keyword lines; Short teaser:
   "Full video on our channel: <long title>"; Long: chapters from timeline; A/B question; Sources; credit line
-  "Animation, script, voice and music made by Explainer with MR. Voice: Kokoro TTS (Apache-2.0). Original music made with code.";
+  "Animation, script, voice and music made by Explainer with MR. Narration: the creator's own voice, AI-cloned. Original music made with code.";
   max 3 hashtags), tags (Short 8–12, Long 8–15, only this video), "ai_disclosure": true (owner 20 Dec, always), publish_at}.
 - Long also: `chapters.txt` + `subtitles_en.srt` from timeline (copy srt to `channel-plan/videos/`).
 - `python3 studio_agent/upload_ready.py ready/<f> --dry-run` → `git add -f ready/<f>` (+ pipeline, remotion src/public,
