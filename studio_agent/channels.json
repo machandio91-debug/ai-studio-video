@@ -13,6 +13,7 @@
       "minutes": 7,
       "aspect": "16:9",
       "voice": "am_michael",
+      "voice_clone": "mr",
       "engine": "anim2d",
       "category_id": "28",
       "base_tags": [
@@ -51,6 +52,7 @@
       "minutes": 0.75,
       "aspect": "9:16",
       "voice": "am_michael",
+      "voice_clone": "mr",
       "engine": "anim2d",
       "category_id": "28",
       "base_tags": [
