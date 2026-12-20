@@ -60,6 +60,7 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
   Our winners so far fit this (sink 11 km: 503 views, Earth shrank 1%/day: 95 views in 10 h). Topics with checked numbers
   are at the top of the Shorts queue.
 - **Voice:** the owner's own cloned voice (since 21 Dec 2026), via `narrator.speak` (CLAUDE.md "Owner's voice").
+  Style `hook` / `calm` / `suspense` picked from the step-4 winner's delivery (pace and energy only).
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 

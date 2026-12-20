@@ -28,6 +28,9 @@ style, short and clear, with exact steps (they mostly use a phone).
   (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then
   `python studio_agent/narrator.py setup <file.mp3>`. If it can't be set up, STOP and tell the owner; never fall back to Kokoro.
   **The repo is public: never commit, upload or share the recording, `~/.cache/voice_clone/` or any voice embedding.**
+  **Delivery style (same voice), chosen by Claude for every video:** `narrator.speak(..., style=, fmt=)`:
+  `hook` (fast, energetic), `calm` (teaching), `suspense` (slow, dramatic). Match the delivery of the vidIQ winner studied in
+  roadmap step 4 (never its voice); unsure = `hook` for Shorts, `calm` for longs. Write the style in the research log line.
   Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
   by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
 - **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
