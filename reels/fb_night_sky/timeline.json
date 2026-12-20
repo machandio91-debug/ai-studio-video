@@ -1,0 +1,74 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "There are billions of trillions of stars out there.",
+    "start": 0.3,
+    "end": 2.86
+   },
+   {
+    "text": "So why is the night sky dark?",
+    "start": 3.21,
+    "end": 4.874
+   }
+  ],
+  "dur": 5.724
+ },
+ {
+  "key": "time",
+  "title": "Time",
+  "start": 5.723999999999999,
+  "sents": [
+   {
+    "text": "The answer is time.",
+    "start": 0.3,
+    "end": 1.388
+   },
+   {
+    "text": "The universe is about 13.8 billion years old, so light from the farthest stars has not reached us yet.",
+    "start": 1.738,
+    "end": 8.714
+   }
+  ],
+  "dur": 9.564
+ },
+ {
+  "key": "stretch",
+  "title": "Stretch",
+  "start": 15.287999999999998,
+  "sents": [
+   {
+    "text": "And space keeps stretching.",
+    "start": 0.3,
+    "end": 1.708
+   },
+   {
+    "text": "It pulls old starlight into colors our eyes cannot see.",
+    "start": 2.058,
+    "end": 5.194
+   }
+  ],
+  "dur": 6.044
+ },
+ {
+  "key": "poe",
+  "title": "Poe",
+  "start": 21.332,
+  "sents": [
+   {
+    "text": "The first person to guess this was not a scientist.",
+    "start": 0.3,
+    "end": 2.988
+   },
+   {
+    "text": "It was the writer Edgar Allan Poe, in 1848.",
+    "start": 3.338,
+    "end": 7.775
+   }
+  ],
+  "dur": 8.625
+ }
+]

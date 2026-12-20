@@ -17,6 +17,9 @@ import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { Skies, SkiesProps, SkiesThumbArt } from './videos/Skies';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
 import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
+import { NightSky } from './videos/fb/NightSky';
+import { Octopus } from './videos/fb/Octopus';
+import { DatePalm } from './videos/fb/DatePalm';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -77,6 +80,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'moonfall', timeline: [] } as MoonFallProps} calculateMetadata={fromTimeline} />
     <Still id="MoonFallThumbArt" component={MoonFallThumbArt} width={1920} height={1080} />
     <Still id="BlackHoleThumbArt" component={BlackHoleThumbArt} width={1920} height={1080} />
+    <Composition id="FbNightSky" component={NightSky} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_night_sky', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbOctopus" component={Octopus} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>

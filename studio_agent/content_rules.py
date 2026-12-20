@@ -16,7 +16,7 @@ ROOT = os.path.dirname(HERE)
 CLICKBAIT = ["you won't believe", 'you wont believe', 'everyone laughed', 'everyone said', 'shocking',
              'gone wrong', 'miracle', "world's rarest", 'nobody believed', 'look what', 'must watch',
              'watch this', 'watch till the end', 'wait for it', 'insane', '100% real']
-EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]')
+EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]')
 STOP = set('a an the of to in on at for and or is are was be it its this that these those what if how why '
            'do does did you your we our they their he his she her from into with by as up out every here '
            'really ever'.split())
@@ -127,9 +127,24 @@ def template_warning(title, channel, rows=None):
     return ''
 
 
-def check(title, channel, tags=(), is_short=True, day=None):
+def shape_problems(title, channel, rows=None):
+    """Title shape rules (owner, 19 Dec 2026, from the channel audit):
+    - every channel: not the same opening as 3 of the last 5 titles ("What If..." every day looks mass-produced)
+    - ScaleScope: the "X vs Y: who wins?" series, so the title is a question or has "vs" (flat statements got 1-5 views)"""
+    out = []
+    w = template_warning(title, channel, rows)
+    if w:
+        out.append(w)
+    if channel.split('_')[0] == 'scalescope' and '?' not in title and not re.search(r'\bvs\.?\b', title, re.I):
+        out.append('ScaleScope title must be a question or "X vs Y" (the scale-battle series), not a flat statement')
+    return out
+
+
+def check(title, channel, tags=(), is_short=True, day=None, rows=None):
     """All blocking problems for one upload (empty list = OK to upload)."""
-    return title_problems(title) + tag_problems(list(tags), is_short) + repeat_problems(title, channel, day)
+    rows = stats_rows(channel) if rows is None else rows
+    return (title_problems(title) + tag_problems(list(tags), is_short) + repeat_problems(title, channel, day, rows)
+            + shape_problems(title, channel, rows))
 
 
 if __name__ == '__main__':
@@ -138,6 +153,5 @@ if __name__ == '__main__':
         raise SystemExit(__doc__)
     day = a[a.index('--date') + 1] if '--date' in a else None
     probs = check(a[0], a[1], is_short='--long' not in a, day=day) + voice_problems()
-    w = template_warning(a[0], a[1])
-    print('\n'.join(['PROBLEM: ' + p for p in probs] + (['warning: ' + w] if w else [])) or 'OK')
+    print('\n'.join('PROBLEM: ' + p for p in probs) or 'OK')
     sys.exit(1 if probs else 0)
