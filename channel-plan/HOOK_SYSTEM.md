@@ -92,6 +92,8 @@ music drops out for ~0.5 s before the big reveal line.
 **What Beyond the Observable Universe does (Shorts):** 15–25 s, the comparison starts at frame 0 (no intro), one row per
 planet, big labels, strong beat, title = a question or "X vs Y" ("What Actually Rains on Each Planet?"). Their biggest Shorts
 have no voice at all; ours keep our own voice (channel rule), but the lesson is **speed: a new picture every 1–2 s and no set-up**.
+Owner 20 Dec: comparison / "every planet" Shorts belong to the other channel (@ScaleScopeShort), NOT here. On
+@explainerwithmr we only take the speed lesson; our Shorts stay "What If YOU…" stories.
 
 ### New template H6 – BOLD CLAIM (Kurzgesagt-type mechanism, our words)
 Shape: "You will never <X>." (≤ 6 words, a fact about the viewer) → scope ladder (nobody alive / no human ever) → "But why?"
