@@ -142,6 +142,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 - Uranus: The 21-Year Summer
 - Neptune's 2,000 km/h Winds
 - You Fell 12,742 km Through Earth ✅ (Short #20, 22 Dec – hole-through-Earth trend, H3 countdown hook)
+- Born on the Moon: Your First 18 Years ✅ (Short #21, 21 Dec – "born on ___" trend, H1 end-first hook)
 
 ## 6. Algorithm checklist (every upload)
 1. Hook in the first 1.5 s (Short) / cold open in 30 s (long). No intro, no logo, no "hi guys".
