@@ -1,0 +1,19 @@
+{
+  "channel": "explainerwithmr",
+  "title": "Born on the Moon: Your First 18 Years",
+  "description": "What if you were born on the Moon and grew up there? Your first steps in one sixth of Earth's gravity, 3 meter jumps, a day that lasts a month, and what happens when you finally visit Earth at 18.\nA science thought experiment told year by year. Numbers are rounded; nobody has grown up in low gravity yet, so the growing-up parts are scientists' best guesses.\n\nStay on the Moon (A) or learn to walk on Earth (B)? Tell us in the comments.\n\nSources:\n- NASA Moon fact sheet (gravity 1.62 m/s², 29.5-day lunar day): https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\n- Radiation on the lunar surface, Chang'e 4 (Zhang et al. 2020, Science Advances): https://www.science.org/doi/10.1126/sciadv.aaz1334\n- NASA, astronauts grow up to 3% taller in space: https://www.nasa.gov/humans-in-space/astronauts-spines-under-scrutiny/\n- NASA, bone loss in space: https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/\n\nAnimation, script, voice and music made by Explainer with MR. Voice: Kokoro TTS (Apache-2.0). Original music made with code.\n\n#moon #space #science",
+  "tags": [
+    "born on the moon",
+    "growing up on the moon",
+    "moon gravity",
+    "what if you were born on the moon",
+    "life on the moon",
+    "low gravity",
+    "moon base",
+    "space science",
+    "astronaut body",
+    "moon radiation"
+  ],
+  "ai_disclosure": false,
+  "publish_at": "2026-12-21T15:00:00Z"
+}

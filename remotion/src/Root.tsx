@@ -12,6 +12,7 @@ import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/
 import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
 import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/FlatEdgeShort';
 import { TunnelShort, TunnelShortProps, TunnelShortCover } from './videos/TunnelShort';
+import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { Skies, SkiesProps, SkiesThumbArt } from './videos/Skies';
@@ -86,6 +87,9 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
+    <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>
