@@ -48,9 +48,12 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 - Not repeated within 4–5 days; check the plan file + Visual log.
 
 ## Step 3 – script (`pipelines/<topic>_short|_long/script.py`)
+- **HOOK WORKSHOP (owner 21 Dec: maximum effort on the hook, no complaints):** do every step of the HOOK WORKSHOP in
+  `channel-plan/HOOK_SYSTEM.md` (study 3 winners' first seconds, 10 hooks, top 3, pick one ≥ 9/10, first-3-seconds check,
+  listen to the cloned hook line, stills at 0–3 s, report hook + runner-ups). Old rule kept below for reference:
 - **HOOK FIRST (locked 18 Dec):** follow `channel-plan/HOOK_SYSTEM.md`: write 3 hooks from 3 different templates
   (H1 END FIRST / H2 IMPOSSIBLE NUMBER / H3 COUNTDOWN / H4 YOU vs HUGE / H5 WRONG ANSWER / H6 BOLD CLAIM, not the same as the last video),
-  run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]` → only a hook scoring ≥ 8/10 goes to TTS.
+  run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]` → only a hook scoring ≥ 9/10 goes to TTS (owner 21 Dec).
   Frame 0 = the thumbnail moment, no fade-in on the first scene, impact on every beat, 0.4 s music drop before the premise line.
   (20 Dec study, HOOK_SYSTEM.md): narration in senses + present tense ("you hear… you feel…"), an everyday anchor for every big
   number, Long: one "Oh. Oh no." deflate re-hook mid-video + chapter titles written as claims; Short: a new picture every 1–2 s.

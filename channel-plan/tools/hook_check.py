@@ -1,7 +1,7 @@
 """Hook checker (channel-plan/HOOK_SYSTEM.md). Checks the 'hook' scene of a pipeline script.py, or a text given with --text.
 Usage: python3 hook_check.py pipelines/<folder>/script.py [--short]   |   python3 hook_check.py --text "..." [--short]
 Automatic checks score up to 7 points; the 3 manual points (escalating beats on screen, premise timing, frame 1 = thumbnail)
-are listed for you to confirm. Pass = auto >= 6 and you confirm the manual ones (total >= 8/10)."""
+are listed for you to confirm. Pass = auto >= 6 and you confirm the manual ones (total >= 9/10, owner 21 Dec)."""
 import re, sys, importlib.util
 
 def load(path):
@@ -30,7 +30,7 @@ def check(text, short):
     score = sum(ok for ok, _ in res)
     for ok, msg in res: print(('  OK   ' if ok else '  FIX  ') + msg)
     print(f"AUTO SCORE {score}/7  ->  {'PASS (confirm manual points)' if score >= 6 else 'REWRITE THE HOOK'}")
-    print("  manual: 5. three escalating beats = 3 new pictures | 7. premise in one sentence by 0:06 Short / 0:20 Long | 8. promises all answered | 10. frame 1 = thumbnail moment")
+    print("  manual: 5. three escalating beats = 3 new pictures | 7. premise in one sentence by 0:06 Short / 0:20 Long | 8. promises all answered | 10. frame 1 = thumbnail moment  (total must be >= 9/10)")
     return score
 
 if __name__ == '__main__':

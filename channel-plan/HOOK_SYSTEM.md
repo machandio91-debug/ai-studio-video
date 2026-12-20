@@ -28,7 +28,7 @@ Their first 30 seconds, mechanism by mechanism:
 | H4 | **YOU vs SOMETHING HUGE** | You (small) face something enormous, and the twist is that *you* win / survive / feel nothing ("Jupiter falls on you. You don't feel a thing… yet."). |
 | H5 | **WRONG ANSWER** | State what everyone believes, then break it in one line ("Everyone thinks you'd fall off the edge. You'd walk down it."). |
 
-## The 10-point hook score (must score ≥ 8 before TTS; write the score in the plan entry)
+## The 10-point hook score (must score ≥ 9 before TTS – owner 21 Dec; write the score in the plan entry)
 1. First sentence ≤ 9 words (Short) / ≤ 14 words (Long), contains **you/your**.
 2. Something extreme is **already happening** in the first sentence (no set-up, no "imagine", no "what if" question to start).
 3. A **number or concrete size** inside the first 2 sentences.
@@ -102,9 +102,28 @@ how?" Scores on check 1, 2, 4 and 6 by design; add a number in sentence 2 for ch
 Use H6 in rotation with H1–H5 (never the same template twice in a row). Every Long also gets one "Oh. Oh no." deflate
 re-hook around the middle, and chapter cards written as claims.
 
+## HOOK WORKSHOP (owner 21 Dec: "hook per be inteha mehnat, koi shikayat na ho") – replaces the old 3-hook step
+The hook gets the most time of any part of the video. No hook, no video.
+1. **Study first (vidIQ, ~10 credits):** first 3–5 s of today's vidIQ winner + 2 more 1M+ space/physics Shorts from the last
+   30 days (`vidiq_video_transcript`, first lines only). Write down each one's mechanism in one line (what is on screen at
+   frame 0, first word, how fast the premise lands). Mechanism only: never their words, voice, characters or look.
+2. **Write 10 hooks** in `script.py` as comments (`# HOOK 1..10`), from at least 4 different templates (H1–H6), none the
+   same template as the last 2 videos. Each: first line ≤ 9 words (Short) / ≤ 14 (Long), "you" + the body, danger already happening.
+3. **Score all 10** with `hook_check.py`; keep the top 3. Then read each top-3 hook out loud in your head as a stranger
+   scrolling at 1 a.m.: would you stop? Would you wonder "and then?" Pick ONE. **Minimum score 9/10** (was 8).
+4. **First 3 seconds check (all must be yes, else rewrite):** frame 0 = the thumbnail moment, already moving (no fade, no
+   black, no logo, no title card) · first spoken word ≤ 0.2 s · ≤ 4 words of on-screen text · one sound hit on frame 0 ·
+   the question the thumbnail asks is opened (not answered) · the premise lands by 0:03 (Short) / 0:20 (Long).
+5. **After the cloned voice:** listen to the hook line first. It must sound alive, clear and fast (any "WARNING: best take
+   only" on a hook line = re-take or reword). If the video's style is calm/suspense, the hook line still has energy.
+6. **Stills check:** render frames at 0, 0.5, 1, 2 and 3 s and look at them together: is it clear in 1 s what is happening, and to whom?
+7. **Report** to the owner: the chosen hook (text), template + score, why it won, and the 2 runner-ups.
+8. **Learn:** every Sunday, rank our last 7 hooks by views per hour / "stayed to watch" (vidIQ analytics if available) and
+   write the lesson in the Study section above. Use the winning mechanisms more.
+
 ## How to use (every video)
-1. Write 3 hooks from 3 different templates in `script.py` as comments (`# HOOK A/B/C`).
-2. Run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]`. The best-scoring one (≥ 8) goes into SCENES.
+1. Run the HOOK WORKSHOP above (10 hooks, top 3, pick one ≥ 9/10).
+2. Run `python3 channel-plan/tools/hook_check.py pipelines/<folder>/script.py [--short]`. Only a hook scoring ≥ 9 goes into SCENES.
 3. Write in the plan entry: `Hook: H<n> <name>, score <x>/10`.
 4. After 48 h, `channel_stats` / vidIQ: if a video's views per hour are under our median, note which template it used.
    Every Sunday (weekly stats task) rank templates by results, and use the winners more.
