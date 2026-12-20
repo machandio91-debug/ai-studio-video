@@ -10,8 +10,11 @@ In a new chat (one time, ~5 min):
   2. python studio_agent/narrator.py setup <downloaded.mp3>        # cleans it, picks the best 10-12 s, makes the venv
 In a video's tts.py (works for EVERY channel: clone where set, the channel's Kokoro voice otherwise):
   import narrator; waves, sr = narrator.speak(CHANNEL, ['First sentence.', 'Second one.'])
+Delivery style (same voice): narrator.speak(..., style='hook'|'calm'|'suspense', fmt='short'|'long') or env NARRATOR_STYLE.
+  Pick it from the vidIQ winner you studied: fast/excited -> hook, slow/dramatic/mystery -> suspense, teaching -> calm.
+  Not sure: Shorts = hook, longs = calm. Write the choice in the research log line.
 Quick test:
-  python studio_agent/narrator.py say explainerwithmr "Hello from the cloned voice." out.wav
+  python studio_agent/narrator.py say explainerwithmr "Hello from the cloned voice." out.wav suspense
 """
 import json, os, subprocess, sys, tempfile
 
@@ -25,6 +28,32 @@ PY = os.path.join(VENV, 'bin', 'python')
 WORKER = os.path.join(HERE, 'narrator_worker.py')
 DRIVE_FILE_ID = '1ohy_qzIQjRj_PsjQX8250zlo-GHrdeGH'  # owner's private Drive file; useless without their Google login
 SR = 24000
+
+# Delivery styles: same voice (the owner's), different energy / pace. Pick the one that matches the vidIQ winner's
+# delivery (roadmap step 4). Never copy the reference creator's voice: only how fast / how energetic.
+STYLES = {
+    'hook':     dict(exaggeration=0.7, cfg_weight=0.3, tempo=1.06),  # Shorts, fast punchy openings, energetic winners
+    'calm':     dict(exaggeration=0.4, cfg_weight=0.5, tempo=1.0),   # long explainers, teaching tone
+    'suspense': dict(exaggeration=0.55, cfg_weight=0.4, tempo=0.94), # "What if" drama, slow, deeper
+}
+DEFAULT_STYLE = {'short': 'hook', 'long': 'calm'}
+
+
+def pick_style(style=None, fmt='short'):
+    """style name, else env NARRATOR_STYLE, else the format's default."""
+    s = style or os.environ.get('NARRATOR_STYLE') or DEFAULT_STYLE.get(fmt, 'hook')
+    if s not in STYLES:
+        raise SystemExit(f'unknown narrator style {s!r}: use one of {sorted(STYLES)}')
+    return s
+
+
+def _tempo(a, t):
+    if abs(t - 1) < 0.005:
+        return a
+    with tempfile.TemporaryDirectory() as td:
+        i, o = os.path.join(td, 'i.wav'), os.path.join(td, 'o.wav')
+        sf.write(i, a, SR); _ff('-i', i, '-af', f'atempo={t}', o)
+        return sf.read(o, dtype='float32')[0]
 
 
 def clone_name(channel):
@@ -77,8 +106,10 @@ def setup(src, name='mr'):
     print('reference:', ref_path(name), 'similarity', round(scores[best], 4))
 
 
-def speak_lines(channel, lines, exaggeration=0.5, cfg_weight=0.5):
+def speak_lines(channel, lines, style=None, fmt='short'):
     """List of sentences -> (list of float32 arrays at 24 kHz, 24000). Model loads once for all lines."""
+    st = STYLES[pick_style(style, fmt)]
+    exaggeration, cfg_weight = st['exaggeration'], st['cfg_weight']
     name = clone_name(channel)
     if not name:
         raise SystemExit(f'{channel} has no voice_clone in channels.json: use its Kokoro voice (content_rules.voice_for)')
@@ -93,15 +124,16 @@ def speak_lines(channel, lines, exaggeration=0.5, cfg_weight=0.5):
         out = []
         for i in range(len(lines)):
             a, sr = sf.read(os.path.join(td, f'{i:04d}.wav'), dtype='float32')
-            out.append(a)
+            out.append(_tempo(a, st['tempo']))
     return out, SR
 
 
-def speak(channel, lines, kokoro_speed=0.92):
+def speak(channel, lines, kokoro_speed=0.92, style=None, fmt='short'):
     """THE function for every tts.py: the channel's own narrator, whatever it is.
-    voice_clone set (explainerwithmr) -> the owner's cloned voice; else the channel's Kokoro voice."""
+    voice_clone set (explainerwithmr) -> the owner's cloned voice in a delivery style
+    ('hook' / 'calm' / 'suspense'; default hook for Shorts, calm for longs); else the channel's Kokoro voice."""
     if clone_name(channel):
-        return speak_lines(channel, lines)
+        return speak_lines(channel, lines, style, fmt)
     import content_rules
     from kokoro_onnx import Kokoro
     root = os.path.join(HERE, '..')
@@ -116,8 +148,8 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['setup']:
         setup(a[1], a[2] if len(a) > 2 else 'mr')
-    elif a[:1] == ['say']:
-        waves, sr = speak_lines(a[1], [a[2]])
+    elif a[:1] == ['say']:  # say <channel> "<text>" out.wav [style]
+        waves, sr = speak_lines(a[1], [a[2]], a[4] if len(a) > 4 else None)
         sf.write(a[3], waves[0], sr); print('wrote', a[3])
     else:
         print(__doc__)

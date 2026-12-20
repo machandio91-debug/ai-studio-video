@@ -2,12 +2,14 @@ import os, re, sys, json, soundfile as sf, numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'studio_agent'))
 import narrator  # each channel's own narrator (explainerwithmr = owner's cloned voice): CHANNEL=desertcropsworld python tts.py
 CHANNEL = os.environ.get('CHANNEL', 'explainerwithmr')
+STYLE = os.environ.get('NARRATOR_STYLE')  # hook / calm / suspense (cloned voice only); default by FORMAT
+FORMAT = os.environ.get('FORMAT', 'long')
 exec(open('script.py').read())
 SR = 24000; GAP = 0.45; LEAD = 0.6; TAIL = 1.4
 out = []; timeline = []; t = 0.0
 sil = lambda s: np.zeros(int(s * SR), dtype=np.float32)
 split = lambda text: [s.strip() for s in re.split(r'(?<=[.?!])\s+(?=[A-Z0-9])', text) if s.strip()]
-audio = iter(narrator.speak(CHANNEL, [s for _, _, text in SCENES for s in split(text)])[0])  # model loads once
+audio = iter(narrator.speak(CHANNEL, [s for _, _, text in SCENES for s in split(text)], style=STYLE, fmt=FORMAT)[0])  # model loads once
 for key, title, text in SCENES:
     sents = split(text)
     sc = {'key': key, 'title': title, 'start': t, 'sents': []}
