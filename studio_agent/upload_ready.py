@@ -43,10 +43,20 @@ def main(argv=None):
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
-                    ai_disclosure=bool(info.get('ai_disclosure', False)),
+                    ai_disclosure=bool(info.get('ai_disclosure', True)),
                     publish_at=info.get('publish_at') or None)
     if os.path.exists(thumb):
         yt.set_thumbnail(vid, thumb)
+    if info.get('ai_disclosure', True):   # check YouTube really saved "altered or synthetic content"
+        import json as _j
+        from youtube import API, _req
+        code, _, raw = _req('GET', f'{API}/videos?part=status&id={vid}', headers=yt._auth())
+        st = (_j.loads(raw).get('items') or [{}])[0].get('status', {}) if code == 200 else {}
+        if st.get('containsSyntheticMedia') is True:
+            print('AI disclosure (altered or synthetic content): ON')
+        else:
+            print('::warning::AI disclosure is NOT on for this video. Turn on "Altered or synthetic content" '
+                  f'in YouTube Studio: https://studio.youtube.com/video/{vid}/edit')
     when = f" (scheduled to publish {info['publish_at']})" if info.get('publish_at') else ''
     print(f'DONE (private){when}: https://studio.youtube.com/video/{vid}/edit')
 
