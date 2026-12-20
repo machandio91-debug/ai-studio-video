@@ -8,3 +8,6 @@ Pages: 1 Science Wonders (voice am_fenrir), 2 Nature & Wildlife World (bf_emma),
 | 2026-12-19 | 1 Science Wonders | fb_night_sky | Why the night sky is dark (Olbers' paradox, Poe 1848) | 2597732747398506 |
 | 2026-12-19 | 2 Nature & Wildlife World | fb_octopus | How an octopus changes color (chromatophores, colorblind twist) | 2700377687064787 |
 | 2026-12-19 | 3 Desert Crops World | fb_date_palm | Why date farmers pollinate palms by hand (1 male : ~50 females) | 1914214150009966 |
+| 2026-12-20 | 1 Science Wonders | fb_lightning | How hot lightning is (~30,000°C, ~5x Sun's surface) + count-to-thunder distance | 1405602691491657 |
+| 2026-12-20 | 2 Nature & Wildlife World | fb_flamingo | Why flamingos are pink (carotenoids, grey chicks, red crop milk) | 1444602277657073 |
+| 2026-12-20 | 3 Desert Crops World | fb_drip | How a leaking pipe led to drip irrigation (Simcha Blass, Negev 1965) | 1645340090613493 |
