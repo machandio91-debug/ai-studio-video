@@ -10,7 +10,8 @@ Usage in ss_<topic>.py:
     hooked = guess_hook(frame_at, ["HOW BIG IS ALL", "THE GOLD EVER MINED?"],
                         ["A MOUNTAIN", "A STADIUM", "ONE BUILDING"], answer=2, reveal_t=5.6)
     full = news_wrap(hooked, TICKER, tag="MONEY AT SCALE")
-    fx += hook_sfx(total_seconds, reveal_t=5.6)   # same sample rate (44100)
+    fx += hook_sfx(total_seconds, reveal_t=5.6)   # same sample rate (44100): sub-drop, beat ticks, riser, hit + ding
+    mus = duck(mus, sr, 5.6)                      # music drops out just before the reveal, slams back in
 """
 import math
 import numpy as np
@@ -21,7 +22,7 @@ WHITE = (255, 255, 255)
 YELLOW = (255, 214, 10)
 GREEN = (60, 230, 120)
 HOOK_END = 2.4          # chips leave here; the scene alone carries on
-TICK = 0.22             # highlight jump speed
+TICK = 60 / 124 / 2     # highlight jump = one 8th note at the music's 124 BPM (ticks sit on the beat grid)
 
 
 def _chip(label, letter, on, done=False, ok=False):
@@ -93,6 +94,10 @@ def hook_sfx(total, reveal_t, until=HOOK_END, sr=44100):
         if 0 <= i < n:
             m = min(len(w), n - i)
             fx[i:i + m] += w[:m]
+    # frame 1: heavy sub-bass impact (viral scale Shorts open on a sub-drop to grab attention)
+    tt = np.arange(int(0.6 * sr)) / sr
+    f = 45 + 90 * np.exp(-tt * 18)
+    put(0.0, 0.9 * np.sin(2 * math.pi * np.cumsum(f) / sr) * np.exp(-tt * 6))
     k = 0
     while k * TICK < until - 0.3:
         tt = np.arange(int(0.05 * sr)) / sr
@@ -100,7 +105,34 @@ def hook_sfx(total, reveal_t, until=HOOK_END, sr=44100):
         k += 1
     tt = np.arange(int(0.35 * sr)) / sr
     put(until - 0.3, 0.18 * rnd.standard_normal(len(tt)) * np.sin(math.pi * tt / 0.35))
+    # riser from the end of the hook into the reveal (pitch and noise climb), then the answer lands
+    rl = max(0.5, reveal_t - until - 0.1)
+    tt = np.arange(int(rl * sr)) / sr
+    env = (tt / rl) ** 2
+    sweep = np.sin(2 * math.pi * np.cumsum(200 + 1400 * (tt / rl) ** 2) / sr)
+    put(reveal_t - rl, 0.12 * env * (sweep + 0.6 * rnd.standard_normal(len(tt))))
+    tt = np.arange(int(0.5 * sr)) / sr
+    f = 50 + 70 * np.exp(-tt * 25)
+    put(reveal_t, 0.7 * np.sin(2 * math.pi * np.cumsum(f) / sr) * np.exp(-tt * 9))
     tt = np.arange(int(0.8 * sr)) / sr
     ding = sum(np.sin(2 * math.pi * f * tt) * a for f, a in ((1319, 0.3), (1976, 0.18), (2637, 0.08)))
     put(reveal_t, ding * np.exp(-tt * 5))
     return fx
+
+
+def duck(mus, sr, at, pre=0.35, post=0.25, depth=0.12):
+    """Music drops out just before a reveal (only the riser is heard), then slams back in: the 'threshold drop'.
+    mus: numpy (n,) or (n, 2). Returns a new array."""
+    out = mus.copy()
+    n = len(out)
+    a, b = int((at - pre) * sr), int((at + post) * sr)
+    a, b = max(0, a), min(n, b)
+    if b <= a:
+        return out
+    g = np.ones(b - a)
+    k = min(int(0.05 * sr), (b - a) // 4)
+    g[:] = depth
+    g[:k] = np.linspace(1, depth, k)
+    g[-k:] = np.linspace(depth, 1, k)
+    out[a:b] = (out[a:b].T * g).T
+    return out

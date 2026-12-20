@@ -284,6 +284,18 @@ vidIQ se 3 viral money Shorts ke pehle 3 second dekhe: "One in a billion…" (3.
 Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at, [q1, q2], [a, b, c], answer=i, reveal_t=T, reveal_y=Y)`;
 `news_wrap(hooked, ...)`; SFX mein `fx += hook_sfx(total, reveal_t=T)`. QA: frame 0, 0.5 s, 1.3 s, 2.25 s aur reveal ka still dekho (sawal screen se bahar na ho, kuch na takraye).
 
+**2j-b. SOUND + HOOK BANK (owner, 20 Dec: "jitna ho sake hook par zor do", vidIQ se 2 aur viral scale Shorts: "Cutting the universe in half" 1.4M / 12.4K subs, "1 quintillion Rubik's cube" 1.2M / 12.1K subs):**
+- Sound (sab `ss_hook.py` mein, khud chalta hai): frame 1 par heavy **sub-bass drop**; guess ticks music ke beat par (124 BPM ka 8th note); hook ke baad **riser** jo reveal tak chadhta hai; reveal se 0.35 s pehle music **chup** (`duck`), phir bass hit + ding ke saath wapas; har level par impact SFX beat par; aakhir mein shor band → ek saaf chime; aakhri awaaz pehli jaisi (loop).
+- Music: hamesha apna (`music.py`, 120–128 BPM, frame 0 se poori awaaz, fade-in nahi). Kisi ka trending gaana/music KABHI nahi (copyright + owner rule); sirf unka tempo/energy/drop ka tareeqa.
+- Hook bank (topic ke hisaab se ek chuno, 2d row mein likho):
+  1. **Guess A/B/C** (`guess_hook`): "kitna bara / kitna lamba?" wale topics.
+  2. **Predict the finish**: "Comment when you think it runs out" + progress bar + counter (spend / count / drain topics).
+  3. **Scale-shock zoom**: frame 1 par bada number + tez zoom in/out + riser → "ting" jab cheez dikhe (size topics).
+  4. **Cut/repeat rule**: "Cut it in half. Keep one half. Repeat." jaisa ek game rule, har step par chop SFX (doubling/halving topics, M7 penny).
+  5. **Tier escalation**: "Level 1 → 2 → 3" labels, har level par bara jump.
+- **Benchmark channels** (sirf format/hook dekhne ke liye, copy nahi): JoJo (money → physical build), Begofox (How Big Is a Trillion), Income Infinity (Big Numbers Explained), Tendies (scale cutting), PuzzleSims (extreme scale). Har Monday: in mein se 2 ke naye/popular Shorts (`vidiq_channel_videos`) + jo sab se tez chala us ka hook `vidiq_watch_shortform_content` se → is section mein naya hook/sound idea likho (~20 credits/hafta).
+- Apna check: har video ke 2–3 din baad views dekho; jis hook type ki video sab se achhi chale, agli videos mein wahi zyada use karo (Daily check log mein hook type likho).
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -448,6 +460,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 20 Dec 2026 (owner) | Owner: hook/music viral channels jaisa, automation, niche ke aur channels bhi check karo, hook par zor. vidIQ: Tendies + PuzzleSims hooks (sound focus), Begofox + Zaylen popular (Zaylen niche se bahar, chhora); 30 credits. 2j-b SOUND + HOOK BANK + benchmark channels + weekly Monday check. `ss_hook.py`: sub-drop frame 1, ticks beat par, riser → reveal, `duck` (music chup reveal se pehle). Daily task mein laazmi. |
 | 20 Dec 2026 (subah auto) | M6 spend $1M/day Short (`ss_spend.py`, 25.5 s, -14.2 LUFS, 3.5 MB), guess hook → `ready/scalescope_spend`, scheduled **25 Dec** 10 PM PKT bdoq_VsbBnQ (verified, DONE). vidIQ: Money seconds + Stack 19 Dec ko hi live (owner ne jaldi publish kiye). Agla: M7 penny doubled 30 days (26 Dec). |
 | 19 Dec 2026 (subah auto) | M5 $1T football field Short (`ss_field.py`, 25.5 s, -14.2 LUFS, 4.5 MB), pehli video `guess_hook` ke saath → `ready/scalescope_field`, scheduled **24 Dec** 10 PM PKT GSm_g9katpE (verified @scalescopeshort, DONE). Race + Ball drop dono 18 Dec ko live ho gaye (vidIQ), 19 Dec ka slot khaali: owner ko bataya. Agla: M6 spend $1M/day (25 Dec). |
 | 18 Dec 2026 (owner) | Owner: "hook bahtreen karo". vidIQ: 3 viral money Shorts ke hooks dekhe (3.4M, 2.7M, 1.8M; 5+30 credits). Section 2j HOOK PLAYBOOK + naya `tools/ss_hook.py` (guess_hook: frame 0 sawal + A/B/C roulette + timer + ding reveal). Daily task mein laazmi. Pehli video is hook ke saath: M5 (24 Dec). 19–23 Dec ki videos pehle se upload hain, unhe dobara upload nahi kiya (rule). |
