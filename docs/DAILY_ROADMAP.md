@@ -59,6 +59,7 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
   6.5K-sub channel) and "100x gravity for 10 years" (23K views in a day, 84 subs). Never reuse their subject, words or look.
   Our winners so far fit this (sink 11 km: 503 views, Earth shrank 1%/day: 95 views in 10 h). Topics with checked numbers
   are at the top of the Shorts queue.
+- **Voice:** the owner's own cloned voice (since 21 Dec 2026), via `narrator.speak` (CLAUDE.md "Owner's voice").
 - **Thumbnail:** 2-3 huge white words + orange number pill + red arrow.
 - **Publish:** 20:00 PKT (scheduled from `channels.json`).
 
@@ -126,3 +127,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-18: Owner: anti mass-produced rules (section 3) + one voice per channel (Desert moves to `af_heart`). Old clickbait 11 s Desert Shorts and 2 duplicate explainer longs made private.
 - 2026-12-19: Owner: channel review. `content_rules.py` now blocks a repeated title opening (3 of last 5), ScaleScope non-battle titles and clock emojis; old titles cleaned with `studio_agent/retitle.py` (`research/title_fixes.json`). Summary in CLAUDE.md "YouTube algorithm fixes".
 - 2026-12-19: Rules automated: Desert Daily + Studio Agent use the full `content_rules.check`; Channel Stats runs `title_audit.py` daily (auto-removes emoji/#hashtags, lists the rest in `research/stats/title_audit.md`). New YouTube tokens with edit scope for all 3 channels.
+- 2026-12-20: @explainerwithmr narration = the owner's own cloned voice (Chatterbox, MIT; recording kept private in Drive), owner's request.
