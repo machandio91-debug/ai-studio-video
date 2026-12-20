@@ -906,6 +906,24 @@ Public numbers (vidIQ, 10 Dec raat):
 - Built in Remotion (`remotion/src/videos/MoonFall.tsx`), audio/script in `pipelines/moonfall_long/` (mix.sh, CRF 27). Render ~1.5 h (chalk feTurbulence filter is slow — next time pre-render the texture as an image).
 - Formula: escalation "…and Couldn't Stop?" with a distance ruler (384,400 → 200,000 → 100,000 → 42,164 → 25,000 → 21,000 → 18,000 km). Cold open = flash-forward (Moon cracking, rising in the west); open loop "how long would a broken Moon last?"; Version 1 (rings last billions of years, Hyodo et al. 2024 Nature Geoscience) vs Version 2 (ring rain, Saturn ~300 million years, NASA/Cassini/Keck 2018); A/B "Moon 9× wider or a ring across the sky?".
 
+## 📊 Weekly test 20 Dec 2026 (vidIQ public numbers, read 20 Dec 06:20 UTC)
+| Video | Type | Formula | Views / likes / comments |
+|---|---|---|---|
+| What If Gravity Doubled for 5 Seconds? (19 Dec, ~20 h) | Short | "for 5 seconds" + YOU body, second-by-second | **1,131** / 15 / 2 |
+| What If You Sank 11 km Into the Ocean? (15 Dec) | Short | YOU journey down, depth ladder | **503** / 6 / 0 |
+| What If the Moon Came 20x Closer? (18 Dec) | Short | object escalation, distance ladder | 246 / 0 / 0 |
+| What If Earth Shrank 1% Every Day? (17 Dec) | Short | "couldn't stop" day counter (Earth, no "you" in title) | 144 / 3 / 0 |
+| What If You Fell Into Uranus? (19 Dec, ~13 h) | Short | YOU planet fall | 124 / 0 / 0 (early) |
+| What If a Black Hole Came for Earth? (16 Dec) | Short | object threat (no "you") | 112 / 1 / 0 |
+| What If a Black Hole Entered Our Solar System? (15 Dec) | Long | planet-by-planet ladder | 21 / 0 / 0 |
+| What If the Moon Fell Toward Earth and Couldn't Stop? (17 Dec) | Long | distance ladder | 5 / 0 / 2 |
+| What If Earth Shrank Every Day and Couldn't Stop? (16 Dec) | Long | day ladder | 3 / 0 / 0 |
+(You Fell 12,742 km Through Earth: not public yet at read time. No Studio screenshot came from the owner this week.)
+
+**Nateeja:** jeetne wala formula = **YOU + apna jism + chhota waqt / gehrai ki seedhi** ("for 5 seconds", "you sank 11 km") – top 2 dono isi ke. Object-only premises (black hole aaya, Earth shrank, Moon closer) 112–246 par ruk gaye. Long videos ab bhi 3–21 views: Shorts hi engine hain, longs weekly (YouTube ne bhi schedule weekly kar diya).
+**Agle hafte:** 3 naye YOU-body/ladder topics bank me (Sun vanishes: first 8 minutes, Titan methane sea, Miranda cliff fall). Object-only "X came for Earth" Shorts demote: sirf tab jab title me "you" ho.
+**Owner se chahiye:** Studio → Analytics → Content → Shorts "Viewed vs swiped away" (khaas kar Gravity 5 s) screenshot, aur long videos ka impressions CTR + average view duration screenshot.
+
 ## 📊 Weekly test 13 Dec 2026 (vidIQ public numbers)
 | Video | Type | Views / likes / comments |
 |---|---|---|

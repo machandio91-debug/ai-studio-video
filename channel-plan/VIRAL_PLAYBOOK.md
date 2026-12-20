@@ -71,6 +71,10 @@ Shorts:
 - Venus: Where a Day Is Longer Than a Year (243 vs 225 Earth days) — weekly test 13 Dec winner type
 - Uranus: Where Summer Lasts 21 Years — weekly test 13 Dec winner type
 - Neptune: Where Winds Blow 2,000 km/h — weekly test 13 Dec winner type
+- What If the Sun Vanished? Your First 8 Minutes (YOU + second ladder; light takes ~8 min 20 s to arrive, gravity change too) — weekly test 20 Dec winner type
+- What If You Sank Into Titan's Methane Sea? (YOU + depth ladder; Kraken/Ligeia Mare, about −180 C, liquid methane) — weekly test 20 Dec winner type
+- What If You Jumped Off the Tallest Cliff in the Solar System? (YOU + time ladder; Verona Rupes on Miranda, ~20 km, check fall time) — weekly test 20 Dec winner type
+- ⬇ Demoted (20 Dec test): object-only Shorts with no "you" ("What If a Black Hole Came for Earth?", "Earth Shrank 1%") — 112–144 views vs 503–1,131 for YOU-body ones. Put "you" and the body in the title.
 - ⬇ Demoted (13 Dec test): news / current-event / biology Shorts (dengue, meteor-shower news) — use only if they fit "planet + one weird number".
 
 Long:
@@ -90,6 +94,6 @@ Long:
 - What If You Dropped 8 Things From Space Onto a City? (Long #14, 19 Dec) ✅
 - What If Gravity Doubled Every Day for 20 Days? (Long #13, 18 Dec) ✅
 - You Fell Into Jupiter's Great Red Spot. Every 100 km
-- What If Earth Lost Its Atmosphere One Layer at a Time?
+- What If Earth Lost Its Atmosphere One Layer at a Time? ✅ (Long #18 "We Remove Earth's Air in 8 Steps", 16 Jan)
 
 Rules stay the same as before: original only, facts checked, no other channel's names/look, honest titles (the video must answer the title).
