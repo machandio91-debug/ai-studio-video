@@ -5,6 +5,9 @@ import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
 import { NightSky } from './videos/fb/NightSky';
 import { Octopus } from './videos/fb/Octopus';
 import { DatePalm } from './videos/fb/DatePalm';
+import { Lightning } from './videos/fb/Lightning';
+import { Flamingo } from './videos/fb/Flamingo';
+import { Drip } from './videos/fb/Drip';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -26,6 +29,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbLightning" component={Lightning} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_lightning', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbFlamingo" component={Flamingo} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_flamingo', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbDrip" component={Drip} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_drip', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>

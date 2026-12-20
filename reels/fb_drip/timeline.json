@@ -1,0 +1,64 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "In the 1930s, an engineer named Simcha Blass noticed one tree growing far bigger than the trees around it.",
+    "start": 0.3,
+    "end": 7.319
+   }
+  ],
+  "dur": 8.169
+ },
+ {
+  "key": "leak",
+  "title": "Leak",
+  "start": 8.168666666666667,
+  "sents": [
+   {
+    "text": "Right next to it, a water pipe was leaking, one slow drop at a time.",
+    "start": 0.3,
+    "end": 4.225
+   }
+  ],
+  "dur": 5.075
+ },
+ {
+  "key": "idea",
+  "title": "Idea",
+  "start": 13.244,
+  "sents": [
+   {
+    "text": "Years later he turned that into drip irrigation.",
+    "start": 0.3,
+    "end": 3.031
+   },
+   {
+    "text": "Thin pipes drop water right at each plant's roots.",
+    "start": 3.381,
+    "end": 5.983
+   }
+  ],
+  "dur": 6.833
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 20.07733333333334,
+  "sents": [
+   {
+    "text": "In 1965 a kibbutz in the Negev desert began making it.",
+    "start": 0.3,
+    "end": 4.865
+   },
+   {
+    "text": "Today drip lines water farms in dry lands all over the world.",
+    "start": 5.215,
+    "end": 8.97
+   }
+  ],
+  "dur": 9.82
+ }
+]

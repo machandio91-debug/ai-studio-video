@@ -1,0 +1,64 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "One bolt of lightning can heat the air to about thirty thousand degrees Celsius.",
+    "start": 0.3,
+    "end": 5.015
+   }
+  ],
+  "dur": 5.865
+ },
+ {
+  "key": "sun",
+  "title": "Sun",
+  "start": 5.8646666666666665,
+  "sents": [
+   {
+    "text": "That is roughly five times hotter than the surface of the Sun.",
+    "start": 0.3,
+    "end": 3.415
+   }
+  ],
+  "dur": 4.265
+ },
+ {
+  "key": "boom",
+  "title": "Thunder",
+  "start": 10.129333333333333,
+  "sents": [
+   {
+    "text": "The air heats up so fast that it bursts outward.",
+    "start": 0.3,
+    "end": 2.924
+   },
+   {
+    "text": "That blast is the thunder you hear.",
+    "start": 3.274,
+    "end": 4.917
+   }
+  ],
+  "dur": 5.767
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 15.896,
+  "sents": [
+   {
+    "text": "Light reaches you almost instantly, but sound is slow.",
+    "start": 0.3,
+    "end": 3.308
+   },
+   {
+    "text": "Count the seconds after the flash, divide by three, and you get the distance in kilometres.",
+    "start": 3.658,
+    "end": 9.013
+   }
+  ],
+  "dur": 9.863
+ }
+]

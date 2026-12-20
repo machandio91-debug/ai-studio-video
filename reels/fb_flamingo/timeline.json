@@ -1,0 +1,69 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Flamingos are not born pink.",
+    "start": 0.3,
+    "end": 2.135
+   },
+   {
+    "text": "The chicks hatch grey and fluffy.",
+    "start": 2.485,
+    "end": 4.319
+   }
+  ],
+  "dur": 5.169
+ },
+ {
+  "key": "food",
+  "title": "Food",
+  "start": 5.1693333333333324,
+  "sents": [
+   {
+    "text": "The pink comes from what they eat.",
+    "start": 0.3,
+    "end": 2.199
+   },
+   {
+    "text": "Algae and tiny shrimp are full of pigments called carotenoids.",
+    "start": 2.549,
+    "end": 5.855
+   }
+  ],
+  "dur": 6.705
+ },
+ {
+  "key": "feathers",
+  "title": "Feathers",
+  "start": 11.874666666666664,
+  "sents": [
+   {
+    "text": "Their bodies move those pigments into new feathers, the bill and the legs.",
+    "start": 0.3,
+    "end": 4.161
+   },
+   {
+    "text": "Turning fully pink takes about two to three years.",
+    "start": 4.511,
+    "end": 7.178
+   }
+  ],
+  "dur": 8.028
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 19.90266666666667,
+  "sents": [
+   {
+    "text": "And the parents feed their chicks a red crop milk, coloured by the very same pigments.",
+    "start": 0.3,
+    "end": 4.695
+   }
+  ],
+  "dur": 5.545
+ }
+]
