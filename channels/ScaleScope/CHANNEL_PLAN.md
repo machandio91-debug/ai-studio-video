@@ -306,7 +306,7 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
 
 Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jaise reference creators bolte hain."
 - **Awaaz sirf owner ki** (unki ijazat se clone). Kisi creator ki awaaz clone KABHI nahi (impersonation, YouTube policy). Reference creators se sirf **andaaz**: raftaar, energy, chhote jumle, number par zor, pauses.
-- **Tool:** Chatterbox TTS (Resemble AI, MIT license, commercial OK, free, CPU par chal jata hai), 10–30 s reference se clone. Paid ElevenLabs sirf agar owner kahe.
+- **Tool:** Chatterbox TTS (Resemble AI, MIT license, commercial OK, free, CPU par chal jata hai), 10–30 s reference se clone. ✅ 21 Dec test: yahan install (`pip install chatterbox-tts`, PyPI torch; download.pytorch.org ki zaroorat nahi), model HuggingFace se aaya, CPU par ~5 s awaaz ~10 s mein (25 s script ≈ 1 min). Settings: `exaggeration=0.6, cfg_weight=0.4` (tez, josh wala andaaz). Output mein Resemble ka chhupa watermark (Perth) hota hai. Paid ElevenLabs sirf agar owner kahe.
 - **Sample:** owner apni awaaz ka 20–30 s saaf English recording chat mein bhejega. Repo **PUBLIC** hai, is liye sample repo mein KABHI nahi: sirf `~/.scalescope_voice/owner_ref.wav` (container se mit jaye to owner se dobara mangna).
 - **Andaaz (2j-b creators se):** pehle 1 s mein sawal bolna ("A penny doubled every day... when does it beat a million?"), ~170–190 words/min, har stage ek chhota jumla, number par zor, reveal se pehle 0.3 s chup, end par "Comment A or B." Voice ~-16 LUFS, music voice ke neeche duck (sidechain), SFX qaim.
 - **AI disclosure ON** (clone voice = synthetic): pehle se laazmi (3b).
