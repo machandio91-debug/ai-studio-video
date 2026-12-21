@@ -25,7 +25,11 @@ package it for the YouTube algorithm.** Take the idea and format; never take a s
 | 10 | **Log it** | Add one line to `research/<channel>.md`: date, topic, keyword, outlier it was inspired by (link), title, result later | 0 |
 
 **Claude does the checks itself:** vidIQ research and credits (steps 1-4, 7), GitHub (workflow runs, logs, upload result).
-Don't ask the user to check these. **Only one question to the user:** OK the topic before step 8 (they said: no video until they say so).
+Don't ask the user to check these. **No topic question any more (owner, 21 Dec 2026):** each chat picks the topic from vidIQ itself and
+makes + uploads the video (private, scheduled). The owner has said yes to the rest.
+**Copy the viral formula fully:** take ideas only from outliers with millions of views in the niche and keep the whole formula
+(idea, hook, structure, length, pacing, title shape, thumbnail style). Nothing is dropped. Only the script words and the visuals/voice
+are our own, and the hard rules in CLAUDE.md still apply.
 After upload, give them the private video link + title/description/tags to review.
 
 Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to refresh the competitor list,
@@ -129,3 +133,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-19: Owner: channel review. `content_rules.py` now blocks a repeated title opening (3 of last 5), ScaleScope non-battle titles and clock emojis; old titles cleaned with `studio_agent/retitle.py` (`research/title_fixes.json`). Summary in CLAUDE.md "YouTube algorithm fixes".
 - 2026-12-19: Rules automated: Desert Daily + Studio Agent use the full `content_rules.check`; Channel Stats runs `title_audit.py` daily (auto-removes emoji/#hashtags, lists the rest in `research/stats/title_audit.md`). New YouTube tokens with edit scope for all 3 channels.
 - 2026-12-20: @explainerwithmr narration = the owner's own cloned voice (Chatterbox, MIT; recording kept private in Drive), owner's request.
+- 2026-12-21: Owner: every chat works on its own (vidIQ idea → video → private scheduled upload, no topic OK needed) and follows the viral formula of million-view outliers fully.

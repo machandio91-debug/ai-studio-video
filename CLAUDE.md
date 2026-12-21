@@ -92,7 +92,13 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
-- **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change. Ask the user to OK the topic before rendering.
+- **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change.
+  **Owner's standing yes (21 Dec 2026):** every chat runs its own channel/page on its own: take the idea from vidIQ, make the video
+  and upload it (private + scheduled, as today) without asking for a topic OK. Ask only when something cannot be undone or breaks a hard rule.
+- **Follow what is going viral, fully (owner, 21 Dec 2026):** pick ideas from vidIQ outliers with millions of views in the channel's niche
+  (`vidiq_outliers`, this month) and keep the WHOLE winning formula: the idea, hook, story structure, length, pacing, title shape,
+  thumbnail style. Do not water it down or drop parts of it. Only these stay ours, by law and YouTube policy: our own script words,
+  our own visuals / footage / voice (never their clips, characters or logos), and the hard rules above (no emoji / `#shorts` / clickbait lies in titles).
 - **Remotion first (all chats):** for every NEW hand-made video, short, intro, thumbnail animation or motion graphic, build it in `remotion/`
   (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
   In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
