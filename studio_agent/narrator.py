@@ -1,4 +1,5 @@
-"""Cloned narrator voice for channels that have "voice_clone" in channels.json (now: @explainerwithmr = the owner's own voice).
+"""Cloned narrator voice for channels that have "voice_clone" in channels.json (now: @explainerwithmr = the owner's own voice)
+and for Facebook Pages with "voice_clone" in facebook_pages.json (all 3 Pages, owner 21 Dec 2026; channel name 'fb1'..'fb3').
 
 Free and commercial-safe: Chatterbox TTS (MIT, Resemble AI) + faster-whisper (MIT) to check every line was said right. Runs on CPU (about 8 s of work per 1 s of speech) or a GPU.
 
@@ -57,6 +58,9 @@ def _tempo(a, t):
 
 
 def clone_name(channel):
+    """'explainerwithmr' etc. from channels.json; Facebook Pages as 'fb1' / 'fb2' / 'fb3' from facebook_pages.json."""
+    if channel.startswith('fb') and channel[2:].isdigit():
+        return json.load(open(os.path.join(HERE, 'facebook_pages.json')))[channel[2:]].get('voice_clone')
     return json.load(open(os.path.join(HERE, 'channels.json')))['channels'][channel].get('voice_clone')
 
 

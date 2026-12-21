@@ -24,6 +24,9 @@ style, short and clear, with exact steps (they mostly use a phone).
   is narrated in the OWNER'S OWN cloned voice, not Kokoro.** Everything else (style, format, schedule) stays as it is.
   In every tts.py use `narrator.speak(CHANNEL, sentences)` (`studio_agent/narrator.py`): it gives the cloned voice where
   `channels.json` has `"voice_clone"` (only explainerwithmr for now) and the channel's Kokoro voice everywhere else.
+  **Facebook Pages too (owner, 21 Dec 2026): all 3 FB Pages' Reels use the same cloned voice** (`facebook_pages.json`
+  `"voice_clone"`, `reels/tts.py` with `PAGE` in script.py; narrator name `fb1`..`fb3`). Same setup, same "never Kokoro" rule.
+  Reel description gets "Narration: the creator's own voice, AI-cloned." and `"ai_disclosure": true` (AI info ON).
   One-time setup per new chat (~5 min): download the owner's private recording from Google Drive with the Drive connector
   (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then
   `python studio_agent/narrator.py setup <file.mp3>`. If it can't be set up, STOP and tell the owner; never fall back to Kokoro.
@@ -58,7 +61,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
 | Every day ~7:47 AM | **Facebook Pages** workflow (`stats`) | Page + Reel numbers → `research/stats/facebook.md` |
-| Every day 8:39 AM | **"Daily Facebook Reels"** scheduled task (Claude session) | 1 new Reel per Page (own voice, new topic from `reels/LOG.md`, facts checked, stills checked) → scheduled 7 PM. Branch `fb-reels-videos`. Don't make a second one in another chat |
+| Every day 8:39 AM | **"Daily Facebook Reels"** scheduled task (Claude session) | 1 new Reel per Page (owner's cloned voice, new topic from `reels/LOG.md`, facts checked, stills checked) → scheduled 7 PM. Branch `fb-reels-videos`. Don't make a second one in another chat |
 | Odd dates ~8:13 AM | **Desert Daily Short** | `content_rules.check` (full rules) before upload, else it stops |
 | Every day ~8:17 PM | **Channel Stats** + **title check** | stats → `research/stats/<channel>.md`; `title_audit.py` removes emoji / #hashtags from titles by itself and lists titles that need a hand-written fix in `research/stats/title_audit.md` |
 | Every upload | **Upload Ready Video** / Studio Agent | `content_rules.check` blocks a title or upload that breaks the rules |

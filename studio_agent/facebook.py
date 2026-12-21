@@ -118,7 +118,9 @@ def check_all(pages=None, write=True):
     if step:
         open(step, 'a', encoding='utf-8').write('## Facebook Pages\n\n' + table + '\n')
     if write:
-        cfg = {r['key']: {'name': r.get('name', ''), 'link': r.get('link', '')} for r in rows if r.get('name')}
+        old = json.load(open(PAGES_FILE, encoding='utf-8')) if os.path.exists(PAGES_FILE) else {}
+        cfg = {r['key']: {**old.get(r['key'], {}), 'name': r.get('name', ''), 'link': r.get('link', '')}
+               for r in rows if r.get('name')}  # keep extra keys such as voice_clone
         if cfg:
             json.dump(cfg, open(PAGES_FILE, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
             open(PAGES_FILE, 'a').write('\n')
