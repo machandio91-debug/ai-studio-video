@@ -37,6 +37,19 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 
 ## Step 1 – vidIQ (≈10 credits per video, already approved by the owner)
 - **vidIQ GATE (owner 21 Dec: "vidIQ se laazmi kaam lo, jo instructions diye the")**: no script, voice or render before ALL of these are done and written in the research log line: (1) `vidiq_balance`; (2) Short task: `vidiq_channel_videos` daily check row in DAILY_CHECK.md; (3) the viral reference from `vidiq_trending_videos` / `vidiq_outliers` (link + views + channel size). **Reference rule (owner 21 Dec: "mere channel ke niche se milta julta channel, millions views"):** ONLY a channel in OUR niche (space / physics / "What if YOU…" science animation) and the reference video has **1,000,000+ views** (Shorts and Longs). Search `vidiq_outliers` minViews 1000000, publishedWithin thisMonth → threeMonths → oneYear until one fits; never a smaller or off-niche video. From it we take only pace, hook mechanism and structure; everything else (topic, script, look, mascot, music, voice, schedule) stays OUR own setup; (4) its transcript (`vidiq_video_transcript`) saved and run through `ref_pace.py` → style + wpm; (5) 2 more winners' hooks for the HOOK WORKSHOP. If vidIQ errors or credits < 50: STOP, upload nothing, PushNotification + tell the owner. The report lists every vidIQ tool used.
+- **BENCHMARK CHANNELS (owner 21 Dec: "viral, monetized channel ka setup, content hamara")**: our automation copies the SETUP of these
+  big earning channels in our niche (checked with vidIQ `vidiq_channel_search` + `vidiq_channel_videos`, 21 Dec 2026). Never their script, characters, look or titles word for word.
+  - **Shorts = Beyond the Observable Universe** (2.13M subs, ~1.9B views, est. ~$9K/month, Shorts only). Setup: **15–26 s** (most ~20 s),
+    one idea per Short, a **comparison across planets / objects** shown one after another ("What actually rains on each planet?" 20M,
+    "The rarest planet ever found" 30M, "How fast is light compared to the universe?" 14M, "Earth has less water than you think" 14M),
+    title = plain question or one bold claim, about 3 a week. **Our rule from now on: Short 20–35 s, never over 45 s**, one fast ladder
+    (step, step, step, payoff) told as **"YOU" + your body** (our 20 Dec winning test), not "X vs Y" (that series belongs to @ScaleScopeShort).
+    Our hook, mascot, look, cloned voice and daily 3 PM slot stay ours (no hashtags in our titles).
+  - **Longs = Stargaze** (625K subs, est. ~$15K/month, 1 long every 2 weeks on Friday). Setup: **8–12 min** first-person POV journey,
+    title shapes "Falling Into X", "What If X Entered Our Solar System?", "Standing on X" ("What If a Black Hole Entered Our Solar System" 5.0M,
+    "Falling Into Saturn" 3.9M, "Standing on the Most Terrifying Planets" 1.4M). Same as our "Journey Down" format: **Long 8–12 min**,
+    "YOU" travel step by step, one clear title shape. Our weekly Friday 10 PM slot stays.
+  - Each video's research log line names which benchmark it follows. Re-check both channels with `vidiq_channel_videos` once a month (Sunday stats task).
 - **Short task (daily check, GROWTH_STRATEGY 0b):** `vidiq_channel_videos` (UCaX29IYNyTNYiLIyiwRW2Ug, short) →
   mark last-7-day videos 🟢/🟡/🔴 vs our median → one row in `DAILY_CHECK.md` (date | subs | best | weakest | niche trend | decision).
 - **Viral reference (both, GROWTH_STRATEGY 0):** `vidiq_trending_videos` (format short/long, titleQuery = theme,
