@@ -15,9 +15,11 @@ key = lambda x: os.path.join('linecache', hashlib.md5((STYLE + '|' + x).encode()
 RETAKE = set(os.environ.get('RETAKE', '').split('|')) - {''}
 todo = [x for x in dict.fromkeys(lines) if not os.path.exists(key(x)) or x in RETAKE]
 print('lines', len(lines), 'to make', len(todo), flush=True)
-if todo:
-    new, sr = narrator.speak('explainerwithmr', todo, style=STYLE, fmt='long')
-    for x, a in zip(todo, new): sf.write(key(x), np.asarray(a, dtype=np.float32), SR)
+for b in range(0, len(todo), 8):              # small batches, saved as they finish (a crash loses at most 8 lines)
+    part = todo[b:b + 8]
+    new, sr = narrator.speak('explainerwithmr', part, style=STYLE, fmt='long')
+    for x, a in zip(part, new): sf.write(key(x), np.asarray(a, dtype=np.float32), SR)
+    print(f'saved {min(b + 8, len(todo))}/{len(todo)}', flush=True)
 def trim(a, thr=0.01):
     idx = np.where(np.abs(a) > thr)[0]
     return a[max(0, idx[0] - 1400): idx[-1] + 480] if len(idx) else a
