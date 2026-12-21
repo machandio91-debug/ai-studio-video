@@ -1,0 +1,331 @@
+1
+00:00:00,600 --> 00:00:04,035
+Imagine you land on a frozen moon of Jupiter and
+
+2
+00:00:04,035 --> 00:00:05,037
+start digging.
+
+3
+00:00:05,487 --> 00:00:09,133
+Beneath your feet is a shell of ice many kilometers
+
+4
+00:00:09,133 --> 00:00:09,562
+thick.
+
+5
+00:00:10,012 --> 00:00:13,367
+And beneath that ice is an ocean that may hold
+
+6
+00:00:13,367 --> 00:00:17,015
+about twice as much water as all of Earth's oceans
+
+7
+00:00:17,015 --> 00:00:17,671
+combined.
+
+8
+00:00:18,121 --> 00:00:20,318
+No sunlight has ever reached it.
+
+9
+00:00:20,768 --> 00:00:23,264
+Yet it might be one of the best places in
+
+10
+00:00:23,264 --> 00:00:25,333
+our solar system to look for life.
+
+11
+00:00:25,783 --> 00:00:29,261
+Let's travel down through Europa, layer by layer.
+
+12
+00:00:29,711 --> 00:00:32,832
+Some of what we'll see is solid science, and some
+
+13
+00:00:32,832 --> 00:00:34,425
+of it is still a mystery.
+
+14
+00:00:34,875 --> 00:00:36,689
+We'll tell you which is which.
+
+15
+00:00:39,139 --> 00:00:42,296
+Europa is a little smaller than our own Moon.
+
+16
+00:00:42,746 --> 00:00:46,965
+Its surface is bright, cracked ice, crossed by long reddish
+
+17
+00:00:46,965 --> 00:00:47,824
+brown lines.
+
+18
+00:00:48,274 --> 00:00:51,725
+At the equator it never gets warmer than about minus
+
+19
+00:00:51,725 --> 00:00:54,247
+one hundred and sixty degrees Celsius.
+
+20
+00:00:54,697 --> 00:00:57,172
+Jupiter hangs huge in the black sky.
+
+21
+00:00:57,622 --> 00:01:00,096
+But the real danger is invisible.
+
+22
+00:01:00,546 --> 00:01:05,436
+Jupiter traps charged particles in a powerful radiation belt, and
+
+23
+00:01:05,436 --> 00:01:07,693
+Europa orbits right inside it.
+
+24
+00:01:08,143 --> 00:01:12,033
+Standing on the surface without protection, you would get a
+
+25
+00:01:12,033 --> 00:01:14,671
+deadly dose of radiation in about a day.
+
+26
+00:01:15,121 --> 00:01:16,977
+So, let's not stay long.
+
+27
+00:01:17,427 --> 00:01:18,558
+Let's dig.
+
+28
+00:01:21,007 --> 00:01:25,054
+The ice shell is probably somewhere between fifteen and twenty
+
+29
+00:01:25,054 --> 00:01:26,490
+five kilometers thick.
+
+30
+00:01:26,940 --> 00:01:30,737
+That's deeper than Mount Everest is tall, two times over.
+
+31
+00:01:31,187 --> 00:01:34,195
+As you go down, the ice slowly gets warmer.
+
+32
+00:01:34,645 --> 00:01:38,461
+Scientists think there may be pockets of salty water trapped
+
+33
+00:01:38,461 --> 00:01:41,514
+inside the shell, like bubbles in a frozen lake.
+
+34
+00:01:41,964 --> 00:01:45,482
+Some of those cracks on the surface may be places
+
+35
+00:01:45,482 --> 00:01:48,855
+where warmer ice or water pushed up from below.
+
+36
+00:01:51,305 --> 00:01:53,012
+And then, you break through.
+
+37
+00:01:53,462 --> 00:01:56,939
+You are floating in a dark, salty ocean that could
+
+38
+00:01:56,939 --> 00:02:00,416
+be sixty to one hundred and fifty kilometers deep.
+
+39
+00:02:00,866 --> 00:02:05,304
+On Earth, the deepest ocean trench is about eleven kilometers.
+
+40
+00:02:05,754 --> 00:02:08,762
+But how can water stay liquid this far from the
+
+41
+00:02:08,762 --> 00:02:09,018
+Sun?
+
+42
+00:02:09,468 --> 00:02:10,470
+Jupiter.
+
+43
+00:02:10,920 --> 00:02:16,104
+As Europa orbits, Jupiter's huge gravity squeezes and stretches it,
+
+44
+00:02:16,104 --> 00:02:17,342
+again and again.
+
+45
+00:02:17,792 --> 00:02:21,141
+That constant flexing creates heat inside the moon.
+
+46
+00:02:21,591 --> 00:02:24,279
+And how do we even know this ocean is here?
+
+47
+00:02:24,729 --> 00:02:30,200
+Around the year 2000, measurements from NASA's Galileo spacecraft showed
+
+48
+00:02:30,200 --> 00:02:34,227
+Europa's magnetic field changing in a way that fits a
+
+49
+00:02:34,227 --> 00:02:38,254
+salty, electrically conducting ocean beneath the ice.
+
+50
+00:02:40,705 --> 00:02:44,491
+Keep sinking, and you reach the rocky seafloor, in total
+
+51
+00:02:44,491 --> 00:02:45,100
+darkness.
+
+52
+00:02:45,550 --> 00:02:47,555
+Here is the exciting part.
+
+53
+00:02:48,005 --> 00:02:52,979
+In 1977, scientists on Earth discovered hot springs on the
+
+54
+00:02:52,979 --> 00:02:56,496
+deep seafloor, called hydrothermal vents.
+
+55
+00:02:56,946 --> 00:03:01,140
+Around them lived crabs, tube worms and huge colonies of
+
+56
+00:03:01,140 --> 00:03:06,234
+microbes, all living without any sunlight, feeding on chemicals from
+
+57
+00:03:06,234 --> 00:03:06,908
+the rock.
+
+58
+00:03:07,358 --> 00:03:11,451
+If Europa's seafloor has vents like these, its ocean could
+
+59
+00:03:11,451 --> 00:03:14,697
+have the energy and chemistry that life needs.
+
+60
+00:03:17,147 --> 00:03:19,259
+So, is anything alive down there?
+
+61
+00:03:19,709 --> 00:03:21,608
+Here are the two main ideas.
+
+62
+00:03:22,058 --> 00:03:26,857
+Version one: Europa's rocky seafloor is active, with warm vents
+
+63
+00:03:26,857 --> 00:03:31,124
+pumping out chemical energy, just like Earth's deep sea.
+
+64
+00:03:31,574 --> 00:03:34,476
+An ocean like that could support simple life.
+
+65
+00:03:34,926 --> 00:03:37,464
+Version two: the seafloor is quiet.
+
+66
+00:03:37,914 --> 00:03:41,604
+Europa may not have enough internal heat to keep vents
+
+67
+00:03:41,604 --> 00:03:45,021
+running, and the ocean could be too poor in energy
+
+68
+00:03:45,021 --> 00:03:46,661
+for life to get started.
+
+69
+00:03:47,111 --> 00:03:49,778
+Right now, we don't know which one is true.
+
+70
+00:03:50,228 --> 00:03:55,540
+That's why NASA launched the Europa Clipper spacecraft in 2024.
+
+71
+00:03:55,990 --> 00:04:00,196
+It is expected to reach Jupiter around 2030 and fly
+
+72
+00:04:00,196 --> 00:04:04,896
+past Europa dozens of times, studying its ice, its ocean,
+
+73
+00:04:04,896 --> 00:04:08,278
+and whether this moon could support life.
+
+74
+00:04:10,727 --> 00:04:13,993
+If life exists in a dark ocean under the ice,
+
+75
+00:04:13,993 --> 00:04:17,332
+it would mean life does not need a warm planet
+
+76
+00:04:17,332 --> 00:04:18,130
+like Earth.
+
+77
+00:04:18,580 --> 00:04:21,860
+It could be hiding in frozen moons all across the
+
+78
+00:04:21,860 --> 00:04:22,462
+universe.
+
+79
+00:04:22,912 --> 00:04:24,512
+Now it's your turn.
+
+80
+00:04:24,962 --> 00:04:29,182
+Which hidden ocean should we dive into next, Saturn's moon
+
+81
+00:04:29,182 --> 00:04:31,874
+Enceladus or Jupiter's moon Ganymede?
+
+82
+00:04:32,324 --> 00:04:36,125
+Tell us in the comments, and subscribe to Explainer With
+
+83
+00:04:36,125 --> 00:04:38,703
+MR for more journeys into the unknown.

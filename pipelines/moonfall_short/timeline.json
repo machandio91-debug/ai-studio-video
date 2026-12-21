@@ -1,0 +1,133 @@
+[
+ {
+  "key": "hook",
+  "title": "384,400 KM",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "The Moon is falling toward you.",
+    "start": 0.15,
+    "end": 2.155
+   },
+   {
+    "text": "It can't stop.",
+    "start": 2.455,
+    "end": 3.799
+   }
+  ],
+  "dur": 4.449
+ },
+ {
+  "key": "half",
+  "title": "200,000 KM",
+  "start": 4.449333333333333,
+  "sents": [
+   {
+    "text": "Two hundred thousand kilometres.",
+    "start": 0.15,
+    "end": 2.283
+   },
+   {
+    "text": "Twice as close, twice as wide, and tides seven times stronger.",
+    "start": 2.583,
+    "end": 6.957
+   }
+  ],
+  "dur": 7.607
+ },
+ {
+  "key": "hundred",
+  "title": "100,000 KM",
+  "start": 12.056,
+  "sents": [
+   {
+    "text": "One hundred thousand.",
+    "start": 0.15,
+    "end": 1.857
+   },
+   {
+    "text": "A full moon fifteen times brighter.",
+    "start": 2.157,
+    "end": 4.461
+   },
+   {
+    "text": "You can read a book at midnight.",
+    "start": 4.761,
+    "end": 6.659
+   }
+  ],
+  "dur": 7.309
+ },
+ {
+  "key": "sync",
+  "title": "42,164 KM",
+  "start": 19.365333333333336,
+  "sents": [
+   {
+    "text": "Forty two thousand.",
+    "start": 0.15,
+    "end": 1.686
+   },
+   {
+    "text": "The Moon now hangs over one spot, and the tides freeze in place.",
+    "start": 1.986,
+    "end": 6.402
+   }
+  ],
+  "dur": 7.052
+ },
+ {
+  "key": "west",
+  "title": "25,000 KM",
+  "start": 26.41733333333334,
+  "sents": [
+   {
+    "text": "Twenty five thousand.",
+    "start": 0.15,
+    "end": 1.835
+   },
+   {
+    "text": "It now orbits faster than Earth spins, so it rises in the west.",
+    "start": 2.135,
+    "end": 6.658
+   }
+  ],
+  "dur": 7.308
+ },
+ {
+  "key": "twist",
+  "title": "18,400 KM",
+  "start": 33.72533333333334,
+  "sents": [
+   {
+    "text": "Eighteen thousand four hundred.",
+    "start": 0.15,
+    "end": 2.326
+   },
+   {
+    "text": "Earth's pull tears the Moon apart, into a giant ring.",
+    "start": 2.626,
+    "end": 6.423
+   }
+  ],
+  "dur": 7.073
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 40.79866666666667,
+  "sents": [
+   {
+    "text": "Would you live under the ring, or by the frozen tide?",
+    "start": 0.15,
+    "end": 3.585
+   },
+   {
+    "text": "Comment A or B.",
+    "start": 3.885,
+    "end": 5.442
+   }
+  ],
+  "dur": 6.092
+ }
+]
