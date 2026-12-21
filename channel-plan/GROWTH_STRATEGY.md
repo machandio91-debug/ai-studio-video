@@ -143,6 +143,7 @@ it suggests (every track is different). Music still rises at chapter breaks, the
 - Neptune's 2,000 km/h Winds
 - You Fell 12,742 km Through Earth ✅ (Short #20, 22 Dec – hole-through-Earth trend, H3 countdown hook)
 - Born on the Moon: Your First 18 Years ✅ (Short #21, 21 Dec – "born on ___" trend, H1 end-first hook)
+- You Fall Off a Cliff for 12 Minutes ✅ (Short #22, 22 Dec 3 PM – Verona Rupes time ladder, H2 hook, first cloned-voice Short)
 
 ## 6. Algorithm checklist (every upload)
 1. Hook in the first 1.5 s (Short) / cold open in 30 s (long). No intro, no logo, no "hi guys".

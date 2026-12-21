@@ -71,7 +71,7 @@ Shorts:
 - Venus: Where a Day Is Longer Than a Year (243 vs 225 Earth days) — weekly test 13 Dec winner type
 - Uranus: Where Summer Lasts 21 Years — weekly test 13 Dec winner type
 - Neptune: Where Winds Blow 2,000 km/h — weekly test 13 Dec winner type
-- What If the Sun Vanished? Your First 8 Minutes (YOU + second ladder; light takes ~8 min 20 s to arrive, gravity change too) — weekly test 20 Dec winner type
+- What If the Sun Vanished? Your First 8 Minutes (YOU + second ladder; light takes ~8 min 20 s to arrive, gravity change too) — weekly test 20 Dec winner type ✅ (Short #22, 22 Dec)
 - What If You Sank Into Titan's Methane Sea? (YOU + depth ladder; Kraken/Ligeia Mare, about −180 C, liquid methane) — weekly test 20 Dec winner type
 - What If You Jumped Off the Tallest Cliff in the Solar System? (YOU + time ladder; Verona Rupes on Miranda, ~20 km, check fall time) — weekly test 20 Dec winner type
 - ⬇ Demoted (20 Dec test): object-only Shorts with no "you" ("What If a Black Hole Came for Earth?", "Earth Shrank 1%") — 112–144 views vs 503–1,131 for YOU-body ones. Put "you" and the body in the title.
