@@ -8,15 +8,25 @@ items = []
 for key, title, text in SCENES:
     sents = [s.strip() for s in re.split(r'(?<=[.?!])\s+(?=[A-Z0-9])', text) if s.strip()]
     items.append((key, title, sents))
-lines = [s for _, _, ss in items for s in ss]
+# spoken text where the clone mumbles a word (captions keep the script text); checked by speech recognition
+SAY = {"You jump off a cliff.": "You. Jump off a cliff."}
+lines = [SAY.get(s, s) for _, _, ss in items for s in ss]
 if '--only' in sys.argv:  # quick listen: first N lines only
     lines = lines[:int(sys.argv[sys.argv.index('--only') + 1])]
-waves, sr = narrator.speak('explainerwithmr', lines, style=STYLE, fmt='short')
+# per-line cache (local only, *.wav is gitignored): only new or changed lines are generated again
+import hashlib; os.makedirs('linecache', exist_ok=True)
+key = lambda x: os.path.join('linecache', hashlib.md5((STYLE + '|' + x).encode()).hexdigest()[:12] + '.wav')
+RETAKE = set(os.environ.get('RETAKE', '').split('|')) - {''}  # "line text|line text" -> generate again
+todo = [x for x in dict.fromkeys(lines) if not os.path.exists(key(x)) or x in RETAKE]
+if todo:
+    new, sr = narrator.speak('explainerwithmr', todo, style=STYLE, fmt='short')
+    for x, w in zip(todo, new): sf.write(key(x), w, SR)
+waves = [sf.read(key(x), dtype='float32')[0] for x in lines]
 if '--only' in sys.argv:
     sf.write('hook_test.wav', np.concatenate([np.concatenate([w, np.zeros(int(0.2 * SR), np.float32)]) for w in waves]), SR); sys.exit()
 def trim(a, thr=0.01):  # cut leading/trailing silence so pacing is tight
     idx = np.where(np.abs(a) > thr)[0]
-    return a[max(0, idx[0] - 240): idx[-1] + 480] if len(idx) else a
+    return a[max(0, idx[0] - 1400): idx[-1] + 480] if len(idx) else a
 sil = lambda s: np.zeros(int(s * SR), dtype=np.float32)
 out = []; timeline = []; t = 0.0; wi = iter(waves)
 for key, title, sents in items:

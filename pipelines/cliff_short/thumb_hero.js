@@ -9,7 +9,7 @@ const { chromium } = require('playwright'); const fs = require('fs');
   const d = await p.evaluate(async (art) => {
     const cv = document.getElementById('c'); cv.width = 1080; cv.height = 1920; const ctx = cv.getContext('2d');
     const im = new Image(); im.src = art; await im.decode(); ctx.drawImage(im, 0, 0, 1080, 1920);
-    heroFrame(ctx, 1080, 1920, { big: '38 MIN', small: 'NO BOTTOM', side: 'left', color: '#ffe066' });
+    heroFrame(ctx, 1080, 1920, { big: '12 MIN', small: 'ONE CLIFF', side: 'left', color: '#ffe066' });
     return cv.toDataURL('image/jpeg', 0.92);
   }, art);
   fs.writeFileSync(process.argv[2], Buffer.from(d.split(',')[1], 'base64')); await b.close();

@@ -17,17 +17,17 @@
 #   (587K): sentence 2 = calm contradiction ("doesn't end well... but surprisingly slow"); "This Planet Might Actually
 #   Have Life" (1.16M, 25 s): bold claim in 5 words. Mechanisms only.
 # 10 hooks scored (hook_check --short): 1 H2 7/7 | 2 H2 6 | 3 H2 6 | 4 H4 6 | 5 H4 6 | 6 H5 4 | 7 H5 6 | 8 H6 6 | 9 H6 5 | 10 H4 7/7
-# Top 3: #1 H2 "You jump off a cliff. Twelve minutes later, you're still falling. Nothing is wrong." (CHOSEN)
+# Top 3: #1 H2 "You jump off a cliff. Twelve minutes later, you're still falling. And nothing is wrong." (CHOSEN)
 #        #10 H4 "You step off a cliff twenty kilometers tall. You don't drop. You drift."
 #        #7 H5 "You think the fall is the scary part. It's not. It's the landing."
 # Why #1: a number that sounds wrong (12 min for ONE cliff), "Nothing is wrong" is a calm-wrong open loop, 3 short picture lines.
 SCENES = [
- ('hook', 'JUMP', "You jump off a cliff. Twelve minutes later, you're still falling. Nothing is wrong."),
+ ('hook', 'JUMP', "You jump off a cliff. Twelve minutes later, you're still falling. And nothing is wrong."),
  ('where', 'MIRANDA', "This is Miranda, a tiny moon of Uranus. The cliff is around twenty kilometers tall. More than twice Mount Everest."),
- ('one', '1 SEC', "Second one. You drop four centimeters. Gravity here is over a hundred times weaker."),
- ('two', '1 MIN', "Minute one. You fall at the speed of a bicycle. No wind. No sound. There's no air."),
- ('three', '5 MIN', "Minute five. Three and a half kilometers down. Uranus fills your sky, about forty times wider than our Moon."),
- ('twist', '10 MIN', "Minute ten. A hundred and seventy kilometers per hour. You pull your parachute. Nothing. No air to catch."),
- ('land', '12 MIN', "Minute twelve. The ground. About two hundred kilometers per hour. Like a race car. Into rock."),
+ ('one', '1 SEC', "Second one, you drop four centimeters. Gravity here is over a hundred times weaker."),
+ ('two', '1 MIN', "Minute one. You fall at the speed of a bicycle. No wind, no sound. There's no air."),
+ ('three', '5 MIN', "Minute five, three and a half kilometers down. Uranus fills your sky, about forty times wider than our Moon."),
+ ('twist', '10 MIN', "Minute ten, a hundred and seventy kilometers per hour. You pull your parachute. Nothing happens. No air to catch."),
+ ('land', '12 MIN', "Minute twelve. The ground, at about two hundred kilometers per hour. Into solid rock."),
  ('end', 'PICK', "Jump with a jetpack, or never jump at all? A or B? You jump off a cliff."),
 ]

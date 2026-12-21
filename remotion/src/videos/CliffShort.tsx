@@ -200,19 +200,19 @@ const Where: React.FC<SP> = ({ t, s }) => {
 };
 
 const One: React.FC<SP> = ({ t, s }) => {
-  const step = ease(prog(t, 0.1, 0.6)); const drop = ease(prog(t, 0.6, 1.0)); const g = fade(t, s(2) - 0.2, 0.4);
+  const step = ease(prog(t, 0.1, 0.6)); const drop = ease(prog(t, 0.6, 1.0)); const g = fade(t, s(1) - 0.2, 0.4);
   return <g><Sky t={t} />
     <Uranus cx={820} cy={330} R={210} id="uone" t={t} />
     <Cliff edge={470} top={1000} scroll={0} />
     <rect x={470} y={1000} width={W - 470} height={8} fill={C.ice} opacity={0.4} />
     <You x={lerp(380, 560, step)} y={900 + drop * 40} s={1.15} pose={step < 1 ? 3 : 1} t={t} />
     {/* ruler 4 cm */}
-    <g opacity={fade(t, s(1), 0.3)} transform="translate(720,860)">
+    <g opacity={fade(t, 0.5, 0.3)} transform="translate(720,860)">
       <rect x={0} y={0} width={60} height={200} fill={C.cream} />
       {[...Array(9)].map((_, i) => <rect key={i} x={0} y={i * 25} width={i % 2 ? 22 : 40} height={4} fill={C.ink} />)}
       <rect x={-10} y={40 - 4} width={80} height={8} fill={C.coral} transform={`translate(0,${drop * 40})`} />
     </g>
-    <Plaque x={540} y={1210} text="4 CM" size={110} a={pop(t, s(1) + 0.3)} />
+    <Plaque x={540} y={1210} text="4 CM" size={110} a={pop(t, 1.0)} />
     {g > 0 && <g opacity={g} transform="translate(540,560)">
       <rect x={-330} y={-110} width={660} height={220} fill={C.night} stroke={C.gold} strokeWidth={6} />
       <text x={-160} y={-20} fontFamily={FONT} fontWeight={900} fontSize={44} fill={C.cream} textAnchor="middle">EARTH</text>
@@ -225,7 +225,7 @@ const One: React.FC<SP> = ({ t, s }) => {
 };
 
 const Two: React.FC<SP> = ({ t, s }) => {
-  const kmh = Math.round(lerp(0, 17, ease(prog(t, 0.2, 1.2)))); const quiet = fade(t, s(2), 0.3); const noair = fade(t, s(4) - 0.1, 0.3);
+  const kmh = Math.round(lerp(0, 17, ease(prog(t, 0.2, 1.2)))); const quiet = fade(t, s(2), 0.3); const noair = fade(t, s(3) - 0.1, 0.3);
   return <g><Sky t={t} />
     <Uranus cx={860} cy={420} R={250} id="utwo" t={t} />
     <Cliff edge={360} top={0} scroll={t * 260} />
@@ -246,7 +246,7 @@ const Two: React.FC<SP> = ({ t, s }) => {
 };
 
 const Three: React.FC<SP> = ({ t, s }) => {
-  const zoom = ease(prog(t, 0, 2.2)); const cmp = fade(t, s(2), 0.5);
+  const zoom = ease(prog(t, 0, 2.2)); const cmp = fade(t, s(1), 0.5);
   return <g><Sky t={t} />
     <Rays cx={540} cy={700} r={1300} t={t} a={0.12} />
     <Uranus cx={540} cy={700} R={lerp(330, 520, zoom)} id="uthree" t={t} />
@@ -255,7 +255,7 @@ const Three: React.FC<SP> = ({ t, s }) => {
     {cmp > 0 && <g opacity={cmp}>
       <circle cx={760} cy={1250} r={12} fill={C.cream} />
       <Plaque x={760} y={1330} text="OUR MOON" size={30} a={1} bg={C.cream} />
-      <Plaque x={540} y={190} text="~40× WIDER" size={70} a={pop(t, s(2) + 0.2)} bg={C.gold} />
+      <Plaque x={540} y={190} text="~40× WIDER" size={70} a={pop(t, s(1) + 1.2)} bg={C.gold} />
     </g>}
     <Plaque x={420} y={1080} text="3.5 KM DOWN" size={56} a={pop(t, 0.3)} bg={C.cream} />
     <Hud min={lerp(4.98, 5, prog(t, 0, 1))} km={kmAt(5)} t={t} />
@@ -263,7 +263,7 @@ const Three: React.FC<SP> = ({ t, s }) => {
 };
 
 const Twist: React.FC<SP> = ({ t, s }) => {
-  const chute = ease(prog(t, s(2), 0.6)); const flop = fade(t, s(3), 0.5);
+  const chute = ease(prog(t, s(1), 0.6)); const flop = fade(t, s(2), 0.5);
   return <g><Sky t={t} />
     <Uranus cx={880} cy={300} R={200} id="utwist" t={t} />
     <Cliff edge={300} top={0} scroll={t * 900} />
@@ -276,14 +276,14 @@ const Twist: React.FC<SP> = ({ t, s }) => {
     </g>}
     <You x={600} y={900} s={1.2} pose={chute > 0 ? 2 : 0} rot={Math.sin(t * 6) * 4} t={t} />
     <Plaque x={540} y={1250} text="170 KM/H" size={92} a={pop(t, 0.25)} bg={C.gold} />
-    <Plaque x={560} y={360} text="NO AIR" size={92} a={pop(t, s(3) + 0.2)} bg={C.coral} col={C.cream} rot={-4} />
+    <Plaque x={560} y={360} text="NO AIR" size={92} a={pop(t, s(2) + 0.6)} bg={C.coral} col={C.cream} rot={-4} />
     <Diver x={180} y={1120} s={0.8} t={t} shock={flop > 0.5} />
     <Hud min={lerp(9.98, 10, prog(t, 0, 1))} km={kmAt(10)} t={t} />
     <Frame /></g>;
 };
 
 const Land: React.FC<SP> = ({ t, s, dur }) => {
-  const g = ease(prog(t, 0.1, s(4) + 0.1)); const hit = prog(t, s(4) + 0.15, 0.25); const flash = hit > 0 ? Math.max(0, 1 - (t - s(4) - 0.15) / 0.5) : 0;
+  const g = ease(prog(t, 0.1, s(2) + 0.1)); const hit = prog(t, s(2) + 0.15, 0.25); const flash = hit > 0 ? Math.max(0, 1 - (t - s(2) - 0.15) / 0.5) : 0;
   const groundY = lerp(1900, 1160, g);
   return <g><Sky t={t} bot={C.night2} />
     <Uranus cx={800} cy={360} R={260} id="uland" t={t} />
@@ -291,16 +291,16 @@ const Land: React.FC<SP> = ({ t, s, dur }) => {
     <rect x={0} y={groundY} width={W} height={H - groundY} fill={C.rock2} />
     {[0, 1, 2, 3].map((i) => <rect key={i} x={0} y={groundY + i * 60} width={W} height={30} fill={i % 2 ? C.rock3 : C.rock} opacity={0.7} />)}
     {/* race car (flat deco) */}
-    <g transform={`translate(${lerp(-300, 520, ease(prog(t, s(3) - 0.3, 0.6)))},520)`} opacity={1 - hit}>
+    <g transform={`translate(${lerp(-300, 520, ease(prog(t, s(1) + 0.9, 0.6)))},520)`} opacity={1 - hit}>
       <path d="M-170,0 L-120,-50 L40,-50 L90,-90 L150,-90 L170,0Z" fill={C.coral} /><rect x={-170} y={-10} width={340} height={30} fill={C.coral2} />
       <circle cx={-100} cy={24} r={34} fill={C.ink} /><circle cx={110} cy={24} r={34} fill={C.ink} />
       <rect x={-260} y={-40} width={70} height={8} fill={C.cream} opacity={0.6} /><rect x={-300} y={-10} width={100} height={8} fill={C.cream} opacity={0.6} /></g>
     <You x={560} y={lerp(860, groundY - 140, Math.min(1, g * 1.02)) } s={1.15} pose={0} t={t} />
     {hit > 0 && <g transform={`translate(560,${groundY})`}>
       {[...Array(10)].map((_, i) => { const a = Math.PI + (i / 9) * Math.PI; return <circle key={i} cx={Math.cos(a) * 260 * hit} cy={Math.sin(a) * 160 * hit} r={70 * (1 - hit * 0.4)} fill={C.rock} opacity={0.85} />; })}</g>}
-    <Plaque x={500} y={720} text="~200 KM/H" size={92} a={pop(t, s(2))} bg={C.gold} />
+    <Plaque x={500} y={720} text="~200 KM/H" size={92} a={pop(t, s(1) + 0.5)} bg={C.gold} />
     <rect width={W} height={H} fill={C.white} opacity={flash * 0.85} />
-    <Hud min={lerp(11.6, 12, prog(t, 0, s(4) + 0.2))} km={kmAt(lerp(11.6, 11.93, prog(t, 0, s(4) + 0.2)))} t={t} />
+    <Hud min={lerp(11.6, 12, prog(t, 0, s(2) + 0.2))} km={kmAt(lerp(11.6, 11.93, prog(t, 0, s(2) + 0.2)))} t={t} />
     <Frame /></g>;
 };
 

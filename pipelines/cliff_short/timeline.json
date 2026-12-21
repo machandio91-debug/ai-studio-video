@@ -1,0 +1,186 @@
+[
+ {
+  "key": "hook",
+  "title": "JUMP",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You jump off a cliff.",
+    "start": 0.05,
+    "end": 1.946
+   },
+   {
+    "text": "Twelve minutes later, you're still falling.",
+    "start": 2.166,
+    "end": 3.698
+   },
+   {
+    "text": "And nothing is wrong.",
+    "start": 3.918,
+    "end": 5.096
+   }
+  ],
+  "dur": 5.516
+ },
+ {
+  "key": "where",
+  "title": "MIRANDA",
+  "start": 5.5159166666666675,
+  "sents": [
+   {
+    "text": "This is Miranda, a tiny moon of Uranus.",
+    "start": 0.05,
+    "end": 2.894
+   },
+   {
+    "text": "The cliff is around twenty kilometers tall.",
+    "start": 3.114,
+    "end": 5.244
+   },
+   {
+    "text": "More than twice Mount Everest.",
+    "start": 5.464,
+    "end": 7.095
+   }
+  ],
+  "dur": 7.515
+ },
+ {
+  "key": "one",
+  "title": "1 SEC",
+  "start": 13.03129166666667,
+  "sents": [
+   {
+    "text": "Second one, you drop four centimeters.",
+    "start": 0.05,
+    "end": 1.991
+   },
+   {
+    "text": "Gravity here is over a hundred times weaker.",
+    "start": 2.211,
+    "end": 4.75
+   }
+  ],
+  "dur": 5.17
+ },
+ {
+  "key": "two",
+  "title": "1 MIN",
+  "start": 18.20104166666667,
+  "sents": [
+   {
+    "text": "Minute one.",
+    "start": 0.05,
+    "end": 0.852
+   },
+   {
+    "text": "You fall at the speed of a bicycle.",
+    "start": 1.072,
+    "end": 2.743
+   },
+   {
+    "text": "No wind, no sound.",
+    "start": 2.963,
+    "end": 4.224
+   },
+   {
+    "text": "There's no air.",
+    "start": 4.444,
+    "end": 5.36
+   }
+  ],
+  "dur": 5.78
+ },
+ {
+  "key": "three",
+  "title": "5 MIN",
+  "start": 23.981541666666665,
+  "sents": [
+   {
+    "text": "Minute five, three and a half kilometers down.",
+    "start": 0.05,
+    "end": 2.021
+   },
+   {
+    "text": "Uranus fills your sky, about forty times wider than our Moon.",
+    "start": 2.241,
+    "end": 6.026
+   }
+  ],
+  "dur": 6.446
+ },
+ {
+  "key": "twist",
+  "title": "10 MIN",
+  "start": 30.427916666666665,
+  "sents": [
+   {
+    "text": "Minute ten, a hundred and seventy kilometers per hour.",
+    "start": 0.05,
+    "end": 2.505
+   },
+   {
+    "text": "You pull your parachute.",
+    "start": 2.725,
+    "end": 3.912
+   },
+   {
+    "text": "Nothing happens.",
+    "start": 4.132,
+    "end": 5.087
+   },
+   {
+    "text": "No air to catch.",
+    "start": 5.307,
+    "end": 6.259
+   }
+  ],
+  "dur": 6.679
+ },
+ {
+  "key": "land",
+  "title": "12 MIN",
+  "start": 37.106875,
+  "sents": [
+   {
+    "text": "Minute twelve.",
+    "start": 0.05,
+    "end": 0.749
+   },
+   {
+    "text": "The ground, at about two hundred kilometers per hour.",
+    "start": 0.969,
+    "end": 3.35
+   },
+   {
+    "text": "Into solid rock.",
+    "start": 3.57,
+    "end": 4.482
+   }
+  ],
+  "dur": 4.902
+ },
+ {
+  "key": "end",
+  "title": "PICK",
+  "start": 42.00870833333333,
+  "sents": [
+   {
+    "text": "Jump with a jetpack, or never jump at all?",
+    "start": 0.05,
+    "end": 2.481
+   },
+   {
+    "text": "A or B?",
+    "start": 2.701,
+    "end": 3.66
+   },
+   {
+    "text": "You jump off a cliff.",
+    "start": 3.88,
+    "end": 5.776
+   }
+  ],
+  "dur": 6.196
+ }
+]
