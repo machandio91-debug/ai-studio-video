@@ -954,7 +954,8 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Would you live under the ring (A) or by the frozen tide (B)? 👇"
 
 ### Video #22 – You Fall Off a Cliff for 12 Minutes (Short, 48.2 s) – bana 21 Dec, publish 22 Dec 3 PM
-- **Uploaded:** https://studio.youtube.com/video/Pp2NhnBq9oU/edit (private, scheduled 2026-12-22T10:00Z = 3 PM PKT) + BIG HERO cover "12 MIN / ONE CLIFF" (you falling past the cliff wall, giant Uranus behind).
+- **Remade 21 Dec (owner: American accent "C" + vidIQ gate):** https://studio.youtube.com/video/cIdqOb6tn1I/edit (private, scheduled 2026-12-22T10:00Z). vidIQ: reference c1kp14be-50 (745K views, 26x outlier) transcript → ref_pace → hook / 175 wpm; result 52.9 s, 155 wpm, accent us; 3 clipped lines retaken, "A or B?" spoken as "Is it A? Or B?"; mix volume 0.6 ratio 3 (15.9 / 7.0 dB), -15.0 LUFS. Old upload Pp2NhnBq9oU renamed "Old Cliff version, replaced…" and stopped.
+- **First upload (replaced):** https://studio.youtube.com/video/Pp2NhnBq9oU/edit (private, scheduled 2026-12-22T10:00Z = 3 PM PKT) + BIG HERO cover "12 MIN / ONE CLIFF" (you falling past the cliff wall, giant Uranus behind).
 - **First Short in the owner's own CLONED voice** (`narrator.speak`, style **hook**; Chatterbox + whisper check, every line re-checked with small.en; fixes: hook line onset trimmed 0.12 s, "Straight into rock" → "Into solid rock"). Description says "Narration: the creator's own voice, AI-cloned."
 - **AI disclosure:** sent `containsSyntheticMedia: true`, but the API read-back gives None → owner ticks "Altered or synthetic content" in Studio by hand.
 - Topic: Verona Rupes on Miranda (~20 km cliff, ~12 min fall, ~200 km/h landing; NASA APOD 2011-04-04 + 2016-11-27, Wikipedia). Teaser for the Skies long (22 Dec 10 PM). Formula: TIME LADDER with a stopwatch + altimeter HUD (1 s: 4 cm → 1 min: bicycle speed, no air → 5 min: Uranus 40× our Moon → 10 min: 170 km/h, parachute does nothing → 12 min: ground) → A/B ending + loop.
