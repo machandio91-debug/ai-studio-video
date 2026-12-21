@@ -21,3 +21,9 @@ One folder per Reel: `script.py` (`PAGE = '1'|'2'|'3'`, optional `STYLE`, SCENES
 `python night_studio/make_music.py reels/<name>/music.mp3 --seconds <len> --style <style>`.
 Copy them to `remotion/public/<name>/` (narration as mp3), render stills, check them, render the mp4,
 then upload through `ready/<name>/` + **Facebook Pages** workflow (`publish_at` schedules it, otherwise a draft).
+
+## Hooks from vidIQ, the rest is Facebook's own (owner, 21 Dec 2026)
+vidIQ is used **only for the hook idea**: ~1 cheap look per Page (outliers in that Page's niche), take only the
+hook *pattern* (surprising number, "you were told X but...", a question, before/after...), never their words,
+topic, visuals or script. Topic, script, visuals, music and pacing are our own work for the Facebook audience
+(no YouTube title/thumbnail or roadmap steps). Write the hook pattern in the `LOG.md` row.
