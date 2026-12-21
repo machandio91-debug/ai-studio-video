@@ -1,0 +1,184 @@
+[
+ {
+  "key": "hook",
+  "title": "27 S",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're running at nearly two thirds light speed.",
+    "start": 0.05,
+    "end": 2.005
+   },
+   {
+    "text": "But light still wins.",
+    "start": 2.225,
+    "end": 3.479
+   }
+  ],
+  "dur": 3.899
+ },
+ {
+  "key": "premise",
+  "title": "0 S",
+  "start": 3.898541666666667,
+  "sents": [
+   {
+    "text": "Twenty-seven seconds ago, you were walking.",
+    "start": 0.05,
+    "end": 1.628
+   },
+   {
+    "text": "Then your speed started to double, every single second.",
+    "start": 1.848,
+    "end": 4.241
+   }
+  ],
+  "dur": 4.661
+ },
+ {
+  "key": "four",
+  "title": "4 S",
+  "start": 8.55925,
+  "sents": [
+   {
+    "text": "At second four, you hit eighty kilometers an hour.",
+    "start": 0.05,
+    "end": 1.993
+   },
+   {
+    "text": "You pass the fastest sprinter on Earth like he's standing still.",
+    "start": 2.213,
+    "end": 5.426
+   }
+  ],
+  "dur": 5.846
+ },
+ {
+  "key": "seven",
+  "title": "7 S",
+  "start": 14.405458333333335,
+  "sents": [
+   {
+    "text": "At second seven, nine times your weight crushes you into your shoes.",
+    "start": 0.05,
+    "end": 2.898
+   },
+   {
+    "text": "Most people black out before this.",
+    "start": 3.118,
+    "end": 5.276
+   }
+  ],
+  "dur": 5.696
+ },
+ {
+  "key": "eight",
+  "title": "8 S",
+  "start": 20.101583333333334,
+  "sents": [
+   {
+    "text": "At second eight, you reach three hundred fifty meters per second.",
+    "start": 0.05,
+    "end": 2.87
+   },
+   {
+    "text": "Boom.",
+    "start": 3.09,
+    "end": 3.699
+   },
+   {
+    "text": "You just broke the sound barrier.",
+    "start": 3.919,
+    "end": 5.545
+   }
+  ],
+  "dur": 5.965
+ },
+ {
+  "key": "thirteen",
+  "title": "13 S",
+  "start": 26.066208333333332,
+  "sents": [
+   {
+    "text": "At second thirteen, you hit eleven kilometers per second.",
+    "start": 0.05,
+    "end": 2.738
+   },
+   {
+    "text": "Fast enough to leave Earth.",
+    "start": 2.958,
+    "end": 4.693
+   },
+   {
+    "text": "The air around you burns red hot, like a meteor.",
+    "start": 4.913,
+    "end": 7.3
+   }
+  ],
+  "dur": 7.72
+ },
+ {
+  "key": "fifteen",
+  "title": "15 S",
+  "start": 33.78629166666666,
+  "sents": [
+   {
+    "text": "At second fifteen, you hit forty-six kilometers per second.",
+    "start": 0.05,
+    "end": 3.026
+   },
+   {
+    "text": "Now even the Sun can't hold you.",
+    "start": 3.246,
+    "end": 5.811
+   }
+  ],
+  "dur": 6.231
+ },
+ {
+  "key": "twist",
+  "title": "28 S",
+  "start": 40.0175,
+  "sents": [
+   {
+    "text": "At second twenty-eight, one more double means beating light.",
+    "start": 0.05,
+    "end": 3.445
+   },
+   {
+    "text": "Physics says no.",
+    "start": 3.665,
+    "end": 4.725
+   },
+   {
+    "text": "You only get closer.",
+    "start": 4.945,
+    "end": 6.082
+   }
+  ],
+  "dur": 6.502
+ },
+ {
+  "key": "end",
+  "title": "LOOP",
+  "start": 46.519749999999995,
+  "sents": [
+   {
+    "text": "Your body gave up at second seven.",
+    "start": 0.05,
+    "end": 2.35
+   },
+   {
+    "text": "Physics stops you at twenty-eight.",
+    "start": 2.57,
+    "end": 4.218
+   },
+   {
+    "text": "So you're still chasing that light.",
+    "start": 4.438,
+    "end": 6.454
+   }
+  ],
+  "dur": 6.874
+ }
+]
