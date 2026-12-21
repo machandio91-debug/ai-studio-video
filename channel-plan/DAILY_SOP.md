@@ -36,6 +36,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 4. `studio_agent/channels.json`: explainerwithmr / explainerwithmr_shorts must stay `enabled: false` (tell owner if not).
 
 ## Step 1 – vidIQ (≈10 credits per video, already approved by the owner)
+- **vidIQ GATE (owner 21 Dec: "vidIQ se laazmi kaam lo, jo instructions diye the")**: no script, voice or render before ALL of these are done and written in the research log line: (1) `vidiq_balance`; (2) Short task: `vidiq_channel_videos` daily check row in DAILY_CHECK.md; (3) the viral reference from `vidiq_trending_videos` / `vidiq_outliers` (link + views + channel size); (4) its transcript (`vidiq_video_transcript`) saved and run through `ref_pace.py` → style + wpm; (5) 2 more winners' hooks for the HOOK WORKSHOP. If vidIQ errors or credits < 50: STOP, upload nothing, PushNotification + tell the owner. The report lists every vidIQ tool used.
 - **Short task (daily check, GROWTH_STRATEGY 0b):** `vidiq_channel_videos` (UCaX29IYNyTNYiLIyiwRW2Ug, short) →
   mark last-7-day videos 🟢/🟡/🔴 vs our median → one row in `DAILY_CHECK.md` (date | subs | best | weakest | niche trend | decision).
 - **Viral reference (both, GROWTH_STRATEGY 0):** `vidiq_trending_videos` (format short/long, titleQuery = theme,
