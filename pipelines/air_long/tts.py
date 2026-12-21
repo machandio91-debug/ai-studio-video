@@ -27,7 +27,7 @@ waves = [trim(sf.read(key(x), dtype='float32')[0]) for x in lines]
 words = sum(len(re.sub(r'[^\w\s]', '', x).split()) for x in lines)
 speech = sum(len(a) for a in waves) / SR
 fixed = LEAD * len(items) + TAIL * len(items)
-GAP = min(0.95, max(0.4, (words / TARGET_WPM * 60 - speech - fixed) / max(1, len(lines) - len(items))))
+GAP = min(1.25, max(0.4, (words / TARGET_WPM * 60 - speech - fixed) / max(1, len(lines) - len(items))))
 print(f'speech {speech:.0f}s, raw {words / speech * 60:.0f} wpm, gap {GAP:.2f}s', flush=True)
 sil = lambda s: np.zeros(int(s * SR), dtype=np.float32)
 out = []; timeline = []; t = 0.0; i = 0
