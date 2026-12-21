@@ -12,6 +12,7 @@ import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/
 import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
 import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/FlatEdgeShort';
 import { TunnelShort, TunnelShortProps, TunnelShortCover } from './videos/TunnelShort';
+import { CliffShort, CliffShortProps, CliffShortCover } from './videos/CliffShort';
 import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
@@ -64,6 +65,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TunnelShort" component={TunnelShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'tunnel_short', timeline: [] } as TunnelShortProps} calculateMetadata={fromTimeline} />
     <Still id="TunnelShortCover" component={TunnelShortCover} width={1080} height={1920} />
+    <Composition id="CliffShort" component={CliffShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'cliff_short', timeline: [] } as CliffShortProps} calculateMetadata={fromTimeline} />
+    <Still id="CliffShortCover" component={CliffShortCover} width={1080} height={1920} />
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
