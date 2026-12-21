@@ -1,4 +1,4 @@
-# Facebook Pages stats (2026-12-20 UTC)
+# Facebook Pages stats (2026-12-21 UTC)
 
 Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).
 Use it when picking the next topics: more of what is watched longest, less of what is skipped.
@@ -11,6 +11,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [How hot is a lightning bolt? It can heat the air to around 30,000°C, r](https://www.facebook.com/reel/1405602691491657/) | - | - | - / 25.8 | 0 | 0 |
 | 2026-12-19 | [Why is the night sky dark when there are billions of trillions of star](https://www.facebook.com/reel/2597732747398506/) | - | - | - / 30.0 | 0 | 0 |
 
 ## Nature & Wildlife World (Page 2)
@@ -21,6 +22,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [Flamingos are not born pink. The chicks hatch grey, and the pink comes](https://www.facebook.com/reel/1444602277657073/) | - | - | - / 25.5 | 0 | 0 |
 | 2026-12-19 | [How does an octopus change color so fast? Its skin is full of tiny col](https://www.facebook.com/reel/2700377687064787/) | - | - | - / 26.3 | 0 | 0 |
 | 2026-11-29 | [This bird copies a camera… and it doesn't even own one 📸](https://www.facebook.com/reel/1179859241062931/) | - | - | - / 71.3 | 1 | 0 |
 | 2026-11-28 | [Deep in the Amazon rainforest, this bird makes a sound you won't forge](https://www.facebook.com/reel/1168349799055810/) | - | - | - / 15.0 | 0 | 0 |
@@ -36,6 +38,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | [In the 1930s engineer Simcha Blass noticed one tree growing much bigge](https://www.facebook.com/reel/1645340090613493/) | - | - | - / 29.9 | 0 | 0 |
 | 2026-12-19 | [Why do date farmers climb every palm by hand? Date palms are male or f](https://www.facebook.com/reel/1914214150009966/) | - | - | - / 27.5 | 0 | 0 |
 | 2026-11-24 | [#desert #DesertAdventure #desertfarming](https://www.facebook.com/reel/1492436609435103/) | - | - | - / 10.0 | 0 | 0 |
 | 2026-11-22 | [🌵 Think the desert is nothing but endless sand and lifeless land? Thin](https://www.facebook.com/reel/2804280479967507/) | - | - | - / 10.0 | 0 | 0 |

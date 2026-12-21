@@ -23,6 +23,7 @@ import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/Shrink
 import { NightSky } from './videos/fb/NightSky';
 import { Octopus } from './videos/fb/Octopus';
 import { DatePalm } from './videos/fb/DatePalm';
+import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -98,6 +99,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
     <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />
+    <Composition id="SpeedShort" component={SpeedShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'speed2x_short', timeline: [] } as SpeedShortProps} calculateMetadata={fromTimeline} />
+    <Still id="SpeedShortCover" component={SpeedShortCover} width={1080} height={1920} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>
