@@ -971,8 +971,8 @@ Public numbers (vidIQ, 10 Dec raat):
 - Template `pipelines/moonborn_short/` + `remotion/src/videos/MoonBornShort.tsx` · `videos/moonborn_short.mp4` (1080×1920, -15.0 LUFS, music 17.5 dB under voice, stills + final QA ✅).
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
 
-### Long Video #18 – We Remove Earth's Air in 8 Steps (10:17) – bana 20 Dec, publish 16 Jan 10 PM
-- **Uploaded:** https://studio.youtube.com/video/zamI6fvyZHE/edit (private, scheduled 2027-01-16T17:00Z; 49 MB, CRF 28, -15.2 LUFS, music 19.9 dB under voice, 39 stills + final contact sheet QA ✅). Owner chose 16 Jan (longs now weekly: Skies 22 Dec, Flat 8 Jan, Merge 15 Jan → this one the next day).
+### Long Video #18 – We Remove Earth's Air in 8 Steps (10:17) – bana 20 Dec, publish 22 Jan 10 PM (moved from 16 Jan, owner 21 Dec)
+- **Uploaded:** https://studio.youtube.com/video/zamI6fvyZHE/edit (private, scheduled 2027-01-22T17:00Z, re-timed 21 Dec; 49 MB, CRF 28, -15.2 LUFS, music 19.9 dB under voice, 39 stills + final contact sheet QA ✅). Owner chose 16 Jan (longs now weekly: Skies 22 Dec, Flat 8 Jan, Merge 15 Jan → this one the next day).
 - Thumbnail A (main) = BIG HERO "25°C / OCEAN BOILS" (isometric beach block under a black sky, sea boiling with steam, you in a suit). Option B = SCIENCE ALERT "EARTH LOSES ITS AIR / OCEAN BOILS? / AT 25°C, WITH NO FIRE" → `videos/air_long_thumbnail_B.jpg` (owner: Studio → Test & Compare).
 - Built in Remotion (`remotion/src/videos/Air.tsx`), audio/script in `pipelines/air_long/` (mix.sh, CRF 28). No SVG filters.
 - Formula: ESCALATION LADDER, 8 steps with an "AIR LEFT % + STEP n/8" HUD and a layer list (removed layers crossed out): exosphere → thermosphere → mesosphere → stratosphere (no ozone) → half the air → Everest at sea level (planes land) → Armstrong limit (spit boils at 37 C) → last 3 % (ocean boils at 25 C and freezes) → 0 %. Open loop "Remember the number 25" paid off in step 8; then what comes back (steam air, Mars-thin, −18 C); Version 1 (Mars, MAVEN) vs Version 2 (Gunell 2018: magnetic field does not stop escape, Earth leaks ~3 kg/s); A/B ending.

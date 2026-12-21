@@ -4,7 +4,7 @@ Owner: "Daily isi tarah ka road map leke chalna hai … har cheez creator se dek
 algorithm ke mutabiq. Is me koi changing nahi karni; agar changing laazmi ho to kar dena, bus koi galati na ho."
 
 This file is the **exact recipe** that produced Short #16 (Moon 20x) and Long #13 (Gravity doubled) on 15 Dec.
-The daily Short task (7:57 PKT) and Long task (8:07 PKT) follow it step by step. Order of authority:
+The daily Short task (7:57 PKT) and the WEEKLY Long task (Friday 8:07 PKT, owner 21 Dec: max 1 Long a week) follow it step by step. Order of authority:
 **this SOP → GROWTH_STRATEGY.md → VIRAL_PLAYBOOK.md → older notes in the plan file.** Where an old note
 (canvas pipelines, alertFrame cover for Shorts, 8–10 min longs) disagrees, this SOP wins.
 Change it only if something is broken or YouTube/vidIQ data clearly says so, and then write the change + reason in
@@ -21,7 +21,7 @@ the "Change log" at the bottom.
 | Title | < 45 chars, max 1 emoji, a number, no hashtags | < 60 chars, **no emoji**, a number |
 | Cover | BIG HERO `heroFrame` (vertical) on the hook art | A = BIG HERO `heroFrame`; B = SCIENCE ALERT `alertFrame` → `channel-plan/videos/<topic>_long_thumbnail_B.jpg` |
 | Music mix | `volume=0.3`, music 14–18 dB under voice | `volume=0.2`, music 18–22 dB under voice |
-| Both | sidechain `threshold=0.02:ratio=8:attack=15:release=350`, `loudnorm=I=-14:TP=-1.5:LRA=11`, voice = **owner's own cloned voice** (owner 20 Dec): `narrator.speak('explainerwithmr', sentences, style=hook|calm|suspense, fmt=short|long)` once with all lines; setup per session `python studio_agent/narrator.py setup <Drive file 1ohy_qzIQjRj_PsjQX8250zlo-GHrdeGH>`; style from the vidIQ winner's pace (unsure: Short hook, Long calm), log it; never commit the recording / ~/.cache/voice_clone; setup fails → STOP and tell owner (no Kokoro fallback) |
+| Both | sidechain `threshold=0.02:ratio=8 (cliff Short used volume 0.7 + ratio 3 after check_mix):attack=15:release=350`, `loudnorm=I=-14:TP=-1.5:LRA=11`, voice = **owner's own cloned voice** (owner 20 Dec): `narrator.speak('explainerwithmr', sentences, style=hook|calm|suspense, fmt=short|long)` once with all lines; setup per session `python studio_agent/narrator.py setup <Drive file 1ohy_qzIQjRj_PsjQX8250zlo-GHrdeGH>`; style from the vidIQ winner's pace (unsure: Short hook, Long calm), log it; never commit the recording / ~/.cache/voice_clone; setup fails → STOP and tell owner (no Kokoro fallback) |
 
 Niche = space / physics **"What If YOU…"** only. No biology/news topics. Uploads private + scheduled. **ai_disclosure TRUE** (owner 20 Dec: "altered or synthetic" ON for every upload; upload_ready.py sends containsSyntheticMedia=true).
 Never: other channels' names in tags, network logos, "LIVE"/"BREAKING NEWS", false claims, Gumroad/books links,
@@ -30,7 +30,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 ## Step 0 – start (both tasks)
 1. PushNotification "… ban rahi hai …" (texts in the task prompt).
 2. `git fetch origin main && git merge --no-edit origin/main` on branch `ccr-1277ad38-ire1at`.
-3. **Find the first free day:** `for f in ready/*/info.json` → print `publish_at`. One Short and one long per day.
+3. **Find the first free day:** `for f in ready/*/info.json` → print `publish_at`. One Short per day. Long: ONE a week, exactly 7 days after the last scheduled Long (Fridays; filled to 22 Jan 2027).
    Build for the first day after the last scheduled one of that type.
 4. `studio_agent/channels.json`: explainerwithmr / explainerwithmr_shorts must stay `enabled: false` (tell owner if not).
 
