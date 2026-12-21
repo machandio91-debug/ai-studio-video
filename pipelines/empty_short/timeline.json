@@ -1,0 +1,95 @@
+[
+ {
+  "key": "hook",
+  "title": "MOSTLY EMPTY",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "The universe is almost completely empty.",
+    "start": 0.15,
+    "end": 3.094
+   },
+   {
+    "text": "And so are you.",
+    "start": 3.394,
+    "end": 4.781
+   }
+  ],
+  "dur": 5.431
+ },
+ {
+  "key": "space",
+  "title": "BETWEEN GALAXIES",
+  "start": 5.430666666666666,
+  "sents": [
+   {
+    "text": "Between galaxies, there is roughly one atom in every cubic meter of space.",
+    "start": 0.15,
+    "end": 5.355
+   }
+  ],
+  "dur": 6.005
+ },
+ {
+  "key": "stars",
+  "title": "STAR DISTANCES",
+  "start": 11.436,
+  "sents": [
+   {
+    "text": "Shrink the Sun to a grain of sand, and the nearest star would be another grain about thirty kilometers away.",
+    "start": 0.15,
+    "end": 7.425
+   }
+  ],
+  "dur": 8.075
+ },
+ {
+  "key": "atom",
+  "title": "INSIDE AN ATOM",
+  "start": 19.51066666666667,
+  "sents": [
+   {
+    "text": "Even atoms are mostly empty space.",
+    "start": 0.15,
+    "end": 2.945
+   },
+   {
+    "text": "If an atom were a stadium, its nucleus would be a small marble in the middle.",
+    "start": 3.245,
+    "end": 8.301
+   }
+  ],
+  "dur": 8.951
+ },
+ {
+  "key": "humans",
+  "title": "ALL OF US",
+  "start": 28.46133333333334,
+  "sents": [
+   {
+    "text": "Squeeze out all that empty space, and every human on Earth would fit into something the size of a sugar cube.",
+    "start": 0.15,
+    "end": 7.553
+   }
+  ],
+  "dur": 8.203
+ },
+ {
+  "key": "end",
+  "title": "EMPTY",
+  "start": 36.664,
+  "sents": [
+   {
+    "text": "So yes, the universe is almost completely empty.",
+    "start": 0.15,
+    "end": 3.606
+   },
+   {
+    "text": "And so are you.",
+    "start": 3.906,
+    "end": 5.293
+   }
+  ],
+  "dur": 5.943
+ }
+]

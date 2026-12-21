@@ -2,6 +2,24 @@ import React from 'react';
 import { Composition, Still, staticFile } from 'remotion';
 import { ScaleScopeBanner, ScaleScopeLogo } from './videos/ScaleScopeBrand';
 import { CyberDemo, CyberDemoProps } from './videos/CyberDemo';
+import { BlackHole, BlackHoleProps, BlackHoleThumbArt } from './videos/BlackHole';
+import { BlackHoleShort, BlackHoleShortProps, BlackHoleShortCover } from './videos/BlackHoleShort';
+import { Shrink, ShrinkProps, ShrinkThumbArt } from './videos/Shrink';
+import { MoonFall, MoonFallProps, MoonFallThumbArt } from './videos/MoonFall';
+import { Gravity, GravityProps, GravityThumbArt } from './videos/Gravity';
+import { Drop, DropProps, DropThumbArt } from './videos/Drop';
+import { Gravity5Short, Gravity5ShortProps, Gravity5ShortCover } from './videos/Gravity5Short';
+import { UranusShort, UranusShortProps, UranusShortCover } from './videos/UranusShort';
+import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/FlatEdgeShort';
+import { TunnelShort, TunnelShortProps, TunnelShortCover } from './videos/TunnelShort';
+import { CliffShort, CliffShortProps, CliffShortCover } from './videos/CliffShort';
+import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
+import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
+import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
+import { Skies, SkiesProps, SkiesThumbArt } from './videos/Skies';
+import { Air, AirProps, AirThumbArt } from './videos/Air';
+import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
+import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { NightSky } from './videos/fb/NightSky';
 import { Octopus } from './videos/fb/Octopus';
 import { DatePalm } from './videos/fb/DatePalm';
@@ -21,12 +39,66 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="CyberDemo" component={CyberDemo} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'demo', timeline: [] } as CyberDemoProps} calculateMetadata={fromTimeline} />
+    <Composition id="BlackHole" component={BlackHole} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'blackhole', timeline: [] } as BlackHoleProps} calculateMetadata={fromTimeline} />
+    <Composition id="BlackHoleShort" component={BlackHoleShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'blackhole_short', timeline: [] } as BlackHoleShortProps} calculateMetadata={fromTimeline} />
+    <Still id="BlackHoleShortCover" component={BlackHoleShortCover} width={1080} height={1920} />
+    <Composition id="Shrink" component={Shrink} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'shrink', timeline: [] } as ShrinkProps} calculateMetadata={fromTimeline} />
+    <Still id="ShrinkThumbArt" component={ShrinkThumbArt} width={1920} height={1080} />
+    <Composition id="ShrinkShort" component={ShrinkShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'shrink_short', timeline: [] } as ShrinkShortProps} calculateMetadata={fromTimeline} />
+    <Composition id="Gravity" component={Gravity} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'gravity', timeline: [] } as GravityProps} calculateMetadata={fromTimeline} />
+    <Still id="GravityThumbArt" component={GravityThumbArt} width={1920} height={1080} />
+    <Composition id="MoonFallShort" component={MoonFallShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'moonfall_short', timeline: [] } as MoonFallShortProps} calculateMetadata={fromTimeline} />
+    <Composition id="Gravity5Short" component={Gravity5Short} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'gravity5_short', timeline: [] } as Gravity5ShortProps} calculateMetadata={fromTimeline} />
+    <Still id="Gravity5ShortCover" component={Gravity5ShortCover} width={1080} height={1920} />
+    <Composition id="UranusShort" component={UranusShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'uranus_short', timeline: [] } as UranusShortProps} calculateMetadata={fromTimeline} />
+    <Still id="UranusShortCover" component={UranusShortCover} width={1080} height={1920} />
+    <Composition id="FlatEdgeShort" component={FlatEdgeShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'flatedge_short', timeline: [] } as FlatEdgeShortProps} calculateMetadata={fromTimeline} />
+    <Still id="FlatEdgeShortCover" component={FlatEdgeShortCover} width={1080} height={1920} />
+    <Composition id="TunnelShort" component={TunnelShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'tunnel_short', timeline: [] } as TunnelShortProps} calculateMetadata={fromTimeline} />
+    <Still id="TunnelShortCover" component={TunnelShortCover} width={1080} height={1920} />
+    <Composition id="CliffShort" component={CliffShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'cliff_short', timeline: [] } as CliffShortProps} calculateMetadata={fromTimeline} />
+    <Still id="CliffShortCover" component={CliffShortCover} width={1080} height={1920} />
+    <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
+    <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
+    <Composition id="Merge" component={Merge} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'merge_long', timeline: [] } as MergeProps} calculateMetadata={fromTimeline} />
+    <Still id="MergeThumbArt" component={MergeThumbArt} width={1920} height={1080} />
+    <Composition id="Skies" component={Skies} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'skies_long', timeline: [] } as SkiesProps} calculateMetadata={fromTimeline} />
+    <Still id="SkiesThumbArt" component={SkiesThumbArt} width={1920} height={1080} />
+    <Composition id="Air" component={Air} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'air_long', timeline: [] } as AirProps} calculateMetadata={fromTimeline} />
+    <Still id="AirThumbArt" component={AirThumbArt} width={1920} height={1080} />
+    <Composition id="Drop" component={Drop} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'drop', timeline: [] } as DropProps} calculateMetadata={fromTimeline} />
+    <Still id="DropThumbArt" component={DropThumbArt} width={1920} height={1080} />
+    <Still id="MoonFallShortCover" component={MoonFallShortCover} width={1080} height={1920} />
+    <Still id="ShrinkShortCover" component={ShrinkShortCover} width={1080} height={1920} />
+    <Composition id="MoonFall" component={MoonFall} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'moonfall', timeline: [] } as MoonFallProps} calculateMetadata={fromTimeline} />
+    <Still id="MoonFallThumbArt" component={MoonFallThumbArt} width={1920} height={1080} />
+    <Still id="BlackHoleThumbArt" component={BlackHoleThumbArt} width={1920} height={1080} />
     <Composition id="FbNightSky" component={NightSky} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_night_sky', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbOctopus" component={Octopus} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
+    <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />
     <Composition id="SpeedShort" component={SpeedShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'speed2x_short', timeline: [] } as SpeedShortProps} calculateMetadata={fromTimeline} />
     <Still id="SpeedShortCover" component={SpeedShortCover} width={1080} height={1920} />

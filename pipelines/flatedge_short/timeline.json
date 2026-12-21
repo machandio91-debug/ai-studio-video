@@ -1,0 +1,168 @@
+[
+ {
+  "key": "hook",
+  "title": "GO",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Earth just turned flat.",
+    "start": 0.12,
+    "end": 1.827
+   },
+   {
+    "text": "Walk to the edge.",
+    "start": 2.077,
+    "end": 3.357
+   }
+  ],
+  "dur": 3.827
+ },
+ {
+  "key": "one",
+  "title": "1",
+  "start": 3.8266666666666667,
+  "sents": [
+   {
+    "text": "One.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "At the North Pole, gravity drops to one fifth.",
+    "start": 1.117,
+    "end": 4.295
+   },
+   {
+    "text": "Seventy kilos feels like fourteen.",
+    "start": 4.545,
+    "end": 6.871
+   }
+  ],
+  "dur": 7.341
+ },
+ {
+  "key": "two",
+  "title": "2",
+  "start": 11.167333333333334,
+  "sents": [
+   {
+    "text": "Two.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "The air weighs five times less.",
+    "start": 1.117,
+    "end": 3.165
+   },
+   {
+    "text": "Only eight percent pressure.",
+    "start": 3.415,
+    "end": 5.42
+   },
+   {
+    "text": "Without a suit, you pass out.",
+    "start": 5.67,
+    "end": 7.718
+   }
+  ],
+  "dur": 8.188
+ },
+ {
+  "key": "three",
+  "title": "3",
+  "start": 19.355333333333334,
+  "sents": [
+   {
+    "text": "Three.",
+    "start": 0.12,
+    "end": 0.952
+   },
+   {
+    "text": "Walk south, and the flat ground feels like a hill.",
+    "start": 1.202,
+    "end": 4.338
+   },
+   {
+    "text": "Sixteen degrees halfway.",
+    "start": 4.588,
+    "end": 6.487
+   },
+   {
+    "text": "Forty near the rim.",
+    "start": 6.737,
+    "end": 8.209
+   }
+  ],
+  "dur": 8.679
+ },
+ {
+  "key": "four",
+  "title": "4",
+  "start": 28.034000000000002,
+  "sents": [
+   {
+    "text": "Four.",
+    "start": 0.12,
+    "end": 0.973
+   },
+   {
+    "text": "Every ocean flows backward, to the middle, into a sea about a hundred kilometers deep.",
+    "start": 1.223,
+    "end": 7.41
+   }
+  ],
+  "dur": 7.88
+ },
+ {
+  "key": "twist",
+  "title": "5",
+  "start": 35.914,
+  "sents": [
+   {
+    "text": "Five.",
+    "start": 0.12,
+    "end": 0.995
+   },
+   {
+    "text": "At the edge, gravity points sideways, into the disc.",
+    "start": 1.245,
+    "end": 4.658
+   },
+   {
+    "text": "You can't fall off.",
+    "start": 4.908,
+    "end": 6.401
+   },
+   {
+    "text": "You just walk down the wall.",
+    "start": 6.651,
+    "end": 8.571
+   }
+  ],
+  "dur": 9.041
+ },
+ {
+  "key": "end",
+  "title": "PICK",
+  "start": 44.955333333333336,
+  "sents": [
+   {
+    "text": "North Pole sea, or walk over the edge?",
+    "start": 0.12,
+    "end": 2.765
+   },
+   {
+    "text": "A or B?",
+    "start": 3.015,
+    "end": 4.189
+   },
+   {
+    "text": "Earth just turned flat.",
+    "start": 4.439,
+    "end": 6.145
+   }
+  ],
+  "dur": 6.615
+ }
+]

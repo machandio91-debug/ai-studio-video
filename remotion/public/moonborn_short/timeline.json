@@ -1,0 +1,178 @@
+[
+ {
+  "key": "hook",
+  "title": "AGE 0",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You were born on the Moon.",
+    "start": 0.12,
+    "end": 1.741
+   },
+   {
+    "text": "At 18, you fly to Earth.",
+    "start": 1.991,
+    "end": 3.975
+   },
+   {
+    "text": "And you can't stand up.",
+    "start": 4.225,
+    "end": 5.868
+   }
+  ],
+  "dur": 6.338
+ },
+ {
+  "key": "one",
+  "title": "AGE 1",
+  "start": 6.338,
+  "sents": [
+   {
+    "text": "Age one.",
+    "start": 0.12,
+    "end": 1.251
+   },
+   {
+    "text": "Your first steps.",
+    "start": 1.501,
+    "end": 2.909
+   },
+   {
+    "text": "Gravity is one sixth of Earth's.",
+    "start": 3.159,
+    "end": 5.463
+   },
+   {
+    "text": "Every fall is slow.",
+    "start": 5.713,
+    "end": 7.441
+   }
+  ],
+  "dur": 7.911
+ },
+ {
+  "key": "two",
+  "title": "AGE 5",
+  "start": 14.248666666666667,
+  "sents": [
+   {
+    "text": "Age five.",
+    "start": 0.12,
+    "end": 1.4
+   },
+   {
+    "text": "You jump three meters straight up.",
+    "start": 1.65,
+    "end": 3.613
+   },
+   {
+    "text": "And one day lasts a whole month.",
+    "start": 3.863,
+    "end": 6.124
+   }
+  ],
+  "dur": 6.594
+ },
+ {
+  "key": "three",
+  "title": "AGE 10",
+  "start": 20.842666666666663,
+  "sents": [
+   {
+    "text": "Age ten.",
+    "start": 0.12,
+    "end": 1.336
+   },
+   {
+    "text": "You never go outside without a suit.",
+    "start": 1.586,
+    "end": 4.018
+   },
+   {
+    "text": "Radiation there is about two hundred times Earth's.",
+    "start": 4.268,
+    "end": 7.681
+   }
+  ],
+  "dur": 8.151
+ },
+ {
+  "key": "four",
+  "title": "AGE 15",
+  "start": 28.993999999999996,
+  "sents": [
+   {
+    "text": "Age fifteen.",
+    "start": 0.12,
+    "end": 1.485
+   },
+   {
+    "text": "Astronauts grow up to three percent taller in space.",
+    "start": 1.735,
+    "end": 5.17
+   },
+   {
+    "text": "You might be the tallest in your family.",
+    "start": 5.42,
+    "end": 7.724
+   }
+  ],
+  "dur": 8.194
+ },
+ {
+  "key": "twist",
+  "title": "AGE 18",
+  "start": 37.187999999999995,
+  "sents": [
+   {
+    "text": "Age eighteen.",
+    "start": 0.12,
+    "end": 1.485
+   },
+   {
+    "text": "You land on Earth.",
+    "start": 1.735,
+    "end": 3.229
+   },
+   {
+    "text": "You weigh six times more.",
+    "start": 3.479,
+    "end": 5.313
+   },
+   {
+    "text": "Astronauts need help walking after six months.",
+    "start": 5.563,
+    "end": 8.635
+   },
+   {
+    "text": "You had eighteen years.",
+    "start": 8.885,
+    "end": 10.485
+   }
+  ],
+  "dur": 10.955
+ },
+ {
+  "key": "end",
+  "title": "PICK",
+  "start": 48.143333333333324,
+  "sents": [
+   {
+    "text": "Stay on the Moon, or learn to walk on Earth?",
+    "start": 0.12,
+    "end": 2.829
+   },
+   {
+    "text": "A or B?",
+    "start": 3.079,
+    "end": 4.253
+   },
+   {
+    "text": "You were born on the Moon.",
+    "start": 4.503,
+    "end": 6.124
+   }
+  ],
+  "dur": 6.594
+ }
+]

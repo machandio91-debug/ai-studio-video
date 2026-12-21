@@ -1,0 +1,763 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Eleven kilometres under the ocean, in total darkness, a camera found something lying on the mud.",
+    "start": 0.6,
+    "end": 7.32
+   },
+   {
+    "text": "It was not a fish.",
+    "start": 7.77,
+    "end": 9.37
+   },
+   {
+    "text": "It was not a monster.",
+    "start": 9.82,
+    "end": 11.591
+   },
+   {
+    "text": "It was a plastic bag.",
+    "start": 12.041,
+    "end": 13.854
+   },
+   {
+    "text": "That is the bottom of the Mariana Trench, the deepest place on Earth.",
+    "start": 14.304,
+    "end": 18.805
+   },
+   {
+    "text": "Today, you are going there.",
+    "start": 19.255,
+    "end": 20.962
+   },
+   {
+    "text": "Not in a submarine.",
+    "start": 21.412,
+    "end": 23.076
+   },
+   {
+    "text": "In a bubble.",
+    "start": 23.526,
+    "end": 24.635
+   },
+   {
+    "text": "You will see where sunlight dies.",
+    "start": 25.085,
+    "end": 27.368
+   },
+   {
+    "text": "You will feel a pressure that could crush a car.",
+    "start": 27.818,
+    "end": 30.762
+   },
+   {
+    "text": "And somewhere on the way down, every fish disappears, at a depth scientists are still trying to explain.",
+    "start": 31.212,
+    "end": 38.423
+   },
+   {
+    "text": "So, let's sink.",
+    "start": 38.873,
+    "end": 40.131
+   },
+   {
+    "text": "One thousand metres at a time.",
+    "start": 40.581,
+    "end": 42.736
+   }
+  ],
+  "dur": 44.586
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 44.586,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "Your bubble is made of a material that cannot break, and it has air, heat and a small light.",
+    "start": 2.543,
+    "end": 8.453
+   },
+   {
+    "text": "Outside, everything is real.",
+    "start": 8.903,
+    "end": 11.1
+   },
+   {
+    "text": "The ocean above the trench is about eleven kilometres deep.",
+    "start": 11.55,
+    "end": 15.646
+   },
+   {
+    "text": "Real submarines take around four hours to sink that far, so that is our speed.",
+    "start": 16.096,
+    "end": 21.579
+   },
+   {
+    "text": "Every ten metres down, the water adds the weight of one whole atmosphere on top of you.",
+    "start": 22.029,
+    "end": 27.981
+   },
+   {
+    "text": "We will keep a depth counter and a pressure gauge on screen the whole way.",
+    "start": 28.431,
+    "end": 33.017
+   },
+   {
+    "text": "And remember the fish.",
+    "start": 33.467,
+    "end": 35.089
+   },
+   {
+    "text": "At the end, we will come back to that mystery.",
+    "start": 35.539,
+    "end": 38.227
+   },
+   {
+    "text": "Ready?",
+    "start": 38.677,
+    "end": 39.445
+   },
+   {
+    "text": "Let go of the surface.",
+    "start": 39.895,
+    "end": 41.58
+   }
+  ],
+  "dur": 43.43
+ },
+ {
+  "key": "sun",
+  "title": "0 \u2013 1,000 m",
+  "start": 88.01600000000005,
+  "sents": [
+   {
+    "text": "The first two hundred metres are the sunlight zone.",
+    "start": 0.6,
+    "end": 3.907
+   },
+   {
+    "text": "Almost all the ocean life you know lives right here.",
+    "start": 4.357,
+    "end": 8.005
+   },
+   {
+    "text": "Fish, turtles, dolphins, the warm blue water.",
+    "start": 8.455,
+    "end": 11.335
+   },
+   {
+    "text": "At thirty metres, a normal scuba diver stops.",
+    "start": 11.785,
+    "end": 15.347
+   },
+   {
+    "text": "At three hundred and thirty two metres, you pass the deepest scuba dive ever made, by Ahmed Gabr, in two thousand fourteen.",
+    "start": 15.797,
+    "end": 24.992
+   },
+   {
+    "text": "Nobody has gone deeper with just a tank of air.",
+    "start": 25.442,
+    "end": 28.813
+   },
+   {
+    "text": "Then the blue starts to fade.",
+    "start": 29.263,
+    "end": 31.268
+   },
+   {
+    "text": "Below two hundred metres, plants cannot grow, because there is not enough light.",
+    "start": 31.718,
+    "end": 36.966
+   },
+   {
+    "text": "This is the twilight zone.",
+    "start": 37.416,
+    "end": 39.208
+   },
+   {
+    "text": "And at one thousand metres, the last trace of sunlight is gone.",
+    "start": 39.658,
+    "end": 43.903
+   },
+   {
+    "text": "From here down, it is night, forever.",
+    "start": 44.353,
+    "end": 46.871
+   },
+   {
+    "text": "But that's not the strangest part.",
+    "start": 47.321,
+    "end": 49.518
+   }
+  ],
+  "dur": 51.368
+ },
+ {
+  "key": "midnight",
+  "title": "1,000 \u2013 2,000 m",
+  "start": 139.38400000000007,
+  "sents": [
+   {
+    "text": "Welcome to the midnight zone.",
+    "start": 0.6,
+    "end": 2.563
+   },
+   {
+    "text": "The water is about four degrees.",
+    "start": 3.013,
+    "end": 5.21
+   },
+   {
+    "text": "The pressure is already one hundred atmospheres, about a hundred kilograms on every square centimetre.",
+    "start": 5.66,
+    "end": 12.465
+   },
+   {
+    "text": "And yet, it is not dark.",
+    "start": 12.915,
+    "end": 14.814
+   },
+   {
+    "text": "Look.",
+    "start": 15.264,
+    "end": 15.989
+   },
+   {
+    "text": "Tiny flashes of blue and green.",
+    "start": 16.439,
+    "end": 18.743
+   },
+   {
+    "text": "Most animals down here make their own light.",
+    "start": 19.193,
+    "end": 21.988
+   },
+   {
+    "text": "Some use it to hunt.",
+    "start": 22.438,
+    "end": 24.038
+   },
+   {
+    "text": "Some use it to hide.",
+    "start": 24.488,
+    "end": 26.067
+   },
+   {
+    "text": "Some use it to find a partner in the dark.",
+    "start": 26.517,
+    "end": 29.29
+   },
+   {
+    "text": "And then, something huge passes your bubble.",
+    "start": 29.74,
+    "end": 32.577
+   },
+   {
+    "text": "A sperm whale, diving down to around two thousand metres to hunt giant squid, on one single breath of air.",
+    "start": 33.027,
+    "end": 41.006
+   },
+   {
+    "text": "But it is not the deepest diver.",
+    "start": 41.456,
+    "end": 43.781
+   }
+  ],
+  "dur": 45.631
+ },
+ {
+  "key": "whale",
+  "title": "2,000 \u2013 3,000 m",
+  "start": 185.01533333333327,
+  "sents": [
+   {
+    "text": "At two thousand nine hundred and ninety two metres, you reach a record.",
+    "start": 0.6,
+    "end": 5.251
+   },
+   {
+    "text": "In two thousand fourteen, scientists tracked a Cuvier's beaked whale diving this deep.",
+    "start": 5.701,
+    "end": 11.226
+   },
+   {
+    "text": "Almost three kilometres down.",
+    "start": 11.676,
+    "end": 13.788
+   },
+   {
+    "text": "And one of them stayed under for more than two hours.",
+    "start": 14.238,
+    "end": 17.417
+   },
+   {
+    "text": "No other mammal has been recorded going deeper.",
+    "start": 17.867,
+    "end": 21.216
+   },
+   {
+    "text": "Your counter says three thousand metres.",
+    "start": 21.666,
+    "end": 24.205
+   },
+   {
+    "text": "Pressure: three hundred atmospheres.",
+    "start": 24.655,
+    "end": 26.895
+   },
+   {
+    "text": "If your bubble had a small crack now, the water would shoot in like a laser.",
+    "start": 27.345,
+    "end": 32.123
+   },
+   {
+    "text": "And we still have eight kilometres to go.",
+    "start": 32.573,
+    "end": 35.304
+   }
+  ],
+  "dur": 37.154
+ },
+ {
+  "key": "titanic",
+  "title": "3,000 \u2013 4,000 m",
+  "start": 222.16933333333319,
+  "sents": [
+   {
+    "text": "Somewhere around three thousand eight hundred metres, there is a famous ship lying on the sea floor.",
+    "start": 0.6,
+    "end": 6.659
+   },
+   {
+    "text": "The Titanic.",
+    "start": 7.109,
+    "end": 8.389
+   },
+   {
+    "text": "It sank in nineteen twelve, and it took over seventy years for anyone to find it, because this place is so deep and dark.",
+    "start": 8.839,
+    "end": 17.436
+   },
+   {
+    "text": "The average ocean is about three thousand seven hundred metres deep.",
+    "start": 17.886,
+    "end": 22.366
+   },
+   {
+    "text": "So right now, you are deeper than most of the sea floor on Earth.",
+    "start": 22.816,
+    "end": 26.912
+   },
+   {
+    "text": "Most of the ocean ends here.",
+    "start": 27.362,
+    "end": 29.261
+   },
+   {
+    "text": "But not the trench.",
+    "start": 29.711,
+    "end": 31.268
+   },
+   {
+    "text": "The trench keeps going.",
+    "start": 31.718,
+    "end": 33.382
+   }
+  ],
+  "dur": 35.232
+ },
+ {
+  "key": "abyss",
+  "title": "4,000 \u2013 6,000 m",
+  "start": 257.401333333333,
+  "sents": [
+   {
+    "text": "Four thousand metres.",
+    "start": 0.6,
+    "end": 2.264
+   },
+   {
+    "text": "The abyss.",
+    "start": 2.714,
+    "end": 3.717
+   },
+   {
+    "text": "The sea floor here is flat, soft mud, stretching for thousands of kilometres.",
+    "start": 4.167,
+    "end": 9.415
+   },
+   {
+    "text": "It is close to freezing, and food is very rare.",
+    "start": 9.865,
+    "end": 13.171
+   },
+   {
+    "text": "Almost everything that lives here eats what falls from above: dead plankton, fish, even whales, drifting down like snow.",
+    "start": 13.621,
+    "end": 22.411
+   },
+   {
+    "text": "Scientists call it marine snow.",
+    "start": 22.861,
+    "end": 25.143
+   },
+   {
+    "text": "The pressure is now six hundred atmospheres.",
+    "start": 25.593,
+    "end": 28.431
+   },
+   {
+    "text": "Your bubble creaks.",
+    "start": 28.881,
+    "end": 30.225
+   },
+   {
+    "text": "And then, the floor in front of you just ends.",
+    "start": 30.675,
+    "end": 33.597
+   },
+   {
+    "text": "A cliff.",
+    "start": 34.047,
+    "end": 35.007
+   },
+   {
+    "text": "You are at the edge of the trench.",
+    "start": 35.457,
+    "end": 37.655
+   }
+  ],
+  "dur": 39.505
+ },
+ {
+  "key": "hadal",
+  "title": "6,000 \u2013 8,000 m",
+  "start": 296.9059999999995,
+  "sents": [
+   {
+    "text": "Below six thousand metres is the hadal zone, named after Hades, the underworld.",
+    "start": 0.6,
+    "end": 6.125
+   },
+   {
+    "text": "These are the trenches, deep cracks where one tectonic plate slides under another.",
+    "start": 6.575,
+    "end": 11.674
+   },
+   {
+    "text": "The Mariana Trench is more than two thousand five hundred kilometres long.",
+    "start": 12.124,
+    "end": 16.945
+   },
+   {
+    "text": "Here is a way to feel how deep it is.",
+    "start": 17.395,
+    "end": 20.126
+   },
+   {
+    "text": "Take Mount Everest, the tallest mountain on Earth, and drop it in here.",
+    "start": 20.576,
+    "end": 24.949
+   },
+   {
+    "text": "Its peak would still be about two kilometres under water.",
+    "start": 25.399,
+    "end": 28.962
+   },
+   {
+    "text": "Seven thousand metres.",
+    "start": 29.412,
+    "end": 31.012
+   },
+   {
+    "text": "Eight thousand.",
+    "start": 31.462,
+    "end": 32.763
+   },
+   {
+    "text": "You are still sinking.",
+    "start": 33.213,
+    "end": 34.813
+   },
+   {
+    "text": "And the fish are getting fewer.",
+    "start": 35.263,
+    "end": 37.205
+   },
+   {
+    "text": "And fewer.",
+    "start": 37.655,
+    "end": 38.807
+   }
+  ],
+  "dur": 40.657
+ },
+ {
+  "key": "fish",
+  "title": "8,000 \u2013 8,400 m",
+  "start": 337.56266666666596,
+  "sents": [
+   {
+    "text": "At eight thousand three hundred and thirty six metres, there is one more fish.",
+    "start": 0.6,
+    "end": 5.507
+   },
+   {
+    "text": "A small, pale snailfish.",
+    "start": 5.957,
+    "end": 7.791
+   },
+   {
+    "text": "In two thousand twenty two, scientists filmed it in a trench near Japan.",
+    "start": 8.241,
+    "end": 13.084
+   },
+   {
+    "text": "It is the deepest fish ever seen alive.",
+    "start": 13.534,
+    "end": 16.35
+   },
+   {
+    "text": "It looks soft, almost like jelly, and it swims slowly through water that weighs more than eight hundred atmospheres.",
+    "start": 16.8,
+    "end": 24.608
+   },
+   {
+    "text": "And below this depth, no fish has ever been confirmed.",
+    "start": 25.058,
+    "end": 28.834
+   },
+   {
+    "text": "Not one.",
+    "start": 29.284,
+    "end": 30.393
+   },
+   {
+    "text": "Why?",
+    "start": 30.843,
+    "end": 31.611
+   },
+   {
+    "text": "That is the mystery.",
+    "start": 32.061,
+    "end": 33.555
+   },
+   {
+    "text": "And there are two big ideas.",
+    "start": 34.005,
+    "end": 36.053
+   }
+  ],
+  "dur": 37.903
+ },
+ {
+  "key": "versions",
+  "title": "Two Versions",
+  "start": 375.4653333333325,
+  "sents": [
+   {
+    "text": "Version one is chemistry.",
+    "start": 0.6,
+    "end": 2.392
+   },
+   {
+    "text": "Deep fish fill their cells with a molecule called TMAO, which helps their proteins keep working under pressure.",
+    "start": 2.842,
+    "end": 9.989
+   },
+   {
+    "text": "The deeper they live, the more of it they need.",
+    "start": 10.439,
+    "end": 13.255
+   },
+   {
+    "text": "In two thousand fourteen, Paul Yancey and his team measured this and predicted a wall at around eight thousand two hundred metres.",
+    "start": 13.705,
+    "end": 22.345
+   },
+   {
+    "text": "Below that, a fish would need so much TMAO that its body would start pulling in sea water, and it would stop working.",
+    "start": 22.795,
+    "end": 30.453
+   },
+   {
+    "text": "Version two is temperature.",
+    "start": 30.903,
+    "end": 32.845
+   },
+   {
+    "text": "The deepest snailfish was found in a slightly warmer trench, and scientists think warmer water may let fish go a little deeper.",
+    "start": 33.295,
+    "end": 41.487
+   },
+   {
+    "text": "So maybe the wall is not one fixed line.",
+    "start": 41.937,
+    "end": 44.859
+   },
+   {
+    "text": "Maybe it moves.",
+    "start": 45.309,
+    "end": 46.653
+   },
+   {
+    "text": "Nobody knows for sure yet.",
+    "start": 47.103,
+    "end": 48.853
+   },
+   {
+    "text": "Every new dive adds a clue.",
+    "start": 49.303,
+    "end": 51.287
+   }
+  ],
+  "dur": 53.137
+ },
+ {
+  "key": "bottom",
+  "title": "10,935 m",
+  "start": 428.6019999999989,
+  "sents": [
+   {
+    "text": "Ten thousand metres.",
+    "start": 0.6,
+    "end": 2.179
+   },
+   {
+    "text": "Ten thousand five hundred.",
+    "start": 2.629,
+    "end": 4.485
+   },
+   {
+    "text": "And then, your bubble touches the mud.",
+    "start": 4.935,
+    "end": 7.345
+   },
+   {
+    "text": "Ten thousand nine hundred and thirty five metres.",
+    "start": 7.795,
+    "end": 11.187
+   },
+   {
+    "text": "Challenger Deep.",
+    "start": 11.637,
+    "end": 12.96
+   },
+   {
+    "text": "The pressure is more than one thousand atmospheres.",
+    "start": 13.41,
+    "end": 16.567
+   },
+   {
+    "text": "That is like a small car pressing on every square centimetre of your body.",
+    "start": 17.017,
+    "end": 21.689
+   },
+   {
+    "text": "The water is about two degrees.",
+    "start": 22.139,
+    "end": 24.209
+   },
+   {
+    "text": "And yet, you are not alone.",
+    "start": 24.659,
+    "end": 26.408
+   },
+   {
+    "text": "Small shrimp-like animals called amphipods crawl over your light.",
+    "start": 26.858,
+    "end": 31.231
+   },
+   {
+    "text": "Only a few people have ever been here.",
+    "start": 31.681,
+    "end": 34.007
+   },
+   {
+    "text": "The first were Don Walsh and Jacques Piccard in nineteen sixty.",
+    "start": 34.457,
+    "end": 38.489
+   },
+   {
+    "text": "James Cameron in twenty twelve.",
+    "start": 38.939,
+    "end": 41.072
+   },
+   {
+    "text": "Victor Vescovo in twenty nineteen.",
+    "start": 41.522,
+    "end": 44.189
+   },
+   {
+    "text": "And in this mud, a camera spotted a plastic bag, at ten thousand eight hundred and ninety eight metres.",
+    "start": 44.639,
+    "end": 51.487
+   },
+   {
+    "text": "Even here, we got here first.",
+    "start": 51.937,
+    "end": 54.155
+   }
+  ],
+  "dur": 56.005
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 484.60733333333206,
+  "sents": [
+   {
+    "text": "So, that was the trip.",
+    "start": 0.6,
+    "end": 2.157
+   },
+   {
+    "text": "Sunlight dies at one thousand metres.",
+    "start": 2.607,
+    "end": 5.21
+   },
+   {
+    "text": "The pressure at the bottom could crush a car.",
+    "start": 5.66,
+    "end": 8.199
+   },
+   {
+    "text": "And fish stop at about eight thousand three hundred metres, for a reason we are still working out.",
+    "start": 8.649,
+    "end": 14.921
+   },
+   {
+    "text": "Now your turn.",
+    "start": 15.371,
+    "end": 16.8
+   },
+   {
+    "text": "Would you rather go down with the snailfish, or sit at the very bottom with the amphipods?",
+    "start": 17.25,
+    "end": 23.159
+   },
+   {
+    "text": "Comment A for the fish, B for the bottom.",
+    "start": 23.609,
+    "end": 26.383
+   },
+   {
+    "text": "And if you want something hotter than this, we fell into the Sun too.",
+    "start": 26.833,
+    "end": 31.121
+   }
+  ],
+  "dur": 32.971
+ }
+]

@@ -1,0 +1,85 @@
+[
+ {
+  "key": "hook",
+  "title": "THE YEAR 1181",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "In the year 1181, a new star suddenly appeared in the night sky, and it kept shining for about six months.",
+    "start": 0.15,
+    "end": 9.345
+   }
+  ],
+  "dur": 9.995
+ },
+ {
+  "key": "scroll",
+  "title": "WRITTEN DOWN",
+  "start": 9.994666666666667,
+  "sents": [
+   {
+    "text": "Astronomers in China and Japan carefully wrote it down.",
+    "start": 0.15,
+    "end": 4.118
+   }
+  ],
+  "dur": 4.768
+ },
+ {
+  "key": "lost",
+  "title": "LOST",
+  "start": 14.762666666666668,
+  "sents": [
+   {
+    "text": "But for more than 800 years, nobody could find what was left of it.",
+    "start": 0.15,
+    "end": 4.865
+   }
+  ],
+  "dur": 5.515
+ },
+ {
+  "key": "boom",
+  "title": "A RARE BLAST",
+  "start": 20.27733333333334,
+  "sents": [
+   {
+    "text": "Now we know.",
+    "start": 0.15,
+    "end": 1.366
+   },
+   {
+    "text": "It was a rare kind of supernova, where a dead star called a white dwarf exploded, but didn't fully die.",
+    "start": 1.666,
+    "end": 9.154
+   }
+  ],
+  "dur": 9.804
+ },
+ {
+  "key": "zombie",
+  "title": "ZOMBIE STAR",
+  "start": 30.08133333333334,
+  "sents": [
+   {
+    "text": "What's left is a zombie star, one of the hottest stars we know, wrapped in glowing filaments that look like fireworks.",
+    "start": 0.15,
+    "end": 8.235
+   }
+  ],
+  "dur": 8.885
+ },
+ {
+  "key": "end",
+  "title": "1181",
+  "start": 38.96666666666667,
+  "sents": [
+   {
+    "text": "A star exploded in 1181, and it still refuses to die.",
+    "start": 0.15,
+    "end": 6.187
+   }
+  ],
+  "dur": 6.837
+ }
+]

@@ -1,0 +1,463 @@
+1
+00:00:00,600 --> 00:00:06,317
+Imagine you are standing on the equator, and the ground under your feet starts to speed up.
+
+2
+00:00:06,767 --> 00:00:08,175
+You feel lighter.
+
+3
+00:00:08,625 --> 00:00:10,887
+The ocean starts to rise around you.
+
+4
+00:00:11,337 --> 00:00:15,091
+The Sun races across the sky, and sets before lunch.
+
+5
+00:00:15,541 --> 00:00:17,739
+And every hour, it gets faster.
+
+6
+00:00:18,189 --> 00:00:25,079
+By the end of this video, the whole planet will be spinning so fast that you simply float away into space.
+
+7
+00:00:25,529 --> 00:00:27,663
+So what happens on the way there?
+
+8
+00:00:28,113 --> 00:00:29,926
+When do the oceans move?
+
+9
+00:00:30,376 --> 00:00:32,893
+When do our satellites stop working?
+
+10
+00:00:33,343 --> 00:00:37,077
+And what was Earth's real day length, a billion years ago?
+
+11
+00:00:37,527 --> 00:00:40,705
+Scientists are still arguing about that last one.
+
+12
+00:00:41,155 --> 00:00:44,483
+Let's speed up the Earth, and watch what breaks first.
+
+13
+00:00:46,933 --> 00:00:48,256
+First, the rules.
+
+14
+00:00:48,706 --> 00:00:59,820
+Right now, one day lasts twenty four hours, and if you stand on the equator, you are already moving at about one thousand six hundred and seventy kilometres per hour.
+
+15
+00:01:00,270 --> 00:01:03,534
+You don't feel it, because everything moves with you.
+
+16
+00:01:03,984 --> 00:01:06,310
+That spin is not perfectly free.
+
+17
+00:01:06,760 --> 00:01:15,848
+It throws the planet outward a little at the middle, so the equator sits about twenty one kilometres farther from Earth's centre than the poles do.
+
+18
+00:01:16,298 --> 00:01:21,460
+And it makes you a tiny bit lighter at the equator, by about a third of a percent.
+
+19
+00:01:21,910 --> 00:01:25,046
+Nothing in nature could really speed the Earth up.
+
+20
+00:01:25,496 --> 00:01:28,120
+In fact, the Moon is doing the opposite.
+
+21
+00:01:28,570 --> 00:01:35,994
+It is slowly braking our planet, and the day gets longer by about two thousandths of a second every century.
+
+22
+00:01:36,444 --> 00:01:38,578
+So this is a thought experiment.
+
+23
+00:01:39,028 --> 00:01:41,374
+But every step uses real physics.
+
+24
+00:01:41,824 --> 00:01:48,352
+Here is the most important rule: the push that flings you outward grows with the square of the speed.
+
+25
+00:01:48,802 --> 00:01:52,941
+Spin twice as fast, and the push gets four times stronger.
+
+26
+00:01:53,391 --> 00:01:56,100
+That is why this gets scary very quickly.
+
+27
+00:01:58,551 --> 00:01:59,596
+Step one.
+
+28
+00:02:00,046 --> 00:02:02,350
+We shave two hours off the day.
+
+29
+00:02:02,800 --> 00:02:05,126
+A day now lasts twenty two hours.
+
+30
+00:02:05,576 --> 00:02:08,264
+At first, almost nothing seems different.
+
+31
+00:02:08,714 --> 00:02:11,338
+Clocks are wrong, and sleep feels strange.
+
+32
+00:02:11,788 --> 00:02:13,644
+But the water notices first.
+
+33
+00:02:14,094 --> 00:02:18,403
+Rock is stiff, and it takes a very long time to change shape.
+
+34
+00:02:18,853 --> 00:02:20,474
+Water is not stiff.
+
+35
+00:02:20,924 --> 00:02:25,148
+It flows toward the equator, where the outward push is strongest.
+
+36
+00:02:25,598 --> 00:02:31,956
+Sea levels around the middle of the planet start to climb, and coasts near the poles start to drain.
+
+37
+00:02:32,406 --> 00:02:35,072
+Cities on the equator are in trouble.
+
+38
+00:02:35,522 --> 00:02:37,890
+And here is the part people forget.
+
+39
+00:02:38,340 --> 00:02:39,748
+The air moves too.
+
+40
+00:02:40,198 --> 00:02:46,257
+The spin is what bends the winds into giant swirls, and a faster spin bends them harder.
+
+41
+00:02:46,707 --> 00:02:48,648
+But that's not the worst part.
+
+42
+00:02:51,098 --> 00:02:52,143
+Step two.
+
+43
+00:02:52,593 --> 00:02:53,980
+Twelve hour days.
+
+44
+00:02:54,430 --> 00:03:01,790
+The Sun now rises every twelve hours, so you get about six hours of daylight, and six hours of night.
+
+45
+00:03:02,240 --> 00:03:06,123
+At the equator you weigh about one percent less than today.
+
+46
+00:03:06,573 --> 00:03:11,415
+That doesn't sound like much, but the oceans feel it across the whole planet.
+
+47
+00:03:11,865 --> 00:03:17,327
+Water keeps pouring toward the middle, and a bulge of ocean wraps around the equator.
+
+48
+00:03:17,777 --> 00:03:19,035
+Now, look up.
+
+49
+00:03:19,485 --> 00:03:31,965
+Our weather and TV satellites sit in a special orbit, about thirty six thousand kilometres up, where one lap takes exactly one Earth day, so they hover over the same spot.
+
+50
+00:03:32,415 --> 00:03:35,231
+With a twelve hour day, they can't keep up.
+
+51
+00:03:35,681 --> 00:03:38,071
+The planet spins out from under them.
+
+52
+00:03:38,521 --> 00:03:47,715
+To hover again, a satellite would have to drop to about twenty thousand kilometres, which is where our GPS satellites already fly.
+
+53
+00:03:48,165 --> 00:03:50,683
+And remember, we are still speeding up.
+
+54
+00:03:53,133 --> 00:03:54,221
+Step three.
+
+55
+00:03:54,671 --> 00:03:56,100
+Six hour days.
+
+56
+00:03:56,550 --> 00:04:02,332
+Sunrise, sunset, sunrise, sunset, four times between breakfast and dinner.
+
+57
+00:04:02,782 --> 00:04:10,931
+At the equator, the outward push is now sixteen times stronger than today, and you weigh about five percent less than today.
+
+58
+00:04:11,381 --> 00:04:14,602
+The oceans have left the far north and far south.
+
+59
+00:04:15,052 --> 00:04:17,612
+Land appears where seafloor used to be.
+
+60
+00:04:18,062 --> 00:04:19,940
+The winds change shape too.
+
+61
+00:04:20,390 --> 00:04:21,712
+Look at Jupiter.
+
+62
+00:04:22,162 --> 00:04:28,349
+It spins once every ten hours, and its sky is split into many narrow stripes of wind.
+
+63
+00:04:28,799 --> 00:04:37,290
+Computer models of fast spinning planets suggest a faster Earth would also break into more, narrower wind belts.
+
+64
+00:04:37,740 --> 00:04:41,772
+Weather that used to drift slowly could now race between them.
+
+65
+00:04:42,222 --> 00:04:48,878
+And the solid rock itself starts to feel the strain, as the whole planet is pulled into a flatter shape.
+
+66
+00:04:49,328 --> 00:04:51,162
+But that's still not the end.
+
+67
+00:04:53,612 --> 00:04:54,743
+Step four.
+
+68
+00:04:55,193 --> 00:04:56,515
+Two hour days.
+
+69
+00:04:56,965 --> 00:05:00,357
+Now the Sun crosses the sky in about one hour.
+
+70
+00:05:00,807 --> 00:05:11,517
+At the equator, you are moving at around twenty thousand kilometres per hour, and the outward push is so strong that you weigh only about half of what you weigh today.
+
+71
+00:05:11,967 --> 00:05:13,929
+You could jump twice as high.
+
+72
+00:05:14,379 --> 00:05:15,894
+Buildings would be lighter.
+
+73
+00:05:16,344 --> 00:05:18,413
+But the planet is not happy.
+
+74
+00:05:18,863 --> 00:05:24,346
+The equator is being pulled outward with huge force, and the poles are being squashed.
+
+75
+00:05:24,796 --> 00:05:29,361
+The air at the equator would stretch higher, and at the poles it would be thinner.
+
+76
+00:05:29,811 --> 00:05:34,099
+This is now a very different world, and it is still getting faster.
+
+77
+00:05:36,549 --> 00:05:37,701
+Step five.
+
+78
+00:05:38,151 --> 00:05:39,474
+The breaking point.
+
+79
+00:05:39,924 --> 00:05:45,022
+At a day of about one hour and twenty four minutes, something amazing happens.
+
+80
+00:05:45,472 --> 00:05:50,699
+At the equator, you are moving at about twenty eight thousand kilometres per hour.
+
+81
+00:05:51,149 --> 00:05:54,733
+That is the speed the International Space Station flies at.
+
+82
+00:05:55,183 --> 00:05:59,962
+You are going so fast that you are in orbit, while standing on the ground.
+
+83
+00:06:00,412 --> 00:06:03,078
+Gravity and the outward push cancel out.
+
+84
+00:06:03,528 --> 00:06:04,830
+You weigh nothing.
+
+85
+00:06:05,280 --> 00:06:10,037
+Step off the ground, and you would simply drift up, and never come back down.
+
+86
+00:06:10,487 --> 00:06:16,268
+The air, the water, and loose rocks at the equator would start to lift away into space.
+
+87
+00:06:16,718 --> 00:06:22,222
+The exact moment would shift a little, because by now the Earth would be badly flattened.
+
+88
+00:06:22,672 --> 00:06:25,339
+But around here, spin beats gravity.
+
+89
+00:06:25,789 --> 00:06:30,056
+And if it kept going, the planet itself would start to come apart.
+
+90
+00:06:30,506 --> 00:06:32,234
+So, we've broken the Earth.
+
+91
+00:06:32,684 --> 00:06:34,326
+But here is the twist.
+
+92
+00:06:34,776 --> 00:06:37,720
+Earth's day really was much shorter, long ago.
+
+93
+00:06:40,171 --> 00:06:47,574
+About one point four billion years ago, a day on Earth lasted only about eighteen to nineteen hours.
+
+94
+00:06:48,024 --> 00:06:54,594
+A study published in 2018 worked this out from patterns locked in ancient rock layers.
+
+95
+00:06:55,044 --> 00:07:04,047
+Back then, the Moon was closer, and it has been slowly drifting away, by about four centimetres every year, while braking our spin.
+
+96
+00:07:04,497 --> 00:07:08,508
+So how did the day grow from nineteen hours to twenty four?
+
+97
+00:07:08,958 --> 00:07:11,411
+Version one is the simple story.
+
+98
+00:07:11,861 --> 00:07:18,112
+The Moon's pull slowed the Earth down steadily, a little bit every year, all the way to today.
+
+99
+00:07:18,562 --> 00:07:20,354
+Version two is stranger.
+
+100
+00:07:20,804 --> 00:07:35,417
+In 2023, two scientists, Ross Mitchell and Uwe Kirscher, looked at many ancient day length records and found that the day may have got stuck at about nineteen hours, for roughly a billion years.
+
+101
+00:07:35,867 --> 00:07:48,859
+Their idea is that the Sun was heating the atmosphere in a daily rhythm, pushing the spin the other way, and for a long time the two forces balanced, like a tug of war that nobody wins.
+
+102
+00:07:49,309 --> 00:07:58,248
+Another study the same year, from the University of Toronto, found a similar long pause at about nineteen and a half hours.
+
+103
+00:07:58,698 --> 00:08:05,716
+If they are right, it was a strangely calm stretch in Earth's history, sometimes called the boring billion.
+
+104
+00:08:06,166 --> 00:08:08,854
+But the old rock records are hard to read.
+
+105
+00:08:09,304 --> 00:08:10,947
+Which version is right?
+
+106
+00:08:11,397 --> 00:08:13,573
+Scientists are still working on it.
+
+107
+00:08:16,023 --> 00:08:17,900
+So here is what we learned.
+
+108
+00:08:18,350 --> 00:08:21,230
+Speed up the Earth, and the water moves first.
+
+109
+00:08:21,680 --> 00:08:24,070
+Then our satellites fall out of step.
+
+110
+00:08:24,520 --> 00:08:26,632
+Then the winds break into stripes.
+
+111
+00:08:27,082 --> 00:08:31,391
+And at about a ninety minute day, the equator lifts into space.
+
+112
+00:08:31,841 --> 00:08:35,062
+In real life, the Earth is going the other way.
+
+113
+00:08:35,512 --> 00:08:40,952
+Our days are slowly getting longer, and in the far future, they will be longer still.
+
+114
+00:08:41,402 --> 00:08:43,002
+Now it's your turn.
+
+115
+00:08:43,452 --> 00:08:48,636
+If you could choose, would you live on a twelve hour day, or a thirty six hour day?
+
+116
+00:08:49,086 --> 00:08:52,500
+Tell us in the comments, and we'll see which side wins.

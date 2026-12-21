@@ -12,6 +12,10 @@ on:
         type: choice
         options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD, YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
+      check_only:
+        description: 'Only show the video status (change nothing)'
+        type: boolean
+        default: false
       publish_at:
         description: 'Optional new publish time, UTC (e.g. 2026-12-17T10:00:00Z). Empty = stop publishing.'
         required: false
@@ -34,10 +38,10 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
-        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.publish_at }}"
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+        run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.check_only && 'check' || inputs.publish_at }}"
       - name: Fix titles
         if: inputs.fixes_file != ''
         env:
