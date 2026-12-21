@@ -49,7 +49,10 @@ copying any creator's script, art, characters, thumbnail image or title word-for
     title shapes "Falling Into X", "What If X Entered Our Solar System?", "Standing on X" ("What If a Black Hole Entered Our Solar System" 5.0M,
     "Falling Into Saturn" 3.9M, "Standing on the Most Terrifying Planets" 1.4M). Same as our "Journey Down" format: **Long 8–12 min**,
     "YOU" travel step by step, one clear title shape. Our weekly Friday 10 PM slot stays.
-  - Each video's research log line names which benchmark it follows. Re-check both channels with `vidiq_channel_videos` once a month (Sunday stats task).
+  - Each video's research log line names which benchmark it follows.
+  - **DAILY BENCHMARK CHECK (owner 21 Dec: "vidIQ rozana in do channels ka check up karega, us hisaab se batayega, baaqi kaam tum"):** every day, first
+    thing in Step 1: `vidiq_channel_videos` BOU (short) + Stargaze (long) → one row each in `channel-plan/BENCHMARK_CHECK.md` (newest upload, best of
+    30 days, what it tells us) → today's video uses it (topic angle, length, title shape, pace). The owner's report says in 1–2 lines what vidIQ showed and what we changed.
 - **Short task (daily check, GROWTH_STRATEGY 0b):** `vidiq_channel_videos` (UCaX29IYNyTNYiLIyiwRW2Ug, short) →
   mark last-7-day videos 🟢/🟡/🔴 vs our median → one row in `DAILY_CHECK.md` (date | subs | best | weakest | niche trend | decision).
 - **Viral reference (both, GROWTH_STRATEGY 0):** `vidiq_trending_videos` (format short/long, titleQuery = theme,

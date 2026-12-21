@@ -1,0 +1,14 @@
+# Benchmark channels: daily vidIQ check
+
+Owner, 21 Dec 2026: "vidIQ in do channels ka rozana check up karega, us hisaab se batayega, baaqi apna kaam tum karo ge."
+Every day, before the Short (Friday also before the Long): `vidiq_channel_videos` for both channels (videoFormat short / long,
+~5 credits each), write ONE row per channel here, then use it for today's video (topic angle, length, title shape, hook pace).
+We copy only the setup and what format is working, never their script, look, titles or characters.
+
+- Beyond the Observable Universe (Shorts): UCqHnD8wfGVayL3xwxeY9cpg
+- Stargaze (Longs): UCQvUwfWSuzKcGflbw5WUFCg
+
+| Date | Channel | Newest upload (date, length, views, vph) | Best of last 30 days | What it tells us | Used in our video |
+|---|---|---|---|---|---|
+| 2026-12-21 | BOU | 19 Dec "Earth isn't the strongest magnet…" 19 s, 137K, 2,532/h | 3 Dec "Earth protects us…" 22 s, 752K (breakout 3.1) | 15–26 s, magnetic field / "Earth's shield" and water topics win now; question or bold claim titles | setup written into SOP (Short 20–35 s) |
+| 2026-12-21 | Stargaze | 18 Dec "Traveling to our nearest galaxy" 12:15, 227K, 1,551/h | 20 Nov "Standing on the most terrifying planets" 12:13, 1.45M | 8–12 min POV journey, every 2 weeks on Friday; "Falling into / Standing on / What if X entered" titles | setup written into SOP (Long 8–12 min) |
