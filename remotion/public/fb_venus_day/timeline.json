@@ -1,0 +1,64 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "On Venus, one day is longer than one whole year.",
+    "start": 0.3,
+    "end": 3.052
+   }
+  ],
+  "dur": 3.902
+ },
+ {
+  "key": "spin",
+  "title": "Spin",
+  "start": 3.9019999999999997,
+  "sents": [
+   {
+    "text": "Venus spins so slowly that one full turn takes about two hundred and forty three Earth days.",
+    "start": 0.3,
+    "end": 6.06
+   }
+  ],
+  "dur": 6.91
+ },
+ {
+  "key": "orbit",
+  "title": "Orbit",
+  "start": 10.812,
+  "sents": [
+   {
+    "text": "But it circles the Sun in only about two hundred and twenty five days.",
+    "start": 0.3,
+    "end": 4.375
+   },
+   {
+    "text": "So its year ends before its day does.",
+    "start": 4.725,
+    "end": 6.73
+   }
+  ],
+  "dur": 7.58
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 18.392000000000003,
+  "sents": [
+   {
+    "text": "And Venus spins backwards.",
+    "start": 0.3,
+    "end": 1.751
+   },
+   {
+    "text": "If you could stand there, you would see the Sun rise in the west.",
+    "start": 2.101,
+    "end": 5.237
+   }
+  ],
+  "dur": 6.087
+ }
+]

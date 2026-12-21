@@ -8,6 +8,9 @@ import { DatePalm } from './videos/fb/DatePalm';
 import { Lightning } from './videos/fb/Lightning';
 import { Flamingo } from './videos/fb/Flamingo';
 import { Drip } from './videos/fb/Drip';
+import { VenusDay } from './videos/fb/VenusDay';
+import { Sloth } from './videos/fb/Sloth';
+import { Qanat } from './videos/fb/Qanat';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -35,6 +38,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_flamingo', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbDrip" component={Drip} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_drip', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbVenusDay" component={VenusDay} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_venus_day', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbSloth" component={Sloth} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_sloth', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbQanat" component={Qanat} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_qanat', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>

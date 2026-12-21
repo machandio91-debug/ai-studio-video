@@ -1,0 +1,59 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "A sloth moves so slowly that green algae can grow in its fur.",
+    "start": 0.3,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.67
+ },
+ {
+  "key": "fur",
+  "title": "Fur",
+  "start": 4.67,
+  "sents": [
+   {
+    "text": "Its fur even has grooves that hold water, so tiny plants and moths live right on its back.",
+    "start": 0.3,
+    "end": 5.527
+   }
+  ],
+  "dur": 6.377
+ },
+ {
+  "key": "trip",
+  "title": "Trip",
+  "start": 11.046666666666665,
+  "sents": [
+   {
+    "text": "About once a week, it climbs all the way down its tree, just to poop on the ground.",
+    "start": 0.3,
+    "end": 4.567
+   }
+  ],
+  "dur": 5.417
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 16.46333333333333,
+  "sents": [
+   {
+    "text": "That risky trip may feed the moths, and scientists think the moths help the algae grow.",
+    "start": 0.3,
+    "end": 4.908
+   },
+   {
+    "text": "A whole garden, on one slow animal.",
+    "start": 5.258,
+    "end": 7.477
+   }
+  ],
+  "dur": 8.327
+ }
+]

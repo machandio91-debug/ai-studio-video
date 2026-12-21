@@ -1,0 +1,64 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Long before pumps, desert farmers carried water from deep under the hills to their fields, with no machines at all.",
+    "start": 0.3,
+    "end": 6.764
+   }
+  ],
+  "dur": 7.614
+ },
+ {
+  "key": "tunnel",
+  "title": "Tunnel",
+  "start": 7.614,
+  "sents": [
+   {
+    "text": "They dug a long tunnel from a hidden water layer under the hills, sloping very gently down toward the fields.",
+    "start": 0.3,
+    "end": 6.295
+   }
+  ],
+  "dur": 7.145
+ },
+ {
+  "key": "shafts",
+  "title": "Shafts",
+  "start": 14.758666666666665,
+  "sents": [
+   {
+    "text": "Gravity does all the work.",
+    "start": 0.3,
+    "end": 1.751
+   },
+   {
+    "text": "A line of wells above the tunnel let diggers breathe and climb out.",
+    "start": 2.101,
+    "end": 5.706
+   }
+  ],
+  "dur": 6.556
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 21.314666666666668,
+  "sents": [
+   {
+    "text": "These are called qanats, or karez.",
+    "start": 0.3,
+    "end": 2.177
+   },
+   {
+    "text": "Some in Iran are around two and a half thousand years old, and they still water farms today.",
+    "start": 2.527,
+    "end": 7.434
+   }
+  ],
+  "dur": 8.284
+ }
+]
