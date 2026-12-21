@@ -117,6 +117,7 @@ Video ke baad is table mein nayi row zaroor add karo.
 | M4 | Gold ever mined: 22.5 m cube, ~4.5 pools, ~$27T, 27 g each | 🥇 Isometric sone ka cube "YOU" aur 7-story building ke saath bada hota hai, phir 5 Olympic pools bharte hain, phir sikke + $ counter, phir cube sikud kar 1.1 cm (sugar cube ke saath). Model (2i): "In My World, $1 Makes Your Bridge One Metre Longer" (1.8M views, 20.9K subs): money → physical build | Dark brown-gold glow, isometric 3D (pehla isometric) | Har insaan ka hissa sugar cube se chhota |
 | M5 | $1T on a football field ~6.9 ft deep; $1M stack, $1B cube, gold same size | 💵 Side cut-away: bills ka hara slab maidan par "YOU" ke saath barhta hai + ft ruler, phir ek stack, phir cube columns se bharta hai, phir top-view field 1,000 cubes se tile hota hai, phir cash vs gold same size. Hook 2j: "HOW DEEP?" A ankle / B over your head ✓ / C 100 ft. Model (2i): "Cutting the universe in half until the planck length" (1.4M views, 12.4K subs): har level ek scale step, counter hamesha chalta | Dark teal-green night stadium, side view (pehla cut-away) | Gold jitna size, gold ~27x qeemti |
 | M6 | Spend $1M/day: $1B 2.7 yrs, $1T 2,738 yrs, ~700 BC, pyramid ~$1.7T | 🗓️ Purple night: cash tank khaali hota hai (neeche se bills girte), flip-calendar DAY counter, phir 1,000x bara tank, phir timeline rewind (2026 → 713 BC), phir Great Pyramid marker. Hook 2j: "HOW LONG DOES $1 BILLION LAST?" A 1 month / B ~3 yrs ✓ / C 100 yrs. Model (2i): "Make your predictions below when I'll finish!" (1.2M views, 3.6K subs): viewer finish predict kare, progress counter end tak | Purple/pink night, tank + calendar + timeline (pehla timeline) | Pyramid se roz $1M = sirf $1.7T |
+| M7 | Penny doubled daily vs $1M: day 28 beats $1M, day 30 $5.37M, day 20 = 0.1%, day 50 $5.6T | 🪙 Teal/copper: $1M green vault bar vs copper penny bar race (dashed $1M line), zoom-out, 30-day grid (din 1–20 dhundle), phir ek penny coin jo screen bhar deta hai, end par A vs B choice board. Hook type: **guess A/B/C** (DAY 15 / DAY 28 ✓ / DAY 60) + choice board end. Sound 2j-b poora (duck). Model (2i): "1 Million or Penny That Doubles?" (5.2M views, 432K subs): frame 0 binary choice, milestone jumps tez hoti jaati | Teal/copper, bar race + grid (pehli bar race) | Day 20 par sirf 0.1% |
 
 **Naye formats ka bank (inhe use karo, phir upar wali table mein daal do):**
 - 🛗 **Elevator / lift:** camera upar uthta hai, floor counter, har floor par ek cheez (tallest wale ideas).
@@ -261,6 +262,7 @@ Har subah video banane se PEHLE (daily task step 1b), ~7 vidIQ credits/din (sirf
 Daily check log:
 | Date | Kal ki video views | Channel avg | Niche gate | Aaj ka model | Note |
 |---|---|---|---|---|---|
+| 21 Dec 2026 (Mon) | Gold PhIG_3yjL00 0 (20 Dec 17:00Z live, schedule 23 Dec tha); Wage HaYoKeWl0mA 0 (20 Dec 05:00Z live); Stack 7; Money seconds 12 | ~150 avg (19 Shorts), median ~7 | ✅ pass (sirf math: powers of 2, real log/brand nahi, visual naya: bar race + 30-day grid + growing coin; hook 2j guess A/B/C; sound 2j-b: sub-drop + ticks + riser + duck + hit/ding + end chime) | "1 Million or Penny That Doubles?" (Atlas Documentary, 5.2M, 432K subs) | Owner phir videos jaldi publish kar raha hai (Gold + Wage 20 Dec ko live). Money videos abhi 0–12 views (1–2 din), hook type ka faisla 2–3 din baad. Monday benchmark: 2 Shorts watched (Splashi, Atlas). vidIQ 30 credits, balance ~1,105 |
 | 20 Dec 2026 | Money seconds vK17xBMeAPs 11 (19 Dec 05:00Z live); Stack UwdRWdVPEKA 0 (19 Dec 17:00Z live, schedule 21 Dec tha); Race 7 | ~160 avg, median ~5 | ✅ pass (sirf math + ek tareekhi date, real log/brand nahi, visual naya: tank + calendar + timeline, hook 2j) | "Make your predictions below when I'll finish!" (1.2M, 3.6K subs) | Owner khud videos jaldi publish kar raha hai aur titles se #shorts/emoji hata rahe hain (Studio). Money videos abhi naye (<1 din). vidIQ 10 credits |
 | 19 Dec 2026 | Race eGcMvBPhoD0 4 (18 Dec 17:00Z par live, 19 Dec nahi); Ball drop 0 (18 Dec 10:00Z); Trees 11, Mountains 1, Planets 4 | ~170 avg (15 Shorts), median ~5; best Stars 1,204 / Fastest 1,199 | ✅ pass (Money at Scale, sirf math, BEP/NFL/WGC numbers, real log/brand nahi, visual naya: side cut-away, hook 2j) | "Cutting the universe in half until the planck length" (1.4M, 12.4K subs) | 🚨 lagatar <50 jaari (Planets 4, Mountains 1, Trees 11, Ball 0, Race 4). Race/Ball drop schedule se pehle live hue → 19 Dec khaali; owner ko bataya. vidIQ 10 credits |
 | 18 Dec 2026 | Trees 2 (17 Dec); Mountains 1, Planets 4 | ~200 avg, median ~13; best Stars 1,204 / Fastest 1,199 | ✅ pass (Money at Scale, sirf math, price "changes daily" likha, real log/brand nahi, numbers WGC/LBMA/UN, visual naya: isometric gold cube) | "In My World, $1 Makes Your Bridge One Metre Longer" (1.8M, 20.9K subs); backup "Big Numbers Explained" (4.1M) | 🚨 3 lagatar <50 (Planets 4, Mountains 1, Trees 2): rule trigger, owner ko bataya. Format 20 Dec se money par badal chuka hai. vidIQ 10 credits |
@@ -294,6 +296,10 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
   4. **Cut/repeat rule**: "Cut it in half. Keep one half. Repeat." jaisa ek game rule, har step par chop SFX (doubling/halving topics, M7 penny).
   5. **Tier escalation**: "Level 1 → 2 → 3" labels, har level par bara jump.
 - **Benchmark channels** (sirf format/hook dekhne ke liye, copy nahi): JoJo (money → physical build), Begofox (How Big Is a Trillion), Income Infinity (Big Numbers Explained), Tendies (scale cutting), PuzzleSims (extreme scale). Har Monday: in mein se 2 ke naye/popular Shorts (`vidiq_channel_videos`) + jo sab se tez chala us ka hook `vidiq_watch_shortform_content` se → is section mein naya hook/sound idea likho (~20 credits/hafta).
+- **21 Dec Monday check** (vidIQ outliers "penny doubled" + 2 Shorts watched, sirf format):
+  - "1 Million or Penny That Doubles?" (Atlas Documentary, 5.2M, 432K subs): frame 0 par **binary choice board** ($1,000,000 vs 1¢ x2), phir milestones par balance ki jumps **har 1–2 s** (week 1 → week 3 → day 28 → 29 → 30 → 40), tez hoti jaati hain. Naya hook idea: **6. Choice board** (A vs B frame 0, end par "COMMENT A OR B") — M7 mein end par lagaya.
+  - "How Many Days Can I Double a French Fry?" (Splashi, 6.8M, 171K subs): har step par bari "DAY X" title-card drop + whoosh/pop, upar progress pill (x/y), music frame 0 se, end cliffhanger. Sound idea: **har step par whoosh+pop on the beat** (M7 mein coin clink jo din ke saath pitch mein upar jaata hai).
+  - Nayi benchmark channels: **Atlas Documentary** (choice/money stories, 432K), **Splashi** (doubling challenges, 171K), **Business Tactic** (spend-per-day math, 45K, 1.2M views).
 - Apna check: har video ke 2–3 din baad views dekho; jis hook type ki video sab se achhi chale, agli videos mein wahi zyada use karo (Daily check log mein hook type likho).
 
 ## 3. Schedule
@@ -340,9 +346,13 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
 | M4 | 🥇 Duniya ka saara gold jo kabhi nikla: ek cube mein (22.5 m / 74 ft side, 7 manzila building jitna) + aaj ki keemat | ✅ Video bani (18 Dec subah), `tools/ss_gold.py` (25.5 s). Upload **23 Dec** 10 PM PKT: https://studio.youtube.com/video/PhIG_3yjL00/edit |
 | M5 | 💵 $1 trillion in $100 bills on a football field: ~6.9 ft deep (sar se upar), $1M = 43 in stack, $1B = 7.4 ft cube, gold jitna size | ✅ Video bani (19 Dec subah), `tools/ss_field.py` (25.5 s), pehli video naye guess hook ke saath. Upload **24 Dec** 10 PM PKT: https://studio.youtube.com/video/GSm_g9katpE/edit |
 | M6 | 🛍️ Roz $1 million kharch karo: $1 billion = ~2.7 saal, $1 trillion = ~2,738 saal (~700 BC se shuru), pyramid se aaj tak sirf ~$1.7T | ✅ Video bani (20 Dec subah), `tools/ss_spend.py` (25.5 s), guess hook. Upload **25 Dec** 10 PM PKT: https://studio.youtube.com/video/bdoq_VsbBnQ/edit |
-| M7 | 🪙 Penny double every day for 30 days vs $1 million today | Idea. 2^29 × $0.01 = $5,368,709.12 (day 30) |
+| M7 | 🪙 Penny double every day for 30 days vs $1 million today | ✅ Video bani (21 Dec subah), `tools/ss_penny.py` (25.5 s), guess hook + duck, AI disclosure ON. Upload **26 Dec** 10 PM PKT: https://studio.youtube.com/video/cqezhq7FGvo/edit |
 | M8 | 🧾 Price then vs now (CPI): $1 of 1970 aaj kitna? | Idea. BLS CPI calculator, saal likhna |
 | M9 | ⚖️ $1 million in pennies ka wazan: 100M × 2.5 g = 250 tonnes (~2 blue whales? verify) | Idea. US Mint 2.5 g |
+| M10 | 🗼 $1 million in pennies stacked: 100M × 1.52 mm = ~152 km (space line 100 km se upar?) | Idea (21 Dec Monday). US Mint penny thickness verify |
+| M11 | 🧳 $1 million in $100 bills: 10,000 notes × ~1 g = ~10 kg (ek bag); $1B = 10 tonnes | Idea (21 Dec). BEP note weight ~1 g |
+| M12 | 🪣 $1 million in quarters: 4M × 5.67 g = ~22.7 tonnes (kitne pickup trucks?) | Idea (21 Dec). US Mint quarter 5.67 g, truck payload verify |
+| M13 | 📈 1% more every day for a year: 1.01^365 = ~37.8x vs 1% less: 0.99^365 = ~0.03 (sirf math, invest framing NAHI) | Idea (21 Dec). Pure math |
 
 ### 4b. Purane comparison ideas (15 Dec se PAUSE, channel money par hai)
 
@@ -393,6 +403,8 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
 > **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
 
 ## 4b. Data sources
+
+**M7 Penny doubled (21 Dec):** day N = $0.01 × 2^(N−1) (sirf hisaab, Python se check). Day 20 $5,242.88; day 27 $671,088.64; day 28 $1,342,177.28 (pehli dafa $1M se upar); day 30 $5,368,709.12 (5.37x); day 40 $5,497,558,138.88 (~$5.5B); day 50 $5,629,499,534,213.12 (~$5.6T); day 20 / day 30 = 1/1024 ≈ 0.1%. Guess chips: day 15 = $163.84 (ghalat), day 60 (ghalat, bohat der).
 
 **M6 Spend $1M/day (20 Dec):** $1B/$1M = 1,000 din = 2.74 saal; $1T = 1,000,000 din = 2,737.9 saal (365.25 din) → 2026 − 2,738 = 712 → 713 BC (year 0 nahi), video mein "~700 BC". Great Pyramid ~2560 BC (Britannica) → 4,585 saal × 365.25 × $1M = ~$1.675T ("~$1.7T").
 
@@ -460,6 +472,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 21 Dec 2026 (subah auto, Monday) | M7 penny doubled vs $1M Short (`ss_penny.py`, 25.5 s, -14.1 LUFS, 3.8 MB): guess hook (DAY 15 / DAY 28 ✓ / DAY 60), 2j-b sound kit pehli dafa poora (duck reveal se pehle), end par A/B choice board → `ready/scalescope_penny`, scheduled **26 Dec** 10 PM PKT cqezhq7FGvo (verified, DONE, AI disclosure ON, API ne mana nahi kiya). Monday benchmark check + 4 naye ideas (M10–M13). Agla: M8 CPI (27 Dec). |
 | 20 Dec 2026 (owner) | Owner: hook/music viral channels jaisa, automation, niche ke aur channels bhi check karo, hook par zor. vidIQ: Tendies + PuzzleSims hooks (sound focus), Begofox + Zaylen popular (Zaylen niche se bahar, chhora); 30 credits. 2j-b SOUND + HOOK BANK + benchmark channels + weekly Monday check. `ss_hook.py`: sub-drop frame 1, ticks beat par, riser → reveal, `duck` (music chup reveal se pehle). Daily task mein laazmi. |
 | 20 Dec 2026 (subah auto) | M6 spend $1M/day Short (`ss_spend.py`, 25.5 s, -14.2 LUFS, 3.5 MB), guess hook → `ready/scalescope_spend`, scheduled **25 Dec** 10 PM PKT bdoq_VsbBnQ (verified, DONE). vidIQ: Money seconds + Stack 19 Dec ko hi live (owner ne jaldi publish kiye). Agla: M7 penny doubled 30 days (26 Dec). |
 | 20 Dec 2026 (owner, shaam) | Owner: upload ke waqt YouTube "altered or synthetic" ON karna laazmi. Ab se har `ready/scalescope_*/info.json` mein `"ai_disclosure": true`; 3b checklist aur daily task update. Pehle se scheduled videos (M4 gold, M5 field, M6 spend + baqi) owner Studio mein khud ON karega. |
