@@ -1,0 +1,36 @@
+# ScaleScope benchmark check (vidIQ, daily)
+
+Owner, 21 Dec 2026: "vidIQ se apni niche ka koi channel jo millions me views aur monetized ho aur kama raha ho, us ko dekh kar automation karni hai."
+
+We copy only the **format** (hook type, length, pacing, title pattern, ending) of what is working on these channels.
+Never their script, titles, look, music, voice, characters, real people or brands.
+
+## The two benchmark channels (chosen 21 Dec 2026, vidIQ data)
+
+| # | Channel | ID | Size | Est. earnings (vidIQ) | Why this one |
+|---|---|---|---|---|---|
+| 1 | **Mark Tilbury** (money Shorts) | UCxgAuX3XZROujMmGphN_scA | 9.59M subs, 2.80B views, Shorts ~20–30 s, 2–3 Shorts/week | ~$48K/month (highest in the money niche) | Biggest earning money-Shorts channel. Many hits are pure "money at scale" formats: "How Much Is 20 lbs of Coins Worth?" (508K in 2 days), "1990 VS 2026 McDonald's Prices" (20.6M), "GOLD BAR VS GOLD COIN" (719K), "Spending … Net Worth in 50 Seconds" (9.9M), "Cost vs Price: …" (19.9M). |
+| 2 | **An-Ki Scale** (scale comparisons) | UCO_oEFV2F7pDOQvoXzU7TTw | 278K subs, 98M views, faceless animated, Shorts 30–60 s | ~$565/month | Faceless, animated, "smallest → biggest" zoom/size comparisons: the same visual engine as ours (things growing at scale). Hits: "Largest vs Smallest Thing in the Universe" (5.1M), "HUGE NUMBERS BEYOND GOOGOL" (338K). |
+
+Backup format references (not checked daily): Business Tactic (UCtPlPcTSCIAhiHsvDCfblbg, 57M views, "How much money do you need to spend in a day to blow $10,000 in a year?" 1.78M), Atlas Documentary (penny vs $1M choice, 5.2M), Splashi (doubling, 6.8M).
+
+Dropped on 21 Dec: **Begofox** (now "Why …" science Shorts = the owner's other channel's niche), **Income Infinity** (MrBeast clips = real people / other people's footage).
+
+### What we never take from them
+- Mark Tilbury uses a face, real people (MrBeast, Elon Musk), brands (McDonald's, Nutella, Costco) and money advice. We take **none** of that.
+  Only the generic format: "X lbs of coins = how much?", "then vs now price", "every budget tier", "spend it in N seconds", "A vs B, which is worth more?".
+- An-Ki Scale uses franchise/anime characters. We take only the zoom-out / tier-escalation pacing, never characters.
+
+## Daily routine (part of the morning task, step 1c)
+1. `vidiq_channel_videos` for **both** channels, `videoFormat: "short"`, `popular: false` (newest uploads). 5 credits each = 10 credits/day.
+2. One row per channel in the log below: newest Short (date, length, views, vph), best of last 30 days, what it tells us.
+3. Pick the format to use today (only a generic, risk-free money format). Write it in the "Used in our video" column and in plan 2d.
+4. A new Short on either channel with very high vph and a generic money format → add an idea to plan 4a (our own numbers, our own look).
+5. If credits < 300: skip this step and tell the owner.
+
+## Log
+
+| Date | Channel | Newest Short (date, length, views, vph) | Best of last 30 days | What it tells us | Used in our video |
+|---|---|---|---|---|---|
+| 21 Dec 2026 | Mark Tilbury | "How Much Is 20 lbs of Coins Worth?" (19 Dec, 26 s, 508K, 3.7K vph) | "Cost vs Price: …chocolate" (17 Dec, 31 s, 2.9M, 16.8K vph); "Kid Tries To Scam The Wrong Guy" (27 Nov, 5.7M) | Weight/pile-of-money questions and price comparisons go big at 20–30 s. Title = a short question with a number. | Ideas M9 (penny weight) + M11/M12 (weight of $1M in bills / quarters) moved up; same "how much is X worth?" title pattern. |
+| 21 Dec 2026 | An-Ki Scale | "How Long Is a Day on Each Planet?" (25 Oct, 8 s, 212K) | "Largest vs Smallest Thing in the Universe" (24 Aug, 53 s, 5.1M) | Smallest → biggest tier escalation with a zoom-out keeps people watching to the end. Big-number ladders work ("HUGE NUMBERS BEYOND GOOGOL"). | Tier escalation + zoom-out for M10 (penny stack $1M height). |

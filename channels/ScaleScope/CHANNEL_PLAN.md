@@ -302,6 +302,15 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
   - Nayi benchmark channels: **Atlas Documentary** (choice/money stories, 432K), **Splashi** (doubling challenges, 171K), **Business Tactic** (spend-per-day math, 45K, 1.2M views).
 - Apna check: har video ke 2–3 din baad views dekho; jis hook type ki video sab se achhi chale, agli videos mein wahi zyada use karo (Daily check log mein hook type likho).
 
+## 2l. ROZ KA BENCHMARK CHECK (owner, 21 Dec 2026 raat): 2 monetized, millions-views money channels
+Owner: "vidIQ se apni niche ka koi channel jo millions me views aur monetized ho aur kama raha ho, us ko dekh kar automation karni hai" (explainerwithmr jaisa setup).
+Poori detail + roz ka log: **`channels/ScaleScope/BENCHMARK_CHECK.md`**.
+- **Mark Tilbury** (UCxgAuX3XZROujMmGphN_scA): 9.59M subs, 2.8B views, vidIQ est. ~$48K/month. Money Shorts 20–30 s ("How Much Is 20 lbs of Coins Worth?", "1990 VS 2026 … Prices", "GOLD BAR VS GOLD COIN").
+- **An-Ki Scale** (UCO_oEFV2F7pDOQvoXzU7TTw): 278K subs, 98M views, est. ~$565/month, faceless animated scale comparisons (zoom-out, smallest → biggest).
+- Roz subah (daily task step 1c): dono ke naye Shorts `vidiq_channel_videos` (10 credits) → BENCHMARK_CHECK.md mein ek row per channel → aaj ki video ka format wahan se (sirf generic format).
+- Unka chehra, real log (MrBeast, Elon), brands (McDonald's, Costco…), money advice, characters: KABHI nahi. Hamare apne numbers, apna look, apna music.
+- Begofox (ab "Why" science = doosra channel) aur Income Infinity (MrBeast clips) benchmark list se nikal diye. Monday wala 2j-b check chalta rahega (outliers + hook watch).
+
 ## 2k. ~~VOICEOVER: owner ki apni clone voice~~ ❌ CANCEL (owner, 21 Dec shaam: "voice chhor kar baaqi instruction")
 
 > Owner ne voice wala faisla wapas le liya: videos pehle ki tarah **bina voice** (music + SFX + text) banti rahengi; baaqi saari hidayat (hook, sound kit, AI disclosure ON, roz ka check) wahi. Neeche ka setup sirf record ke liye hai; owner dobara kahe tabhi use karna.
@@ -486,6 +495,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 21 Dec 2026 (owner, raat) | Owner: vidIQ se niche ke monetized, millions-views channel dekh kar automation. vidIQ (45 credits): **Mark Tilbury** (2.8B views, ~$48K/mo) + **An-Ki Scale** (98M, ~$565/mo) benchmark chune → `BENCHMARK_CHECK.md` + section 2l; daily task mein step 1c (roz dono channels, 10 credits). Begofox + Income Infinity list se bahar. |
 | 21 Dec 2026 (owner, shaam) | Owner: "voice chhor kar baaqi instruction" → voice CANCEL, videos bina voice jaise chal rahi hain; 2k sirf record. Daily task se voice hata di. |
 | 21 Dec 2026 (owner) | Owner: aage se videos owner ki clone voice mein, reference creators jaisa andaaz → SECTION 2k (Chatterbox MIT, sample repo se bahar kyunke repo public hai, creators ki awaaz copy nahi). Owner se 20–30 s sample manga. |
 | 21 Dec 2026 (subah auto, Monday) | M7 penny doubled vs $1M Short (`ss_penny.py`, 25.5 s, -14.1 LUFS, 3.8 MB): guess hook (DAY 15 / DAY 28 ✓ / DAY 60), 2j-b sound kit pehli dafa poora (duck reveal se pehle), end par A/B choice board → `ready/scalescope_penny`, scheduled **26 Dec** 10 PM PKT cqezhq7FGvo (verified, DONE, AI disclosure ON, API ne mana nahi kiya). Monday benchmark check + 4 naye ideas (M10–M13). Agla: M8 CPI (27 Dec). |
