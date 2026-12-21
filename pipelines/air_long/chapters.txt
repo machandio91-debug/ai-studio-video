@@ -1,13 +1,13 @@
 0:00 Cold open
-0:46 The rules
-1:36 Step 1: Exosphere
-2:16 Step 2: Thermosphere
-3:13 Step 3: Mesosphere
-4:03 Step 4: Stratosphere
-4:59 Step 5: Half the air
-5:51 Step 6: Everest at sea level
-6:39 Step 7: The Armstrong limit
-7:27 Step 8: The last of the air
-8:27 What comes back
-9:05 Version 1 vs 2
-9:57 Your pick
+0:47 The rules
+1:41 Step 1: Exosphere
+2:25 Step 2: Thermosphere
+3:26 Step 3: Mesosphere
+4:20 Step 4: Stratosphere
+5:20 Step 5: Half the air
+6:15 Step 6: Everest at sea level
+7:07 Step 7: The Armstrong limit
+7:59 Step 8: The last of the air
+9:02 What comes back
+9:45 Version 1 vs 2
+10:45 Your pick

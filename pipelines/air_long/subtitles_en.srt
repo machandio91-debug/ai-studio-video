@@ -1,671 +1,671 @@
 1
-00:00:00,600 --> 00:00:03,160
+00:00:00,600 --> 00:00:03,560
 You're on a beach, and the ocean is boiling.
 
 2
-00:00:04,410 --> 00:00:05,770
+00:00:04,621 --> 00:00:06,461
 At 25 degrees.
 
 3
-00:00:07,020 --> 00:00:08,120
+00:00:07,522 --> 00:00:08,762
 Nothing heated it.
 
 4
-00:00:09,370 --> 00:00:12,930
+00:00:09,822 --> 00:00:13,942
 The sky above you is black at noon, and there's no sound at all.
 
 5
-00:00:14,180 --> 00:00:16,534
+00:00:15,003 --> 00:00:17,043
 Someone took Earth's air away.
 
 6
-00:00:17,784 --> 00:00:18,784
+00:00:18,104 --> 00:00:19,584
 Not all at once.
 
 7
-00:00:20,034 --> 00:00:22,311
+00:00:20,645 --> 00:00:23,005
 Layer by layer, from the top down.
 
 8
-00:00:23,561 --> 00:00:26,900
+00:00:24,065 --> 00:00:28,465
 Today we do it in eight steps, and you stay here for every one of them.
 
 9
-00:00:28,150 --> 00:00:29,590
+00:00:29,526 --> 00:00:31,406
 Three things to watch for.
 
 10
-00:00:30,840 --> 00:00:33,399
+00:00:32,467 --> 00:00:35,427
 The step where every airplane on Earth has to land.
 
 11
-00:00:34,649 --> 00:00:37,299
+00:00:36,488 --> 00:00:39,008
 The step where your own spit starts to boil.
 
 12
-00:00:38,549 --> 00:00:41,029
+00:00:40,069 --> 00:00:42,669
 And what's left in the sky at the very end.
 
 13
-00:00:42,279 --> 00:00:44,279
+00:00:43,729 --> 00:00:45,889
 Because Earth doesn't stay empty.
 
 14
-00:00:46,279 --> 00:00:47,359
+00:00:47,889 --> 00:00:49,369
 Here are the rules.
 
 15
-00:00:48,609 --> 00:00:51,108
+00:00:50,430 --> 00:00:52,910
 Earth's air has layers, like an onion.
 
 16
-00:00:52,358 --> 00:00:54,598
+00:00:53,971 --> 00:00:56,011
 We peel them from the outside in.
 
 17
-00:00:55,848 --> 00:00:59,688
+00:00:57,071 --> 00:01:01,849
 You stand on this beach the whole time, and from step five on, you get a suit.
 
 18
-00:01:00,938 --> 00:01:02,818
+00:01:02,910 --> 00:01:05,470
 One idea explains everything today.
 
 19
-00:01:04,068 --> 00:01:07,788
+00:01:06,530 --> 00:01:11,290
 The air pressing on you right now is the weight of all the air above your head.
 
 20
-00:01:09,038 --> 00:01:12,487
+00:01:12,351 --> 00:01:16,471
 The air above one square meter of ground weighs about ten tonnes.
 
 21
-00:01:13,737 --> 00:01:16,537
+00:01:17,532 --> 00:01:20,892
 You never feel it, because it pushes from every side.
 
 22
-00:01:17,787 --> 00:01:21,747
+00:01:21,953 --> 00:01:26,073
 Take some of it away, and the rest spreads out again, but it weighs less.
 
 23
-00:01:22,997 --> 00:01:26,237
+00:01:27,133 --> 00:01:30,862
 So every step, we count one number: how much air is left.
 
 24
-00:01:27,487 --> 00:01:29,360
+00:01:31,923 --> 00:01:33,843
 Right now, a hundred percent.
 
 25
-00:01:30,610 --> 00:01:32,170
+00:01:34,903 --> 00:01:36,903
 Remember the number 25.
 
 26
-00:01:33,420 --> 00:01:34,910
+00:01:37,964 --> 00:01:39,724
 It comes back at the end.
 
 27
-00:01:36,910 --> 00:01:37,630
+00:01:41,725 --> 00:01:42,765
 Step one.
 
 28
-00:01:38,880 --> 00:01:41,080
+00:01:43,826 --> 00:01:46,186
 The exosphere, the very top layer.
 
 29
-00:01:42,330 --> 00:01:47,490
+00:01:47,247 --> 00:01:53,327
 It starts about seven hundred kilometers up and fades out thousands of kilometers into space.
 
 30
-00:01:48,740 --> 00:01:49,660
+00:01:54,387 --> 00:01:55,627
 We remove it.
 
 31
-00:01:50,910 --> 00:01:52,230
+00:01:56,688 --> 00:01:58,168
 And nothing happens.
 
 32
-00:01:53,480 --> 00:01:54,480
+00:01:59,229 --> 00:02:00,549
 Nothing at all.
 
 33
-00:01:55,730 --> 00:02:00,863
+00:02:01,610 --> 00:02:08,770
 This layer is so thin that a single atom can fly hundreds of kilometers without hitting another one.
 
 34
-00:02:02,113 --> 00:02:03,485
+00:02:09,830 --> 00:02:11,230
 It's barely air.
 
 35
-00:02:04,735 --> 00:02:07,135
+00:02:12,291 --> 00:02:15,251
 The GPS satellites up there don't care.
 
 36
-00:02:08,386 --> 00:02:11,546
+00:02:16,312 --> 00:02:20,272
 Air left: still a hundred percent, to many decimal places.
 
 37
-00:02:12,796 --> 00:02:14,939
+00:02:21,333 --> 00:02:24,533
 But the next layer is where the space station lives.
 
 38
-00:02:16,939 --> 00:02:17,878
+00:02:26,532 --> 00:02:27,532
 Step two.
 
 39
-00:02:19,128 --> 00:02:22,169
+00:02:28,593 --> 00:02:32,833
 The thermosphere, from about eighty-five to seven hundred kilometers.
 
 40
-00:02:23,419 --> 00:02:27,372
+00:02:33,894 --> 00:02:39,294
 The International Space Station flies through it, about four hundred kilometers up.
 
 41
-00:02:28,622 --> 00:02:31,702
+00:02:40,354 --> 00:02:43,813
 Strangely, this layer can be over a thousand degrees.
 
 42
-00:02:32,952 --> 00:02:35,531
+00:02:44,874 --> 00:02:47,914
 But it's so thin, it couldn't even warm your hand.
 
 43
-00:02:36,781 --> 00:02:41,181
+00:02:48,975 --> 00:02:54,415
 This thin air slowly drags the station down, so it needs a push every few months.
 
 44
-00:02:42,431 --> 00:02:43,711
+00:02:55,475 --> 00:02:57,275
 Now that drag is gone.
 
 45
-00:02:44,961 --> 00:02:46,441
+00:02:58,336 --> 00:03:00,216
 Good news for the astronauts.
 
 46
-00:02:47,691 --> 00:02:49,171
+00:03:01,277 --> 00:03:02,997
 Bad news for you tonight.
 
 47
-00:02:50,421 --> 00:02:52,461
+00:03:04,058 --> 00:03:06,378
 This is where the northern lights glow.
 
 48
-00:02:53,711 --> 00:02:56,651
+00:03:07,438 --> 00:03:10,238
 No air, no auroras, anywhere on Earth.
 
 49
-00:02:57,901 --> 00:03:01,461
+00:03:11,299 --> 00:03:14,859
 And this layer was soaking up the Sun's harshest X-rays.
 
 50
-00:03:02,711 --> 00:03:04,610
+00:03:15,920 --> 00:03:18,320
 Now the layer below has to take them.
 
 51
-00:03:05,860 --> 00:03:08,047
+00:03:19,381 --> 00:03:22,141
 Air left: ninety-nine point nine percent.
 
 52
-00:03:09,297 --> 00:03:11,166
+00:03:23,202 --> 00:03:24,802
 Still, you feel nothing.
 
 53
-00:03:13,166 --> 00:03:13,866
+00:03:26,802 --> 00:03:27,882
 Step three.
 
 54
-00:03:15,116 --> 00:03:18,876
+00:03:28,943 --> 00:03:32,823
 The mesosphere, from about fifty to eighty-five kilometers.
 
 55
-00:03:20,126 --> 00:03:23,957
+00:03:33,884 --> 00:03:38,484
 It's the coldest place in Earth's air, around minus ninety degrees.
 
 56
-00:03:25,207 --> 00:03:26,908
+00:03:39,544 --> 00:03:41,984
 And this is where shooting stars die.
 
 57
-00:03:28,158 --> 00:03:33,647
+00:03:43,045 --> 00:03:49,826
 Every day, tens of tons of space dust and pebbles hit our air, and most of them burn up right here.
 
 58
-00:03:34,897 --> 00:03:37,227
+00:03:50,887 --> 00:03:53,687
 Remove this layer, and they just fall deeper.
 
 59
-00:03:38,477 --> 00:03:41,140
+00:03:54,748 --> 00:03:57,948
 They burn up a little lower, in the next layer down.
 
 60
-00:03:42,390 --> 00:03:44,575
+00:03:59,009 --> 00:04:01,289
 You'd still see shooting stars tonight.
 
 61
-00:03:45,825 --> 00:03:47,545
+00:04:02,349 --> 00:04:03,989
 So, three layers gone.
 
 62
-00:03:48,795 --> 00:03:51,795
+00:04:05,050 --> 00:04:08,530
 Together they held less than a thousandth of all the air.
 
 63
-00:03:53,045 --> 00:03:54,405
+00:04:09,591 --> 00:04:11,031
 That's the surprise.
 
 64
-00:03:55,655 --> 00:03:58,855
+00:04:12,092 --> 00:04:16,372
 Almost all of the air is squeezed into the bottom few kilometers.
 
 65
-00:04:00,105 --> 00:04:01,395
+00:04:17,432 --> 00:04:19,192
 And that's where we go next.
 
 66
-00:04:03,395 --> 00:04:04,581
+00:04:21,192 --> 00:04:22,352
 Step four.
 
 67
-00:04:05,831 --> 00:04:09,042
+00:04:23,413 --> 00:04:26,973
 The stratosphere, from about twelve to fifty kilometers.
 
 68
-00:04:10,292 --> 00:04:11,612
+00:04:28,034 --> 00:04:29,314
 This one hurts.
 
 69
-00:04:12,862 --> 00:04:19,193
+00:04:30,374 --> 00:04:37,534
 It holds about ninety percent of all the ozone on Earth, the shield against the Sun's ultraviolet light.
 
 70
-00:04:20,443 --> 00:04:24,633
+00:04:38,595 --> 00:04:44,125
 Airliners cruise just under it, so now they're flying at the very top of the sky.
 
 71
-00:04:25,883 --> 00:04:26,803
+00:04:45,186 --> 00:04:46,426
 We remove it.
 
 72
-00:04:28,053 --> 00:04:30,299
+00:04:47,486 --> 00:04:49,486
 Air left: about eighty percent.
 
 73
-00:04:31,549 --> 00:04:35,069
+00:04:50,547 --> 00:04:55,227
 At your beach, breathing feels like a mountain town two kilometers up.
 
 74
-00:04:36,319 --> 00:04:38,508
+00:04:56,288 --> 00:04:59,128
 A bit harder on the stairs, nothing worse.
 
 75
-00:04:39,758 --> 00:04:41,139
+00:05:00,189 --> 00:05:01,829
 But the sunlight changes.
 
 76
-00:04:42,389 --> 00:04:47,359
+00:05:02,889 --> 00:05:08,286
 Scientists think a sunburn could start in minutes, and crops and plankton would be hit hard.
 
 77
-00:04:48,609 --> 00:04:49,889
+00:05:09,347 --> 00:05:10,707
 You put on a hat.
 
 78
-00:04:51,139 --> 00:04:52,393
+00:05:11,768 --> 00:05:13,528
 Then you notice the sky.
 
 79
-00:04:53,643 --> 00:04:54,824
+00:05:14,588 --> 00:05:16,108
 It's a little darker.
 
 80
-00:04:56,074 --> 00:04:57,434
+00:05:17,169 --> 00:05:19,089
 But that's not the worst part.
 
 81
-00:04:59,434 --> 00:05:00,721
+00:05:21,090 --> 00:05:22,170
 Step five.
 
 82
-00:05:01,971 --> 00:05:05,398
+00:05:23,231 --> 00:05:26,892
 Now we cut into the bottom layer, the one with all the weather.
 
 83
-00:05:06,648 --> 00:05:09,288
+00:05:27,953 --> 00:05:31,431
 We remove the top half of all the air left on Earth.
 
 84
-00:05:10,538 --> 00:05:12,152
+00:05:32,492 --> 00:05:34,292
 Air left: fifty percent.
 
 85
-00:05:13,401 --> 00:05:16,922
+00:05:35,353 --> 00:05:40,407
 Your beach now feels like Everest Base Camp, five and a half kilometers up.
 
 86
-00:05:18,172 --> 00:05:21,052
+00:05:41,468 --> 00:05:45,948
 Every person on Earth gets altitude sickness at the same time.
 
 87
-00:05:22,302 --> 00:05:25,160
+00:05:47,009 --> 00:05:49,209
 Headaches, fast breathing, no sleep.
 
 88
-00:05:26,410 --> 00:05:29,010
+00:05:50,270 --> 00:05:52,070
 And the weather changes too.
 
 89
-00:05:30,260 --> 00:05:34,180
+00:05:53,131 --> 00:05:57,971
 The high, wispy ice clouds are gone, and storms have less room to grow.
 
 90
-00:05:35,430 --> 00:05:39,030
+00:05:59,031 --> 00:06:03,631
 People who live high in the Andes or Tibet are in real danger now.
 
 91
-00:05:40,280 --> 00:05:42,640
+00:06:04,692 --> 00:06:07,372
 Their towns feel like the top of the world.
 
 92
-00:05:43,890 --> 00:05:46,058
+00:06:08,433 --> 00:06:10,993
 This is where you get your oxygen mask.
 
 93
-00:05:47,308 --> 00:05:49,228
+00:06:12,054 --> 00:06:14,214
 And then the airports go quiet.
 
 94
-00:05:51,228 --> 00:05:52,268
+00:06:16,213 --> 00:06:17,253
 Step six.
 
 95
-00:05:53,518 --> 00:05:55,277
+00:06:18,314 --> 00:06:19,954
 Air left: one third.
 
 96
-00:05:56,527 --> 00:06:00,146
+00:06:21,015 --> 00:06:25,495
 At sea level, the air is now as thin as the top of Mount Everest.
 
 97
-00:06:01,396 --> 00:06:03,829
+00:06:26,555 --> 00:06:28,861
 Climbers spend weeks getting used to this.
 
 98
-00:06:05,079 --> 00:06:06,879
+00:06:29,921 --> 00:06:31,561
 Most people never could.
 
 99
-00:06:08,129 --> 00:06:12,939
+00:06:32,622 --> 00:06:38,192
 Without extra oxygen, someone who isn't used to it could pass out in just a few minutes.
 
 100
-00:06:14,189 --> 00:06:17,381
+00:06:39,253 --> 00:06:44,173
 Water boils at about seventy degrees, so your tea is never really hot.
 
 101
-00:06:18,631 --> 00:06:20,491
+00:06:45,234 --> 00:06:46,754
 Fires burn weakly.
 
 102
-00:06:21,741 --> 00:06:23,391
+00:06:47,814 --> 00:06:50,094
 There's less oxygen to feed them.
 
 103
-00:06:24,641 --> 00:06:28,681
+00:06:51,155 --> 00:06:56,115
 Airliners can still fly, but they need long runways and lots of speed.
 
 104
-00:06:29,931 --> 00:06:31,916
+00:06:57,176 --> 00:06:59,616
 Pilots are bringing every plane down.
 
 105
-00:06:33,166 --> 00:06:34,166
+00:07:00,677 --> 00:07:01,837
 They have to.
 
 106
-00:06:35,416 --> 00:06:37,936
+00:07:02,898 --> 00:07:06,378
 Because the next step is the one where planes stop working.
 
 107
-00:06:39,936 --> 00:06:40,675
+00:07:08,378 --> 00:07:09,498
 Step seven.
 
 108
-00:06:41,925 --> 00:06:43,495
+00:07:10,559 --> 00:07:12,359
 Air left: six percent.
 
 109
-00:06:44,745 --> 00:06:46,145
+00:07:13,420 --> 00:07:14,980
 This number has a name.
 
 110
-00:06:47,395 --> 00:06:52,374
+00:07:16,040 --> 00:07:23,021
 The Armstrong limit, after Harry Armstrong, an air force doctor who studied it in the nineteen-forties.
 
 111
-00:06:53,624 --> 00:06:57,664
+00:07:24,082 --> 00:07:28,882
 With this little air pressing on you, water boils at thirty-seven degrees.
 
 112
-00:06:58,914 --> 00:07:00,434
+00:07:29,943 --> 00:07:31,743
 That's your body temperature.
 
 113
-00:07:01,684 --> 00:07:06,084
+00:07:32,804 --> 00:07:37,444
 Your spit, your tears, the wet surface of your lungs would start to boil.
 
 114
-00:07:07,334 --> 00:07:09,857
+00:07:38,505 --> 00:07:42,255
 That's why you're in a full pressure suit now, like an astronaut.
 
 115
-00:07:11,107 --> 00:07:14,926
+00:07:43,315 --> 00:07:47,075
 Wings can't grip air this thin, so no plane can fly.
 
 116
-00:07:16,176 --> 00:07:17,496
+00:07:48,136 --> 00:07:49,496
 No birds either.
 
 117
-00:07:18,746 --> 00:07:21,687
+00:07:50,557 --> 00:07:54,237
 The sky above you is a deep navy blue, almost black.
 
 118
-00:07:22,937 --> 00:07:25,577
+00:07:55,298 --> 00:07:58,538
 And something strange is happening at the water's edge.
 
 119
-00:07:27,576 --> 00:07:28,536
+00:08:00,538 --> 00:08:01,223
 Step eight.
 
 120
-00:07:29,786 --> 00:07:31,706
+00:08:02,284 --> 00:08:04,644
 Only three percent of the air is left.
 
 121
-00:07:32,956 --> 00:07:34,068
+00:08:05,705 --> 00:08:07,425
 Remember 25?
 
 122
-00:07:35,318 --> 00:07:38,453
+00:08:08,486 --> 00:08:12,406
 Water at 25 degrees boils when the air gets this thin.
 
 123
-00:07:39,703 --> 00:07:42,562
+00:08:13,466 --> 00:08:15,386
 So the sea starts to boil.
 
 124
-00:07:43,812 --> 00:07:45,881
+00:08:16,447 --> 00:08:18,167
 Right at beach temperature.
 
 125
-00:07:47,131 --> 00:07:50,525
+00:08:19,228 --> 00:08:22,508
 Bubbles everywhere, and steam pouring off the waves.
 
 126
-00:07:51,775 --> 00:07:52,735
+00:08:23,569 --> 00:08:25,049
 And here's the twist.
 
 127
-00:07:53,985 --> 00:07:58,745
+00:08:26,110 --> 00:08:32,629
 Boiling steals heat, so the water at the top gets colder and colder, until it starts to freeze.
 
 128
-00:07:59,995 --> 00:08:01,795
+00:08:33,690 --> 00:08:36,010
 Boiling and freezing at the same time.
 
 129
-00:08:03,045 --> 00:08:05,175
+00:08:37,071 --> 00:08:39,511
 Then we remove the very last of the air.
 
 130
-00:08:06,425 --> 00:08:07,435
+00:08:40,572 --> 00:08:41,892
 Zero percent.
 
 131
-00:08:08,685 --> 00:08:10,207
+00:08:42,952 --> 00:08:44,832
 The sky is black at noon.
 
 132
-00:08:11,457 --> 00:08:13,755
+00:08:45,893 --> 00:08:48,369
 You can see stars next to the Sun.
 
 133
-00:08:15,005 --> 00:08:16,325
+00:08:49,430 --> 00:08:51,070
 And there's no sound.
 
 134
-00:08:17,575 --> 00:08:19,455
+00:08:52,130 --> 00:08:54,370
 Waves crash in total silence.
 
 135
-00:08:20,705 --> 00:08:22,625
+00:08:55,431 --> 00:08:58,351
 Your suit radio is the only voice left.
 
 136
-00:08:23,875 --> 00:08:25,719
+00:08:59,412 --> 00:09:01,572
 This is the Moon, with an ocean.
 
 137
-00:08:27,719 --> 00:08:29,417
+00:09:03,572 --> 00:09:05,532
 But Earth doesn't stay empty.
 
 138
-00:08:30,667 --> 00:08:32,387
+00:09:06,593 --> 00:09:08,273
 The oceans keep steaming.
 
 139
-00:08:33,637 --> 00:08:36,727
+00:09:09,334 --> 00:09:12,774
 Water vapor rises and builds a new, thin sky.
 
 140
-00:08:37,977 --> 00:08:42,548
+00:09:13,834 --> 00:09:20,461
 It stops when the steam's own pressure is reached, roughly the same thin air as the surface of Mars.
 
 141
-00:08:43,798 --> 00:08:45,878
+00:09:21,522 --> 00:09:24,162
 So Earth ends up with an atmosphere again.
 
 142
-00:08:47,128 --> 00:08:49,659
+00:09:25,223 --> 00:09:27,623
 Made of steam, as thin as Mars.
 
 143
-00:08:50,909 --> 00:08:54,229
+00:09:28,684 --> 00:09:32,844
 And without the old air, there's almost no blanket to hold heat.
 
 144
-00:08:55,479 --> 00:08:59,599
+00:09:33,904 --> 00:09:39,304
 On average, Earth could drop from about fifteen degrees to around minus eighteen.
 
 145
-00:09:00,849 --> 00:09:03,898
+00:09:40,364 --> 00:09:44,004
 The sea would freeze over, with steam leaking through the cracks.
 
 146
-00:09:05,898 --> 00:09:07,418
+00:09:46,004 --> 00:09:48,204
 So could this ever really happen?
 
 147
-00:09:08,668 --> 00:09:09,590
+00:09:49,265 --> 00:09:50,425
 Version one.
 
 148
-00:09:10,840 --> 00:09:12,947
+00:09:51,486 --> 00:09:53,606
 For years, the idea was simple.
 
 149
-00:09:14,197 --> 00:09:16,957
+00:09:54,666 --> 00:09:57,866
 A planet needs a magnetic field to keep its air.
 
 150
-00:09:18,207 --> 00:09:25,546
+00:09:58,927 --> 00:10:09,069
 Mars lost its field long ago, and NASA's MAVEN spacecraft measured the Sun's wind still stripping Mars today, about a hundred grams every second.
 
 151
-00:09:26,796 --> 00:09:31,396
+00:10:10,130 --> 00:10:16,490
 But Venus has almost no magnetic field, and its air is about ninety times thicker than ours.
 
 152
-00:09:32,646 --> 00:09:33,566
+00:10:17,551 --> 00:10:18,671
 Version two.
 
 153
-00:09:34,816 --> 00:09:41,479
+00:10:19,732 --> 00:10:27,652
 In 2018, a team led by Herbert Gunell showed a magnetic field doesn't always protect a planet's air.
 
 154
-00:09:42,729 --> 00:09:46,449
+00:10:28,713 --> 00:10:33,990
 And Earth is leaking right now, about three kilograms of hydrogen every second.
 
 155
-00:09:47,699 --> 00:09:52,139
+00:10:35,050 --> 00:10:41,130
 That sounds bad, but our air is so heavy that at this rate, it would outlast the Sun itself.
 
 156
-00:09:53,389 --> 00:09:55,309
+00:10:42,191 --> 00:10:44,231
 Earth's air isn't going anywhere.
 
 157
-00:09:57,310 --> 00:09:58,652
+00:10:46,231 --> 00:10:47,551
 So, eight steps.
 
 158
-00:09:59,902 --> 00:10:02,123
+00:10:48,612 --> 00:10:51,172
 The top three layers, and you feel nothing.
 
 159
-00:10:03,373 --> 00:10:05,333
+00:10:52,233 --> 00:10:54,393
 The stratosphere takes your ozone.
 
 160
-00:10:06,583 --> 00:10:09,703
+00:10:55,453 --> 00:10:58,853
 Half the air, and everyone gets altitude sickness.
 
 161
-00:10:10,953 --> 00:10:12,523
+00:10:59,914 --> 00:11:01,554
 Everest at sea level.
 
 162
-00:10:13,773 --> 00:10:17,774
+00:11:02,615 --> 00:11:06,975
 The Armstrong limit, where your spit boils and planes fall silent.
 
 163
-00:10:19,024 --> 00:10:23,350
+00:11:08,036 --> 00:11:13,996
 And a beach where the ocean boils and freezes at 25 degrees, under a black sky.
 
 164
-00:10:24,600 --> 00:10:25,859
+00:11:15,056 --> 00:11:16,336
 Now your pick.
 
 165
-00:10:27,109 --> 00:10:29,972
+00:11:17,397 --> 00:11:20,717
 If you had to live through one step, which would it be?
 
 166
-00:10:31,222 --> 00:10:34,142
+00:11:21,778 --> 00:11:24,898
 A: step four, no ozone, sunburn in minutes.
 
 167
-00:10:35,392 --> 00:10:39,365
+00:11:25,959 --> 00:11:30,559
 Or B: step six, Everest at sea level, with an oxygen mask.
 
 168
-00:10:40,615 --> 00:10:41,855
+00:11:31,620 --> 00:11:33,100
 Tell me in the comments.
