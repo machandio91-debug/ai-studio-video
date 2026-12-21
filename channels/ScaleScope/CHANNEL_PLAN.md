@@ -302,7 +302,10 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
   - Nayi benchmark channels: **Atlas Documentary** (choice/money stories, 432K), **Splashi** (doubling challenges, 171K), **Business Tactic** (spend-per-day math, 45K, 1.2M views).
 - Apna check: har video ke 2–3 din baad views dekho; jis hook type ki video sab se achhi chale, agli videos mein wahi zyada use karo (Daily check log mein hook type likho).
 
-## 2k. VOICEOVER: owner ki apni clone voice (owner, 21 Dec 2026)
+## 2k. ~~VOICEOVER: owner ki apni clone voice~~ ❌ CANCEL (owner, 21 Dec shaam: "voice chhor kar baaqi instruction")
+
+> Owner ne voice wala faisla wapas le liya: videos pehle ki tarah **bina voice** (music + SFX + text) banti rahengi; baaqi saari hidayat (hook, sound kit, AI disclosure ON, roz ka check) wahi. Neeche ka setup sirf record ke liye hai; owner dobara kahe tabhi use karna.
+
 
 Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jaise reference creators bolte hain."
 - **Awaaz sirf owner ki** (unki ijazat se clone). Kisi creator ki awaaz clone KABHI nahi (impersonation, YouTube policy). Reference creators se sirf **andaaz**: raftaar, energy, chhote jumle, number par zor, pauses.
@@ -483,6 +486,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 21 Dec 2026 (owner, shaam) | Owner: "voice chhor kar baaqi instruction" → voice CANCEL, videos bina voice jaise chal rahi hain; 2k sirf record. Daily task se voice hata di. |
 | 21 Dec 2026 (owner) | Owner: aage se videos owner ki clone voice mein, reference creators jaisa andaaz → SECTION 2k (Chatterbox MIT, sample repo se bahar kyunke repo public hai, creators ki awaaz copy nahi). Owner se 20–30 s sample manga. |
 | 21 Dec 2026 (subah auto, Monday) | M7 penny doubled vs $1M Short (`ss_penny.py`, 25.5 s, -14.1 LUFS, 3.8 MB): guess hook (DAY 15 / DAY 28 ✓ / DAY 60), 2j-b sound kit pehli dafa poora (duck reveal se pehle), end par A/B choice board → `ready/scalescope_penny`, scheduled **26 Dec** 10 PM PKT cqezhq7FGvo (verified, DONE, AI disclosure ON, API ne mana nahi kiya). Monday benchmark check + 4 naye ideas (M10–M13). Agla: M8 CPI (27 Dec). |
 | 20 Dec 2026 (owner) | Owner: hook/music viral channels jaisa, automation, niche ke aur channels bhi check karo, hook par zor. vidIQ: Tendies + PuzzleSims hooks (sound focus), Begofox + Zaylen popular (Zaylen niche se bahar, chhora); 30 credits. 2j-b SOUND + HOOK BANK + benchmark channels + weekly Monday check. `ss_hook.py`: sub-drop frame 1, ticks beat par, riser → reveal, `duck` (music chup reveal se pehle). Daily task mein laazmi. |
