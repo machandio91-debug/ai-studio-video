@@ -304,6 +304,25 @@ def rules_tests():
     check('different topic passes', cr.repeat_problems('What If the Moon Came 20x Closer?', 'x', '2026-12-17', rows) == [])
     check('3rd upload on one day caught', any('a day' in p for p in cr.repeat_problems('Why Do Cats Purr?', 'x', '2026-12-16', rows)))
     check('shorts tag on a long video caught', cr.tag_problems(['farming', 'shorts'], is_short=False) != [])
+    wi = [('2026-12-18', 'What If the Moon Came 20x Closer?'), ('2026-12-17', 'What If Earth Shrank 1% Every Day?'),
+          ('2026-12-16', 'What If a Black Hole Came for Earth?')]
+    check('same title opening 3 of 5 times blocked', cr.shape_problems('What If You Fell Into Uranus?', 'explainerwithmr', wi) != [])
+    check('a different opening passes', cr.shape_problems('Why Do Astronauts Grow Taller in Space?', 'explainerwithmr', wi) == [])
+    check('ScaleScope flat statement blocked', cr.shape_problems('A Tree 75 Ft Taller Than the Statue of Liberty', 'scalescope', []) != [])
+    check('ScaleScope battle title passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', []) == [])
+    check('clock emoji caught', cr.title_problems('What If Gravity Doubled? ⏱') != [])
+    import title_audit as ta
+    old_rows = ta.rows
+    ta.rows = lambda k: {'scalescope': [('2026-12-18', 'A Cat Beats a Human 🐈 #shorts', 'a1', 'public'),
+                                        ('2026-12-18', 'Gold Fits in One Cube', 'a2', 'scheduled 22 Dec 10:00 PM PKT'),
+                                        ('2026-11-01', 'Old 🐍', 'a3', 'public'),
+                                        ('2026-12-18', "You Won't Believe This", 'a4', 'private')]}.get(k, [])
+    try:
+        fx, rep = ta.audit(today=__import__('datetime').date(2026, 12, 19))
+    finally:
+        ta.rows = old_rows
+    check('title audit: emoji title auto-fixed, old + private skipped', [f['id'] for f in fx] == ['a1'])
+    check('title audit: flat scheduled ScaleScope title reported', len(rep) == 1 and 'a2' in rep[0])
     check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
 
 
@@ -323,6 +342,30 @@ def facebook_tests():
         ok = True
     check('facebook: schedule time in the past refused', ok)
     check('facebook: normal description ok', fb.description_problems('Candle from jar wax. #diy #candle') == [])
+    # stats with a fake Graph API (no network)
+    def fake(method, url, params=None, data=None, headers=None):
+        if url.endswith('/video_reels'):
+            return {'data': [{'id': '9', 'description': 'Why is the sky dark?\nSources...', 'created_time': '2026-12-19T14:00:00+0000',
+                              'permalink_url': '/reel/9/', 'length': 29.97, 'likes': {'summary': {'total_count': 4}},
+                              'comments': {'summary': {'total_count': 1}}}]}
+        if url.endswith('/video_insights'):
+            m = params['metric']
+            if m == 'blue_reels_play_count':
+                raise fb.FacebookError('HTTP 400: (#100) The value must be a valid insights metric')
+            vals = {'fb_reels_total_plays': 120, 'post_video_avg_time_watched': 12400}
+            return {'data': [{'name': m, 'values': [{'value': vals[m]}]}]} if m in vals else {'data': []}
+        return {'name': 'Science Wonders ', 'followers_count': 3, 'fan_count': 2, 'link': 'https://fb/p'}
+    real, fb._call = fb._call, fake
+    try:
+        r = fb.page_stats('1', {'id': '5', 'token': 't'})
+        md = fb.stats_markdown([r, {'key': '2', 'error': 'HTTP 400: bad'}], today='2026-12-20')
+    finally:
+        fb._call = real
+    check('facebook stats: reel plays, avg watch, likes read',
+          r['reels'][0]['plays'] == 120 and r['reels'][0]['avg_watch_s'] == 12.4 and r['reels'][0]['likes'] == 4
+          and r['reels'][0]['link'] == 'https://www.facebook.com/reel/9/')
+    check('facebook stats: markdown has page + reel row + error',
+          'Science Wonders (Page 1)' in md and '| 120 |' in md and 'Could not read this Page' in md)
 
 
 if __name__ == '__main__':

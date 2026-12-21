@@ -1,26 +1,51 @@
 name: YouTube - stop or re-time a scheduled video (keeps it private until then)
+# Also: fix titles of videos already on YouTube from a JSON list (fixes_file), e.g. research/title_fixes.json.
 on:
   workflow_dispatch:
     inputs:
       video_id:
-        description: 'YouTube video id (the part after /video/)'
-        required: true
+        description: 'YouTube video id (the part after /video/). Not needed with fixes_file'
+        required: false
+        default: ''
       token_secret:
-        description: 'Which channel'
+        description: 'Which channel (for video_id)'
         type: choice
-        options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD]
+        options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD, YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
       publish_at:
         description: 'Optional new publish time, UTC (e.g. 2026-12-17T10:00:00Z). Empty = stop publishing.'
         required: false
         default: ''
+      fixes_file:
+        description: 'Fix titles instead: JSON list in the repo (studio_agent/retitle.py)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'fixes_file only: show the changes, change nothing'
+        type: boolean
+        default: true
 jobs:
   unschedule:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - env:
+      - name: Stop or re-time one video
+        if: inputs.fixes_file == ''
+        env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
         run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.publish_at }}"
+      - name: Fix titles
+        if: inputs.fixes_file != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          FIXES: ${{ inputs.fixes_file }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/retitle.py "$FIXES" $DRY

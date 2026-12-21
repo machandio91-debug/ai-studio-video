@@ -1,14 +1,17 @@
 {
   "1": {
     "name": "Science Wonders",
-    "link": "https://www.facebook.com/1434080956460712"
+    "link": "https://www.facebook.com/1434080956460712",
+    "voice_clone": "mr"
   },
   "2": {
     "name": "Nature & Wildlife World",
-    "link": "https://www.facebook.com/1398802116655644"
+    "link": "https://www.facebook.com/1398802116655644",
+    "voice_clone": "mr"
   },
   "3": {
     "name": "Desert Crops World ",
-    "link": "https://www.facebook.com/1477202688800029"
+    "link": "https://www.facebook.com/1477202688800029",
+    "voice_clone": "mr"
   }
 }

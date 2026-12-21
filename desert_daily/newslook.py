@@ -186,6 +186,16 @@ def short_frame(out, W=1080, H=1920, tag=DESK):
     im.save(out)
 
 
+def short_hook(text, out, W=1080, H=1920):
+    """v3 hook: huge yellow words at the top with a thick black outline (no band), like viral story Shorts."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    plain = text.upper().replace('*', '')
+    f = fit(d, plain, ANTON, 200, W - 100)
+    w, h, top = tw(d, plain, f)
+    d.text(((W - w) / 2, 300 - top), plain, font=f, fill=(255, 214, 0), stroke_width=14, stroke_fill=(0, 0, 0))
+    im.save(out)
+
+
 def short_headline(text, out, W=1080, H=1920):
     """On-screen line for a Short: navy band with white caps (key words *in stars* go yellow)."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)

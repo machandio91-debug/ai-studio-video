@@ -20,6 +20,22 @@ style, short and clear, with exact steps (they mostly use a phone).
   `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
   per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
   `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
+- **Owner's voice on @explainerwithmr (owner, 20 Dec 2026): every @explainerwithmr video (Short AND long, any chat, any style)
+  is narrated in the OWNER'S OWN cloned voice, not Kokoro.** Everything else (style, format, schedule) stays as it is.
+  In every tts.py use `narrator.speak(CHANNEL, sentences)` (`studio_agent/narrator.py`): it gives the cloned voice where
+  `channels.json` has `"voice_clone"` (only explainerwithmr for now) and the channel's Kokoro voice everywhere else.
+  **Facebook Pages too (owner, 21 Dec 2026): all 3 FB Pages' Reels use the same cloned voice** (`facebook_pages.json`
+  `"voice_clone"`, `reels/tts.py` with `PAGE` in script.py; narrator name `fb1`..`fb3`). Same setup, same "never Kokoro" rule.
+  Reel description gets "Narration: the creator's own voice, AI-cloned." and `"ai_disclosure": true` (AI info ON).
+  One-time setup per new chat (~5 min): download the owner's private recording from Google Drive with the Drive connector
+  (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then
+  `python studio_agent/narrator.py setup <file.mp3>`. If it can't be set up, STOP and tell the owner; never fall back to Kokoro.
+  **The repo is public: never commit, upload or share the recording, `~/.cache/voice_clone/` or any voice embedding.**
+  **Delivery style (same voice), chosen by Claude for every video:** `narrator.speak(..., style=, fmt=)`:
+  `hook` (fast, energetic), `calm` (teaching), `suspense` (slow, dramatic). Match the delivery of the vidIQ winner studied in
+  roadmap step 4 (never its voice); unsure = `hook` for Shorts, `calm` for longs. Write the style in the research log line.
+  Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
+  by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
 - **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
   1. Topic: check the channel's last 14 days (`research/stats/<channel>.md`) so it is new for this channel; check it fits the channel's niche.
   2. Script: written for this one video, facts checked, sources listed; no copy-paste lines from earlier videos.
@@ -28,6 +44,31 @@ style, short and clear, with exact steps (they mostly use a phone).
   4. Description: what this video is about in 2 lines, sources, AI note, max 3 hashtags at the end. Not a template pasted for every video.
   5. Video: watch the stills / a preview yourself before upload (wrong text, broken frames, bad audio = fix first).
   6. Fewer, better videos: if a video is not good enough, do not upload it. Never batch-make several videos on one template in one go.
+
+## YouTube algorithm fixes (owner, 19 Dec 2026): apply to EVERY new video, in every chat
+From the channel review (`research/stats/*.md`): Shorts get the views, long videos and look-alike titles do not.
+- **Check every title first:** `python studio_agent/content_rules.py "<title>" <channel> [--long]` must say OK.
+  It now BLOCKS: emoji (also ⏱ ⏳), `#` in titles, clickbait, the same topic as a Short or long in the last 14 days,
+  the same opening as 3 of the last 5 titles ("What If..." every day), and ScaleScope titles that are not a question or "X vs Y".
+- **@explainerwithmr:** Shorts are the engine. Long video max 1 a week, on a topic with NO Short in the last 14 days
+  (no Black Hole Short + Black Hole long). Mix title openings: Why / How / a number / "X vs Y" / What If.
+- **@ScaleScopeShort:** one series, "X vs Y: who wins?" scale battles (animals, space, buildings, money). Title = question or "vs", ≤50 characters.
+- **Desert Crops World:** 1 Short every 2 days, question title, real process (see roadmap). Views fell to ~0 since 3 Dec: fewer, better Shorts.
+- **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
+  "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
+
+## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
+| When (PKT) | Job | What it does + which rules it applies |
+|---|---|---|
+| Every day ~7:47 AM | **Facebook Pages** workflow (`stats`) | Page + Reel numbers → `research/stats/facebook.md` |
+| Every day 8:39 AM | **"Daily Facebook Reels"** scheduled task (Claude session) | 1 new Reel per Page (owner's cloned voice, new topic from `reels/LOG.md`, facts checked, stills checked) → scheduled 7 PM. Branch `fb-reels-videos`. Don't make a second one in another chat |
+| Odd dates ~8:13 AM | **Desert Daily Short** | `content_rules.check` (full rules) before upload, else it stops |
+| Every day ~8:17 PM | **Channel Stats** + **title check** | stats → `research/stats/<channel>.md`; `title_audit.py` removes emoji / #hashtags from titles by itself and lists titles that need a hand-written fix in `research/stats/title_audit.md` |
+| Every upload | **Upload Ready Video** / Studio Agent | `content_rules.check` blocks a title or upload that breaks the rules |
+- **Start of every YouTube chat:** read `research/stats/title_audit.md`; if it lists titles, write new ones (for the viewer), add them to
+  `research/title_fixes.json` and run the "YouTube - stop or re-time" workflow with `fixes_file` (dry run first).
+- **YouTube tokens** need the scopes `youtube.upload youtube.readonly youtube.force-ssl` (force-ssl = edit titles). New tokens on
+  19 Dec 2026 for all 3 channels. If a job says `invalid_grant`, the user makes a new token (`studio_agent/README.md` step 4B).
 
 ## Map of the repo
 | Path | What it is |
@@ -46,7 +87,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
 | `studio_agent/channel_stats.py` + `.github/workflows/channel-stats.yml` | Free daily stats for every channel (YouTube Data API, existing tokens): views/hour and "vs usual" per video → `research/stats/<channel>.md` |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
-| `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
+| `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 

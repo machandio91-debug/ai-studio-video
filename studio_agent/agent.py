@@ -189,12 +189,12 @@ def clean_title(t):
     return t[:95]
 
 
-def quality_check(p, ch):
+def quality_check(p, ch, key=None):
     """Fix what can be fixed, return (ok, notes)."""
     notes = []
     options = [clean_title(x) for x in (p.get('youtube_title_options') or []) + [p.get('title', '')] if x]
     good = [t for t in options if len(t) <= 70 and not any(b in t.lower() for b in BANNED_TITLE)
-            and not content_rules.title_problems(t)]
+            and not (content_rules.check(t, key, (), is_short(ch)) if key else content_rules.title_problems(t))]
     if not good:
         return False, ['no honest title under 70 characters']
     p['title'] = good[0]
@@ -345,7 +345,7 @@ def run_one(cfg, a, key, today):
         topic, src = choose_topic(key, ch, cfg, a.llm, a.model, a.topic)
         log(f'topic ({src}): {topic}')
         p = write_script(topic, ch, a.llm, a.model)
-    ok, notes = quality_check(p, ch)
+    ok, notes = quality_check(p, ch, key)
     log('quality:', '; '.join(notes))
     if not ok:
         raise SystemExit('quality check failed: ' + '; '.join(notes))
