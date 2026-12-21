@@ -34,6 +34,8 @@ style, short and clear, with exact steps (they mostly use a phone).
   **Delivery style (same voice), chosen by Claude for every video:** `narrator.speak(..., style=, fmt=)`:
   `hook` (fast, energetic), `calm` (teaching), `suspense` (slow, dramatic). Match the delivery of the vidIQ winner studied in
   roadmap step 4 (never its voice); unsure = `hook` for Shorts, `calm` for longs. Write the style in the research log line.
+  **American accent (owner, 21 Dec 2026):** default `ACCENT='us'` in narrator.py: an American Kokoro voice (am_michael) says the line,
+  then ChatterboxVC (MIT) converts it into the owner's voice. Still the owner's cloned voice, not plain Kokoro. `NARRATOR_ACCENT=own` = old direct clone.
   Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
   by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
 - **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:

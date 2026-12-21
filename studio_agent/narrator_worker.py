@@ -2,6 +2,7 @@
 
   pick <full.wav> <out.json> <cand1.wav> [cand2.wav ...]   -> which reference sounds most like the full recording
   say  <ref.wav> <lines.json> <outdir> [exaggeration] [cfg] -> one wav per line (24 kHz)
+  vc   <ref.wav> <lines.json> <srcdir> <outdir>             -> American source lines (srcdir/0000.wav...) turned into the ref voice
 """
 import json, os, sys
 import difflib, re
@@ -10,7 +11,8 @@ from chatterbox.tts import ChatterboxTTS
 from faster_whisper import WhisperModel
 
 torch.manual_seed(7)
-M = ChatterboxTTS.from_pretrained(device='cuda' if torch.cuda.is_available() else 'cpu')
+DEV = 'cuda' if torch.cuda.is_available() else 'cpu'
+M = None if sys.argv[1] == 'vc' else ChatterboxTTS.from_pretrained(device=DEV)
 TEST = "Imagine standing in a desert at night. Every star above you has already changed, and here is the strange reason why."
 
 
@@ -30,8 +32,8 @@ def words(t):
     return [NUM.get(x, x) for x in re.findall(r"[a-z0-9']+", t.lower().replace(',', ''))]
 
 
-def heard_ok(w, text):
-    segs, _ = ASR.transcribe(librosa.resample(w, orig_sr=M.sr, target_sr=16000), language='en')
+def heard_ok(w, text, sr=None):
+    segs, _ = ASR.transcribe(librosa.resample(w, orig_sr=sr or M.sr, target_sr=16000), language='en')
     return difflib.SequenceMatcher(None, words(text), words(' '.join(s.text for s in segs))).ratio()
 
 
@@ -73,4 +75,20 @@ elif cmd == 'say':
     os.makedirs(outdir, exist_ok=True)
     for i, t in enumerate(lines):
         sf.write(os.path.join(outdir, f'{i:04d}.wav'), gen(t, ex, cfg), M.sr)
+        print(f'line {i + 1}/{len(lines)}', flush=True)
+elif cmd == 'vc':
+    from chatterbox.vc import ChatterboxVC
+    ref, lines, src, outdir = sys.argv[2], json.load(open(sys.argv[3])), sys.argv[4], sys.argv[5]
+    VC = ChatterboxVC.from_pretrained(device=DEV)
+    VC.set_target_voice(ref)
+    os.makedirs(outdir, exist_ok=True)
+    for i, t in enumerate(lines):
+        raw = VC.generate(os.path.join(src, f'{i:04d}.wav')).squeeze(0).numpy()
+        _, (a, b) = librosa.effects.trim(raw, top_db=50)
+        pad = int(0.08 * VC.sr)
+        w = raw[max(0, a - pad):min(len(raw), b + pad)]
+        r = heard_ok(w, t, VC.sr)
+        if r < 0.9:
+            print(f'  WARNING: best take only {r:.2f} match: listen to "{t[:50]}"', flush=True)
+        sf.write(os.path.join(outdir, f'{i:04d}.wav'), w, VC.sr)
         print(f'line {i + 1}/{len(lines)}', flush=True)

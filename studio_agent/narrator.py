@@ -14,6 +14,10 @@ In a video's tts.py (works for EVERY channel: clone where set, the channel's Kok
 Delivery style (same voice): narrator.speak(..., style='hook'|'calm'|'suspense', fmt='short'|'long') or env NARRATOR_STYLE.
   Pick it from the vidIQ winner you studied: fast/excited -> hook, slow/dramatic/mystery -> suspense, teaching -> calm.
   Not sure: Shorts = hook, longs = calm. Write the choice in the research log line.
+American accent (owner, 21 Dec 2026, picked sample "C"): ACCENT = 'us' (default). Each line is first spoken by an
+  American Kokoro voice (US_SOURCE, Apache-2.0), then Chatterbox voice conversion (ChatterboxVC, MIT) turns it into the
+  OWNER'S voice: American pronunciation and rhythm, the owner's timbre. Still the owner's cloned voice, never plain Kokoro.
+  ACCENT 'own' (env NARRATOR_ACCENT=own) = the older direct clone, which keeps the recording's own accent.
 Quick test:
   python studio_agent/narrator.py say explainerwithmr "Hello from the cloned voice." out.wav suspense
 """
@@ -38,6 +42,18 @@ STYLES = {
     'suspense': dict(exaggeration=0.55, cfg_weight=0.4, tempo=0.94), # "What if" drama, slow, deeper
 }
 DEFAULT_STYLE = {'short': 'hook', 'long': 'calm'}
+
+# American accent: an American Kokoro voice says the line, then it is converted into the owner's voice.
+ACCENT = 'us'
+US_SOURCE = 'am_michael'
+US_SPEED = {'hook': 1.08, 'calm': 0.95, 'suspense': 0.88}  # Kokoro pace per delivery style
+
+
+def pick_accent():
+    a = os.environ.get('NARRATOR_ACCENT') or ACCENT
+    if a not in ('us', 'own'):
+        raise SystemExit(f'unknown NARRATOR_ACCENT {a!r}: use us or own')
+    return a
 
 
 def pick_style(style=None, fmt='short'):
@@ -110,9 +126,18 @@ def setup(src, name='mr'):
     print('reference:', ref_path(name), 'similarity', round(scores[best], 4))
 
 
+def _kokoro():
+    from kokoro_onnx import Kokoro
+    root = os.path.join(HERE, '..')
+    model = next(p for p in ('models/kokoro-v1.0.onnx', os.path.join(root, 'models/kokoro-v1.0.onnx'),
+                             os.path.expanduser('~/.cache/kokoro/kokoro-v1.0.onnx')) if os.path.exists(p))
+    return Kokoro(model, model.replace('kokoro-v1.0.onnx', 'voices-v1.0.bin'))
+
+
 def speak_lines(channel, lines, style=None, fmt='short'):
     """List of sentences -> (list of float32 arrays at 24 kHz, 24000). Model loads once for all lines."""
-    st = STYLES[pick_style(style, fmt)]
+    sname = pick_style(style, fmt)
+    st = STYLES[sname]
     exaggeration, cfg_weight = st['exaggeration'], st['cfg_weight']
     name = clone_name(channel)
     if not name:
@@ -124,7 +149,16 @@ def speak_lines(channel, lines, style=None, fmt='short'):
     ensure_env()
     with tempfile.TemporaryDirectory() as td:
         lj = os.path.join(td, 'lines.json'); json.dump(list(lines), open(lj, 'w'))
-        subprocess.check_call([PY, '-I', WORKER, 'say', ref, lj, td, str(exaggeration), str(cfg_weight)])
+        if pick_accent() == 'us':
+            k = _kokoro()
+            src = os.path.join(td, 'src'); os.makedirs(src)
+            for i, t in enumerate(lines):
+                a, ksr = k.create(t, voice=US_SOURCE, speed=US_SPEED[sname], lang='en-us')
+                sf.write(os.path.join(src, f'{i:04d}.wav'), a, ksr)
+            subprocess.check_call([PY, '-I', WORKER, 'vc', ref, lj, src, td])
+            st = dict(st, tempo=1.0)  # pace already set by US_SPEED
+        else:
+            subprocess.check_call([PY, '-I', WORKER, 'say', ref, lj, td, str(exaggeration), str(cfg_weight)])
         out = []
         for i in range(len(lines)):
             a, sr = sf.read(os.path.join(td, f'{i:04d}.wav'), dtype='float32')
@@ -139,11 +173,7 @@ def speak(channel, lines, kokoro_speed=0.92, style=None, fmt='short'):
     if clone_name(channel):
         return speak_lines(channel, lines, style, fmt)
     import content_rules
-    from kokoro_onnx import Kokoro
-    root = os.path.join(HERE, '..')
-    model = next(p for p in ('models/kokoro-v1.0.onnx', os.path.join(root, 'models/kokoro-v1.0.onnx'),
-                             os.path.expanduser('~/.cache/kokoro/kokoro-v1.0.onnx')) if os.path.exists(p))
-    k = Kokoro(model, model.replace('kokoro-v1.0.onnx', 'voices-v1.0.bin'))
+    k = _kokoro()
     v = content_rules.voice_for(channel)
     return [k.create(t, voice=v, speed=kokoro_speed, lang='en-us')[0].astype(np.float32) for t in lines], SR
 
