@@ -14,7 +14,7 @@ items = json.loads(raw).get('items', []) if code == 200 else []
 if not items:
     sys.exit(f'video not found on this channel (HTTP {code}): {raw[:300]!r}')
 st = items[0]['status']
-print('before:', st.get('privacyStatus'), st.get('publishAt'), '|', items[0]['snippet']['title'])
+print('before:', st.get('privacyStatus'), st.get('publishAt'), '| AI disclosure:', st.get('containsSyntheticMedia'), '|', items[0]['snippet']['title'])
 if check_only:
     sys.exit(0)
 new_at = sys.argv[3].strip() if len(sys.argv) > 3 else ''
