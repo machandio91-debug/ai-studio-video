@@ -127,9 +127,11 @@ def check_all(pages=None, write=True):
     return rows
 
 
-def upload_reel(page_id, token, video, description, state='DRAFT', publish_ts=None):
+def upload_reel(page_id, token, video, description, state='DRAFT', publish_ts=None, ai=False):
     """Reels API: start -> upload bytes -> finish. Returns the video id.
-    state SCHEDULED needs publish_ts (unix seconds, 10 min to 29 days ahead)."""
+    state SCHEDULED needs publish_ts (unix seconds, 10 min to 29 days ahead).
+    ai=True asks Meta to show the "AI info" label (is_ai_generated). If the API refuses that
+    field, the Reel is still finished without it and upload_reel.ai_label is False."""
     start = _call('POST', f'{GRAPH}/{page_id}/video_reels', {'upload_phase': 'start', 'access_token': token})
     vid = start['video_id']
     size = os.path.getsize(video)
@@ -140,6 +142,16 @@ def upload_reel(page_id, token, video, description, state='DRAFT', publish_ts=No
            'description': description, 'access_token': token}
     if state == 'SCHEDULED':
         fin['scheduled_publish_time'] = str(int(publish_ts))
+    upload_reel.ai_label = False
+    if ai:
+        try:
+            _call('POST', f'{GRAPH}/{page_id}/video_reels', {**fin, 'is_ai_generated': 'true'})
+            upload_reel.ai_label = True
+            return vid
+        except FacebookError as e:
+            if 'HTTP 400' not in str(e):
+                raise
+            print(f'note: Facebook did not accept the AI label field ({e}); finishing without it')
     _call('POST', f'{GRAPH}/{page_id}/video_reels', fin)
     return vid
 
@@ -187,18 +199,21 @@ def upload_folder(folder, dry_run=False):
     if dry_run:
         print('dry run: nothing uploaded'); return
     if ts:
-        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc, 'SCHEDULED', ts)
+        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc, 'SCHEDULED', ts, ai=bool(info.get('ai_disclosure')))
         print(f"uploaded and SCHEDULED for {info['publish_at']} UTC, video id {vid}. "
               'You can change or cancel it in Meta Business Suite -> Content -> Scheduled.')
     else:
-        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc)
+        vid = upload_reel(pages[key]['id'], pages[key]['token'], video, desc, ai=bool(info.get('ai_disclosure')))
         print(f'uploaded as DRAFT, video id {vid}. Review and publish in Meta Business Suite -> Content.')
     old = str(info.get('replaces', '')).strip()
     if old and old != vid:
         _call('DELETE', f'{GRAPH}/{old}', {'access_token': pages[key]['token']})
         print(f'removed the older upload {old} (replaced by {vid})')
     if info.get('ai_disclosure'):
-        print('REMINDER: turn on "AI info" for this Reel before publishing.')
+        if upload_reel.ai_label:
+            print('AI label sent with the upload (is_ai_generated=true). Check once in Meta Business Suite that "AI info" shows.')
+        else:
+            print('REMINDER: turn on "AI info" for this Reel before publishing.')
 
 
 def _count(obj, edge):
