@@ -6,12 +6,13 @@ import re, json, sys, os, hashlib, soundfile as sf, numpy as np
 sys.path.insert(0, '../../studio_agent'); import narrator
 exec(open('script.py').read())
 STYLE = os.environ.get('NARRATOR_STYLE', 'calm'); TARGET_WPM = float(os.environ.get('TARGET_WPM', '120'))
+ACC = narrator.pick_accent()  # 'us' = American accent in the owner's voice (owner 21 Dec, choice C)
 SR = 24000; LEAD = 0.6; TAIL = 1.4
 items = [(k, ti, [s.strip() for s in re.split(r'(?<=[.?!])\s+(?=[A-Z0-9])', tx) if s.strip()]) for k, ti, tx in SCENES]
 SAY = {}
 lines = [SAY.get(s, s) for _, _, ss in items for s in ss]
 os.makedirs('linecache', exist_ok=True)
-key = lambda x: os.path.join('linecache', hashlib.md5((STYLE + '|' + x).encode()).hexdigest()[:12] + '.wav')
+key = lambda x: os.path.join('linecache', hashlib.md5((ACC + '|' + STYLE + '|' + x).encode()).hexdigest()[:12] + '.wav')
 RETAKE = set(os.environ.get('RETAKE', '').split('|')) - {''}
 todo = [x for x in dict.fromkeys(lines) if not os.path.exists(key(x)) or x in RETAKE]
 print('lines', len(lines), 'to make', len(todo), flush=True)
@@ -43,4 +44,4 @@ for k, ti, ss in items:
     sc['dur'] = round(t - sc['start'], 3); timeline.append(sc)
 sf.write('narration.wav', np.concatenate(out), SR)
 json.dump(timeline, open('timeline.json', 'w'), indent=1)
-print('TOTAL', round(t / 60, 2), 'min,', round(words / t * 60), 'wpm, style', STYLE)
+print('TOTAL', round(t / 60, 2), 'min,', round(words / t * 60), 'wpm, style', STYLE, 'accent', ACC)
