@@ -302,6 +302,17 @@ Code: `from ss_hook import guess_hook, hook_sfx`; `hooked = guess_hook(frame_at,
   - Nayi benchmark channels: **Atlas Documentary** (choice/money stories, 432K), **Splashi** (doubling challenges, 171K), **Business Tactic** (spend-per-day math, 45K, 1.2M views).
 - Apna check: har video ke 2–3 din baad views dekho; jis hook type ki video sab se achhi chale, agli videos mein wahi zyada use karo (Daily check log mein hook type likho).
 
+## 2k. VOICEOVER: owner ki apni clone voice (owner, 21 Dec 2026)
+
+Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jaise reference creators bolte hain."
+- **Awaaz sirf owner ki** (unki ijazat se clone). Kisi creator ki awaaz clone KABHI nahi (impersonation, YouTube policy). Reference creators se sirf **andaaz**: raftaar, energy, chhote jumle, number par zor, pauses.
+- **Tool:** Chatterbox TTS (Resemble AI, MIT license, commercial OK, free, CPU par chal jata hai), 10–30 s reference se clone. Paid ElevenLabs sirf agar owner kahe.
+- **Sample:** owner apni awaaz ka 20–30 s saaf English recording chat mein bhejega. Repo **PUBLIC** hai, is liye sample repo mein KABHI nahi: sirf `~/.scalescope_voice/owner_ref.wav` (container se mit jaye to owner se dobara mangna).
+- **Andaaz (2j-b creators se):** pehle 1 s mein sawal bolna ("A penny doubled every day... when does it beat a million?"), ~170–190 words/min, har stage ek chhota jumla, number par zor, reveal se pehle 0.3 s chup, end par "Comment A or B." Voice ~-16 LUFS, music voice ke neeche duck (sidechain), SFX qaim.
+- **AI disclosure ON** (clone voice = synthetic): pehle se laazmi (3b).
+- **Data check:** 10 Dec ki voiceover videos (2–18 views) music-only (1,200) se kamzor chali thin. Is liye voice wali videos ke views Daily check log mein alag likho; 5 videos baad owner ko comparison batao.
+- Sample aane tak videos bina voice bante rahenge, aur roz ki report mein owner ko yaad dilaya jayega.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -472,6 +483,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 21 Dec 2026 (owner) | Owner: aage se videos owner ki clone voice mein, reference creators jaisa andaaz → SECTION 2k (Chatterbox MIT, sample repo se bahar kyunke repo public hai, creators ki awaaz copy nahi). Owner se 20–30 s sample manga. |
 | 21 Dec 2026 (subah auto, Monday) | M7 penny doubled vs $1M Short (`ss_penny.py`, 25.5 s, -14.1 LUFS, 3.8 MB): guess hook (DAY 15 / DAY 28 ✓ / DAY 60), 2j-b sound kit pehli dafa poora (duck reveal se pehle), end par A/B choice board → `ready/scalescope_penny`, scheduled **26 Dec** 10 PM PKT cqezhq7FGvo (verified, DONE, AI disclosure ON, API ne mana nahi kiya). Monday benchmark check + 4 naye ideas (M10–M13). Agla: M8 CPI (27 Dec). |
 | 20 Dec 2026 (owner) | Owner: hook/music viral channels jaisa, automation, niche ke aur channels bhi check karo, hook par zor. vidIQ: Tendies + PuzzleSims hooks (sound focus), Begofox + Zaylen popular (Zaylen niche se bahar, chhora); 30 credits. 2j-b SOUND + HOOK BANK + benchmark channels + weekly Monday check. `ss_hook.py`: sub-drop frame 1, ticks beat par, riser → reveal, `duck` (music chup reveal se pehle). Daily task mein laazmi. |
 | 20 Dec 2026 (subah auto) | M6 spend $1M/day Short (`ss_spend.py`, 25.5 s, -14.2 LUFS, 3.5 MB), guess hook → `ready/scalescope_spend`, scheduled **25 Dec** 10 PM PKT bdoq_VsbBnQ (verified, DONE). vidIQ: Money seconds + Stack 19 Dec ko hi live (owner ne jaldi publish kiye). Agla: M7 penny doubled 30 days (26 Dec). |
