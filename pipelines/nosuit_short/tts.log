@@ -1,0 +1,39 @@
+/root/.cache/narrator-venv/lib/python3.13/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/root/.cache/narrator-venv/lib/python3.13/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+loaded PerthNet (Implicit) at step 250,000
+  WARNING: best take only 0.75 match: listen to "You have fifteen seconds."
+line 1/18
+line 2/18
+line 3/18
+  WARNING: best take only 0.50 match: listen to "Second one."
+line 4/18
+line 5/18
+line 6/18
+  WARNING: best take only 0.50 match: listen to "Second three."
+line 7/18
+  WARNING: best take only 0.89 match: listen to "Your spit starts to boil, right on your tongue."
+line 8/18
+  WARNING: best take only 0.00 match: listen to "Second eight."
+line 9/18
+line 10/18
+  WARNING: best take only 0.00 match: listen to "Second fifteen."
+line 11/18
+line 12/18
+line 13/18
+line 14/18
+line 15/18
+line 16/18
+line 17/18
+line 18/18
+speech 32.7s, raw 162 wpm, gap 0.12s
+hook 5.05
+one 4.93
+two 4.25
+three 4.01
+four 5.37
+twist 7.89
+end 5.21
+TOTAL 36.7 s, 144 wpm, style hook accent us

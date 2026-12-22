@@ -9,7 +9,7 @@ def load(path):
     return next(t for k, _, t in m.SCENES if k == 'hook')
 
 BANNED = ['today', 'in this video', "let's", 'have you ever wondered', 'imagine', 'hi ', 'hello', 'subscribe', 'what if']
-NUM = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|half|double|triple)\b", re.I)
+NUM = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|half|double|triple)\b", re.I)
 FLIP = re.compile(r"\b(but|yet|you don't|you can't|you haven't|you didn't|haven't|it's not|isn't|wasn't|without|nothing|still|safe|wrong|actually|instead)\b", re.I)
 
 def check(text, short):

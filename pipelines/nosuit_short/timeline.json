@@ -1,0 +1,153 @@
+[
+ {
+  "key": "hook",
+  "title": "15 S",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You have fifteen seconds.",
+    "start": 0.05,
+    "end": 1.65
+   },
+   {
+    "text": "No suit, no air.",
+    "start": 1.77,
+    "end": 3.17
+   },
+   {
+    "text": "And you don't explode.",
+    "start": 3.29,
+    "end": 4.73
+   }
+  ],
+  "dur": 5.05
+ },
+ {
+  "key": "one",
+  "title": "1 S",
+  "start": 5.050000000000001,
+  "sents": [
+   {
+    "text": "Second one.",
+    "start": 0.05,
+    "end": 1.09
+   },
+   {
+    "text": "Breathe out, fast.",
+    "start": 1.21,
+    "end": 2.57
+   },
+   {
+    "text": "Holding your breath tears your lungs.",
+    "start": 2.69,
+    "end": 4.61
+   }
+  ],
+  "dur": 4.93
+ },
+ {
+  "key": "two",
+  "title": "3 S",
+  "start": 9.979999999999999,
+  "sents": [
+   {
+    "text": "Second three.",
+    "start": 0.05,
+    "end": 1.09
+   },
+   {
+    "text": "Your spit starts to boil, right on your tongue.",
+    "start": 1.21,
+    "end": 3.93
+   }
+  ],
+  "dur": 4.25
+ },
+ {
+  "key": "three",
+  "title": "8 S",
+  "start": 14.229999999999999,
+  "sents": [
+   {
+    "text": "Second eight.",
+    "start": 0.05,
+    "end": 1.37
+   },
+   {
+    "text": "Your body swells, but your skin holds it in.",
+    "start": 1.49,
+    "end": 3.97
+   }
+  ],
+  "dur": 4.29
+ },
+ {
+  "key": "four",
+  "title": "15 S",
+  "start": 18.52,
+  "sents": [
+   {
+    "text": "Second fifteen.",
+    "start": 0.05,
+    "end": 1.25
+   },
+   {
+    "text": "Your blood runs out of oxygen.",
+    "start": 1.37,
+    "end": 3.41
+   },
+   {
+    "text": "Everything goes dark.",
+    "start": 3.53,
+    "end": 5.05
+   }
+  ],
+  "dur": 5.37
+ },
+ {
+  "key": "twist",
+  "title": "1966",
+  "start": 23.89,
+  "sents": [
+   {
+    "text": "But you're not dead.",
+    "start": 0.05,
+    "end": 1.33
+   },
+   {
+    "text": "A NASA test subject felt this in 1966.",
+    "start": 1.45,
+    "end": 5.53
+   },
+   {
+    "text": "Air came back, and he woke up.",
+    "start": 5.65,
+    "end": 7.57
+   }
+  ],
+  "dur": 7.89
+ },
+ {
+  "key": "end",
+  "title": "PICK",
+  "start": 31.78,
+  "sents": [
+   {
+    "text": "Door or helmet first?",
+    "start": 0.05,
+    "end": 1.65
+   },
+   {
+    "text": "A or B?",
+    "start": 1.77,
+    "end": 3.17
+   },
+   {
+    "text": "You have fifteen seconds.",
+    "start": 3.29,
+    "end": 4.89
+   }
+  ],
+  "dur": 5.21
+ }
+]
