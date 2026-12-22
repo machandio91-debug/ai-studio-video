@@ -1,6 +1,6 @@
 # Channel stats: explainerwithmr (@explainerwithmr)
 
-Channel ID: `UCaX29IYNyTNYiLIyiwRW2Ug` | Updated 2026-12-21 22:34 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
+Channel ID: `UCaX29IYNyTNYiLIyiwRW2Ug` | Updated 2026-12-21 22:39 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
 
 Subscribers: 19 | Total views: 9881 | Videos: 34 | Usual video: 3.2 views/hour
 
@@ -12,9 +12,9 @@ Name: Explainer With MR | Profile picture: [link](https://yt3.ggpht.com/LWT6LUOQ
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-21 21:17 | [You Fall Off a Cliff for 12 Minutes](https://youtu.be/cIdqOb6tn1I) | 0:53 | scheduled 22 Dec 03:00 PM PKT | 1 | 0 | 0 | 0 | 0.0 | - | not public yet |
 | 2026-12-21 10:37 | [Old Air cloned-voice version, replaced by the American-accent upload](https://youtu.be/K3pgTF2lgQ0) | 10:44 | private | 12 | 0 | 0 | 0 | 0.0 | - | not public yet |
-| 2026-12-21 10:00 | [Born on the Moon: Your First 18 Years](https://youtu.be/a67Qs9h5-PE) | 0:55 | public | 13 | 629 | 3 | 2 | 50.1 | 15.7x | wait (under 48h) |
+| 2026-12-21 10:00 | [Born on the Moon: Your First 18 Years](https://youtu.be/a67Qs9h5-PE) | 0:55 | public | 13 | 629 | 3 | 2 | 49.7 | 15.7x | wait (under 48h) |
 | 2026-12-21 07:54 | [Your Speed Doubles Every Second](https://youtu.be/QloxvEncfgw) | 0:54 | private | 15 | 1 | 0 | 0 | 0.1 | - | not public yet |
-| 2026-12-21 04:37 | [You Fall Off a Cliff for 12 Minutes](https://youtu.be/Pp2NhnBq9oU) | 0:49 | private | 18 | 3 | 0 | 0 | 0.2 | - | not public yet |
+| 2026-12-21 04:37 | [Old Cliff version, replaced by the American-accent upload](https://youtu.be/Pp2NhnBq9oU) | 0:49 | private | 18 | 3 | 0 | 0 | 0.2 | - | not public yet |
 | 2026-12-20 17:00 | [5 Steps to the Edge of a Flat Earth](https://youtu.be/6OXlCd3lM38) | 0:52 | public | 30 | 72 | 1 | 2 | 2.4 | 0.8x | wait (under 48h) |
 | 2026-12-20 10:00 | [You Fell 12,742 km Through Earth](https://youtu.be/v467MacuT_I) | 0:54 | public | 37 | 1007 | 5 | 0 | 27.5 | 8.7x | wait (under 48h) |
 | 2026-12-20 04:59 | [Old Air version, replaced by the cloned-voice upload](https://youtu.be/zamI6fvyZHE) | 10:17 | private | 42 | 1 | 0 | 0 | 0.0 | - | not public yet |
