@@ -14,3 +14,6 @@ Pages: 1 Science Wonders (voice am_fenrir), 2 Nature & Wildlife World (bf_emma),
 | 2026-12-21 | 1 Science Wonders | fb_venus_day | A day on Venus is longer than its year (~243 vs ~225 days), Sun rises in the west | 1118743231197553 |
 | 2026-12-21 | 2 Nature & Wildlife World | fb_sloth | The garden on a sloth (algae + moths, weekly trip down) | 1816733322937763 |
 | 2026-12-21 | 3 Desert Crops World | fb_qanat | Qanat / karez: gravity tunnels that water desert fields (~2,500 years) | 1125414360529710 |
+| 2026-12-22 | 1 Science Wonders | fb_teaspoon | One teaspoon: water ~5 g, Sun's core ~1 kg, white dwarf tons, neutron star ~1 billion tons. ref: Beyond the Observable Universe, A-vs-B-vs-C ladder (owner clone US, hook) | 2369571553879024 |
+| 2026-12-22 | 2 Nature & Wildlife World | fb_oldest | Longest-living animals ranked 5-1 (tortoise, bowhead, Greenland shark, Ming clam, immortal jellyfish). ref: AES tior, ranked list (owner clone US, hook) | 2250209119181299 |
+| 2026-12-22 | 3 Desert Crops World | fb_zai | Zai pits: compost + termites let rain soak in, Sawadogo's ~40 ha forest (62 s). ref: ancient-genius cluster (owner clone US, calm) | 2034372917941706 |
