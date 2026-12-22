@@ -95,6 +95,9 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
+- **Any video for any outlet (owner, 22 Dec 2026):** use the `video-automation` skill (`.claude/skills/video-automation/`, auto-loads in every chat):
+  it routes @explainerwithmr / @ScaleScopeShort / the 3 FB Pages to their playbook, runs the 8 steps with the human checks and stop rules,
+  and `python .claude/skills/video-automation/scripts/preflight.py ready/<f>` must say READY before any upload.
 - **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change.
   **Owner's standing yes (21 Dec 2026):** every chat runs its own channel/page on its own: take the idea from vidIQ, make the video
   and upload it (private + scheduled, as today) without asking for a topic OK. Ask only when something cannot be undone or breaks a hard rule.
