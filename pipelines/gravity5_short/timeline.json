@@ -1,0 +1,168 @@
+[
+ {
+  "key": "hook",
+  "title": "0 S",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Gravity just doubled.",
+    "start": 0.12,
+    "end": 1.869
+   },
+   {
+    "text": "You have five seconds.",
+    "start": 2.119,
+    "end": 3.762
+   }
+  ],
+  "dur": 4.232
+ },
+ {
+  "key": "one",
+  "title": "1 S",
+  "start": 4.232,
+  "sents": [
+   {
+    "text": "One.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "You weigh double.",
+    "start": 1.117,
+    "end": 2.418
+   },
+   {
+    "text": "Seventy kilos now feels like a hundred and forty.",
+    "start": 2.668,
+    "end": 6.124
+   },
+   {
+    "text": "Your knees fold.",
+    "start": 6.374,
+    "end": 7.803
+   }
+  ],
+  "dur": 8.273
+ },
+ {
+  "key": "two",
+  "title": "2 S",
+  "start": 12.505333333333335,
+  "sents": [
+   {
+    "text": "Two.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "Your blood sinks into your legs.",
+    "start": 1.117,
+    "end": 3.165
+   },
+   {
+    "text": "Your heart fights to push it up to your brain.",
+    "start": 3.415,
+    "end": 6.039
+   }
+  ],
+  "dur": 6.509
+ },
+ {
+  "key": "three",
+  "title": "3 S",
+  "start": 19.014,
+  "sents": [
+   {
+    "text": "Three.",
+    "start": 0.12,
+    "end": 0.952
+   },
+   {
+    "text": "A dropped phone hits the floor in a third of a second.",
+    "start": 1.202,
+    "end": 4.381
+   },
+   {
+    "text": "Your jump?",
+    "start": 4.631,
+    "end": 5.676
+   },
+   {
+    "text": "Less than half as high.",
+    "start": 5.926,
+    "end": 7.505
+   }
+  ],
+  "dur": 7.975
+ },
+ {
+  "key": "four",
+  "title": "4 S",
+  "start": 26.988666666666663,
+  "sents": [
+   {
+    "text": "Four.",
+    "start": 0.12,
+    "end": 0.973
+   },
+   {
+    "text": "Airliners are built for two and a half g, so they hold, but they sink.",
+    "start": 1.223,
+    "end": 5.874
+   },
+   {
+    "text": "The space station drops around a hundred meters.",
+    "start": 6.124,
+    "end": 9.26
+   }
+  ],
+  "dur": 9.73
+ },
+ {
+  "key": "twist",
+  "title": "5 S",
+  "start": 36.718666666666664,
+  "sents": [
+   {
+    "text": "Five.",
+    "start": 0.12,
+    "end": 0.995
+   },
+   {
+    "text": "Gravity snaps back.",
+    "start": 1.245,
+    "end": 2.845
+   },
+   {
+    "text": "Your legs are still pushing for double, so you hop off the ground.",
+    "start": 3.095,
+    "end": 7.105
+   }
+  ],
+  "dur": 7.575
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 44.294,
+  "sents": [
+   {
+    "text": "Double gravity or zero gravity, for five seconds?",
+    "start": 0.12,
+    "end": 3.853
+   },
+   {
+    "text": "A or B?",
+    "start": 4.103,
+    "end": 5.277
+   },
+   {
+    "text": "Now imagine it doubling every day.",
+    "start": 5.527,
+    "end": 7.98
+   }
+  ],
+  "dur": 8.45
+ }
+]

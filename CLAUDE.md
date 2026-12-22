@@ -91,6 +91,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
+| `channel-plan/HOOK_SYSTEM.md` + `channel-plan/tools/hook_check.py` | LOCKED hook rules for every @explainerwithmr video (5 templates, 10-point score, checker run before TTS) |
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
@@ -105,6 +106,25 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
   (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
   In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
   Older canvas pipelines (`pipelines/*`) stay as references; the daily agent keeps its own engine until it is moved.
+- **@explainerwithmr daily Short + Long (locked, owner 15 Dec):** follow `channel-plan/DAILY_SOP.md` step by step (vidIQ check + viral reference, Remotion, BIG HERO covers, mix check, caption-safe QA, upload). It overrides older notes.
+- **@explainerwithmr automation (owner, 21 Dec 2026: "jo bhi bane aaj k baad isi instruction k tour per bane", ALL chats, new and old):**
+  every @explainerwithmr Short and Long follows `channel-plan/DAILY_SOP.md` Step 0 → 9, including:
+  - **vidIQ GATE first** (no script/voice/render before): `vidiq_balance` → (Short) `vidiq_channel_videos` daily check row in
+    `channel-plan/DAILY_CHECK.md` → viral reference → its `vidiq_video_transcript` saved → `python channel-plan/tools/ref_pace.py <file> [--short]`
+    (NARRATOR_STYLE + TARGET_WPM) → 2 more winners' hooks. vidIQ error or credits < 50 = STOP, upload nothing, tell the owner.
+  - **Reference rule:** only a channel in OUR niche (space / physics / "What if YOU…" science animation) with a **1,000,000+ view** video
+    (`vidiq_outliers` minViews 1000000, thisMonth → threeMonths → oneYear). Take only pace, hook mechanism, structure.
+  - **Benchmark channels (setup only, never their script/look/titles):** Shorts = **Beyond the Observable Universe** setup:
+    **20–35 s (never over 45 s)**, one idea, fast ladder (step, step, step, payoff) told as "YOU + your body", plain question or bold-claim title.
+    Longs = **Stargaze** setup: **8–12 min** first-person "YOU" journey step by step, one clear title shape ("Falling Into X", "What If X Entered…", "Standing on X", in our words).
+    Log "Benchmark: BOU / Stargaze" in the research line.
+  - **Hook workshop** (`channel-plan/HOOK_SYSTEM.md`): 10 hooks, pick ≥9/10 with `channel-plan/tools/hook_check.py`, first-3-seconds check, stills 0/0.5/1/2/3 s. Weak hook = no upload.
+  - **Voice:** owner's cloned voice, American accent (do not set NARRATOR_ACCENT); every line whisper-checked, retake clipped starts. Templates:
+    `pipelines/cliff_short/` (Short), `pipelines/air_long/` (Long). Mix check `channel-plan/tools/check_mix.py` (Short 14–18 dB under speech, Long 18–22 dB).
+  - **Schedule (never change by yourself):** Short publishes next day 3 PM PKT (`T10:00:00Z`); Long weekly Friday 10 PM PKT (`T17:00:00Z`), 7 days after the last Long.
+    `"ai_disclosure": true`, description line "Narration: the creator's own voice, AI-cloned.", give the owner the Studio link to tick "Altered or synthetic".
+  - Only the session that owns the daily scheduled tasks ("explainerwithmr daily Short", "WEEKLY LONG") makes the daily videos; another chat asked for
+    an @explainerwithmr video follows these same rules and checks `research/explainerwithmr.md` + `ready/*/info.json` first so it never doubles a day.
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
   (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
   Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.

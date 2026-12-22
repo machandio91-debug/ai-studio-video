@@ -1,0 +1,881 @@
+[
+ {
+  "key": "hook",
+  "title": "THE LAST PLANET",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You are standing on Earth, and the sky is falling.",
+    "start": 0.6,
+    "end": 4.056
+   },
+   {
+    "text": "Not clouds.",
+    "start": 4.506,
+    "end": 5.807
+   },
+   {
+    "text": "Not rocks.",
+    "start": 6.257,
+    "end": 7.452
+   },
+   {
+    "text": "A planet.",
+    "start": 7.902,
+    "end": 9.011
+   },
+   {
+    "text": "Jupiter fills the whole sky above you, and it is coming down.",
+    "start": 9.461,
+    "end": 13.621
+   },
+   {
+    "text": "Today, every planet in the solar system merges into one, and you are there for every step.",
+    "start": 14.071,
+    "end": 20.215
+   },
+   {
+    "text": "You will find out which planet makes you heavy, and which one makes you light again.",
+    "start": 20.665,
+    "end": 25.529
+   },
+   {
+    "text": "How heavy you are at the very end.",
+    "start": 25.979,
+    "end": 28.198
+   },
+   {
+    "text": "And whether the final world becomes a new star.",
+    "start": 28.648,
+    "end": 31.635
+   }
+  ],
+  "dur": 33.485
+ },
+ {
+  "key": "rules",
+  "title": "THE RULES",
+  "start": 33.48466666666667,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "You stay on Earth.",
+    "start": 2.543,
+    "end": 4.037
+   },
+   {
+    "text": "One by one, the other seven planets come to us, and each one joins our world gently, so we can see what it adds.",
+    "start": 4.487,
+    "end": 12.337
+   },
+   {
+    "text": "First the rocky ones, then the ice giants, then the two biggest giants of all.",
+    "start": 12.787,
+    "end": 18.142
+   },
+   {
+    "text": "You get a pressure suit, a balloon, a scale and a thermometer, and you can't die until the end.",
+    "start": 18.592,
+    "end": 24.565
+   },
+   {
+    "text": "After every step, you step on the scale.",
+    "start": 25.015,
+    "end": 27.725
+   },
+   {
+    "text": "Right now, you weigh seventy kilos.",
+    "start": 28.175,
+    "end": 30.585
+   },
+   {
+    "text": "And remember one number: four hundred forty-seven.",
+    "start": 31.035,
+    "end": 34.555
+   },
+   {
+    "text": "That is how many Earths you get when you add up every planet.",
+    "start": 35.005,
+    "end": 38.824
+   },
+   {
+    "text": "By the end, you will see why that number is still too small.",
+    "start": 39.274,
+    "end": 43.029
+   }
+  ],
+  "dur": 44.879
+ },
+ {
+  "key": "mars",
+  "title": "1 \u00b7 MARS",
+  "start": 78.36333333333337,
+  "sents": [
+   {
+    "text": "Step one.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "Mars arrives.",
+    "start": 2.095,
+    "end": 3.439
+   },
+   {
+    "text": "It is a small world, only about a tenth of Earth's mass, so the new planet grows only a little.",
+    "start": 3.889,
+    "end": 10.673
+   },
+   {
+    "text": "Gravity goes up by about five percent.",
+    "start": 11.123,
+    "end": 13.705
+   },
+   {
+    "text": "You step on the scale, and seventy kilos becomes seventy-three and a half.",
+    "start": 14.155,
+    "end": 18.869
+   },
+   {
+    "text": "You would hardly notice.",
+    "start": 19.319,
+    "end": 20.898
+   },
+   {
+    "text": "Mars brings its red deserts, its frozen poles and the tallest volcano in the solar system, Olympus Mons, more than twenty kilometers high.",
+    "start": 21.348,
+    "end": 32.079
+   },
+   {
+    "text": "It also brings very little air.",
+    "start": 32.529,
+    "end": 34.747
+   },
+   {
+    "text": "Its atmosphere is less than one percent as thick as ours, so the sky looks almost the same.",
+    "start": 35.197,
+    "end": 41.64
+   },
+   {
+    "text": "So far, merging planets sounds easy.",
+    "start": 42.09,
+    "end": 44.693
+   },
+   {
+    "text": "A bit bigger, a bit redder, a bit heavier.",
+    "start": 45.143,
+    "end": 47.745
+   },
+   {
+    "text": "But the next planet brings something you really don't want.",
+    "start": 48.195,
+    "end": 51.438
+   }
+  ],
+  "dur": 53.288
+ },
+ {
+  "key": "venus",
+  "title": "2 \u00b7 VENUS",
+  "start": 131.65133333333338,
+  "sents": [
+   {
+    "text": "Step two.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "Venus arrives.",
+    "start": 2.095,
+    "end": 3.525
+   },
+   {
+    "text": "Venus is almost a twin of Earth, a bit smaller, and now our world nearly doubles.",
+    "start": 3.975,
+    "end": 10.033
+   },
+   {
+    "text": "Gravity climbs to about one and a third g.",
+    "start": 10.483,
+    "end": 13.641
+   },
+   {
+    "text": "On the scale, you weigh about ninety-five kilos.",
+    "start": 14.091,
+    "end": 17.355
+   },
+   {
+    "text": "But the real problem is the air Venus brings.",
+    "start": 17.805,
+    "end": 20.834
+   },
+   {
+    "text": "Venus is wrapped in carbon dioxide, about ninety times more air than Earth has.",
+    "start": 21.284,
+    "end": 27.279
+   },
+   {
+    "text": "Spread over our bigger world, it presses down at around ninety times today's pressure.",
+    "start": 27.729,
+    "end": 33.169
+   },
+   {
+    "text": "That is like standing nearly a kilometer under the sea.",
+    "start": 33.619,
+    "end": 36.883
+   },
+   {
+    "text": "The sky turns yellow and orange behind thick clouds of sulfuric acid, and the greenhouse effect starts to trap heat.",
+    "start": 37.333,
+    "end": 45.567
+   },
+   {
+    "text": "Over time, the oceans would boil away, and the surface would head toward Venus-like heat, more than four hundred degrees.",
+    "start": 46.017,
+    "end": 54.444
+   },
+   {
+    "text": "And we are only on planet three.",
+    "start": 54.894,
+    "end": 57.113
+   }
+  ],
+  "dur": 58.963
+ },
+ {
+  "key": "mercury",
+  "title": "3 \u00b7 MERCURY",
+  "start": 190.61399999999995,
+  "sents": [
+   {
+    "text": "Step three.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "Mercury arrives, the smallest planet.",
+    "start": 2.138,
+    "end": 4.741
+   },
+   {
+    "text": "It is mostly metal.",
+    "start": 5.191,
+    "end": 6.897
+   },
+   {
+    "text": "About seventy percent of Mercury is iron, so it sinks straight down into the core, and our world gets a heavier heart.",
+    "start": 7.347,
+    "end": 15.326
+   },
+   {
+    "text": "Gravity rises a little more, to about one point three seven g.",
+    "start": 15.776,
+    "end": 20.491
+   },
+   {
+    "text": "You weigh around ninety-six kilos.",
+    "start": 20.941,
+    "end": 23.33
+   },
+   {
+    "text": "All four rocky planets are now one world, about twice Earth's mass and twenty percent wider.",
+    "start": 23.78,
+    "end": 30.393
+   },
+   {
+    "text": "Astronomers have a name for planets like this: a super Earth.",
+    "start": 30.843,
+    "end": 35.067
+   },
+   {
+    "text": "They have found many of them around other stars.",
+    "start": 35.517,
+    "end": 38.589
+   },
+   {
+    "text": "This is the biggest our world will ever be as a rocky planet.",
+    "start": 39.039,
+    "end": 43.221
+   },
+   {
+    "text": "Because the next guest is made of ice and gas, and it is about seven times heavier than everything we have so far.",
+    "start": 43.671,
+    "end": 51.18
+   }
+  ],
+  "dur": 53.03
+ },
+ {
+  "key": "uranus",
+  "title": "4 \u00b7 URANUS",
+  "start": 243.6439999999998,
+  "sents": [
+   {
+    "text": "Step four.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "Uranus arrives, and the ground disappears.",
+    "start": 2.181,
+    "end": 5.231
+   },
+   {
+    "text": "Uranus is fourteen and a half Earths of water, ammonia and methane ices, wrapped in hydrogen and helium.",
+    "start": 5.681,
+    "end": 13.532
+   },
+   {
+    "text": "All of it settles on top of our rocky world.",
+    "start": 13.982,
+    "end": 16.841
+   },
+   {
+    "text": "The surface you stood on is now buried thousands of kilometers deep, under hot, crushing fluid.",
+    "start": 17.291,
+    "end": 23.84
+   },
+   {
+    "text": "There is no ground anymore.",
+    "start": 24.29,
+    "end": 26.189
+   },
+   {
+    "text": "So you switch to your balloon and float up to the cloud tops, where the pressure is the same as on Earth today.",
+    "start": 26.639,
+    "end": 33.508
+   },
+   {
+    "text": "And now, something strange.",
+    "start": 33.958,
+    "end": 36.006
+   },
+   {
+    "text": "You step on the scale, and you weigh about seventy kilos again.",
+    "start": 36.456,
+    "end": 40.403
+   },
+   {
+    "text": "Almost exactly what you weighed at home.",
+    "start": 40.853,
+    "end": 43.327
+   },
+   {
+    "text": "The planet is now sixteen times heavier than Earth, but it is also four times wider, and you are much farther from the center.",
+    "start": 43.777,
+    "end": 52.396
+   },
+   {
+    "text": "Gravity is back to about one g.",
+    "start": 52.846,
+    "end": 55.235
+   },
+   {
+    "text": "But at minus two hundred degrees, it does not feel like home.",
+    "start": 55.685,
+    "end": 59.909
+   }
+  ],
+  "dur": 61.759
+ },
+ {
+  "key": "neptune",
+  "title": "5 \u00b7 NEPTUNE",
+  "start": 305.40333333333297,
+  "sents": [
+   {
+    "text": "Step five.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "Neptune arrives, the twin of Uranus, but a bit heavier.",
+    "start": 2.202,
+    "end": 5.679
+   },
+   {
+    "text": "Now our world has about thirty-four Earths of mass.",
+    "start": 6.129,
+    "end": 9.5
+   },
+   {
+    "text": "It does not grow much wider, because the ices squeeze each other, so gravity at the cloud tops rises to about one point six g.",
+    "start": 9.95,
+    "end": 19.507
+   },
+   {
+    "text": "You weigh around one hundred ten kilos.",
+    "start": 19.957,
+    "end": 22.603
+   },
+   {
+    "text": "And Neptune brings its weather.",
+    "start": 23.053,
+    "end": 25.037
+   },
+   {
+    "text": "Neptune has the fastest winds in the solar system, up to about two thousand kilometers per hour.",
+    "start": 25.487,
+    "end": 32.292
+   },
+   {
+    "text": "That is faster than the speed of sound on Earth.",
+    "start": 32.742,
+    "end": 35.558
+   },
+   {
+    "text": "Your balloon would be flung around the planet like a leaf.",
+    "start": 36.008,
+    "end": 39.336
+   },
+   {
+    "text": "Down below, pressure and heat may squeeze carbon into diamonds, a deep rain that scientists have even recreated with lasers.",
+    "start": 39.786,
+    "end": 48.639
+   },
+   {
+    "text": "And next comes the planet that is lighter than water.",
+    "start": 49.089,
+    "end": 52.332
+   }
+  ],
+  "dur": 54.182
+ },
+ {
+  "key": "saturn",
+  "title": "6 \u00b7 SATURN",
+  "start": 359.5853333333328,
+  "sents": [
+   {
+    "text": "Step six.",
+    "start": 0.6,
+    "end": 1.645
+   },
+   {
+    "text": "Saturn arrives.",
+    "start": 2.095,
+    "end": 3.397
+   },
+   {
+    "text": "It is ninety-five Earths of mass, but it is mostly hydrogen and helium, so light that, on average, Saturn is less dense than water.",
+    "start": 3.847,
+    "end": 14.065
+   },
+   {
+    "text": "Our world jumps to about one hundred twenty-nine Earths.",
+    "start": 14.515,
+    "end": 18.227
+   },
+   {
+    "text": "But here is the surprise.",
+    "start": 18.677,
+    "end": 20.576
+   },
+   {
+    "text": "When all that gas wraps around us, the planet puffs up to about ten times Earth's width.",
+    "start": 21.026,
+    "end": 26.978
+   },
+   {
+    "text": "You are so far from the center that gravity actually drops, to about one point three g.",
+    "start": 27.428,
+    "end": 33.657
+   },
+   {
+    "text": "You weigh around ninety kilos.",
+    "start": 34.107,
+    "end": 36.113
+   },
+   {
+    "text": "Heavier planet, lighter you.",
+    "start": 36.563,
+    "end": 38.397
+   },
+   {
+    "text": "And look up.",
+    "start": 38.847,
+    "end": 39.978
+   },
+   {
+    "text": "Saturn's rings came along too.",
+    "start": 40.428,
+    "end": 42.455
+   },
+   {
+    "text": "For now, a giant set of rings circles the new world, made of ice chunks from dust grains to the size of houses.",
+    "start": 42.905,
+    "end": 50.777
+   },
+   {
+    "text": "It is the most beautiful view of the whole trip.",
+    "start": 51.227,
+    "end": 54.192
+   },
+   {
+    "text": "Enjoy it, because the king is coming.",
+    "start": 54.642,
+    "end": 56.946
+   }
+  ],
+  "dur": 58.796
+ },
+ {
+  "key": "jupiter",
+  "title": "7 \u00b7 JUPITER",
+  "start": 418.38133333333263,
+  "sents": [
+   {
+    "text": "Step seven.",
+    "start": 0.6,
+    "end": 1.731
+   },
+   {
+    "text": "Jupiter arrives.",
+    "start": 2.181,
+    "end": 3.653
+   },
+   {
+    "text": "Jupiter alone is heavier than all the other planets put together, more than twice over.",
+    "start": 4.103,
+    "end": 10.161
+   },
+   {
+    "text": "Three hundred eighteen Earths, falling onto a world of one hundred twenty-nine.",
+    "start": 10.611,
+    "end": 15.859
+   },
+   {
+    "text": "Now our planet has all four hundred forty-seven Earths, about one point four Jupiters.",
+    "start": 16.309,
+    "end": 22.773
+   },
+   {
+    "text": "And here is the strangest part.",
+    "start": 23.223,
+    "end": 25.421
+   },
+   {
+    "text": "It is about the same size as Jupiter is today.",
+    "start": 25.871,
+    "end": 28.964
+   },
+   {
+    "text": "Add forty percent more mass, and it barely grows, because the gas inside is squeezed so hard that it pushes back.",
+    "start": 29.414,
+    "end": 37.499
+   },
+   {
+    "text": "So all that extra mass pulls on you from the same distance.",
+    "start": 37.949,
+    "end": 41.832
+   },
+   {
+    "text": "Gravity at the cloud tops is about three and a half g.",
+    "start": 42.282,
+    "end": 46.015
+   },
+   {
+    "text": "You step on the scale one last time.",
+    "start": 46.465,
+    "end": 48.769
+   },
+   {
+    "text": "Seventy kilos is now about two hundred fifty.",
+    "start": 49.219,
+    "end": 52.633
+   },
+   {
+    "text": "You can't stand.",
+    "start": 53.083,
+    "end": 54.512
+   },
+   {
+    "text": "You can barely lift your arms.",
+    "start": 54.962,
+    "end": 57.074
+   },
+   {
+    "text": "And the planet under you is starting to glow.",
+    "start": 57.524,
+    "end": 60.383
+   }
+  ],
+  "dur": 62.233
+ },
+ {
+  "key": "glow",
+  "title": "8 \u00b7 THE GLOW",
+  "start": 480.6139999999992,
+  "sents": [
+   {
+    "text": "Step eight.",
+    "start": 0.6,
+    "end": 1.624
+   },
+   {
+    "text": "The heat.",
+    "start": 2.074,
+    "end": 3.055
+   },
+   {
+    "text": "Every planet that fell in released energy, the way a falling rock gets hot when it hits the ground.",
+    "start": 3.505,
+    "end": 9.969
+   },
+   {
+    "text": "Add it all up, and a rough estimate is close to two times ten to the thirty-six joules.",
+    "start": 10.419,
+    "end": 16.393
+   },
+   {
+    "text": "That is about one hundred fifty years of the Sun's entire output, all dumped into one planet.",
+    "start": 16.843,
+    "end": 23.413
+   },
+   {
+    "text": "Jupiter is already warm inside; it gives off more heat than it gets from the Sun.",
+    "start": 23.863,
+    "end": 29.325
+   },
+   {
+    "text": "Our new world would be far hotter.",
+    "start": 29.775,
+    "end": 31.972
+   },
+   {
+    "text": "Its cloud tops could glow deep red, around two thousand degrees, like a cooling ember.",
+    "start": 32.422,
+    "end": 38.545
+   },
+   {
+    "text": "And it would keep glowing for a very long time, very roughly a million years.",
+    "start": 38.995,
+    "end": 44.136
+   },
+   {
+    "text": "From far away, it would look like a dim red star.",
+    "start": 44.586,
+    "end": 47.999
+   },
+   {
+    "text": "So is it a real star?",
+    "start": 48.449,
+    "end": 50.284
+   }
+  ],
+  "dur": 52.134
+ },
+ {
+  "key": "star",
+  "title": "9 \u00b7 A STAR?",
+  "start": 532.7479999999994,
+  "sents": [
+   {
+    "text": "Step nine.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "The big question.",
+    "start": 2.202,
+    "end": 3.546
+   },
+   {
+    "text": "Is our planet a star?",
+    "start": 3.996,
+    "end": 5.788
+   },
+   {
+    "text": "Stars shine because hydrogen fuses in their cores.",
+    "start": 6.238,
+    "end": 9.694
+   },
+   {
+    "text": "For that, you need crushing pressure and millions of degrees, and that takes mass, about seventy-five to eighty times the mass of Jupiter.",
+    "start": 10.144,
+    "end": 19.467
+   },
+   {
+    "text": "We have one point four.",
+    "start": 19.917,
+    "end": 21.709
+   },
+   {
+    "text": "Remember the number four hundred forty-seven?",
+    "start": 22.159,
+    "end": 25.252
+   },
+   {
+    "text": "To make a real star, you would need about fifty-seven times more.",
+    "start": 25.702,
+    "end": 30.225
+   },
+   {
+    "text": "There is a smaller step called a brown dwarf, which can burn a rare kind of hydrogen called deuterium for a while.",
+    "start": 30.675,
+    "end": 38.333
+   },
+   {
+    "text": "Even that needs about thirteen Jupiters, around nine times more than every planet in our solar system combined.",
+    "start": 38.783,
+    "end": 46.762
+   },
+   {
+    "text": "So the answer is no.",
+    "start": 47.212,
+    "end": 48.94
+   },
+   {
+    "text": "All the planets together make a giant, hot planet, not a star.",
+    "start": 49.39,
+    "end": 53.678
+   },
+   {
+    "text": "The Sun holds more than ninety-nine point eight percent of all the mass in the solar system.",
+    "start": 54.128,
+    "end": 59.888
+   },
+   {
+    "text": "The planets are just crumbs.",
+    "start": 60.338,
+    "end": 62.301
+   }
+  ],
+  "dur": 64.151
+ },
+ {
+  "key": "versions",
+  "title": "TWO VERSIONS",
+  "start": 596.8986666666668,
+  "sents": [
+   {
+    "text": "But could planets really merge like this?",
+    "start": 0.6,
+    "end": 3.032
+   },
+   {
+    "text": "Version one is our gentle merge, planets placed together one by one.",
+    "start": 3.482,
+    "end": 8.495
+   },
+   {
+    "text": "That never happens in nature.",
+    "start": 8.945,
+    "end": 10.908
+   },
+   {
+    "text": "Version two is what real merges look like, and they are violent.",
+    "start": 11.358,
+    "end": 15.774
+   },
+   {
+    "text": "Scientists Hartmann and Davis proposed in 1975 that a Mars-sized planet, now called Theia, crashed into the young Earth.",
+    "start": 16.224,
+    "end": 26.357
+   },
+   {
+    "text": "The crash melted our surface and threw out the rock that became the Moon.",
+    "start": 26.807,
+    "end": 31.586
+   },
+   {
+    "text": "In 2018, Kegerreis and his team ran computer simulations showing that Uranus was probably knocked on its side by a world one to three times Earth's mass.",
+    "start": 32.036,
+    "end": 44.324
+   },
+   {
+    "text": "And in 2019, Liu and colleagues suggested in the journal Nature that Jupiter's strange, fuzzy core could come from a head-on hit by a planet about ten times Earth's mass.",
+    "start": 44.774,
+    "end": 58.065
+   },
+   {
+    "text": "So planets do merge.",
+    "start": 58.515,
+    "end": 60.243
+   },
+   {
+    "text": "Just not gently, and never all at once.",
+    "start": 60.693,
+    "end": 63.573
+   },
+   {
+    "text": "Today, our solar system is calm.",
+    "start": 64.023,
+    "end": 66.455
+   },
+   {
+    "text": "Every planet keeps its own path.",
+    "start": 66.905,
+    "end": 69.187
+   }
+  ],
+  "dur": 71.037
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 667.9360000000007,
+  "sents": [
+   {
+    "text": "So here are the answers we promised.",
+    "start": 0.6,
+    "end": 2.989
+   },
+   {
+    "text": "Venus makes you heavy first, and drowns you in air.",
+    "start": 3.439,
+    "end": 6.938
+   },
+   {
+    "text": "Uranus makes you light again, because the world grows wider than it grows heavier.",
+    "start": 7.388,
+    "end": 12.487
+   },
+   {
+    "text": "At the very end, you weigh about two hundred fifty kilos.",
+    "start": 12.937,
+    "end": 16.969
+   },
+   {
+    "text": "And no, all the planets together are not a star.",
+    "start": 17.419,
+    "end": 20.619
+   },
+   {
+    "text": "They are fifty-seven times too small.",
+    "start": 21.069,
+    "end": 23.586
+   },
+   {
+    "text": "Now your turn.",
+    "start": 24.036,
+    "end": 25.465
+   },
+   {
+    "text": "If you had to stop the merge at one step and live there, which would you pick?",
+    "start": 25.915,
+    "end": 30.673
+   },
+   {
+    "text": "A: the super Earth, with all four rocky planets and ninety times the air.",
+    "start": 31.123,
+    "end": 36.285
+   },
+   {
+    "text": "Or B: the ice giant world, floating in a balloon at exactly your normal weight.",
+    "start": 36.735,
+    "end": 42.581
+   },
+   {
+    "text": "Tell me in the comments, and I will read every answer.",
+    "start": 43.031,
+    "end": 46.423
+   }
+  ],
+  "dur": 48.273
+ }
+]
