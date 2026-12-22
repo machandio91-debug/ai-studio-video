@@ -1,0 +1,77 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How heavy is one teaspoon of the strangest stuff in space?",
+    "start": 0.3,
+    "end": 3.74
+   }
+  ],
+  "dur": 4.59
+ },
+ {
+  "key": "water",
+  "title": "Water",
+  "start": 4.59,
+  "sents": [
+   {
+    "text": "A teaspoon of water weighs about five grams.",
+    "start": 0.3,
+    "end": 3.06
+   }
+  ],
+  "dur": 3.91
+ },
+ {
+  "key": "sun",
+  "title": "Sun core",
+  "start": 8.5,
+  "sents": [
+   {
+    "text": "Scoop it from the core of the Sun, and it is close to a kilogram.",
+    "start": 0.3,
+    "end": 4.1
+   }
+  ],
+  "dur": 4.95
+ },
+ {
+  "key": "dwarf",
+  "title": "White dwarf",
+  "start": 13.450000000000001,
+  "sents": [
+   {
+    "text": "A white dwarf star?",
+    "start": 0.3,
+    "end": 1.82
+   },
+   {
+    "text": "Several tons, as heavy as a truck.",
+    "start": 2.17,
+    "end": 4.49
+   }
+  ],
+  "dur": 5.34
+ },
+ {
+  "key": "neutron",
+  "title": "Neutron star",
+  "start": 18.790000000000003,
+  "sents": [
+   {
+    "text": "And from a neutron star, about a billion tons.",
+    "start": 0.3,
+    "end": 3.38
+   },
+   {
+    "text": "More than every human on Earth put together.",
+    "start": 3.73,
+    "end": 6.25
+   }
+  ],
+  "dur": 7.1
+ }
+]

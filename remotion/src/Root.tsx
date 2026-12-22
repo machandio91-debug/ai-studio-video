@@ -29,6 +29,9 @@ import { Drip } from './videos/fb/Drip';
 import { VenusDay } from './videos/fb/VenusDay';
 import { Sloth } from './videos/fb/Sloth';
 import { Qanat } from './videos/fb/Qanat';
+import { Teaspoon } from './videos/fb/Teaspoon';
+import { Oldest } from './videos/fb/Oldest';
+import { Zai } from './videos/fb/Zai';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
@@ -114,6 +117,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_sloth', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbQanat" component={Qanat} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_qanat', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbTeaspoon" component={Teaspoon} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_teaspoon', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbOldest" component={Oldest} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_oldest', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbZai" component={Zai} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_zai', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
     <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />

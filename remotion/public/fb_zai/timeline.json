@@ -1,0 +1,110 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do you grow food on ground so hard that the rain just runs away?",
+    "start": 0.3,
+    "end": 5.1
+   }
+  ],
+  "dur": 5.95
+ },
+ {
+  "key": "problem",
+  "title": "Problem",
+  "start": 5.949999999999999,
+  "sents": [
+   {
+    "text": "In Burkina Faso, the droughts of the 1980s left fields crusted and bare.",
+    "start": 0.3,
+    "end": 6.42
+   },
+   {
+    "text": "Rain hit the hard ground and washed off before it could soak in.",
+    "start": 6.77,
+    "end": 10.65
+   }
+  ],
+  "dur": 11.5
+ },
+ {
+  "key": "pits",
+  "title": "Zai pits",
+  "start": 17.45,
+  "sents": [
+   {
+    "text": "A farmer named Yacouba Sawadogo brought back an old trick called zai.",
+    "start": 0.3,
+    "end": 5.1
+   },
+   {
+    "text": "He dug small pits, about a hand span wide, all across the dead field.",
+    "start": 5.45,
+    "end": 10.37
+   },
+   {
+    "text": "Into each pit went a handful of manure and compost.",
+    "start": 10.72,
+    "end": 14.16
+   }
+  ],
+  "dur": 15.01
+ },
+ {
+  "key": "termites",
+  "title": "Termites",
+  "start": 32.46000000000001,
+  "sents": [
+   {
+    "text": "The compost pulled in termites.",
+    "start": 0.3,
+    "end": 2.26
+   },
+   {
+    "text": "Their tunnels broke through the crust, so rainwater sank deep into each pit instead of running away.",
+    "start": 2.61,
+    "end": 8.89
+   }
+  ],
+  "dur": 9.74
+ },
+ {
+  "key": "proof",
+  "title": "Proof",
+  "start": 42.20000000000001,
+  "sents": [
+   {
+    "text": "Seeds planted in the pits finally had water and food.",
+    "start": 0.3,
+    "end": 3.82
+   },
+   {
+    "text": "In field trials, sorghum harvests grew several times bigger.",
+    "start": 4.17,
+    "end": 8.25
+   }
+  ],
+  "dur": 9.1
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 51.30000000000001,
+  "sents": [
+   {
+    "text": "Sawadogo kept digging for decades and turned bare land into a forest of about forty hectares.",
+    "start": 0.3,
+    "end": 6.82
+   },
+   {
+    "text": "People call him the man who stopped the desert.",
+    "start": 7.17,
+    "end": 9.85
+   }
+  ],
+  "dur": 10.7
+ }
+]
