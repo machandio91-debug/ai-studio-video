@@ -126,7 +126,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
   "Animation, script, voice and music made by Explainer with MR. Narration: the creator's own voice, AI-cloned. Original music made with code.";
   max 3 hashtags), tags (Short 8–12, Long 8–15, only this video), "ai_disclosure": true (owner 20 Dec, always), publish_at}.
 - Long also: `chapters.txt` + `subtitles_en.srt` from timeline (copy srt to `channel-plan/videos/`).
-- `python3 studio_agent/upload_ready.py ready/<f> --dry-run` → `git add -f ready/<f>` (+ pipeline, remotion src/public,
+- `python .claude/skills/video-automation/scripts/preflight.py ready/<f>` must print READY (owner 22 Dec, video-automation skill; it also runs the dry run) → `git add -f ready/<f>` (+ pipeline, remotion src/public,
   channel-plan/videos) → commit → push → dispatch `upload-ready.yml` (folder, dry_run false) → wait → log must show
   `DONE (private) (scheduled to publish …)` + studio link. Never commit the `models` symlink (.gitignore copied).
 - Verify any video's status later with the **YouTube – make a video private** workflow, `check_only: true` (changes nothing).
