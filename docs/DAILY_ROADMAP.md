@@ -81,6 +81,13 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
   add the finance disclaimer line.
 - **Publish:** 10:00 PM PKT, one a day.
 
+### @NeonPulse2D: health & fitness myth-vs-fact Shorts (since 2026-12-23)
+- **Playbook:** `channel-plan/neonpulse2d/PLAYBOOK.md` (owner's proposal: black background, white neon line art, red = mistake,
+  green = fix, 18-25 s, 3 beats hook / why / fix).
+- **Voice:** own Kokoro voice `af_bella`. **Safety:** evidence-based sources, no medical promises, "not medical advice" line.
+- **Topics:** `studio_agent/queue/neonpulse2d.txt` + vidIQ health/fitness outliers. **Publish:** 11 PM PKT, one a day.
+- Made by the "Neon Pulse 2D daily Short" scheduled task; log `research/neonpulse2d.md`.
+
 ### @DesertCropsWorld: desert farming Shorts (hand-made)
 - **Since 2026-12-18: 1 Short every 2 days** (odd dates, `desert-daily.yml`), in the style of the dates-harvest Short (495 views,
   question title, real process). Views had fallen from 4,000 (18 Nov-1 Dec) to 15 (2-15 Dec); the owner checked Studio and
@@ -134,3 +141,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-19: Rules automated: Desert Daily + Studio Agent use the full `content_rules.check`; Channel Stats runs `title_audit.py` daily (auto-removes emoji/#hashtags, lists the rest in `research/stats/title_audit.md`). New YouTube tokens with edit scope for all 3 channels.
 - 2026-12-20: @explainerwithmr narration = the owner's own cloned voice (Chatterbox, MIT; recording kept private in Drive), owner's request.
 - 2026-12-21: Owner: every chat works on its own (vidIQ idea → video → private scheduled upload, no topic OK needed) and follows the viral formula of million-view outliers fully.
+- 2026-12-23: added @NeonPulse2D (health & fitness Shorts, owner's proposal), own voice af_bella, 11 PM PKT daily.

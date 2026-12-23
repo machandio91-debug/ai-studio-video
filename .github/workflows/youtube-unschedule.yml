@@ -10,7 +10,7 @@ on:
       token_secret:
         description: 'Which channel (for video_id)'
         type: choice
-        options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD, YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE]
+        options: [YT_REFRESH_TOKEN_DESERTCROPSWORLD, YT_REFRESH_TOKEN_EXPLAINERWITHMR, YT_REFRESH_TOKEN_SCALESCOPE, YT_REFRESH_TOKEN_NEONPULSE2D]
         default: YT_REFRESH_TOKEN_DESERTCROPSWORLD
       check_only:
         description: 'Only show the video status (change nothing)'
@@ -40,6 +40,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
         run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.check_only && 'check' || inputs.publish_at }}"
       - name: Fix titles
@@ -50,6 +51,7 @@ jobs:
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
           FIXES: ${{ inputs.fixes_file }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/retitle.py "$FIXES" $DRY

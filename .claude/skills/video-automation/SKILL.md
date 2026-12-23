@@ -1,6 +1,6 @@
 ---
 name: video-automation
-description: One video pipeline for all our outlets, @explainerwithmr (science Shorts + weekly Long), @ScaleScopeShort ("X vs Y: who wins?" Shorts) and the 3 Facebook Pages (Science Wonders, Nature & Wildlife World, Desert Crops World Reels). Use whenever someone asks to make, automate, schedule or upload a video, Short, Long or Reel for any of these ("video bana do", "aaj ki video", "reel bana do", "automation", "schedule kar do"), or when a daily scheduled task fires for one of them. Routes to the right channel playbook and runs the 8 steps (idea from vidIQ winners, script + fact check, owner's voice, Remotion visuals, stills check, packaging, private/scheduled upload, log) with the human checkpoints and stop rules.
+description: One video pipeline for all our outlets, @explainerwithmr (science Shorts + weekly Long), @ScaleScopeShort ("X vs Y: who wins?" Shorts), @NeonPulse2D (health & fitness neon Shorts) and the 3 Facebook Pages (Science Wonders, Nature & Wildlife World, Desert Crops World Reels). Use whenever someone asks to make, automate, schedule or upload a video, Short, Long or Reel for any of these ("video bana do", "aaj ki video", "reel bana do", "automation", "schedule kar do"), or when a daily scheduled task fires for one of them. Routes to the right channel playbook and runs the 8 steps (idea from vidIQ winners, script + fact check, owner's voice, Remotion visuals, stills check, packaging, private/scheduled upload, log) with the human checkpoints and stop rules.
 ---
 
 # Video automation (all channels and Pages)
@@ -15,6 +15,7 @@ Reply to the owner in short Roman Urdu with exact steps (they use a phone). The 
 | **@explainerwithmr Short** | 20-35 s (never >45), "YOU + your body" ladder | owner's clone, American (`explainerwithmr`) | `channel-plan/DAILY_SOP.md` (Step 0-9), `channel-plan/HOOK_SYSTEM.md` | `pipelines/cliff_short/` | `ready/<f>` + `upload-ready.yml`, next day 3 PM PKT (`T10:00:00Z`) |
 | **@explainerwithmr Long** | 8-12 min first-person journey, max 1 a week | same | same SOP | `pipelines/air_long/` | Friday 10 PM PKT (`T17:00:00Z`), 7 days after the last Long |
 | **@ScaleScopeShort** | ~30 s "X vs Y: who wins?" scale battle | Kokoro `bm_george` (`scalescope`) | `docs/DAILY_ROADMAP.md` §2 ScaleScope, `research/scalescope.md` | Remotion, `remotion/src/videos/` | `ready/<f>` + `upload-ready.yml`, 10 PM PKT, max 1 a day |
+| **@NeonPulse2D** | 18-25 s health/fitness myth vs fact, black + neon line art | Kokoro `af_bella` (`neonpulse2d`) | `channel-plan/neonpulse2d/PLAYBOOK.md` | Remotion, `remotion/src/videos/neon/` | `ready/neonpulse2d_<f>` + `upload-ready.yml`, 11 PM PKT (`T18:00:00Z`) |
 | **FB Page 1/2/3** | per `reels/PLAYBOOK.md` (18-25 s / 20-27 s / 45-75 s) | owner's clone, American (`fb1`..`fb3`, via `reels/tts.py`) | `reels/README.md` + `reels/PLAYBOOK.md` | `remotion/src/videos/fb/ReelBase.tsx` | `facebook.yml` upload, 7 PM PKT (`T14:00:00Z`), branch `fb-reels-videos` |
 
 Who makes what (no doubles): the chat that owns a daily scheduled task makes that outlet's daily video

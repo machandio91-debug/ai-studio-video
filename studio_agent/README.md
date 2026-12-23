@@ -65,6 +65,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
    "Google hasn't verified this app" aaye to **Advanced → Go to Studio Agent (unsafe)** → Allow (yeh aap ki apni app hai).
 5. **Exchange authorization code for tokens** → **Refresh token** copy karein. Yeh explainerwithmr ka token hai.
 6. Ab **incognito/private window** mein yahi steps dobara, is baar **@ScaleScopeShort wala Gmail** aur channel. Yeh ScaleScope ka token hai.
+7. Phir yahi steps **@NeonPulse2D wale Gmail** aur channel ke saath. Is token ko secret `YT_REFRESH_TOKEN_NEONPULSE2D` mein daalein.
 
 (PC hai to: `python studio_agent/get_refresh_token.py --client-id ... --client-secret ...` bhi chalta hai.)
 
