@@ -1,0 +1,163 @@
+[
+ {
+  "key": "hook",
+  "title": "46 G",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You get forty-six times heavier.",
+    "start": 0.05,
+    "end": 1.89
+   },
+   {
+    "text": "For one second.",
+    "start": 2.01,
+    "end": 3.25
+   },
+   {
+    "text": "But you live.",
+    "start": 3.37,
+    "end": 4.41
+   }
+  ],
+  "dur": 4.73
+ },
+ {
+  "key": "one",
+  "title": "1 G",
+  "start": 4.73,
+  "sents": [
+   {
+    "text": "One G.",
+    "start": 0.044,
+    "end": 0.858
+   },
+   {
+    "text": "That's you right now, sitting still.",
+    "start": 0.965,
+    "end": 2.699
+   }
+  ],
+  "dur": 2.982
+ },
+ {
+  "key": "three",
+  "title": "3 G",
+  "start": 7.712,
+  "sents": [
+   {
+    "text": "Three G.",
+    "start": 0.044,
+    "end": 0.965
+   },
+   {
+    "text": "Like a rocket launch.",
+    "start": 1.071,
+    "end": 2.416
+   },
+   {
+    "text": "Your chest feels three times heavier.",
+    "start": 2.522,
+    "end": 4.257
+   }
+  ],
+  "dur": 4.54
+ },
+ {
+  "key": "five",
+  "title": "5 G",
+  "start": 12.252,
+  "sents": [
+   {
+    "text": "Five G.",
+    "start": 0.044,
+    "end": 0.894
+   },
+   {
+    "text": "Blood drains from your eyes.",
+    "start": 1.0,
+    "end": 2.416
+   },
+   {
+    "text": "The world turns gray.",
+    "start": 2.522,
+    "end": 3.796
+   }
+  ],
+  "dur": 4.08
+ },
+ {
+  "key": "nine",
+  "title": "9 G",
+  "start": 16.332,
+  "sents": [
+   {
+    "text": "Now, nine G.",
+    "start": 0.044,
+    "end": 1.142
+   },
+   {
+    "text": "Fighter pilots squeeze every muscle, just to stay awake.",
+    "start": 1.248,
+    "end": 4.257
+   }
+  ],
+  "dur": 4.54
+ },
+ {
+  "key": "twist",
+  "title": "46 G",
+  "start": 20.872,
+  "sents": [
+   {
+    "text": "Forty-six G.",
+    "start": 0.044,
+    "end": 1.177
+   },
+   {
+    "text": "In 1954, John Stapp stopped from 632 miles an hour in about a second.",
+    "start": 1.283,
+    "end": 7.23
+   },
+   {
+    "text": "Stapp went blind for a while.",
+    "start": 7.336,
+    "end": 8.929
+   },
+   {
+    "text": "He lived.",
+    "start": 9.035,
+    "end": 9.814
+   }
+  ],
+  "dur": 10.097
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 30.969,
+  "sents": [
+   {
+    "text": "Where does your body give up?",
+    "start": 0.044,
+    "end": 1.531
+   },
+   {
+    "text": "Five G?",
+    "start": 1.637,
+    "end": 2.522
+   },
+   {
+    "text": "Or nine G?",
+    "start": 2.628,
+    "end": 3.726
+   },
+   {
+    "text": "Comment yours.",
+    "start": 3.832,
+    "end": 4.858
+   }
+  ],
+  "dur": 5.142
+ }
+]

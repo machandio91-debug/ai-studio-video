@@ -14,6 +14,7 @@ import { FlatEdgeShort, FlatEdgeShortProps, FlatEdgeShortCover } from './videos/
 import { TunnelShort, TunnelShortProps, TunnelShortCover } from './videos/TunnelShort';
 import { CliffShort, CliffShortProps, CliffShortCover } from './videos/CliffShort';
 import { NoSuitShort, NoSuitShortProps, NoSuitShortCover } from './videos/NoSuitShort';
+import { GForceShort, GForceShortProps, GForceShortCover } from './videos/GForceShort';
 import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
@@ -73,6 +74,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NoSuitShort" component={NoSuitShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'nosuit_short', timeline: [] } as NoSuitShortProps} calculateMetadata={fromTimeline} />
     <Still id="NoSuitShortCover" component={NoSuitShortCover} width={1080} height={1920} />
+    <Composition id="GForceShort" component={GForceShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'gforce_short', timeline: [] } as GForceShortProps} calculateMetadata={fromTimeline} />
+    <Still id="GForceShortCover" component={GForceShortCover} width={1080} height={1920} />
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
