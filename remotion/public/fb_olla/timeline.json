@@ -1,0 +1,113 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do you water a desert garden without wasting a single drop?",
+    "start": 0.3,
+    "end": 4.46
+   }
+  ],
+  "dur": 5.31
+ },
+ {
+  "key": "problem",
+  "title": "Problem",
+  "start": 5.31,
+  "sents": [
+   {
+    "text": "In hot, dry land, water poured on the ground mostly dries up or runs off before the roots can drink it.",
+    "start": 0.3,
+    "end": 7.26
+   }
+  ],
+  "dur": 8.11
+ },
+ {
+  "key": "pot",
+  "title": "Clay pot",
+  "start": 13.42,
+  "sents": [
+   {
+    "text": "More than two thousand years ago, a Chinese farming book described a simple trick.",
+    "start": 0.3,
+    "end": 5.66
+   },
+   {
+    "text": "Bury an unglazed clay pot up to its neck beside your plants, and fill it with water.",
+    "start": 6.01,
+    "end": 11.65
+   }
+  ],
+  "dur": 12.5
+ },
+ {
+  "key": "seep",
+  "title": "Seeping",
+  "start": 25.920000000000005,
+  "sents": [
+   {
+    "text": "The clay is full of tiny pores.",
+    "start": 0.3,
+    "end": 2.5
+   },
+   {
+    "text": "Water slowly seeps through the walls, straight into the soil around the roots.",
+    "start": 2.85,
+    "end": 7.65
+   }
+  ],
+  "dur": 8.5
+ },
+ {
+  "key": "smart",
+  "title": "Self control",
+  "start": 34.42000000000001,
+  "sents": [
+   {
+    "text": "When the soil is dry, the pot gives more water.",
+    "start": 0.3,
+    "end": 3.62
+   },
+   {
+    "text": "When the soil is wet, it gives almost none.",
+    "start": 3.97,
+    "end": 7.05
+   },
+   {
+    "text": "The roots grow toward the pot.",
+    "start": 7.4,
+    "end": 9.32
+   }
+  ],
+  "dur": 10.17
+ },
+ {
+  "key": "proof",
+  "title": "Proof",
+  "start": 44.59000000000001,
+  "sents": [
+   {
+    "text": "In field studies, these clay pots used several times less water than flooding the field.",
+    "start": 0.3,
+    "end": 6.02
+   }
+  ],
+  "dur": 6.87
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 51.46000000000001,
+  "sents": [
+   {
+    "text": "Today, gardeners in dry places around the world still bury these thirsty clay pots.",
+    "start": 0.3,
+    "end": 6.1
+   }
+  ],
+  "dur": 6.95
+ }
+]

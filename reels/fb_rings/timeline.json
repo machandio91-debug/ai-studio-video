@@ -1,0 +1,67 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How did Saturn get its rings?",
+    "start": 0.3,
+    "end": 2.3
+   }
+  ],
+  "dur": 3.15
+ },
+ {
+  "key": "zone",
+  "title": "Roche limit",
+  "start": 3.15,
+  "sents": [
+   {
+    "text": "Close to a giant planet is a danger zone, the Roche limit.",
+    "start": 0.3,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.91
+ },
+ {
+  "key": "pull",
+  "title": "Tidal pull",
+  "start": 8.059999999999999,
+  "sents": [
+   {
+    "text": "There, the planet pulls much harder on a moon's near side than its far side.",
+    "start": 0.3,
+    "end": 4.78
+   }
+  ],
+  "dur": 5.63
+ },
+ {
+  "key": "torn",
+  "title": "Torn apart",
+  "start": 13.69,
+  "sents": [
+   {
+    "text": "Scientists think an icy moon came too close, and was torn to pieces.",
+    "start": 0.3,
+    "end": 4.7
+   }
+  ],
+  "dur": 5.55
+ },
+ {
+  "key": "ring",
+  "title": "Rings",
+  "start": 19.240000000000002,
+  "sents": [
+   {
+    "text": "Its ice spread into a ring, too close to Saturn to ever become a moon again.",
+    "start": 0.3,
+    "end": 5.02
+   }
+  ],
+  "dur": 5.87
+ }
+]

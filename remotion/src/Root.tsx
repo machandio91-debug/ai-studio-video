@@ -32,6 +32,9 @@ import { Qanat } from './videos/fb/Qanat';
 import { Teaspoon } from './videos/fb/Teaspoon';
 import { Oldest } from './videos/fb/Oldest';
 import { Zai } from './videos/fb/Zai';
+import { Rings } from './videos/fb/Rings';
+import { Fastest } from './videos/fb/Fastest';
+import { Olla } from './videos/fb/Olla';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
@@ -123,6 +126,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_oldest', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbZai" component={Zai} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_zai', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbRings" component={Rings} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_rings', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbFastest" component={Fastest} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_fastest', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbOlla" component={Olla} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_olla', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
     <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />

@@ -1,0 +1,80 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "The fastest animals, ranked.",
+    "start": 0.3,
+    "end": 2.06
+   }
+  ],
+  "dur": 2.91
+ },
+ {
+  "key": "pronghorn",
+  "title": "Number 5",
+  "start": 2.91,
+  "sents": [
+   {
+    "text": "Number five, the pronghorn, about ninety kilometers an hour.",
+    "start": 0.3,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.91
+ },
+ {
+  "key": "cheetah",
+  "title": "Number 4",
+  "start": 7.819999999999999,
+  "sents": [
+   {
+    "text": "Number four, the cheetah, over a hundred in a sprint.",
+    "start": 0.3,
+    "end": 3.5
+   }
+  ],
+  "dur": 4.35
+ },
+ {
+  "key": "bat",
+  "title": "Number 3",
+  "start": 12.17,
+  "sents": [
+   {
+    "text": "Number three, a free-tailed bat, over a hundred sixty.",
+    "start": 0.3,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.67
+ },
+ {
+  "key": "falcon",
+  "title": "Number 2",
+  "start": 16.84,
+  "sents": [
+   {
+    "text": "Number two, a diving peregrine falcon, almost four hundred.",
+    "start": 0.3,
+    "end": 4.18
+   }
+  ],
+  "dur": 5.03
+ },
+ {
+  "key": "mite",
+  "title": "Number 1",
+  "start": 21.87,
+  "sents": [
+   {
+    "text": "And for its size, number one is a tiny mite, like a human running two thousand kilometers an hour.",
+    "start": 0.3,
+    "end": 6.74
+   }
+  ],
+  "dur": 7.59
+ }
+]
