@@ -142,6 +142,43 @@
       "fallback_engine": "anim2d",
       "muse_max_clips": 0,
       "muse_style": ""
+    },
+    "neonpulse2d": {
+      "enabled": false,
+      "_note": "Added 23 Dec 2026 (owner: new channel, Health & Fitness proposal). Videos are hand-made by the 'Neon Pulse 2D daily Short' scheduled task (Remotion), uploaded via upload-ready.yml; the Studio Agent does not make them.",
+      "handle": "@NeonPulse2D",
+      "expected_channel_id": "",
+      "token_secret": "YT_REFRESH_TOKEN_NEONPULSE2D",
+      "niche": "health and fitness myths vs facts: fat loss, walking, protein, sleep, hydration, posture, beginner form mistakes, shown as minimalist neon line art",
+      "audience": "US/global adults 18-45, beginners who want simple, evidence-based health habits",
+      "style_rules": "18-25 s vertical Short, pure black background, glowing white line-art stick figure, neon red = the mistake, neon green = the fix. 3 beats: 0-3 s myth or mistake hook, 3-14 s the simple science (energy bar, anatomy line, stick-figure motion), 14-22 s one practical habit. 45-60 words. Evidence-based only (WHO, CDC, NIH, Mayo Clinic, peer-reviewed studies), hedge, no medical advice, no extreme promises, no before/after bodies.",
+      "minutes": 0.35,
+      "aspect": "9:16",
+      "voice": "af_bella",
+      "engine": "remotion",
+      "category_id": "26",
+      "base_tags": [
+        "fitness",
+        "health",
+        "fitness myths",
+        "animation",
+        "workout tips"
+      ],
+      "upload_days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_per_week": 7,
+      "min_days_between": 1,
+      "privacy": "private",
+      "finance_disclaimer": false,
+      "format": "short",
+      "publish_time": "23:00"
     }
   },
   "_help_engine": "engine: 'anim2d' (free 2D animation, default) or 'muse' (Meta Muse clips via your own muse2api; needs MUSE2API_BASE_URL + MUSE2API_KEY, see README 'Muse'). If Muse is down, fallback_engine is used."
