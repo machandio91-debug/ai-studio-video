@@ -1,0 +1,143 @@
+[
+ {
+  "key": "hook",
+  "title": "8 KM",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're dying with every step.",
+    "start": 0.05,
+    "end": 1.73
+   },
+   {
+    "text": "Eight kilometers up.",
+    "start": 1.85,
+    "end": 3.25
+   },
+   {
+    "text": "But you keep climbing.",
+    "start": 3.37,
+    "end": 4.77
+   }
+  ],
+  "dur": 5.09
+ },
+ {
+  "key": "start",
+  "title": "0 KM",
+  "start": 5.09,
+  "sents": [
+   {
+    "text": "Rewind.",
+    "start": 0.05,
+    "end": 0.93
+   },
+   {
+    "text": "No oxygen tank, just your lungs.",
+    "start": 1.05,
+    "end": 3.25
+   }
+  ],
+  "dur": 3.57
+ },
+ {
+  "key": "two",
+  "title": "2.5 KM",
+  "start": 8.659999999999998,
+  "sents": [
+   {
+    "text": "Two and a half kilometers.",
+    "start": 0.05,
+    "end": 1.73
+   },
+   {
+    "text": "Your head starts to pound.",
+    "start": 1.85,
+    "end": 3.53
+   }
+  ],
+  "dur": 3.85
+ },
+ {
+  "key": "five",
+  "title": "5.5 KM",
+  "start": 12.509999999999996,
+  "sents": [
+   {
+    "text": "Five and a half.",
+    "start": 0.05,
+    "end": 1.25
+   },
+   {
+    "text": "Each breath holds half the air.",
+    "start": 1.37,
+    "end": 3.09
+   }
+  ],
+  "dur": 3.41
+ },
+ {
+  "key": "eight",
+  "title": "8 KM",
+  "start": 15.919999999999995,
+  "sents": [
+   {
+    "text": "Eight kilometers.",
+    "start": 0.05,
+    "end": 1.37
+   },
+   {
+    "text": "The death zone.",
+    "start": 1.49,
+    "end": 2.57
+   },
+   {
+    "text": "Your body uses more oxygen than it gets.",
+    "start": 2.69,
+    "end": 5.45
+   }
+  ],
+  "dur": 5.77
+ },
+ {
+  "key": "twist",
+  "title": "1978",
+  "start": 21.689999999999998,
+  "sents": [
+   {
+    "text": "The top of Everest has a third of the air.",
+    "start": 0.05,
+    "end": 2.33
+   },
+   {
+    "text": "In 1978, two men climbed it without oxygen.",
+    "start": 2.45,
+    "end": 6.565
+   },
+   {
+    "text": "And came back down.",
+    "start": 6.685,
+    "end": 8.165
+   }
+  ],
+  "dur": 8.485
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 30.174625000000002,
+  "sents": [
+   {
+    "text": "How high would you get?",
+    "start": 0.05,
+    "end": 1.57
+   },
+   {
+    "text": "Comment your number.",
+    "start": 1.69,
+    "end": 3.01
+   }
+  ],
+  "dur": 3.33
+ }
+]
