@@ -1,0 +1,18 @@
+{
+  "channel": "scalescope",
+  "title": "$1 Up 1% a Day vs Down 1%: Who Wins in a Year?",
+  "description": "Two dollars race for one year: one grows 1% every day, the other shrinks 1% every day. The gap at the end is huge.\nThe trick: each day's 1% is taken from the new amount, not the starting $1.\n\n+1% a day: $1 x 1.01^365 = about $37.78 (doubles around day 70, $10 by day 232, $20 by day 302)\n-1% a day: $1 x 0.99^365 = about $0.03 (2.6 cents)\nAdding a flat 1 cent a day would only give $1 + 365 x $0.01 = $4.65.\n\nSource: plain compound-growth math (calculated 2026). No real savings account or investment pays 1% a day; this is only an example of how percentages stack up.\n\nThis is just math for fun, not financial advice.\n\n👇 $1 growing 2% a day for a year: about $1,377 (A) or about $75 (B)? What should we measure next?\n\n#money #math #moneyvisualized",
+  "tags": [
+    "1 percent every day",
+    "1.01 to the 365",
+    "compound growth math",
+    "1 percent better every day",
+    "money math",
+    "money visualized",
+    "money at scale",
+    "scalescope"
+  ],
+  "ai_disclosure": true,
+  "skip_base_tags": true,
+  "publish_at": "2026-12-29T22:00:00+05:00"
+}
