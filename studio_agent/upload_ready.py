@@ -55,8 +55,12 @@ def main(argv=None):
         if st.get('containsSyntheticMedia') is True:
             print('AI disclosure (altered or synthetic content): ON')
         else:
-            print('::warning::AI disclosure is NOT on for this video. Turn on "Altered or synthetic content" '
-                  f'in YouTube Studio: https://studio.youtube.com/video/{vid}/edit')
+            from ai_disclose import set_ai_on   # upload sometimes drops the flag: set it again with videos.update
+            if set_ai_on(yt, vid):
+                print('AI disclosure (altered or synthetic content): ON (set after upload)')
+            else:
+                print('::warning::AI disclosure is NOT on for this video. Turn on "Altered or synthetic content" '
+                      f'in YouTube Studio: https://studio.youtube.com/video/{vid}/edit')
     when = f" (scheduled to publish {info['publish_at']})" if info.get('publish_at') else ''
     print(f'DONE (private){when}: https://studio.youtube.com/video/{vid}/edit')
 
