@@ -8,6 +8,7 @@ Folder layout (ready/<name>/):
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
   Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it.
+  {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
 
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
@@ -32,15 +33,20 @@ def main(argv=None):
     if name not in cfg:
         raise SystemExit(f'unknown channel {name!r}; choose one of {sorted(cfg)}')
     ch = cfg[name]
-    if not os.path.exists(video):
-        raise SystemExit(f'missing {video}')
-    print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
+    mark = info.get('watermark')
+    need = mark or (thumb if info.get('video_id') else video)
+    if not os.path.exists(need):
+        raise SystemExit(f'missing {need}')
+    print(f"channel: {ch['handle']}\ntitle: {info.get('title', '(channel watermark)')}\nsize: {os.path.getsize(need) / 1e6:.2f} MB")
     if a.dry_run:
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
                  os.environ.get(ch['token_secret']))
     got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
     print(f"verified channel: {got['title']} {got['handle']}")
+    if mark:
+        yt.set_watermark(got['id'], mark)
+        print(f"WATERMARK SET on {got['title']}"); return
     if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail
         yt.set_thumbnail(info['video_id'], thumb)
         print(f"already uploaded, thumbnail step only: https://studio.youtube.com/video/{info['video_id']}/edit"); return
