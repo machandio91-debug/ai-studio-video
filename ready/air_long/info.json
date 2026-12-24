@@ -1,21 +1,22 @@
 {
-  "channel": "explainerwithmr",
-  "title": "We Remove Earth's Air in 8 Steps",
-  "description": "What would happen if Earth lost its air, one layer at a time? We remove the atmosphere in 8 steps, from the exosphere down to the last 3 percent, while you stay on the same beach: what changes, when every airplane has to land, when your spit boils, and why the ocean boils at 25 degrees.\n\nLayers of the atmosphere, air pressure, the Armstrong limit, and how planets like Mars and Earth slowly lose their air.\n\nChapters\n0:00 Cold open\n0:47 The rules\n1:41 Step 1: Exosphere\n2:25 Step 2: Thermosphere\n3:26 Step 3: Mesosphere\n4:20 Step 4: Stratosphere\n5:20 Step 5: Half the air\n6:15 Step 6: Everest at sea level\n7:07 Step 7: The Armstrong limit\n7:59 Step 8: The last of the air\n9:02 What comes back\n9:45 Version 1 vs 2\n10:45 Your pick\n\nWhich step would you rather live through: step four, no ozone (A), or step six, Everest at sea level (B)? Comment below!\n\nHow we got the numbers: \"air left\" is the pressure at that height in the standard atmosphere, as a share of sea level (5.5 km is about half, Everest about a third). Water boils at 37 C at the Armstrong limit (about 6 kPa) and at 25 C at about 3 kPa. Numbers are rounded; the steps are a thought experiment.\n\nSources:\n- U.S. Standard Atmosphere, 1976 (NOAA/NASA/USAF): https://ntrs.nasa.gov/citations/19770009539\n- NOAA JetStream, layers of the atmosphere and the ozone layer: https://www.noaa.gov/jetstream/atmosphere\n- FAA Advisory Circular 61-107, time of useful consciousness: https://www.faa.gov/regulations_policies/advisory_circulars\n- NASA, meteors and meteorites: https://science.nasa.gov/solar-system/meteors-meteorites/\n- NASA MAVEN, how Mars lost its atmosphere (2015): https://science.nasa.gov/mission/maven/\n- Gunell et al. (2018), Why an intrinsic magnetic field does not protect a planet against atmospheric escape, Astronomy & Astrophysics 614, L3\n- Catling & Zahnle (2009), The Planetary Air Leak, Scientific American\n\nAnimation, script and music made by Explainer with MR. Narration: the creator's own voice, AI-cloned. Original music made with code.\n\n#science #earth #space",
-  "tags": [
-    "what if earth lost its atmosphere",
-    "layers of the atmosphere",
-    "earth without air",
-    "armstrong limit",
-    "why water boils at low pressure",
-    "air pressure explained",
-    "ozone layer",
-    "everest at sea level",
-    "atmospheric escape",
-    "what if earth had no air",
-    "science explained",
-    "earth science"
-  ],
-  "ai_disclosure": true,
-  "publish_at": "2027-01-22T17:00:00Z"
+ "channel": "explainerwithmr",
+ "title": "We Remove Earth's Air in 8 Steps",
+ "description": "What would happen if Earth lost its air, one layer at a time? We remove the atmosphere in 8 steps, from the exosphere down to the last 3 percent, while you stay on the same beach: what changes, when every airplane has to land, when your spit boils, and why the ocean boils at 25 degrees.\n\nLayers of the atmosphere, air pressure, the Armstrong limit, and how planets like Mars and Earth slowly lose their air.\n\nChapters\n0:00 Cold open\n0:47 The rules\n1:41 Step 1: Exosphere\n2:25 Step 2: Thermosphere\n3:26 Step 3: Mesosphere\n4:20 Step 4: Stratosphere\n5:20 Step 5: Half the air\n6:15 Step 6: Everest at sea level\n7:07 Step 7: The Armstrong limit\n7:59 Step 8: The last of the air\n9:02 What comes back\n9:45 Version 1 vs 2\n10:45 Your pick\n\nWhich step would you rather live through: step four, no ozone (A), or step six, Everest at sea level (B)? Comment below!\n\nHow we got the numbers: \"air left\" is the pressure at that height in the standard atmosphere, as a share of sea level (5.5 km is about half, Everest about a third). Water boils at 37 C at the Armstrong limit (about 6 kPa) and at 25 C at about 3 kPa. Numbers are rounded; the steps are a thought experiment.\n\nSources:\n- U.S. Standard Atmosphere, 1976 (NOAA/NASA/USAF): https://ntrs.nasa.gov/citations/19770009539\n- NOAA JetStream, layers of the atmosphere and the ozone layer: https://www.noaa.gov/jetstream/atmosphere\n- FAA Advisory Circular 61-107, time of useful consciousness: https://www.faa.gov/regulations_policies/advisory_circulars\n- NASA, meteors and meteorites: https://science.nasa.gov/solar-system/meteors-meteorites/\n- NASA MAVEN, how Mars lost its atmosphere (2015): https://science.nasa.gov/mission/maven/\n- Gunell et al. (2018), Why an intrinsic magnetic field does not protect a planet against atmospheric escape, Astronomy & Astrophysics 614, L3\n- Catling & Zahnle (2009), The Planetary Air Leak, Scientific American\n\nAnimation, script and music made by Explainer with MR. Narration: the creator's own voice, AI-cloned. Original music made with code.\n\n#science #earth #space",
+ "tags": [
+  "what if earth lost its atmosphere",
+  "layers of the atmosphere",
+  "earth without air",
+  "armstrong limit",
+  "why water boils at low pressure",
+  "air pressure explained",
+  "ozone layer",
+  "everest at sea level",
+  "atmospheric escape",
+  "what if earth had no air",
+  "science explained",
+  "earth science"
+ ],
+ "ai_disclosure": true,
+ "publish_at": "2027-01-10T17:00:00Z",
+ "schedule_note": "owner moved it from 22 Jan to 10 Jan in Studio (seen 24 Dec)"
 }

@@ -956,7 +956,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Template `pipelines/moonfall_short/` + `remotion/src/videos/MoonFallShort.tsx` · `videos/moonfall_short.mp4` (1080×1920, -15.8 LUFS, music 16 dB under voice, stills + final QA ✅).
 - Pinned comment: "Would you live under the ring (A) or by the frozen tide (B)? 👇"
 
-### Video #25 – How High Can You Climb Without Oxygen? (Short, 33.5 s) – bana 24 Dec, publish 26 Dec 3 PM
+### Video #25 – How High Can You Climb Without Oxygen? (Short, 33.5 s) – bana 24 Dec, publish 25 Dec 3 PM (owner moved it from 26 Dec)
 - Benchmark: BOU (one idea, YOU + body ladder 0 → 2.5 → 5.5 → 8 km → Everest 1978 payoff, question title).
 - Reference (pace + structure only): Kurzgesagt "Could You Have Two Hearts?" _ak28Nr7JAU (1.4M) – YOUR body, one change per step; ref_pace 191 wpm → style hook, TARGET_WPM 175. Hooks also studied: Low Poly Shorts "Thick Water Is Bad" (1.8M, wrong-belief flip), Zack D. Films "How Having Four Arms Would Work" (5M, starts mid-action).
 - Hook: H1 end-first "You're dying with every step. Eight kilometers up. But you keep climbing." 10/10 (auto 7/7 + manual 3/3). Runner-ups: H5 "Everyone thinks the top of Everest needs an oxygen tank…", H5 "You think climbing is the hard part. It isn't. Breathing is."
