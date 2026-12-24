@@ -29,7 +29,7 @@ on:
         required: false
         default: ''
       dry_run:
-        description: 'fixes_file / ai_on_ids: show the changes, change nothing: show the changes, change nothing'
+        description: 'fixes_file / ai_on_ids: show the changes, change nothing'
         type: boolean
         default: true
 jobs:
