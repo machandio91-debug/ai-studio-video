@@ -129,6 +129,9 @@ export const Neon: React.FC<NeonProps & { scenes: Record<string, NeonScene>; hot
           </Sequence>
         );
       })}
+      {/* Our handle, burned in: YouTube's own watermark does not show on Shorts. */}
+      <div style={{ position: 'absolute', top: 205, left: 0, right: 0, textAlign: 'center', opacity: 0.5,
+        fontFamily: 'Montserrat', fontWeight: 800, fontSize: 36, color: W }}>@NeonPulse2D</div>
       <Caps timeline={timeline} hot={hot} />
       <Audio src={staticFile(`${folder}/narration.mp3`)} />
       <Audio src={staticFile(`${folder}/sfx.mp3`)} volume={0.5} />

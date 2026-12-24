@@ -30,3 +30,14 @@ export const NeonBanner: React.FC = () => (
     </svg>
   </AbsoluteFill>
 );
+
+// 150x150 transparent PNG for YouTube's "video watermark": the logo as a round badge, readable on any footage.
+export const NeonWatermark: React.FC = () => (
+  <svg viewBox="0 0 800 800" width={150} height={150}>
+    <circle cx={400} cy={400} r={378} fill="#000" stroke={GREEN} strokeWidth={36} />
+    <g transform="translate(400,400) scale(0.86) translate(-405,-385)">
+      <G d={`${pulse(125, 600, 1)} H675`} c={GREEN} w={30} />
+      <Man x={450} y={582} k={1.32} ph={1.9} run={1} w={27} />
+    </g>
+  </svg>
+);
