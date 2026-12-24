@@ -1,7 +1,8 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScopeShort**: "Money at Scale" Shorts, money numbers shown as size comparisons)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScopeShort**: "Money at Scale" Shorts, money numbers shown as size comparisons,
+**@NeonPulse2D** (new 23 Dec 2026): health & fitness myth-vs-fact Shorts in black + neon line art, playbook `channel-plan/neonpulse2d/PLAYBOOK.md`)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
@@ -16,7 +17,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 - **Secrets:** never ask for keys or tokens in chat. They go in GitHub / Kaggle / Colab Secrets.
 - Uploads are **private** by default; the user reviews and publishes.
 - **Never mass-produced / repetitive (owner, 18 Dec 2026):** every channel has its OWN narrator voice
-  (`voice` in `studio_agent/channels.json`: explainerwithmr `am_michael`, ScaleScope `bm_george`, Desert `af_heart`; get it with
+  (`voice` in `studio_agent/channels.json`: explainerwithmr `am_michael`, ScaleScope `bm_george`, Desert `af_heart`, NeonPulse2D `af_bella`; get it with
   `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
   per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
   `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
@@ -55,6 +56,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 - **@explainerwithmr:** Shorts are the engine. Long video max 1 a week, on a topic with NO Short in the last 14 days
   (no Black Hole Short + Black Hole long). Mix title openings: Why / How / a number / "X vs Y" / What If.
 - **@ScaleScopeShort:** one series, "X vs Y: who wins?" scale battles (animals, space, buildings, money). Title = question or "vs", ≤50 characters.
+- **@NeonPulse2D:** 1 Short a day (11 PM PKT), health safety rules in its playbook; `content_rules` blocks cure / detox / "lose X kg in Y days" titles.
 - **Desert Crops World:** 1 Short every 2 days, question title, real process (see roadmap). Views fell to ~0 since 3 Dec: fewer, better Shorts.
 - **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
   "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.

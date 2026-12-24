@@ -20,6 +20,9 @@ EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BF
 STOP = set('a an the of to in on at for and or is are was be it its this that these those what if how why '
            'do does did you your we our they their he his she her from into with by as up out every here '
            'really ever'.split())
+# Health channel (Neon Pulse 2D): YouTube's medical-misinformation policy. Never promise a cure or a fast result.
+HEALTH_PROMISES = ['cure', 'cures', 'detox', 'melt fat', 'melts fat', 'overnight', 'instantly', 'guaranteed',
+                   'doctors hate', 'miracle', 'reverse diabetes', 'no diet', 'without exercise', 'flat belly in']
 MAX_TITLE = 70
 MAX_PER_DAY = 2           # uploads (public or scheduled) per channel per day
 SAME_TOPIC_DAYS = 14      # no second video on the same topic inside this window
@@ -135,6 +138,12 @@ def shape_problems(title, channel, rows=None):
     w = template_warning(title, channel, rows)
     if w:
         out.append(w)
+    if channel.split('_')[0] == 'neonpulse2d':
+        low = title.lower()
+        bad = [w for w in HEALTH_PROMISES if w in low]
+        if bad or re.search(r'\b(lose|drop|burn)\b.*\b\d+\s*(kg|lbs?|pounds?)\b.*\b(in|within)\b', low):
+            out.append('Neon Pulse 2D: no medical / extreme promise in the title (' + (', '.join(bad) or 'lose X in Y days')
+                       + '): health titles must be safe and evidence-based')
     if channel.split('_')[0] == 'scalescope' and '?' not in title and not re.search(r'\bvs\.?\b', title, re.I):
         out.append('ScaleScope title must be a question or "X vs Y" (the scale-battle series), not a flat statement')
     return out

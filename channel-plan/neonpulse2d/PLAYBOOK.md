@@ -1,0 +1,57 @@
+# Neon Pulse 2D (@NeonPulse2D): playbook
+
+New channel, added 23 Dec 2026 from the owner's proposal ("Minimalist 2D Health & Fitness Shorts").
+Rules in `CLAUDE.md` always win. Made one Short at a time by the **"Neon Pulse 2D daily Short"** scheduled task.
+
+## Niche and promise
+Health and fitness **myth vs fact** for beginners (US / global, English). One confusing habit → the simple science → one
+habit the viewer can do today. Pillars: fat-loss myths (deficit, walking, protein, spot reduction), desk posture / back and
+neck, sleep, hydration and energy, beginner workout form mistakes.
+
+## Look (our own, every video)
+- 1080x1920, 30 fps, 18-25 s. Pure black `#000000`, glowing white line art `#FFFFFF` (stick figure, simple anatomy lines,
+  energy bars, clocks, plates).
+- Neon **red `#FF2A3C` = the mistake / myth**, neon **green `#00FF88` = the fix**. Nothing else coloured.
+- Built in Remotion (`remotion/src/videos/neon/`), drawn with SVG paths + glow (drop-shadow / blur layers, no SVG filters
+  that slow the render). Draw-on line animation, slow push-in, one neon pulse per beat. No AI images, no stock, no faces.
+- Captions: bold white, red/green key word, kept out of the bottom 20% and top 10% (Shorts UI).
+- Vary each video: different props, camera move and layout per topic so the channel never looks templated.
+
+## Script shape (45-60 words)
+| Time | Beat | Colour |
+|---|---|---|
+| 0-3 s | Hook: the mistake or myth, first word at frame 0 ("100 crunches won't burn belly fat.") | red |
+| 3-14 s | Why: 1-2 simple facts with a number from a trusted source | white |
+| 14-22 s | Fix: one habit, concrete and safe ("Walk 20-30 minutes after dinner.") | green |
+| last 1 s | Loop line back into the hook, or a comment question | white |
+
+## Voice
+Its own narrator: Kokoro `af_bella` (channels.json `voice`; get it with `narrator.speak('neonpulse2d', lines)`).
+No other channel uses this voice. Delivery: clear, warm, a little fast (speed ~1.0).
+(The owner's clone is for @explainerwithmr and the FB Pages only; switch only if the owner asks.)
+
+## Health safety (YouTube medical-misinformation policy, YMYL)
+- Every claim from WHO, CDC, NIH / NHS, Mayo Clinic, Harvard Health, ACSM or a peer-reviewed study; source + year in the description.
+- Hedge ("for most healthy adults", "about"). No diagnosis, no cures, no supplements / pills, no diets for illness,
+  no fast-weight-loss numbers, no before/after bodies, no body shaming. Pain / medical condition → "see a doctor".
+- Description ends with: "General information, not medical advice. Talk to a doctor before big changes."
+- `content_rules.py` blocks cure / detox / "lose X kg in Y days" style titles for this channel.
+
+## Titles and packaging
+Plain words, ≤50 characters, no emoji / `#` / clickbait. Mix shapes: "Why ...", a number, "X vs Y", a question, "Stop ...".
+Run `python studio_agent/content_rules.py "<title>" neonpulse2d` (must say OK). Cover = the hook frame with 2-3 big words.
+Tags: base_tags + 3 topic tags. Pinned comment: one question that invites a reply.
+
+## Cadence and upload
+1 Short a day, publish **11 PM PKT** (`T18:00:00Z`, 1 PM US Eastern), private + scheduled via `ready/neonpulse2d_<topic>/`
+and `upload-ready.yml`. `"ai_disclosure": false` (no realistic AI people; synthetic voice is TTS narration) unless realistic
+AI imagery is ever used. Log every video in `research/neonpulse2d.md`.
+
+## Reference winners (vidIQ, 23 Dec 2026, Shorts 1M+, channels < 500K): mechanism only, never their words or look
+- "10,000 steps was never science. It was an ad." (Quiet Wolf, 2.2M): myth-bust hook that names a famous number.
+- "Can You Starve to Death While Still Fat?" (27.6K subs, 1.2M): a surprising question about the body.
+- "5 foods that weirdly burn more fat (not what you think)" (1.8M): counter-intuitive list, "not what you think" twist.
+- "What 30 Days of Cat-Cow Looks Like" (8.4K subs, 2.1M): time-jump result of one simple habit.
+
+## Growth check
+After 7 Shorts, read `research/stats/neonpulse2d.md`: keep the hook type with the best views/hour, drop the worst pillar.
