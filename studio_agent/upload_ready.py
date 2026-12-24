@@ -7,6 +7,7 @@ Folder layout (ready/<name>/):
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
+  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it.
 
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
@@ -40,6 +41,9 @@ def main(argv=None):
                  os.environ.get(ch['token_secret']))
     got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
     print(f"verified channel: {got['title']} {got['handle']}")
+    if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail
+        yt.set_thumbnail(info['video_id'], thumb)
+        print(f"already uploaded, thumbnail step only: https://studio.youtube.com/video/{info['video_id']}/edit"); return
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',

@@ -1,0 +1,72 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Stop chasing ten thousand steps.",
+    "start": 0.0,
+    "end": 1.905
+   }
+  ],
+  "dur": 2.206
+ },
+ {
+  "key": "box",
+  "title": "red",
+  "start": 2.206,
+  "sents": [
+   {
+    "text": "That number came from the name of a Japanese step counter, sold in nineteen sixty-five.",
+    "start": 0.0,
+    "end": 5.127
+   }
+  ],
+  "dur": 5.427
+ },
+ {
+  "key": "curve",
+  "title": "white",
+  "start": 7.632,
+  "sents": [
+   {
+    "text": "The science? Around seven thousand steps a day was linked to a forty-seven percent lower risk of early death, compared with two thousand.",
+    "start": 0.0,
+    "end": 8.357
+   }
+  ],
+  "dur": 8.657
+ },
+ {
+  "key": "walk",
+  "title": "green",
+  "start": 16.289,
+  "sents": [
+   {
+    "text": "Not there yet? Take a ten minute walk after lunch.",
+    "start": 0.0,
+    "end": 2.852
+   },
+   {
+    "text": "That's about a thousand steps.",
+    "start": 2.972,
+    "end": 4.393
+   }
+  ],
+  "dur": 4.693
+ },
+ {
+  "key": "loop",
+  "title": "green",
+  "start": 20.983,
+  "sents": [
+   {
+    "text": "Small walks add up. So...",
+    "start": 0.0,
+    "end": 1.688
+   }
+  ],
+  "dur": 1.988
+ }
+]
