@@ -24,8 +24,12 @@ on:
         description: 'Fix titles instead: JSON list in the repo (studio_agent/retitle.py)'
         required: false
         default: ''
+      ai_on_ids:
+        description: 'Turn ON "Altered or synthetic" instead: video ids, comma separated (uses token_secret)'
+        required: false
+        default: ''
       dry_run:
-        description: 'fixes_file only: show the changes, change nothing'
+        description: 'fixes_file / ai_on_ids: show the changes, change nothing: show the changes, change nothing'
         type: boolean
         default: true
 jobs:
@@ -34,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Stop or re-time one video
-        if: inputs.fixes_file == ''
+        if: inputs.fixes_file == '' && inputs.ai_on_ids == ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -44,7 +48,7 @@ jobs:
           YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
         run: python studio_agent/unschedule.py "${{ inputs.video_id }}" "${{ inputs.token_secret }}" "${{ inputs.check_only && 'check' || inputs.publish_at }}"
       - name: Fix titles
-        if: inputs.fixes_file != ''
+        if: inputs.fixes_file != '' && inputs.ai_on_ids == ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -55,3 +59,16 @@ jobs:
           FIXES: ${{ inputs.fixes_file }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/retitle.py "$FIXES" $DRY
+      - name: Turn ON AI disclosure
+        if: inputs.ai_on_ids != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
+          IDS: ${{ inputs.ai_on_ids }}
+          TOK: ${{ inputs.token_secret }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/ai_disclose.py "$TOK" "$IDS" $DRY
