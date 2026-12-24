@@ -1,0 +1,72 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Why is the Moon slowly leaving us?",
+    "start": 0.3,
+    "end": 2.22
+   }
+  ],
+  "dur": 3.07
+ },
+ {
+  "key": "tide",
+  "title": "Tides",
+  "start": 3.07,
+  "sents": [
+   {
+    "text": "Its gravity pulls our oceans into tides.",
+    "start": 0.3,
+    "end": 2.82
+   }
+  ],
+  "dur": 3.67
+ },
+ {
+  "key": "push",
+  "title": "The tug",
+  "start": 6.739999999999999,
+  "sents": [
+   {
+    "text": "But Earth spins so fast, it drags those tides ahead, and they tug the Moon into a wider orbit.",
+    "start": 0.3,
+    "end": 6.58
+   }
+  ],
+  "dur": 7.43
+ },
+ {
+  "key": "drift",
+  "title": "Drift",
+  "start": 14.17,
+  "sents": [
+   {
+    "text": "Every year, it slips almost four centimeters farther away.",
+    "start": 0.3,
+    "end": 4.14
+   }
+  ],
+  "dur": 4.99
+ },
+ {
+  "key": "day",
+  "title": "Slower Earth",
+  "start": 19.160000000000004,
+  "sents": [
+   {
+    "text": "And Earth pays for it by spinning slower.",
+    "start": 0.3,
+    "end": 2.58
+   },
+   {
+    "text": "For the last dinosaurs, a day was half an hour shorter.",
+    "start": 2.93,
+    "end": 6.29
+   }
+  ],
+  "dur": 7.14
+ }
+]

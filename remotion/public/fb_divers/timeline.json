@@ -1,0 +1,72 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "The deepest divers that still breathe air.",
+    "start": 0.3,
+    "end": 2.54
+   }
+  ],
+  "dur": 3.39
+ },
+ {
+  "key": "penguin",
+  "title": "Deepest bird",
+  "start": 3.39,
+  "sents": [
+   {
+    "text": "Deepest bird, the emperor penguin, over five hundred meters.",
+    "start": 0.3,
+    "end": 3.9
+   }
+  ],
+  "dur": 4.75
+ },
+ {
+  "key": "turtle",
+  "title": "Deepest reptile",
+  "start": 8.14,
+  "sents": [
+   {
+    "text": "Deepest reptile, the leatherback turtle, about thirteen hundred.",
+    "start": 0.3,
+    "end": 3.86
+   }
+  ],
+  "dur": 4.71
+ },
+ {
+  "key": "seal",
+  "title": "Deepest seal",
+  "start": 12.850000000000001,
+  "sents": [
+   {
+    "text": "Deepest seal, the southern elephant seal, around two thousand.",
+    "start": 0.3,
+    "end": 3.98
+   }
+  ],
+  "dur": 4.83
+ },
+ {
+  "key": "whale",
+  "title": "Deepest mammal",
+  "start": 17.680000000000003,
+  "sents": [
+   {
+    "text": "But the champion is a beaked whale, almost three thousand meters down.",
+    "start": 0.3,
+    "end": 4.42
+   },
+   {
+    "text": "One stayed under for more than three and a half hours.",
+    "start": 4.77,
+    "end": 7.89
+   }
+  ],
+  "dur": 8.74
+ }
+]
