@@ -3,7 +3,7 @@ import { AbsoluteFill } from 'remotion';
 import { Reel, ReelProps, SceneProps, Title, rand, ramp, useT } from './ReelBase';
 
 // Desert Crops World: ancient runoff farming in the Negev. Hills shed rain, stone channels lead it to a walled field. Original flat vector.
-const BG = '#ffe2b0';
+const BG = '#1c6480';
 const WATER = '#2f9bea';
 const GREEN = '#3f9a4a';
 const STONE = '#8d8173';
@@ -16,14 +16,19 @@ const Tree: React.FC<{ x: number; y: number; k: number; t: number; i: number }> 
   </g>
 );
 
+const CHANNELS = [[60, 900, 240, 920, 396, 1112], [1020, 870, 850, 900, 684, 1112]];
+const curve = (c: number[], k: number) => [0, 1].map((a) => (1 - k) * (1 - k) * c[a] + 2 * k * (1 - k) * c[2 + a] + k * k * c[4 + a]);
+
 type St = { t: number; rain?: number; sheet?: number; chan?: number; flow?: number; wall?: number; pool?: number; soak?: number; trees?: number; dead?: number; area?: number };
 // Two hills slope to a valley field at the bottom centre. Below y=1240 the ground is cut open to show the soil.
 const Land: React.FC<St> = ({ t, rain = 0, sheet = 0, chan = 0, flow = 0, wall = 0, pool = 0, soak = 0, trees = 0, dead = 0, area = 0 }) => (
   <svg width={1080} height={1920} style={{ position: 'absolute' }}>
-    <rect width={1080} height={1920} fill={rain > 0 ? '#d9cfc4' : BG} />
-    {rain < 0.5 && <circle cx={860} cy={560} r={80} fill="#fff4cf" />}
+    <rect width={1080} height={1920} fill={BG} />
+    <rect width={1080} height={1920} fill="#2f4452" opacity={rain} />
+    <g transform="translate(540 1150) scale(1.2) translate(-540 -1150)">
+    {rain < 0.5 && <circle cx={850} cy={706} r={62} fill="#ffd36b" />}
     {rain > 0 && [180, 520, 860].map((x, i) => (
-      <g key={i} opacity={rain} transform={`translate(${x + Math.sin(t + i) * 12} ${560 + (i % 2) * 40})`}>
+      <g key={i} opacity={rain} transform={`translate(${x + Math.sin(t + i) * 12} ${680 + (i % 2) * 30})`}>
         <ellipse rx={130} ry={44} fill="#7f8796" /><circle cx={-40} cy={-30} r={48} fill="#7f8796" /><circle cx={36} cy={-36} r={56} fill="#8b93a3" />
       </g>
     ))}
@@ -48,12 +53,16 @@ const Land: React.FC<St> = ({ t, rain = 0, sheet = 0, chan = 0, flow = 0, wall =
       const x = L ? 40 + k * 340 : 1040 - k * 340, y = 790 + k * k * 330 + rand(i + 8) * 90;
       return <path key={i} d={`M ${x} ${y} q ${L ? 24 : -24} 14 ${L ? 40 : -40} 44`} stroke={WATER} strokeWidth={9} fill="none" strokeLinecap="round" opacity={sheet * 0.85} />;
     })}
-    {/* stone channels */}
-    {[["M 60 900 Q 240 920 396 1120", 0], ["M 1020 870 Q 850 900 684 1120", 1]].map(([d, i]) => (
-      <g key={i as number}>
-        <path d={d as string} stroke={STONE} strokeWidth={44} fill="none" strokeLinecap="round" strokeDasharray="22 6" pathLength={600} opacity={chan > 0 ? 1 : 0}
-          style={{ clipPath: (i as number) === 0 ? `inset(0 ${1080 - 60 - 380 * chan}px 0 0)` : `inset(0 0 0 ${1020 - 380 * chan}px)` }} />
-        {flow > 0 && <path d={d as string} stroke={WATER} strokeWidth={20} fill="none" strokeLinecap="round" strokeDasharray="60 14" strokeDashoffset={-t * 220} opacity={flow} />}
+    {/* stone channels: two rows of stones laid along a curve, water between them */}
+    {CHANNELS.map((c, i) => (
+      <g key={i}>
+        {flow > 0 && <path d={`M ${c[0]} ${c[1]} Q ${c[2]} ${c[3]} ${c[4]} ${c[5]}`} stroke={WATER} strokeWidth={20} fill="none" strokeLinecap="round"
+          strokeDasharray="60 10" strokeDashoffset={-t * 220} opacity={flow} />}
+        {Array.from({ length: 17 }).map((_, j) => {
+          const [x, y] = curve(c, j / 16), o = ramp(chan * 17, j, j + 1);
+          return [-19, 19].map((d) => <ellipse key={`${j}${d}`} cx={x} cy={y + d - (1 - o) * 30} rx={13} ry={9} fill={j % 2 ? '#e3d8c6' : '#bfb3a2'}
+            stroke="#5b5146" strokeWidth={3} opacity={o} />);
+        })}
       </g>
     ))}
     {/* field pool + walls */}
@@ -71,13 +80,14 @@ const Land: React.FC<St> = ({ t, rain = 0, sheet = 0, chan = 0, flow = 0, wall =
       <path key={i} d={`M ${x} 1132 L ${x} 1030 M ${x} 1070 l -34 -30 M ${x} 1056 l 32 -34 M ${x} 1030 l -14 -26`} stroke="#7a5a3a" strokeWidth={10} fill="none" strokeLinecap="round" opacity={dead} />
     ))}
     {rain > 0 && Array.from({ length: 60 }).map((_, i) => {
-      const y = 620 + ((rand(i) * 560 + t * 900) % 560);
+      const y = 710 + ((rand(i) * 480 + t * 900) % 480);
       return <line key={i} x1={rand(i + 90) * 1080} y1={y} x2={rand(i + 90) * 1080 - 6} y2={y + 34} stroke={WATER} strokeWidth={5} opacity={rain * 0.6} />;
     })}
+    </g>
   </svg>
 );
 
-const Label: React.FC<{ t: number; at: number; text: string; color?: string; size?: number }> = ({ t, at, text, color = '#5a2a0c', size = 60 }) => (
+const Label: React.FC<{ t: number; at: number; text: string; color?: string; size?: number }> = ({ t, at, text, color = '#ffe08a', size = 60 }) => (
   <div style={{ position: 'absolute', top: 440, left: 40, right: 40, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 900,
     fontSize: size, color, opacity: ramp(t, at, at + 0.4) }}>{text}</div>
 );
@@ -118,18 +128,18 @@ const Proof: React.FC<SceneProps> = () => {
   const t = useT();
   return (
     <AbsoluteFill><Land t={t} chan={1} wall={1} flow={0.9} soak={1} trees={0.85} area={ramp(t, 0.6, 1.8)} />
-      <Label t={t} at={1.4} text="hills up to 30× the field" color="#0d5aa0" size={62} /><Title t={t} text="BORROWED RAIN" size={108} /></AbsoluteFill>
+      <Label t={t} at={1.4} text="hills up to 30× the field" size={62} /><Title t={t} text="BORROWED RAIN" size={108} /></AbsoluteFill>
   );
 };
 const Twist: React.FC<SceneProps> = ({ s }) => {
   const t = useT();
   return (
     <AbsoluteFill><Land t={t} chan={1} wall={1} soak={1} flow={ramp(t, s(1) + 1.5, s(1) + 2.2)} trees={0.3 + 0.7 * ramp(t, s(1), s(1) + 2)} />
-      <Label t={t} at={0.6} text="Shivta & Avdat, late 1950s" color="#2f6b1f" /><Title t={t} text="REBUILT, AND PLANTED AGAIN" size={88} /></AbsoluteFill>
+      <Label t={t} at={0.6} text="Shivta & Avdat, late 1950s" /><Title t={t} text="REBUILT, AND PLANTED AGAIN" size={88} /></AbsoluteFill>
   );
 };
 
 export const Runoff: React.FC<ReelProps> = (p) => (
-  <Reel {...p} scenes={{ hook: Hook, problem: Problem, clue: Clue, channel: Channel, wall: Wall, proof: Proof, twist: Twist }} accent={GREEN}
+  <Reel {...p} scenes={{ hook: Hook, problem: Problem, clue: Clue, channel: Channel, wall: Wall, proof: Proof, twist: Twist }} accent="#a8e86c"
     page="Desert Crops World" hot={/\d|ORCHARD|RAIN|WATER|STONE|CHANNELS|WALLS|THIRTY|REBUILT|ROOTS/} bg={BG} />
 );

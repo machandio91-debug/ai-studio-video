@@ -1,0 +1,113 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do you grow an orchard in a desert with almost no rain?",
+    "start": 0.3,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.91
+ },
+ {
+  "key": "problem",
+  "title": "Problem",
+  "start": 4.909999999999999,
+  "sents": [
+   {
+    "text": "Parts of the Negev desert get only about eight centimeters of rain in a whole year.",
+    "start": 0.3,
+    "end": 5.74
+   },
+   {
+    "text": "That is far too little for fruit trees.",
+    "start": 6.09,
+    "end": 8.65
+   }
+  ],
+  "dur": 9.5
+ },
+ {
+  "key": "clue",
+  "title": "The clue",
+  "start": 14.409999999999998,
+  "sents": [
+   {
+    "text": "But the farmers there noticed something.",
+    "start": 0.3,
+    "end": 2.58
+   },
+   {
+    "text": "When rain does fall, much of it runs straight off the bare hills, instead of soaking in.",
+    "start": 2.93,
+    "end": 8.57
+   }
+  ],
+  "dur": 9.42
+ },
+ {
+  "key": "channel",
+  "title": "The channels",
+  "start": 23.830000000000002,
+  "sents": [
+   {
+    "text": "So, around fifteen hundred years ago, they built low stone channels across the slopes.",
+    "start": 0.3,
+    "end": 5.9
+   },
+   {
+    "text": "The channels caught that running water, and led it to one small field.",
+    "start": 6.25,
+    "end": 10.49
+   }
+  ],
+  "dur": 11.34
+ },
+ {
+  "key": "wall",
+  "title": "The walls",
+  "start": 35.17000000000001,
+  "sents": [
+   {
+    "text": "Stone walls held it there, until it soaked deep into the ground, down to the roots.",
+    "start": 0.3,
+    "end": 5.5
+   }
+  ],
+  "dur": 6.35
+ },
+ {
+  "key": "proof",
+  "title": "Proof",
+  "start": 41.52000000000001,
+  "sents": [
+   {
+    "text": "One field could drink the rain from up to thirty times its own area.",
+    "start": 0.3,
+    "end": 4.54
+   }
+  ],
+  "dur": 5.39
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 46.91000000000001,
+  "sents": [
+   {
+    "text": "In the nineteen fifties, scientists rebuilt two of these old farms.",
+    "start": 0.3,
+    "end": 4.74
+   },
+   {
+    "text": "They planted fruit trees, and fed them with captured rain.",
+    "start": 5.09,
+    "end": 8.81
+   }
+  ],
+  "dur": 9.66
+ }
+]
