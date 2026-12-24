@@ -24,6 +24,7 @@ import { NightSky } from './videos/fb/NightSky';
 import { Octopus } from './videos/fb/Octopus';
 import { DatePalm } from './videos/fb/DatePalm';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
+import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -102,6 +103,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SpeedShort" component={SpeedShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'speed2x_short', timeline: [] } as SpeedShortProps} calculateMetadata={fromTimeline} />
     <Still id="SpeedShortCover" component={SpeedShortCover} width={1080} height={1920} />
+    <Composition id="NeonSteps7000" component={Steps7000} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'neon_steps7000', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="NeonSteps7000Cover" component={Steps7000Cover} width={1080} height={1920} />
     <Still id="ScaleScopeLogo" component={ScaleScopeLogo} width={800} height={800} />
     <Still id="ScaleScopeBanner" component={ScaleScopeBanner} width={2560} height={1440} />
   </>
