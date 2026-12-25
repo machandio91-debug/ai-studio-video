@@ -10,6 +10,19 @@
 
 ## 1. Niche
 
+**25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:
+"size comparison" ~1.59M searches/month (competition 64) vs "money visualized" ~18K (24); chhote channels ke size-comparison
+Shorts 0.5M–21.5M (1.5K–77K subs), money Shorts zyadatar 10–30K. Apne channel par bhi 1,200-views wali dono videos space/animal
+comparison theen; Money at Scale 0–15 views. YouTube AI (owner ne 25 Dec ko share kiya): stayed-to-watch 32.78% (67% pehle 1–2 s
+mein swipe), retention 59.91%, 90% traffic Shorts feed → **masla pehla second hai**, koi pabandi nahi.
+- Formula: ek familiar cheez → hairan karne wala size/speed comparison → har 3–4 s escalation → aakhri twist → loop. 18–25 s.
+- Money at Scale ab **kabhi kabhi** (hafte mein max 1), behtar "space ko paise se naapo" mix (jaise "agar paani ka ek qatra $1M ho").
+  Money wali videos par purane rules (no advice, disclaimer line, source + saal) wahi.
+- Voice NAHI, real log/brands/politics/religion/war/borders NAHI, har number source + saal, disputed ho to "~".
+- Science "Why…?" explainer **nahi** (owner ka doosra channel): sirf comparison/scale, koi lamba explanation nahi.
+- Naya HOOK rule section **2m** (laazmi).
+
+~~15 Dec 2026 se: "MONEY AT SCALE"~~ (25 Dec se main niche nahi, upar dekho). Purana text:
 **15 Dec 2026 se: "MONEY AT SCALE"** (owner: "money at scale per topic per switch kar do").
 Ek paisay ka number (trillion, billionaire ki kamai, gold, minimum wage...) ko kisi jaani pehchani cheez se size mein dikhana: football field, tower, insaan, saal.
 Channel ka naam aur scale format wahi; purani comparison videos channel par rehti hain. Purane comparison ideas (#41–#49) **pause**.
@@ -333,6 +346,16 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 - **Data check:** 10 Dec ki voiceover videos (2–18 views) music-only (1,200) se kamzor chali thin. Is liye voice wali videos ke views Daily check log mein alag likho; 5 videos baad owner ko comparison batao.
 - Sample aane tak videos bina voice bante rahenge, aur roz ki report mein owner ko yaad dilaya jayega.
 
+## 2m. FIRST-SECOND HOOK RULE (25 Dec 2026, YouTube AI data: stayed-to-watch 32.78%) — HAR video par laazmi
+1. **Frame 0 = poori screen par HARKAT** (cheez badh rahi/gir rahi/zoom/race) + upar sirf **3–5 bade lafz** (jaise "PLUTO vs USA").
+   Koi dim overlay, laal quiz box, A/B/C chips ya title card pehle 3 s mein NAHI.
+2. News header/ticker pehle 2 s mein NAHI (fade in 2 s ke baad ho sakta hai, ya bilkul chhor do). Tag "SCALE SCOPE".
+3. Pehle 1 s mein hi asal cheez dikhe (main object 40%+ height). Hairan karne wala number/visual 2–3 s ke andar.
+4. Har 3–4 s naya escalation; 18–25 s total; aakhri frame pehle frame se jude (loop).
+5. Guess A/B/C sirf AAKHIR mein (comments ke liye), shuru mein nahi. Aakhir mein chhota CTA: "Follow for more size comparisons".
+6. QA: frame 0, 0.5, 1.0 stills dekho: kya bina awaaz ke 1 s mein samajh aata hai ke kya compare ho raha hai? Nahi to fix.
+7. Har video ke 48 h baad stayed-to-watch dekho (owner Studio se ya Channel Stats); 50%+ target.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
@@ -388,10 +411,13 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 | M16 | 🌌 $1 bills end to end, $1M → $1T: kahan tak? | ✅ Video bani (23 Dec subah), `tools/ss_reach.py` (25.5 s), upload **28 Dec** 10 PM PKT: https://studio.youtube.com/video/NE14rT_pS3g/edit |
 | M13 | 📈 1% more every day vs 1% less, 1 saal | ✅ Video bani (24 Dec subah), `tools/ss_grow.py` (25.5 s), upload **29 Dec** 10 PM PKT: https://studio.youtube.com/video/mEFCNKpXjHg/edit |
 
-### 4b. Purane comparison ideas (15 Dec se PAUSE, channel money par hai)
+### 4b. SIZE / SPEED COMPARISON ideas (25 Dec se MAIN, isi order mein: S1, #47, S2, #48, S3, #43, #49, #41, #44, #45, #46)
 
 | # | Idea | Status |
 |---|---|---|
+| S1 | 🌍 Pluto vs the USA: Pluto (~2,377 km wide) USA (~4,500 km coast to coast) se chhota! phir Moon, Mercury, Earth | 🔥🔥 Idea (25 Dec, vidIQ "Continents Wider Than Planets" 493K, 1.5K subs ka format), NASA + verify |
+| S2 | 🦕 Biggest animals ever vs a school bus: lineup grow (elephant → T. rex ~ → blue whale), aakhir twist | 🔥🔥 Idea (25 Dec, vidIQ "TRUE Size" 2.7M format), sizes "~" |
+| S3 | 🌕 The Moon vs Australia: Moon (3,474 km) Australia (~4,000 km) se patla | 🔥 Idea (25 Dec), NASA + Geoscience Australia |
 | 40 | 🪐 Dropping a ball on every planet (same height, same time): kaun pehle zameen chhoota hai? (2h: space + race) | ✅ Video + post bani (14 Dec raat, owner ke kehne par), upload **18 Dec**, scheduled 10 PM PKT: https://studio.youtube.com/video/2MBERhyrOFE/edit. `tools/ss_balldrop.py` (17.3 s, voice nahi, pehli 2h video) |
 | 47 | ⏱️ How long to reach the Moon? walking vs car vs jet vs rocket vs light (live clocks, 2i model: time race) | 🔥🔥 Idea (2i), distance 384,400 km avg NASA |
 | 48 | 🚀 What if your speed doubled every second? kab cheetah, jet, sound, escape velocity, light? (2i model: doubling) | 🔥🔥 Idea (2i), hisaab khud verify, 15–25 s |
@@ -514,6 +540,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 25 Dec 2026 (owner "Han") | **NICHE SWITCH:** Money at Scale → wapas SIZE/SPEED COMPARISONS (section 1, vidIQ data + YouTube AI data). Naya first-second hook rule 2m. Ideas 4b main (S1 Pluto vs USA pehle), 4a money hafte mein max 1. Scheduled videos (25, 26, 30 Dec, 2 Jan) waise hi. Daily task prompt update. Note: main ka CLAUDE.md abhi bhi "Money at Scale" kehta hai; ye plan owner ke 25 Dec faisle ke saath usse aage hai. |
 | 25 Dec 2026 | Correction: owner ka "Lemo-Opuscar" OpusClip nahi, ek free code-made film-look library hai (99 looks: blueprint, 3D map, papercut, X-ray, pixel art...), main par skill `.claude/skills/film-styles/SKILL.md` (`git show origin/main:...`, `setup.sh` library ko ~/lemo-opuscar mein rakhta hai, repo ke bahar). Sirf tab use karo jab kisi video ko naya look chahiye (2d VISUAL UNIQUE), ScaleScope house style + news template + sound same rehte hain. Licence: unke STYLE.md/guides KABHI repo mein commit nahi, demo films/characters/edge-tts voices nahi. Log mein `look: lemo <slug>`. |
 | 25 Dec 2026 | Owner: OpusClip (AI Producer connector) bhi active hai, zaroorat ho to use kar sakte ho. Note: hamari Shorts code se banti hain (koi footage/voice nahi), is liye roz ki video mein zaroorat nahi; sirf tab jab koi asli footage/long video ko clip ya caption karna ho. Credits kharch hote hain: pehle owner ko price batao. |
 | 25 Dec 2026 | ⚠️ SCHEDULE RULE (YouTube API, research/stats/scalescope.md origin/main 25 Dec 04:30Z): asal YouTube schedule info.json se alag hai (owner ne re-schedule kiya): Reach NE14rT_pS3g = **25 Dec**, Grow mEFCNKpXjHg = **26 Dec**, Backpack zOYaDDKDlCA = 30 Dec, "$1T vs Football Field" GSm_g9katpE = **2 Jan**. Khaali din: **27, 28, 29, 31 Dec, 1 Jan**. Ab se agla din chunne ke liye research/stats/scalescope.md (origin/main) ki "scheduled ..." rows dekho (purani ho to pehle Channel Stats workflow), info.json nahi; sab se pehla khaali din lo. Roz sirf EK nayi video, purani videos re-time NAHI. |
