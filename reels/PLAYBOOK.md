@@ -48,7 +48,29 @@ Numbers: vidIQ, 21 Dec 2026 (earnings = vidIQ estimate, not the channel's real r
 
 ## Every Reel, every Page
 - Check `reels/LOG.md` so the topic is new for that Page; log the row with "ref: <channel> formula <type>".
-- **Look (owner, 25 Dec 2026):** Reels can use a film style from the `film-styles` skill (Lemo-Opuscar, 99 looks) so the Pages do not all look
-  the same flat vector. Pick what fits the topic, not one used on that Page in the last 7 days; log `look: lemo <slug>`. The formula above stays.
+- **Look (owner, 25 Dec 2026):** see "Real film look" below for Pages 2 and 3. Page 1 (space) stays animated and can use a style from the
+  `film-styles` skill (Lemo-Opuscar, 99 looks); not one used on that Page in the last 7 days; log `look: lemo <slug>`.
 - Facts checked, sources in the description; "Narration: the creator's own voice, AI-cloned." + `ai_disclosure: true`.
 - Stills checked before upload. Scheduled 7 PM PKT. Never delete anything on Facebook.
+
+## Real film look for Pages 2 and 3 (owner, 25 Dec 2026)
+Checked with `studio_agent/facebook_look.py` (Facebook workflow, action `look`; views as shown by Facebook on 25 Dec 2026):
+
+| Page | Before (Nov 2026) | Our animated Reels (19-24 Dec) |
+|---|---|---|
+| 2 Nature | 5 realistic rainforest bird Reels, 10-71 s: 307, 296, 211, 127, 31 views | 6 flat-vector lists: 0 views each |
+| 3 Desert | 20 realistic Reels (farmers, crops, dunes), mostly 10 s: 0-20 views | 6 flat-vector explainers: 0-2 views |
+
+Small numbers, and the November Reels had a month longer to collect views, so this is a hint, not proof. Compare again after 7 days.
+- **Page 2:** real animal footage, ONE animal per Reel, 10-20 s, hook on its sound or one odd behaviour ("Wait for the sound...",
+  "Creepy or cool?"). The ranked list stays as a second format, with a real clip per animal. The clip must show the species we name:
+  check the stock title / tags and the picture; if unsure, do not name it.
+- **Page 3:** real desert, water and crop footage; keep the "one clever trick" story, with a drawn cut-away only where a camera cannot see
+  (underground channel, clay pot in soil). Real farms and people from stock are shown as general scenes, never as "this farmer".
+- **Take the look from the old Reels, not the claims.** Some showed things that are not real (mangosteens and dragon fruit in Sahara sand, a glowing blue
+  fruit, a bird with a peacock's tail). Never repeat those; facts checked as always.
+- **Footage:** Pixabay (free for commercial use) through the Orshot connector: `orshot_search_stock_media` type video, then
+  `orshot_use_stock_media` gives an mp4 on storage.orshot.com. Licensed stock is allowed on Pages 2 and 3 only by this owner request;
+  never other creators' clips. At least 5 different clips per Reel, our own script, voice, labels and edit. List the clip links in script.py.
+- **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
+- Log `look: real footage`.
