@@ -1,0 +1,55 @@
+---
+name: studio-tools
+description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
+---
+
+# Studio tools
+
+Optional helpers for ONE scene or effect. The channel's playbook, house style, voice, length, schedule, facts check, preflight and
+AI label stay as they are. Remotion stays the place where the final video is put together. All free, no credits, no GPU needed.
+
+## Setup (once per container; install only what this video needs)
+```bash
+sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | all
+```
+Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
+
+## Which tool for what
+| Need | Tool | How |
+|---|---|---|
+| Graph, equation, diagram that builds itself | **Manim** | `~/studio-tools/venv-manim/bin/manim -r 1080,1920 --fps 30 --media_dir <out> file.py Scene`. Start from `examples/manim_demo.py`. No LaTeX here: use `Text`, not `Tex` / `MathTex` |
+| A real 3D object (planet, machine, cutaway) | **Blender** (`bpy`, no window) | `~/studio-tools/venv-bpy/bin/python examples/blender_demo.py <out> <frames> <w> <h> <samples>`. CPU only: the demo planet at 540x960, 24 samples took about 4 s a frame, so time one full-size frame first and keep it to short loops or stills |
+| Cuts and pops on the music beat | **Librosa** | `~/studio-tools/venv-audio/bin/python scripts/beats.py music.mp3 beats.json` gives `beat_frames` at 30 fps. The bpm is an estimate; if `steady` is false do not cut to it. Speech timing always wins over the beat |
+| Pixel-art fire, explosion, rain, coins, confetti | **PixelFX** | `cd ~/studio-tools/pixelfx && node tools/list.mjs`, then `node tools/render.mjs ui/confetti --sheet --out <folder>`: a transparent PNG sheet + JSON to play in Remotion (`imageRendering: 'pixelated'`). Look at `contact.png` first |
+| Things that fall, stack, crash, roll | **Rapier physics** | `remotion/src/components/bakedPhysics.tsx`, example `remotion/src/videos/PhysicsDemo.tsx`. Render with `--gl=swangle` in the cloud |
+| Camera move, transition, text reveal ideas | **Video Shotcraft** | Read one card in `~/studio-tools/video-shotcraft/references/shots/<group>/`, then the demo code it names. Cards are in Chinese and made for product promos: take the motion, not the look |
+
+(`examples/` and `scripts/` are in this skill's folder.)
+
+## Rules learned while testing
+- **Physics:** never put react-three-rapier's live `<Physics>` in a video that is rendered. Remotion draws frames out of order in several
+  tabs, and in our test it showed the wrong moment. `useBakedPhysics` runs the same Rapier engine once and gave identical frames with 1 and 3 tabs.
+  The live version is fine only for playing around in a browser.
+- **Real physics is not a fact check.** A simulation looks convincing with any numbers: real sizes, speeds and results still need a source.
+- **Shotcraft asks questions and dispatches helpers** in its own guide; in this repo our CLAUDE.md and "no routine questions" win.
+  Do not use its publishing script; uploads go only through our own workflows.
+- **Realistic Blender scenes** can look like real footage: follow the AI / altered content disclosure rules in CLAUDE.md.
+
+## Blender MCP (only on the owner's laptop)
+MCP for Blender (https://github.com/ahujasid/mcp-for-blender) lets Claude control the Blender **app** while it is open on a computer. It cannot
+run in our cloud chats, which have no Blender window; use `bpy` above there. On the laptop, when the owner wants it:
+1. Install Blender from https://www.blender.org/download/ and Claude Desktop or Claude Code.
+2. Follow the project's own Quickstart (install `uv`, then `uvx mcp-for-blender setup`), and start the server from the addon's panel in Blender.
+3. It lets Claude run code inside Blender: save the .blend file first, leave its telemetry consent box off
+   (`DISABLE_TELEMETRY=true` also stops the small anonymous usage record).
+
+Models it downloads from asset sites or AI generators have their own licences: check each one before a monetized video.
+
+## Licences (channels are monetized, this repo is public)
+- Videos we make with all of these are ours, commercial use included.
+- Manim MIT, Librosa ISC, PixelFX MIT (its gallery font is not: do not copy it), react-three-rapier MIT, Rapier Apache-2.0, Shotcraft Apache-2.0.
+- Blender / `bpy` is GPL and the MCP addon is GPL: that covers the program, not our renders. Never copy their code into this repo.
+- Do not use Shotcraft's bundled music (one track has no known source) or its sample videos, screenshots and brand; our music comes from `make_music.py`.
+
+## Updating
+Versions are pinned in `scripts/setup.sh` and `remotion/package.json`. Move a pin only after reading the changes and the licence, then run the examples again.

@@ -27,6 +27,7 @@ import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShor
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
 import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
 import { NeonBanner, NeonLogo, NeonWatermark } from './videos/neon/NeonBrand';
+import { PhysicsDemo } from './videos/PhysicsDemo';
 import { Timeline, totalSeconds } from './timeline';
 import './fonts.css';
 
@@ -40,6 +41,7 @@ const fromTimeline = async <P extends { folder: string }>({ props }: { props: P 
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="PhysicsDemo" component={PhysicsDemo} durationInFrames={120} fps={FPS} width={1080} height={1920} />
     <Composition id="CyberDemo" component={CyberDemo} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'demo', timeline: [] } as CyberDemoProps} calculateMetadata={fromTimeline} />
     <Composition id="BlackHole" component={BlackHole} width={1920} height={1080} fps={FPS} durationInFrames={300}
