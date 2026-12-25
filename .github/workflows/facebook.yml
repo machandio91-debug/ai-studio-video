@@ -12,9 +12,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'check, upload or stats'
+        description: 'check, upload, stats or look (read-only: frames of older Reels)'
         type: choice
-        options: [check, upload, stats]
+        options: [check, upload, stats, look]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -68,6 +68,16 @@ jobs:
           FOLDER: ${{ inputs.folder }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/facebook.py upload "ready/$FOLDER" $DRY
+      - name: Look at older Reels
+        if: inputs.action == 'look'
+        env:
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          python studio_agent/facebook_look.py 2,3 2026-12-01
       - name: Page + Reel stats
         if: github.event_name == 'schedule' || inputs.action == 'stats'
         env:
