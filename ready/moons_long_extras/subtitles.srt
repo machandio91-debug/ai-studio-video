@@ -1,0 +1,807 @@
+1
+00:00:00,150 --> 00:00:02,910
+You throw a stone, and it never comes back.
+
+2
+00:00:03,310 --> 00:00:06,470
+But you only threw it at forty kilometers an hour.
+
+3
+00:00:06,870 --> 00:00:11,670
+Above you, Mars fills the sky, eighty times wider than our full Moon.
+
+4
+00:00:12,070 --> 00:00:15,910
+And on another moon, you strap wings to your arms, and fly.
+
+5
+00:00:16,309 --> 00:00:17,070
+Wait.
+
+6
+00:00:17,469 --> 00:00:18,149
+What?
+
+7
+00:00:18,549 --> 00:00:21,869
+This is a tour of nine moons of the solar system.
+
+8
+00:00:22,269 --> 00:00:25,709
+On every one, something breaks the rules you live by.
+
+9
+00:00:26,109 --> 00:00:28,949
+You'll find the moon where you weigh less than an egg.
+
+10
+00:00:29,349 --> 00:00:32,069
+The moon with the coldest ground ever measured.
+
+11
+00:00:32,469 --> 00:00:34,869
+And the one moon where a human could fly.
+
+12
+00:00:36,814 --> 00:00:38,160
+Here are the rules.
+
+13
+00:00:38,524 --> 00:00:44,439
+You get a good spacesuit on every stop, so the cold, the vacuum and the poison air can't touch you.
+
+14
+00:00:44,803 --> 00:00:46,657
+You get ten minutes on each moon.
+
+15
+00:00:47,021 --> 00:00:49,457
+And we go outward, from the Sun to the edge.
+
+16
+00:00:49,821 --> 00:00:51,057
+Except for one.
+
+17
+00:00:51,421 --> 00:00:53,275
+The best moon, I saved for last.
+
+18
+00:00:55,094 --> 00:00:56,076
+Stop one.
+
+19
+00:00:56,440 --> 00:00:57,640
+The Moon you know.
+
+20
+00:00:58,004 --> 00:00:59,931
+You step down, and you feel light.
+
+21
+00:01:00,294 --> 00:01:02,913
+Gravity here is about one sixth of Earth's.
+
+22
+00:01:03,276 --> 00:01:05,604
+Seventy kilos of you feels like twelve.
+
+23
+00:01:05,967 --> 00:01:07,385
+You don't walk, you bounce.
+
+24
+00:01:07,749 --> 00:01:09,349
+Then you notice the sky.
+
+25
+00:01:09,713 --> 00:01:11,458
+It's black, even in daylight.
+
+26
+00:01:11,822 --> 00:01:16,258
+There's no air to scatter the sunlight, so the sky stays dark even at noon.
+
+27
+00:01:16,622 --> 00:01:21,832
+And Earth hangs above you, almost four times wider than the full Moon you see from home.
+
+28
+00:01:22,195 --> 00:01:23,759
+Here's the strange part.
+
+29
+00:01:24,123 --> 00:01:25,286
+It never moves.
+
+30
+00:01:25,650 --> 00:01:32,164
+The Moon always shows us the same face, so from where you stand, Earth stays in the same spot in the sky.
+
+31
+00:01:32,527 --> 00:01:33,727
+It doesn't rise.
+
+32
+00:01:34,091 --> 00:01:35,254
+It doesn't set.
+
+33
+00:01:35,618 --> 00:01:40,091
+It just turns, blue and white, while a single day here lasts about two weeks.
+
+34
+00:01:40,454 --> 00:01:46,891
+Only twelve people have ever stood where you're standing, between nineteen sixty-nine and nineteen seventy-two.
+
+35
+00:01:47,254 --> 00:01:48,854
+Their footprints are still there.
+
+36
+00:01:49,218 --> 00:01:53,182
+With no wind and no rain, they could last for millions of years.
+
+37
+00:01:53,545 --> 00:01:55,400
+But the Moon is the easy one.
+
+38
+00:01:55,764 --> 00:01:59,109
+The next moon is twenty kilometers wide, and it's falling.
+
+39
+00:02:00,926 --> 00:02:01,908
+Stop two.
+
+40
+00:02:02,272 --> 00:02:04,926
+Phobos, the bigger of the two moons of Mars.
+
+41
+00:02:05,290 --> 00:02:08,817
+It's a lumpy rock, about twenty-two kilometers across.
+
+42
+00:02:09,181 --> 00:02:10,890
+You could walk around it in a day.
+
+43
+00:02:11,254 --> 00:02:12,890
+And you weigh almost nothing.
+
+44
+00:02:13,254 --> 00:02:17,326
+Gravity here is about seventeen hundred times weaker than on Earth.
+
+45
+00:02:17,690 --> 00:02:20,746
+In your full spacesuit, you weigh less than a chicken egg.
+
+46
+00:02:21,109 --> 00:02:22,891
+So be careful how you jump.
+
+47
+00:02:23,255 --> 00:02:29,255
+A normal jump could send you up hundreds of meters, and you'd drift for many minutes before you came down.
+
+48
+00:02:29,618 --> 00:02:34,815
+Throw a stone at about forty kilometers an hour, and it escapes Phobos completely.
+
+49
+00:02:35,178 --> 00:02:36,596
+It never comes back.
+
+50
+00:02:36,960 --> 00:02:37,942
+And look up.
+
+51
+00:02:38,306 --> 00:02:42,887
+Mars fills a huge part of the sky, eighty times wider than our full Moon.
+
+52
+00:02:43,251 --> 00:02:45,615
+Phobos circles Mars three times a day.
+
+53
+00:02:45,978 --> 00:02:47,506
+But it's losing the race.
+
+54
+00:02:47,869 --> 00:02:52,160
+Every hundred years, Phobos drops about two meters closer to Mars.
+
+55
+00:02:52,524 --> 00:02:58,531
+In something like thirty to fifty million years, Mars will tear it apart, and it may become a ring.
+
+56
+00:02:58,895 --> 00:03:01,513
+You're standing on a moon that's slowly falling.
+
+57
+00:03:03,330 --> 00:03:04,385
+Stop three.
+
+58
+00:03:04,749 --> 00:03:06,240
+Jupiter's moon Io.
+
+59
+00:03:06,603 --> 00:03:11,330
+It's about the size of our Moon, and it is the most volcanic place we know.
+
+60
+00:03:11,693 --> 00:03:14,239
+More than four hundred active volcanoes.
+
+61
+00:03:14,602 --> 00:03:21,407
+Some throw plumes of sulfur hundreds of kilometers into space, and they fall back as a snow of yellow frost.
+
+62
+00:03:21,770 --> 00:03:27,261
+The lava here can reach around sixteen hundred degrees, hotter than any lava on Earth today.
+
+63
+00:03:27,625 --> 00:03:31,562
+One lava lake, Loki, is about two hundred kilometers across.
+
+64
+00:03:31,926 --> 00:03:32,580
+Why?
+
+65
+00:03:32,944 --> 00:03:33,780
+Look up.
+
+66
+00:03:34,144 --> 00:03:39,380
+Jupiter hangs over you, thirty-seven times wider than our Moon, and it never moves.
+
+67
+00:03:39,744 --> 00:03:42,580
+Its gravity squeezes Io like a rubber ball.
+
+68
+00:03:42,944 --> 00:03:48,362
+The rock under your feet rises up to a hundred meters, then sinks again, every orbit.
+
+69
+00:03:48,726 --> 00:03:50,290
+The whole moon is breathing.
+
+70
+00:03:50,653 --> 00:03:53,126
+Your suit handles the heat and the sulfur.
+
+71
+00:03:53,490 --> 00:04:00,893
+But Io sits deep inside Jupiter's radiation belts, and even a good suit would let a deadly dose through within hours.
+
+72
+00:04:01,257 --> 00:04:03,402
+So you don't stay the full ten minutes.
+
+73
+00:04:03,766 --> 00:04:05,802
+You leave early, for a quieter moon.
+
+74
+00:04:07,620 --> 00:04:08,711
+Stop four.
+
+75
+00:04:09,075 --> 00:04:10,020
+Europa.
+
+76
+00:04:10,384 --> 00:04:14,130
+A smooth, bright ball of ice, covered in long brown cracks.
+
+77
+00:04:14,493 --> 00:04:18,784
+The ice under your boots may be fifteen to twenty-five kilometers thick.
+
+78
+00:04:19,148 --> 00:04:25,245
+And below it, there's an ocean, with about twice as much water as all of Earth's oceans put together.
+
+79
+00:04:25,609 --> 00:04:29,172
+It's one of the best places in the solar system to look for life.
+
+80
+00:04:29,536 --> 00:04:33,718
+You jump, and gravity is so low that you rise almost four meters.
+
+81
+00:04:34,081 --> 00:04:35,427
+You land softly.
+
+82
+00:04:35,790 --> 00:04:40,518
+It's quiet, and beautiful, with Jupiter hanging huge and banded above the ice.
+
+83
+00:04:40,881 --> 00:04:44,081
+Then you glance at the radiation counter on your wrist.
+
+84
+00:04:44,445 --> 00:04:45,136
+Oh.
+
+85
+00:04:45,500 --> 00:04:46,409
+Oh no.
+
+86
+00:04:46,772 --> 00:04:48,118
+It's still climbing.
+
+87
+00:04:48,481 --> 00:04:51,851
+Europa is farther out than Io, but not far enough.
+
+88
+00:04:52,215 --> 00:04:57,937
+The European Space Agency says a person standing here would get a deadly dose within hours.
+
+89
+00:04:58,300 --> 00:05:05,973
+A NASA spacecraft, Europa Clipper, is on its way right now, built with a vault of thick metal just to survive here.
+
+90
+00:05:06,337 --> 00:05:07,573
+We keep moving.
+
+91
+00:05:07,937 --> 00:05:10,082
+Next is a moon bigger than a planet.
+
+92
+00:05:11,900 --> 00:05:12,955
+Stop five.
+
+93
+00:05:13,319 --> 00:05:14,300
+Ganymede.
+
+94
+00:05:14,664 --> 00:05:18,846
+It is the biggest moon in the solar system, wider than the planet Mercury.
+
+95
+00:05:19,210 --> 00:05:21,428
+And it has something no other moon has.
+
+96
+00:05:21,791 --> 00:05:23,391
+Its own magnetic field.
+
+97
+00:05:23,755 --> 00:05:30,615
+That means Ganymede has auroras, glowing ribbons of light around its poles, just like the northern lights at home.
+
+98
+00:05:30,979 --> 00:05:35,498
+In twenty fifteen, scientists watched those auroras with the Hubble telescope.
+
+99
+00:05:35,861 --> 00:05:38,261
+They rocked back and forth less than they should have.
+
+100
+00:05:38,625 --> 00:05:45,523
+The best explanation was a huge salty ocean hidden under the ice, pushing back against Jupiter's magnetic field.
+
+101
+00:05:45,887 --> 00:05:48,541
+Gravity here feels like about a seventh of home.
+
+102
+00:05:48,905 --> 00:05:53,705
+Jupiter is smaller in the sky now, but still fifteen times wider than our Moon.
+
+103
+00:05:54,069 --> 00:05:56,723
+The radiation is lower here, but not zero.
+
+104
+00:05:57,087 --> 00:06:00,760
+A European spacecraft called Juice is already on the way.
+
+105
+00:06:01,123 --> 00:06:07,050
+In about twenty thirty-four, it will become the first spacecraft ever to orbit a moon other than ours.
+
+106
+00:06:08,869 --> 00:06:09,851
+Stop six.
+
+107
+00:06:10,215 --> 00:06:11,160
+Callisto.
+
+108
+00:06:11,524 --> 00:06:14,542
+The last big moon of Jupiter, and it looks battered.
+
+109
+00:06:14,906 --> 00:06:21,225
+Callisto is covered in craters, crater on top of crater, on a surface around four billion years old.
+
+110
+00:06:21,589 --> 00:06:26,752
+One impact left rings across the ground about three thousand eight hundred kilometers wide.
+
+111
+00:06:27,116 --> 00:06:29,225
+Almost nothing has changed here since.
+
+112
+00:06:29,589 --> 00:06:32,025
+No volcanoes, no cracks, no tides.
+
+113
+00:06:32,389 --> 00:06:34,389
+But Callisto has one huge gift.
+
+114
+00:06:34,752 --> 00:06:37,443
+It orbits outside Jupiter's worst radiation.
+
+115
+00:06:37,807 --> 00:06:39,843
+Your counter finally goes quiet.
+
+116
+00:06:40,207 --> 00:06:41,734
+You could stay for days.
+
+117
+00:06:42,098 --> 00:06:50,849
+That's why, in two thousand three, a NASA study planned a crewed mission to the Jupiter system, and picked Callisto as the place for people to land.
+
+118
+00:06:51,212 --> 00:06:52,303
+Remember that.
+
+119
+00:06:52,667 --> 00:06:54,303
+It will matter at the end.
+
+120
+00:06:54,667 --> 00:06:59,197
+Now we leave Jupiter behind, and the next moon looks like it's made of fresh snow.
+
+121
+00:07:01,014 --> 00:07:02,105
+Stop seven.
+
+122
+00:07:02,469 --> 00:07:07,831
+Enceladus, a small moon of Saturn, only about five hundred kilometers across.
+
+123
+00:07:08,194 --> 00:07:10,267
+It shines brighter than fresh snow.
+
+124
+00:07:10,631 --> 00:07:13,867
+Its ice reflects almost all of the sunlight that hits it.
+
+125
+00:07:14,231 --> 00:07:15,722
+And you are light again.
+
+126
+00:07:16,085 --> 00:07:19,285
+Here, seventy kilos of you weighs less than one kilo.
+
+127
+00:07:19,649 --> 00:07:22,085
+Jump, and you'd rise about forty meters.
+
+128
+00:07:22,449 --> 00:07:23,649
+Now walk south.
+
+129
+00:07:24,013 --> 00:07:28,194
+Close to the south pole, there are four long cracks called the tiger stripes.
+
+130
+00:07:28,558 --> 00:07:31,867
+And from them, geysers shoot ice and water into space.
+
+131
+00:07:32,231 --> 00:07:35,431
+The Cassini spacecraft counted a hundred and one of them.
+
+132
+00:07:35,794 --> 00:07:41,406
+Their spray is so fine and so fast that it escapes the moon and feeds one of Saturn's rings.
+
+133
+00:07:41,770 --> 00:07:45,079
+Cassini even flew straight through the spray, and tasted it.
+
+134
+00:07:45,443 --> 00:07:48,279
+It found salt, and simple organic chemicals.
+
+135
+00:07:48,643 --> 00:07:55,144
+And in twenty twenty-three, scientists found phosphates, one of the building blocks that life on Earth needs.
+
+136
+00:07:55,507 --> 00:07:58,452
+All of it comes from an ocean right under your feet.
+
+137
+00:07:58,815 --> 00:08:03,397
+And over the horizon, Saturn and its rings take up a huge part of the sky.
+
+138
+00:08:05,215 --> 00:08:06,488
+Stop number eight.
+
+139
+00:08:06,852 --> 00:08:08,779
+Triton, the big moon of Neptune.
+
+140
+00:08:09,143 --> 00:08:11,761
+Four and a half billion kilometers from the Sun.
+
+141
+00:08:12,125 --> 00:08:16,270
+The ground under you is about minus two hundred and thirty-five degrees.
+
+142
+00:08:16,634 --> 00:08:20,088
+That's the coldest surface ever measured in the solar system.
+
+143
+00:08:20,452 --> 00:08:22,670
+The ice here is frozen nitrogen.
+
+144
+00:08:23,034 --> 00:08:24,706
+And yet, something is erupting.
+
+145
+00:08:25,070 --> 00:08:35,215
+When Voyager Two flew past in nineteen eighty-nine, it saw dark plumes shooting about eight kilometers straight up, and drifting more than a hundred kilometers on the wind.
+
+146
+00:08:35,579 --> 00:08:37,543
+We still don't know exactly how.
+
+147
+00:08:37,906 --> 00:08:40,161
+And Triton has a stranger secret.
+
+148
+00:08:40,525 --> 00:08:44,234
+It orbits Neptune backwards, against the way Neptune spins.
+
+149
+00:08:44,597 --> 00:08:46,306
+No other big moon does that.
+
+150
+00:08:46,670 --> 00:08:48,852
+Triton was probably not born here.
+
+151
+00:08:49,215 --> 00:08:54,521
+It was likely a dwarf world from the outer solar system, captured by Neptune long ago.
+
+152
+00:08:54,885 --> 00:08:56,666
+And Neptune isn't letting go.
+
+153
+00:08:57,030 --> 00:08:59,175
+Triton is slowly spiraling inward.
+
+154
+00:08:59,539 --> 00:09:02,448
+In a few billion years, it will be torn apart.
+
+155
+00:09:02,812 --> 00:09:06,812
+Voyager Two is still the only spacecraft that has ever been here.
+
+156
+00:09:07,175 --> 00:09:09,248
+Now, the moon I saved for last.
+
+157
+00:09:11,067 --> 00:09:12,158
+Stop nine.
+
+158
+00:09:12,522 --> 00:09:14,449
+Titan, the biggest moon of Saturn.
+
+159
+00:09:14,813 --> 00:09:16,777
+And it is unlike any other moon.
+
+160
+00:09:17,140 --> 00:09:18,449
+It has thick air.
+
+161
+00:09:18,813 --> 00:09:22,667
+The air pressure on the ground is about one and a half times Earth's.
+
+162
+00:09:23,031 --> 00:09:25,758
+You'd feel it like the bottom of a swimming pool.
+
+163
+00:09:26,122 --> 00:09:28,043
+The sky is a soft orange haze.
+
+164
+00:09:28,407 --> 00:09:30,370
+You can't even see Saturn through it.
+
+165
+00:09:30,734 --> 00:09:37,982
+It rains here, but the rain is liquid methane, and the drops fall slowly, several times slower than rain on Earth.
+
+166
+00:09:38,346 --> 00:09:40,273
+There are rivers, and lakes, and seas.
+
+167
+00:09:40,637 --> 00:09:43,582
+One of them is about the size of the Caspian Sea.
+
+168
+00:09:43,946 --> 00:09:50,055
+It's minus one hundred and seventy-nine degrees, so you still need a warm suit and an oxygen mask.
+
+169
+00:09:50,418 --> 00:09:52,127
+But you don't need a pressure suit.
+
+170
+00:09:52,491 --> 00:09:54,855
+And here's the part that sounds impossible.
+
+171
+00:09:55,218 --> 00:10:00,869
+The air is about four times thicker than ours, and gravity is only about a seventh of Earth's.
+
+172
+00:10:01,233 --> 00:10:04,433
+Some scientists say that's enough for a person to fly.
+
+173
+00:10:04,797 --> 00:10:10,395
+Strap long wings to your arms, flap, and you could lift off, and glide over the methane lakes.
+
+174
+00:10:10,758 --> 00:10:15,122
+In two thousand five, a European probe called Huygens landed here.
+
+175
+00:10:15,486 --> 00:10:17,922
+It's still the most distant landing ever made.
+
+176
+00:10:18,286 --> 00:10:24,993
+And in twenty thirty-four, NASA plans to arrive with Dragonfly, a flying drone the size of a car.
+
+177
+00:10:25,357 --> 00:10:29,647
+Titan might be the one place out there where flying is easier than walking.
+
+178
+00:10:31,465 --> 00:10:35,429
+So if people ever live on one of these moons, which one will it be?
+
+179
+00:10:35,793 --> 00:10:36,847
+Version one.
+
+180
+00:10:37,211 --> 00:10:40,211
+In two thousand three, NASA's study picked Callisto.
+
+181
+00:10:40,575 --> 00:10:44,741
+Low radiation, solid ground, and close to Jupiter's other moons.
+
+182
+00:10:45,105 --> 00:10:46,123
+Version two.
+
+183
+00:10:46,486 --> 00:10:53,105
+In twenty sixteen, planetary scientist Amanda Hendrix and writer Charles Wohlforth argued for Titan.
+
+184
+00:10:53,468 --> 00:10:55,541
+Its thick air blocks radiation.
+
+185
+00:10:55,905 --> 00:10:57,468
+You don't need a pressure suit.
+
+186
+00:10:57,832 --> 00:11:00,668
+And methane is fuel, lying around in lakes.
+
+187
+00:11:01,032 --> 00:11:02,559
+Both ideas are real.
+
+188
+00:11:02,923 --> 00:11:04,632
+Neither has a launch date.
+
+189
+00:11:04,995 --> 00:11:07,686
+For now, the people who pick the winner might be you.
+
+190
+00:11:09,504 --> 00:11:10,704
+So, nine moons.
+
+191
+00:11:11,068 --> 00:11:12,995
+The Moon, where Earth never moves.
+
+192
+00:11:13,359 --> 00:11:16,777
+Phobos, where a stone thrown by hand flies into space.
+
+193
+00:11:17,141 --> 00:11:20,949
+Io, where the ground breathes and the volcanoes never stop.
+
+194
+00:11:21,313 --> 00:11:24,840
+Europa and Ganymede, with oceans hidden under the ice.
+
+195
+00:11:25,204 --> 00:11:26,913
+Callisto, the quiet one.
+
+196
+00:11:27,276 --> 00:11:30,040
+Enceladus, spraying its ocean into space.
+
+197
+00:11:30,404 --> 00:11:32,694
+Triton, the coldest ground ever measured.
+
+198
+00:11:33,058 --> 00:11:35,022
+And Titan, where you could fly.
+
+199
+00:11:35,385 --> 00:11:36,331
+Your turn.
+
+200
+00:11:36,694 --> 00:11:42,010
+If you could stand on only one, would you pick A, Phobos, and throw stones into space?
+
+201
+00:11:42,374 --> 00:11:45,210
+Or B, Titan, and fly over a methane sea?
+
+202
+00:11:45,574 --> 00:11:47,210
+Write A or B in the comments.

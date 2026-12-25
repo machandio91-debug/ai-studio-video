@@ -7,7 +7,8 @@ Folder layout (ready/<name>/):
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
-  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it.
+  Optional subtitles.srt: added as an English caption track.
+  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg (and subtitles.srt) are set on it.
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
 
 Run by .github/workflows/upload-ready.yml, or locally:
@@ -28,6 +29,7 @@ def main(argv=None):
     info = json.load(open(os.path.join(a.folder, 'info.json'), encoding='utf-8'))
     video = os.path.join(a.folder, 'video.mp4')
     thumb = os.path.join(a.folder, 'thumbnail.jpg')
+    srt = os.path.join(a.folder, 'subtitles.srt')
     cfg = json.load(open(os.path.join(HERE, 'channels.json'), encoding='utf-8'))['channels']
     name = info['channel']
     if name not in cfg:
@@ -47,16 +49,20 @@ def main(argv=None):
     if mark:
         yt.set_watermark(got['id'], mark)
         print(f"WATERMARK SET on {got['title']}"); return
-    if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail
-        yt.set_thumbnail(info['video_id'], thumb)
+    def extras(v):
+        if os.path.exists(thumb):
+            print('thumbnail: ' + ('SET' if yt.set_thumbnail(v, thumb) else 'NOT set'))
+        if os.path.exists(srt):
+            print('subtitles (English): ' + ('ADDED' if yt.set_captions(v, srt) else 'NOT added'))
+    if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail + subtitles
+        extras(info['video_id'])
         print(f"already uploaded, thumbnail step only: https://studio.youtube.com/video/{info['video_id']}/edit"); return
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
                     ai_disclosure=bool(info.get('ai_disclosure', True)),
                     publish_at=info.get('publish_at') or None)
-    if os.path.exists(thumb):
-        yt.set_thumbnail(vid, thumb)
+    extras(vid)
     if info.get('ai_disclosure', True):   # check YouTube really saved "altered or synthetic content"
         import json as _j
         from youtube import API, _req

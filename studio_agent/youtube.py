@@ -140,6 +140,19 @@ class YouTube:
         if code not in (200, 204):
             raise YouTubeError(f'watermark not set (HTTP {code}): {raw[:400]!r}')
 
+    def set_captions(self, video_id, srt_path, language='en', name='English'):
+        """Upload a subtitle file (.srt) as a caption track (needs the youtube.force-ssl scope)."""
+        meta = {'snippet': {'videoId': video_id, 'language': language, 'name': name, 'isDraft': False}}
+        b = 'caption-boundary'
+        data = (f'--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n'
+                f'--{b}\r\nContent-Type: application/octet-stream\r\n\r\n').encode() + open(srt_path, 'rb').read() + f'\r\n--{b}--\r\n'.encode()
+        code, _, raw = _req('POST', f'{UPLOAD}/captions?part=snippet&uploadType=multipart', data,
+                            self._auth({'Content-Type': f'multipart/related; boundary={b}'}))
+        if code not in (200, 201):
+            self.log(f'  subtitles not added (HTTP {code}): {raw[:300]!r}')
+            return False
+        return True
+
     def set_thumbnail(self, video_id, jpg_path):
         data = open(jpg_path, 'rb').read()
         code, _, raw = _req('POST', f'{UPLOAD}/thumbnails/set?videoId={video_id}&uploadType=media', data,
