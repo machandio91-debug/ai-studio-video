@@ -14,7 +14,7 @@ on:
       action:
         description: 'check, upload, stats or look (read-only: frames of older Reels)'
         type: choice
-        options: [check, upload, stats, look]
+        options: [check, upload, stats, look, diag]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -80,6 +80,16 @@ jobs:
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
           python studio_agent/facebook_look.py 1,2,3 2026-12-26
+      - name: Why no views
+        if: inputs.action == 'diag'
+        env:
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
+        run: python studio_agent/facebook_diag.py
       - name: Page + Reel stats
         if: github.event_name == 'schedule' || inputs.action == 'stats'
         env:
