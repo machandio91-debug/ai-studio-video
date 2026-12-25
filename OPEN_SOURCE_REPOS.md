@@ -13,6 +13,7 @@ Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Si
 | [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) ⭐17.5k | Apache-2.0 | Halka 1.3B model | engine `wan` |
 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) ⭐10.5k | Apache-2.0 | Free narrator aawaz | sab videos |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐91k | MIT | Free AI gateway: ek hi OpenAI jaisa endpoint, peeche bohat se free/paid LLM providers. Script likhne ke liye `--llm omniroute`; fail ho to khud Gemini/Groq par chala jata hai | `night_studio/script_writer.py`, `docs/OMNIROUTE.md` |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) ⭐33k | Code MIT, guides CC BY-NC (apni films banane ki khaas ijazat, commercial bhi) | 99 film styles (watercolor, woodcut, blueprint, 3D map…) jo code se bante hain, bina GPU. Banayi hui films hamari, credit zaroori nahi. Unki guides is public repo mein **commit nahi** karni | skill `film-styles`, library `~/lemo-opuscar` mein |
 | [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
 
 **Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.
