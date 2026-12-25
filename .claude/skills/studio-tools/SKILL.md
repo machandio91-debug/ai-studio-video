@@ -24,7 +24,7 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 | Things that fall, stack, crash, roll | **Rapier physics** | `remotion/src/components/bakedPhysics.tsx`, example `remotion/src/videos/PhysicsDemo.tsx`. Render with `--gl=swangle` in the cloud |
 | Camera move, transition, text reveal ideas | **Video Shotcraft** | Read one card in `~/studio-tools/video-shotcraft/references/shots/<group>/`, then the demo code it names. Cards are in Chinese and made for product promos: take the motion, not the look |
 | Sound effect: whoosh, pop, hit, water, wind, footsteps, animals | **Earshot** (first choice) | `~/studio-tools/venv-earshot/bin/earshot make "a deep whoosh" -o remotion/public/<folder>/sfx/whoosh.wav` (seconds, no model). See "Sound effects" below |
-| A sound Earshot does not have, or AI music | **Soundbox** (now called Mirli) | `cd ~/studio-tools/soundbox && npx mirli pull <model>`, then `npx mirli run <model> "<prompt>" --duration 4 --out x.wav`. Very slow here (no GPU): run it in the background |
+| A sound Earshot does not have, or AI music | **Soundbox** (now called Mirli) | `cd ~/studio-tools/soundbox && npx mirli pull <model>`, then `npx mirli run <model> "<prompt>" --duration 4 --out x.wav`. Slow here (no GPU): one 10 s sound took about 2.5 minutes, 15 s of music about the same; run it in the background, nothing else heavy beside it |
 
 (`examples/` and `scripts/` are in this skill's folder.)
 

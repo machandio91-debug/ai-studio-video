@@ -35,7 +35,9 @@ for t in "$@"; do case "$t" in
     cd "$T/soundbox"
     [ -d node_modules ] || npm install --no-audit --no-fund --silent
     [ -f server/dist/.built ] || { npm run build --silent >/dev/null; touch server/dist/.built; }
-    npx mirli model install audiocpp >/dev/null
+    # audio.cpp engine; the release lookup sometimes answers 403 in the cloud, so skip it when it is there and retry when not
+    ls "$HOME"/.mirli/bin/audiocpp/*/audiocpp_cli >/dev/null 2>&1 || npx mirli model install audiocpp --version v0.9.9 >/dev/null \
+      || { sleep 15; npx mirli model install audiocpp --version v0.9.9 >/dev/null; }
     echo "ok: $T/soundbox (weights: npx mirli pull audiocpp-midashenglm-gen | audiocpp-ace-step)" ;;
   pixelfx) repo pixelfx https://github.com/patch-gg/pixelfx.git 5294518ce7c72e48b6100a744596e0acf57f2826
     [ -d "$T/pixelfx/node_modules" ] || (cd "$T/pixelfx" && npm ci --no-audit --no-fund --silent) ;;
