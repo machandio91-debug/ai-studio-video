@@ -21,9 +21,10 @@ def stranger(vid, page_id):
             h = r.read().decode('utf-8', 'replace')
     except Exception as e:
         return f'error {type(e).__name__} {getattr(e, "code", "")}'
+    m = re.search(r'https:[^"\s]{0,40}video[^"\s]{0,400}?\.mp4', h)
     plays = bool(re.search(r'\.mp4|hd_src|sd_src|playable_url', h))
     gone = bool(re.search(r'unavailable|no longer available|may have been removed|isn.t available', h, re.I))
-    return f'plays={plays} unavailable_text={gone} size={len(h)}'
+    return f'plays={plays} real_mp4={bool(m)} unavailable_text={gone} size={len(h)}'
 
 
 for key, p in sorted(fb.pages_from_env().items()):
@@ -31,9 +32,10 @@ for key, p in sorted(fb.pages_from_env().items()):
     if key == '1':
         for f in ('name', 'privacy_policy_url', 'link', 'category'):
             r = get(p, 'app', f); r.pop('id', None); print('  app', json.dumps(r, ensure_ascii=False))
+    print('   control, a Reel that does not exist | no login:', stranger('1188492843563999', p['id']))
     rs = get(p, f"{p['id']}/video_reels", 'id,created_time,views,published').get('data', [])
     new = [r for r in rs if '2026-12-01' < r['created_time'] < '2026-12-25']
     old = [r for r in rs if r['created_time'] < '2026-12-01']
-    for tag, group in (('app upload', new[:6]), ('older', old[:3])):
+    for tag, group in (('app upload', new[:2]), ('older', old[:1])):
         for r in group:
             print('  ', tag, r['created_time'][:10], r['id'], 'views', r.get('views'), '| no login:', stranger(r['id'], p['id']))
