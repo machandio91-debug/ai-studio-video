@@ -77,3 +77,11 @@ Small numbers, and the November Reels had a month longer to collect views, so th
   `remotion/public/<folder>/clips/` (git-ignored: the licence does not allow sharing the files). Example: `Hornbill.tsx`.
 - **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
 - Log `look: real footage`.
+
+## Owner's views sheet (25 Dec 2026): update it every day, after the health check
+Private Google Sheet "Channels ke views" in the owner's Drive (find it by title with the Drive connector; never commit its link, never share it, never make a second one).
+1. Run the Facebook workflow on `fb-reels-videos` with `action=views` (read-only); save the JSON after each `VIEWS ` in the log to `fb.jsonl` in the scratchpad (`gh run view <id> --log | grep -o "VIEWS {.*" | cut -c7-`).
+2. `git fetch origin main`, then `python3 studio_agent/views_sheet.py row fb.jsonl` = today's row. Read column A of the tab `Roz ke views`:
+   if today's date is already the last row, overwrite that row (`update_values`), else append it (`append_values`, range `'Roz ke views'!A1`). One row per date; the tab `Khulasa` calculates itself.
+3. Sundays only: `python3 studio_agent/views_sheet.py videos fb.jsonl` and write it to `Videos!A2` (`update_values`).
+4. Read `Khulasa!A1:E12` back and put "Naye views" per outlet in the report in one line, with the sheet's link. If Sheets is not connected, skip and say so.
