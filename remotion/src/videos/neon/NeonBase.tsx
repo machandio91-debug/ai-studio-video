@@ -76,7 +76,8 @@ export const Man: React.FC<{ x: number; y: number; k?: number; ph?: number; stri
 
 // Spoken number words -> digits on screen.
 const digits = (x: string) => ([[/ten thousand/gi, '10,000'], [/nineteen sixty-five/gi, '1965'], [/seven thousand/gi, '7,000'],
-  [/two thousand/gi, '2,000'], [/a thousand/gi, '1,000'], [/forty-seven percent/gi, '47%'], [/ten minute/gi, '10 minute']] as [RegExp, string][])
+  [/two thousand/gi, '2,000'], [/a thousand/gi, '1,000'], [/forty-seven percent/gi, '47%'], [/ten minute/gi, '10 minute'],
+  [/a hundred/gi, '100'], [/eleven hundred/gi, '1,100'], [/thirteen/gi, '13'], [/thirty minutes/gi, '30 minutes'], [/five days/gi, '5 days']] as [RegExp, string][])
   .reduce((r, [a, b]) => r.replace(a, b), x);
 
 // Two-to-three word captions, key words in the beat's colour.
