@@ -48,5 +48,7 @@ Numbers: vidIQ, 21 Dec 2026 (earnings = vidIQ estimate, not the channel's real r
 
 ## Every Reel, every Page
 - Check `reels/LOG.md` so the topic is new for that Page; log the row with "ref: <channel> formula <type>".
+- **Look (owner, 25 Dec 2026):** Reels can use a film style from the `film-styles` skill (Lemo-Opuscar, 99 looks) so the Pages do not all look
+  the same flat vector. Pick what fits the topic, not one used on that Page in the last 7 days; log `look: lemo <slug>`. The formula above stays.
 - Facts checked, sources in the description; "Narration: the creator's own voice, AI-cloned." + `ai_disclosure: true`.
 - Stills checked before upload. Scheduled 7 PM PKT. Never delete anything on Facebook.
