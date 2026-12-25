@@ -5,3 +5,5 @@ night_studio/anim2d/Montserrat.ttf
 work/
 branding/
 remotion/public/neon_*/*.mp3
+# stock clips: licensed for use in our videos, not for sharing as files
+remotion/public/*/clips/
