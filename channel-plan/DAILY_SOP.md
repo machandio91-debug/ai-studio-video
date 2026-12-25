@@ -145,3 +145,10 @@ copying any creator's script, art, characters, thumbnail image or title word-for
   long 10–12 min; mix standard; no SVG filters; concurrency 4; caption-safe zones; check_only status workflow.
 - 18 Dec: owner asked for much stronger hooks → HOOK_SYSTEM.md (5 templates from 1M+ videos, 10-point score, `tools/hook_check.py`)
   is now part of Step 3; plan entries record the hook template + score; weekly stats rank templates by views per hour.
+
+## Picking the publish date (owner, 25 Dec 2026)
+- Take the next free day from the REAL YouTube schedule: the "scheduled ..." rows in `research/stats/explainerwithmr.md`
+  (run the Channel Stats workflow first if the file is older than a day). Never from `ready/*/info.json` or a date written in a prompt.
+- Short: next free day, 3 PM PKT (`T10:00:00Z`). Long: exactly 7 days after the last scheduled Long on YouTube, 10 PM PKT (`T17:00:00Z`).
+- After any re-time, check "Altered or synthetic" is still ON (`ai_on_ids` in the "YouTube - stop or re-time" workflow).
+- Subtitles: put `subtitles.srt` in the `ready/<f>/` folder; upload_ready adds it as English captions (also with `"video_id"` for a video already uploaded).

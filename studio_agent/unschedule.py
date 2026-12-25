@@ -21,6 +21,8 @@ new_at = sys.argv[3].strip() if len(sys.argv) > 3 else ''
 st.pop('publishAt', None); st['privacyStatus'] = 'private'
 if new_at:
     st['publishAt'] = new_at
+if os.environ.get('KEEP_AI_ON', '1') == '1' and st.get('containsSyntheticMedia') is True:
+    st['containsSyntheticMedia'] = True   # never drop "altered or synthetic" while re-timing
 for k in ('uploadStatus', 'failureReason', 'rejectionReason', 'madeForKids'):
     st.pop(k, None)
 body = json.dumps({'id': vid, 'status': st}).encode()

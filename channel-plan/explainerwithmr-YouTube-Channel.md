@@ -1011,8 +1011,8 @@ Public numbers (vidIQ, 10 Dec raat):
 - Template `pipelines/moonborn_short/` + `remotion/src/videos/MoonBornShort.tsx` · `videos/moonborn_short.mp4` (1080×1920, -15.0 LUFS, music 17.5 dB under voice, stills + final QA ✅).
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
 
-### Long Video #19 – Standing on 9 Moons of the Solar System (11:49) – bana 25 Dec, publish 22 Jan 10 PM
-- **YouTube:** uQPXJspwtYU (private, scheduled 2027-01-22T17:00:00Z), AI disclosure ON (set by upload_ready), chapters in description, `channel-plan/videos/moons_long_subtitles_en.srt` to upload by hand.
+### Long Video #19 – Standing on 9 Moons of the Solar System (11:49) – bana 25 Dec, publish 17 Jan 10 PM
+- **YouTube:** uQPXJspwtYU (private, scheduled 2027-01-17T17:00:00Z: owner moved it from 22 Jan on 25 Dec, 7 days after the real last Long, Air 10 Jan), AI disclosure ON (re-checked after re-time), English subtitles + thumbnail A set by API, chapters in description.
 - **Benchmark:** Stargaze ("Standing on X" first-person POV tour). **Reference (pace + structure only):** FAR SIGNAL "How Long You'd Last on Every Planet (Real Science)" 11Ie3hQXhhA (1.4M, 758x breakout), ref_pace 160 wpm, style calm. Other hooks studied: Simple Paint 2URF5LdNUDQ (3M, place + number cold open), Stargaze mIpEtIC_En0 (1.52M, question + "these are real places").
 - **Hook (H2, 10/10, hook_check AUTO 7/7 + manual 3/3):** "You throw a stone, and it never comes back. But you only threw it at forty kilometers an hour..." Frame 0 = the thumbnail moment (stone throw on Phobos, Mars huge), sound hit on frame 0, premise at 18 s, 3 promises (egg, coldest ground, fly) all paid off. Runner-ups: HOOK 4 (H4, Jupiter never moves), HOOK 7 (H6, the moon where you can fly). Mid re-hook "Oh. Oh no." on Europa (radiation counter).
 - **Voice:** owner's cloned voice, American accent, style calm, 142 wpm raw then x1.1 after the hook. Every line whisper-checked; 16 lines reworded/retaken (whitest -> "brighter than fresh snow", "Stop eight" -> "Stop number eight", etc.). Final mix whisper check OK.
