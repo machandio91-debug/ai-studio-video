@@ -1,0 +1,153 @@
+[
+ {
+  "key": "hook",
+  "title": "6 MONTHS",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You think space makes you stronger.",
+    "start": 0.05,
+    "end": 1.93
+   },
+   {
+    "text": "But six months later?",
+    "start": 2.05,
+    "end": 3.61
+   },
+   {
+    "text": "You can barely walk.",
+    "start": 3.73,
+    "end": 5.09
+   }
+  ],
+  "dur": 5.41
+ },
+ {
+  "key": "day",
+  "title": "DAY 1",
+  "start": 5.41,
+  "sents": [
+   {
+    "text": "Day one.",
+    "start": 0.044,
+    "end": 0.823
+   },
+   {
+    "text": "Fluid rushes up.",
+    "start": 0.929,
+    "end": 2.097
+   },
+   {
+    "text": "Your face puffs out.",
+    "start": 2.204,
+    "end": 3.513
+   },
+   {
+    "text": "Your legs go thin.",
+    "start": 3.619,
+    "end": 4.823
+   }
+  ],
+  "dur": 5.106
+ },
+ {
+  "key": "week",
+  "title": "WEEK 2",
+  "start": 10.516,
+  "sents": [
+   {
+    "text": "By week two, your spine stretches.",
+    "start": 0.044,
+    "end": 1.991
+   },
+   {
+    "text": "You get up to five centimeters taller.",
+    "start": 2.097,
+    "end": 3.938
+   }
+  ],
+  "dur": 4.221
+ },
+ {
+  "key": "month",
+  "title": "EVERY MONTH",
+  "start": 14.737,
+  "sents": [
+   {
+    "text": "Every month, your hips and legs lose about one percent of their bone.",
+    "start": 0.044,
+    "end": 3.655
+   }
+  ],
+  "dur": 3.938
+ },
+ {
+  "key": "land",
+  "title": "MONTH 6",
+  "start": 18.675,
+  "sents": [
+   {
+    "text": "Month six.",
+    "start": 0.044,
+    "end": 0.929
+   },
+   {
+    "text": "You land.",
+    "start": 1.035,
+    "end": 1.85
+   },
+   {
+    "text": "Gravity is back, and the room spins.",
+    "start": 1.956,
+    "end": 3.832
+   }
+  ],
+  "dur": 4.115
+ },
+ {
+  "key": "twist",
+  "title": "1 YEAR",
+  "start": 22.791,
+  "sents": [
+   {
+    "text": "Your new height is gone in weeks.",
+    "start": 0.044,
+    "end": 1.673
+   },
+   {
+    "text": "The bone?",
+    "start": 1.779,
+    "end": 2.558
+   },
+   {
+    "text": "In one study, nine of seventeen astronauts still had weaker shin bones a year later.",
+    "start": 2.664,
+    "end": 7.407
+   }
+  ],
+  "dur": 7.69
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 30.481,
+  "sents": [
+   {
+    "text": "Six months up there for that?",
+    "start": 0.044,
+    "end": 1.673
+   },
+   {
+    "text": "Would you go?",
+    "start": 1.779,
+    "end": 2.664
+   },
+   {
+    "text": "Yes or no?",
+    "start": 2.77,
+    "end": 3.761
+   }
+  ],
+  "dur": 4.044
+ }
+]

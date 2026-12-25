@@ -16,6 +16,7 @@ import { CliffShort, CliffShortProps, CliffShortCover } from './videos/CliffShor
 import { NoSuitShort, NoSuitShortProps, NoSuitShortCover } from './videos/NoSuitShort';
 import { GForceShort, GForceShortProps, GForceShortCover } from './videos/GForceShort';
 import { ClimbShort, ClimbShortProps, ClimbShortCover } from './videos/ClimbShort';
+import { OrbitShort, OrbitShortProps, OrbitShortCover } from './videos/OrbitShort';
 import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
@@ -83,6 +84,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ClimbShort" component={ClimbShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'climb_short', timeline: [] } as ClimbShortProps} calculateMetadata={fromTimeline} />
     <Still id="ClimbShortCover" component={ClimbShortCover} width={1080} height={1920} />
+    <Composition id="OrbitShort" component={OrbitShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'orbit_short', timeline: [] } as OrbitShortProps} calculateMetadata={fromTimeline} />
+    <Still id="OrbitShortCover" component={OrbitShortCover} width={1080} height={1920} />
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
