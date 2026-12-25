@@ -37,6 +37,9 @@ import { Fastest } from './videos/fb/Fastest';
 import { Olla } from './videos/fb/Olla';
 import { MoonDrift } from './videos/fb/MoonDrift';
 import { Divers } from './videos/fb/Divers';
+import { Winds } from './videos/fb/Winds';
+import { Journeys } from './videos/fb/Journeys';
+import { AshVines } from './videos/fb/AshVines';
 import { Runoff } from './videos/fb/Runoff';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
@@ -143,6 +146,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_divers', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbRunoff" component={Runoff} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_runoff', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbWinds" component={Winds} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_winds', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbJourneys" component={Journeys} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_journeys', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbAshVines" component={AshVines} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_ashvines', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'moonborn_short', timeline: [] } as MoonBornShortProps} calculateMetadata={fromTimeline} />
     <Still id="MoonBornShortCover" component={MoonBornShortCover} width={1080} height={1920} />

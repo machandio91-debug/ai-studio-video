@@ -1,0 +1,123 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do grapes grow in black volcanic ash, with almost no rain?",
+    "start": 0.3,
+    "end": 4.78
+   }
+  ],
+  "dur": 5.63
+ },
+ {
+  "key": "problem",
+  "title": "Problem",
+  "start": 5.63,
+  "sents": [
+   {
+    "text": "This is Lanzarote, a dry Spanish island near Africa.",
+    "start": 0.3,
+    "end": 4.42
+   },
+   {
+    "text": "It gets less than fifteen centimeters of rain in a whole year.",
+    "start": 4.77,
+    "end": 8.73
+   }
+  ],
+  "dur": 9.58
+ },
+ {
+  "key": "eruption",
+  "title": "Eruption",
+  "start": 15.209999999999999,
+  "sents": [
+   {
+    "text": "Then, in seventeen thirty, volcanoes began to erupt.",
+    "start": 0.3,
+    "end": 4.26
+   },
+   {
+    "text": "They went on for about six years, and buried good farmland under lava and ash.",
+    "start": 4.61,
+    "end": 9.81
+   }
+  ],
+  "dur": 10.66
+ },
+ {
+  "key": "pit",
+  "title": "The pit",
+  "start": 25.87,
+  "sents": [
+   {
+    "text": "But the farmers found a way.",
+    "start": 0.3,
+    "end": 2.18
+   },
+   {
+    "text": "They dug wide pits down through the ash, until they reached the old soil, and planted one vine in each.",
+    "start": 2.53,
+    "end": 9.41
+   }
+  ],
+  "dur": 10.26
+ },
+ {
+  "key": "ash",
+  "title": "The ash",
+  "start": 36.13,
+  "sents": [
+   {
+    "text": "The loose ash works like a lid.",
+    "start": 0.3,
+    "end": 2.58
+   },
+   {
+    "text": "Rain sinks through it easily, but the sun cannot pull the water back out.",
+    "start": 2.93,
+    "end": 7.81
+   },
+   {
+    "text": "And a low stone wall blocks the wind.",
+    "start": 8.16,
+    "end": 10.6
+   }
+  ],
+  "dur": 11.45
+ },
+ {
+  "key": "proof",
+  "title": "Proof",
+  "start": 47.580000000000005,
+  "sents": [
+   {
+    "text": "In a lab test, ten centimeters of volcanic ash cut evaporation by about ninety percent.",
+    "start": 0.3,
+    "end": 6.74
+   }
+  ],
+  "dur": 7.59
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 55.17,
+  "sents": [
+   {
+    "text": "Today these black fields still make wine.",
+    "start": 0.3,
+    "end": 2.82
+   },
+   {
+    "text": "And in twenty twenty five, the United Nations food agency named them a world farming heritage.",
+    "start": 3.17,
+    "end": 9.69
+   }
+  ],
+  "dur": 10.54
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Some of the longest animal journeys on Earth.",
+    "start": 0.3,
+    "end": 2.74
+   }
+  ],
+  "dur": 3.59
+ },
+ {
+  "key": "monarch",
+  "title": "Monarch",
+  "start": 3.59,
+  "sents": [
+   {
+    "text": "Monarch butterflies fly up to forty eight hundred kilometers, one way, to Mexico.",
+    "start": 0.3,
+    "end": 5.54
+   }
+  ],
+  "dur": 6.39
+ },
+ {
+  "key": "godwit",
+  "title": "Godwit",
+  "start": 9.979999999999999,
+  "sents": [
+   {
+    "text": "One bar-tailed godwit flew over thirteen thousand, without landing once.",
+    "start": 0.3,
+    "end": 4.98
+   }
+  ],
+  "dur": 5.83
+ },
+ {
+  "key": "whale",
+  "title": "Gray whale",
+  "start": 15.809999999999999,
+  "sents": [
+   {
+    "text": "One gray whale swam more than twenty two thousand, there and back.",
+    "start": 0.3,
+    "end": 4.02
+   }
+  ],
+  "dur": 4.87
+ },
+ {
+  "key": "tern",
+  "title": "Arctic tern",
+  "start": 20.68,
+  "sents": [
+   {
+    "text": "But the champion is the Arctic tern.",
+    "start": 0.3,
+    "end": 2.62
+   },
+   {
+    "text": "One bird flew ninety six thousand kilometers in a year.",
+    "start": 2.97,
+    "end": 6.45
+   },
+   {
+    "text": "That is more than twice around the Earth.",
+    "start": 6.8,
+    "end": 9.0
+   }
+  ],
+  "dur": 9.85
+ }
+]
