@@ -1,6 +1,6 @@
 ---
 name: studio-tools
-description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
+description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes), Earshot (sound effects from words, made in code), Soundbox / Mirli (local AI sound effects and music). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect, a sound effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
 ---
 
 # Studio tools
@@ -10,9 +10,9 @@ AI label stay as they are. Remotion stays the place where the final video is put
 
 ## Setup (once per container; install only what this video needs)
 ```bash
-sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | all
+sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | all
 ```
-Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
+`soundbox` is separate (about 11 GB with two models), never part of `all`. Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
 
 ## Which tool for what
 | Need | Tool | How |
@@ -23,6 +23,8 @@ Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm 
 | Pixel-art fire, explosion, rain, coins, confetti | **PixelFX** | `cd ~/studio-tools/pixelfx && node tools/list.mjs`, then `node tools/render.mjs ui/confetti --sheet --out <folder>`: a transparent PNG sheet + JSON to play in Remotion (`imageRendering: 'pixelated'`). Look at `contact.png` first |
 | Things that fall, stack, crash, roll | **Rapier physics** | `remotion/src/components/bakedPhysics.tsx`, example `remotion/src/videos/PhysicsDemo.tsx`. Render with `--gl=swangle` in the cloud |
 | Camera move, transition, text reveal ideas | **Video Shotcraft** | Read one card in `~/studio-tools/video-shotcraft/references/shots/<group>/`, then the demo code it names. Cards are in Chinese and made for product promos: take the motion, not the look |
+| Sound effect: whoosh, pop, hit, water, wind, footsteps, animals | **Earshot** (first choice) | `~/studio-tools/venv-earshot/bin/earshot make "a deep whoosh" -o remotion/public/<folder>/sfx/whoosh.wav` (seconds, no model). See "Sound effects" below |
+| A sound Earshot does not have, or AI music | **Soundbox** (now called Mirli) | `cd ~/studio-tools/soundbox && npx mirli pull <model>`, then `npx mirli run <model> "<prompt>" --duration 4 --out x.wav`. Slow here (no GPU): one 10 s sound took about 2.5 minutes, 15 s of music about the same; run it in the background, nothing else heavy beside it |
 
 (`examples/` and `scripts/` are in this skill's folder.)
 
@@ -34,6 +36,20 @@ Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm 
 - **Shotcraft asks questions and dispatches helpers** in its own guide; in this repo our CLAUDE.md and "no routine questions" win.
   Do not use its publishing script; uploads go only through our own workflows.
 - **Realistic Blender scenes** can look like real footage: follow the AI / altered content disclosure rules in CLAUDE.md.
+
+## Sound effects (Earshot, Soundbox)
+- **Read Earshot's answer.** `not understood: cave` or `only the nearest sound it has` means the file is something else: change the words
+  or pick with `--sound <id>` (`earshot sounds --search "drip"`). Loops: `--dur 12`.
+- In Remotion put the sound on the exact frame of the event, inside the scene: `<Sequence from={f}><Audio src={staticFile(...)} volume={0.25} /></Sequence>`.
+  The loudest moment is not at 0: start it `peak at` seconds earlier so the hit lands on the picture.
+- Few and quiet: one sound per real event, never over a spoken word, then the channel's own mix check. @explainerwithmr keeps its DAILY_SOP sound rules.
+- We cannot hear: tell the owner which sounds are new in the video. A made animal voice or real-world sound is an effect, not a recording:
+  never present it as the real sound of that species (NeonPulse / Nature facts).
+- **Soundbox models:** only the ones marked "Commercial OK": `audiocpp-midashenglm-gen` (sounds, Apache-2.0) and `audiocpp-ace-step` (music, MIT).
+  Stable Audio 3 and MiniMax carry conditions: only after the owner has read and accepted them. "Non-commercial" or "Unconfirmed" = never.
+- **Voices stay as they are.** Never use Soundbox / Mirli to clone or make a narrator: narration goes only through `narrator.py`, and the owner's recording never goes into another tool.
+- Music stays `make_music.py` by default (our own code, no claims). AI music is an extra, only when the owner asks.
+- Its server has no password: keep it on 127.0.0.1 and stop it after use.
 
 ## Blender MCP (only on the owner's laptop)
 MCP for Blender (https://github.com/ahujasid/mcp-for-blender) lets Claude control the Blender **app** while it is open on a computer. It cannot
@@ -47,7 +63,8 @@ Models it downloads from asset sites or AI generators have their own licences: c
 
 ## Licences (channels are monetized, this repo is public)
 - Videos we make with all of these are ours, commercial use included.
-- Manim MIT, Librosa ISC, PixelFX MIT (its gallery font is not: do not copy it), react-three-rapier MIT, Rapier Apache-2.0, Shotcraft Apache-2.0.
+- Manim MIT, Librosa ISC, PixelFX MIT (its gallery font is not: do not copy it), react-three-rapier MIT, Rapier Apache-2.0, Shotcraft Apache-2.0,
+  Earshot MIT (what it renders is free for commercial use, no credit; built from public-domain recordings), Soundbox / Mirli app MIT (each model has its own licence, see above).
 - Blender / `bpy` is GPL and the MCP addon is GPL: that covers the program, not our renders. Never copy their code into this repo.
 - Do not use Shotcraft's bundled music (one track has no known source) or its sample videos, screenshots and brand; our music comes from `make_music.py`.
 

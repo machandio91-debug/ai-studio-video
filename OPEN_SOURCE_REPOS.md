@@ -21,6 +21,8 @@ Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Si
 | [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | MIT (Rapier Apache-2.0) | 3D physics: girna, takrana, dher lagna | `remotion/src/components/bakedPhysics.tsx` |
 | [Blender `bpy`](https://pypi.org/project/bpy/) | GPL (renders hamare) | Asli 3D render, bina window aur bina GPU | skill `studio-tools` |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | GPL-3.0 (renders hamare) | Claude se Blender app chalana, **sirf laptop par** | skill `studio-tools` |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐7.8k | MIT (sounds bhi commercial free, credit zaroori nahi) | Sound effects likh kar banayein: whoosh, pop, dhamaka, pani, hawa. Bina GPU, seconds mein | skill `studio-tools` |
+| [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox) (naya naam Mirli) | App MIT, har model ki apni licence: sirf MiDashengLM-Gen (Apache-2.0) aur ACE-Step (MIT) | AI sound effects aur music. GPU ke baghair bohat slow. Us ki aawaz / clone **use nahi** karni | skill `studio-tools` |
 | [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
 
 **Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.
