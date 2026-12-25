@@ -22,6 +22,7 @@ import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { Skies, SkiesProps, SkiesThumbArt } from './videos/Skies';
 import { Air, AirProps, AirThumbArt } from './videos/Air';
+import { Moons, MoonsProps, MoonsThumbArt } from './videos/Moons';
 import { MoonFallShort, MoonFallShortProps, MoonFallShortCover } from './videos/MoonFallShort';
 import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/ShrinkShort';
 import { NightSky } from './videos/fb/NightSky';
@@ -99,6 +100,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Air" component={Air} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'air_long', timeline: [] } as AirProps} calculateMetadata={fromTimeline} />
     <Still id="AirThumbArt" component={AirThumbArt} width={1920} height={1080} />
+    <Composition id="Moons" component={Moons} width={1920} height={1080} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'moons_long', timeline: [] } as MoonsProps} calculateMetadata={fromTimeline} />
+    <Still id="MoonsThumbArt" component={MoonsThumbArt} width={1920} height={1080} />
     <Composition id="Drop" component={Drop} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'drop', timeline: [] } as DropProps} calculateMetadata={fromTimeline} />
     <Still id="DropThumbArt" component={DropThumbArt} width={1920} height={1080} />

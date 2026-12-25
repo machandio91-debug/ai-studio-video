@@ -1,0 +1,1116 @@
+[
+ {
+  "key": "hook",
+  "title": "Cold open",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You throw a stone, and it never comes back.",
+    "start": 0.15,
+    "end": 2.91
+   },
+   {
+    "text": "But you only threw it at forty kilometers an hour.",
+    "start": 3.31,
+    "end": 6.47
+   },
+   {
+    "text": "Above you, Mars fills the sky, eighty times wider than our full Moon.",
+    "start": 6.87,
+    "end": 11.67
+   },
+   {
+    "text": "And on another moon, you strap wings to your arms, and fly.",
+    "start": 12.07,
+    "end": 15.91
+   },
+   {
+    "text": "Wait.",
+    "start": 16.309,
+    "end": 17.07
+   },
+   {
+    "text": "What?",
+    "start": 17.469,
+    "end": 18.149
+   },
+   {
+    "text": "This is a tour of nine moons of the solar system.",
+    "start": 18.549,
+    "end": 21.869
+   },
+   {
+    "text": "On every one, something breaks the rules you live by.",
+    "start": 22.269,
+    "end": 25.709
+   },
+   {
+    "text": "You'll find the moon where you weigh less than an egg.",
+    "start": 26.109,
+    "end": 28.949
+   },
+   {
+    "text": "The moon with the coldest ground ever measured.",
+    "start": 29.349,
+    "end": 32.069
+   },
+   {
+    "text": "And the one moon where a human could fly.",
+    "start": 32.469,
+    "end": 34.869
+   }
+  ],
+  "dur": 36.269
+ },
+ {
+  "key": "rules",
+  "title": "The rules",
+  "start": 36.269,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.545,
+    "end": 1.891
+   },
+   {
+    "text": "You get a good spacesuit on every stop, so the cold, the vacuum and the poison air can't touch you.",
+    "start": 2.255,
+    "end": 8.17
+   },
+   {
+    "text": "You get ten minutes on each moon.",
+    "start": 8.534,
+    "end": 10.388
+   },
+   {
+    "text": "And we go outward, from the Sun to the edge.",
+    "start": 10.752,
+    "end": 13.188
+   },
+   {
+    "text": "Except for one.",
+    "start": 13.552,
+    "end": 14.788
+   },
+   {
+    "text": "The best moon, I saved for last.",
+    "start": 15.152,
+    "end": 17.006
+   }
+  ],
+  "dur": 18.279
+ },
+ {
+  "key": "moon",
+  "title": "The Moon: Earth never moves",
+  "start": 54.549,
+  "sents": [
+   {
+    "text": "Stop one.",
+    "start": 0.545,
+    "end": 1.527
+   },
+   {
+    "text": "The Moon you know.",
+    "start": 1.891,
+    "end": 3.091
+   },
+   {
+    "text": "You step down, and you feel light.",
+    "start": 3.455,
+    "end": 5.382
+   },
+   {
+    "text": "Gravity here is about one sixth of Earth's.",
+    "start": 5.745,
+    "end": 8.364
+   },
+   {
+    "text": "Seventy kilos of you feels like twelve.",
+    "start": 8.727,
+    "end": 11.055
+   },
+   {
+    "text": "You don't walk, you bounce.",
+    "start": 11.418,
+    "end": 12.836
+   },
+   {
+    "text": "Then you notice the sky.",
+    "start": 13.2,
+    "end": 14.8
+   },
+   {
+    "text": "It's black, even in daylight.",
+    "start": 15.164,
+    "end": 16.909
+   },
+   {
+    "text": "There's no air to scatter the sunlight, so the sky stays dark even at noon.",
+    "start": 17.273,
+    "end": 21.709
+   },
+   {
+    "text": "And Earth hangs above you, almost four times wider than the full Moon you see from home.",
+    "start": 22.073,
+    "end": 27.283
+   },
+   {
+    "text": "Here's the strange part.",
+    "start": 27.646,
+    "end": 29.21
+   },
+   {
+    "text": "It never moves.",
+    "start": 29.574,
+    "end": 30.737
+   },
+   {
+    "text": "The Moon always shows us the same face, so from where you stand, Earth stays in the same spot in the sky.",
+    "start": 31.101,
+    "end": 37.615
+   },
+   {
+    "text": "It doesn't rise.",
+    "start": 37.978,
+    "end": 39.178
+   },
+   {
+    "text": "It doesn't set.",
+    "start": 39.542,
+    "end": 40.705
+   },
+   {
+    "text": "It just turns, blue and white, while a single day here lasts about two weeks.",
+    "start": 41.069,
+    "end": 45.542
+   },
+   {
+    "text": "Only twelve people have ever stood where you're standing, between nineteen sixty-nine and nineteen seventy-two.",
+    "start": 45.905,
+    "end": 52.342
+   },
+   {
+    "text": "Their footprints are still there.",
+    "start": 52.705,
+    "end": 54.305
+   },
+   {
+    "text": "With no wind and no rain, they could last for millions of years.",
+    "start": 54.669,
+    "end": 58.633
+   },
+   {
+    "text": "But the Moon is the easy one.",
+    "start": 58.996,
+    "end": 60.851
+   },
+   {
+    "text": "The next moon is twenty kilometers wide, and it's falling.",
+    "start": 61.215,
+    "end": 64.56
+   }
+  ],
+  "dur": 65.833
+ },
+ {
+  "key": "phobos",
+  "title": "Phobos: you weigh less than an egg",
+  "start": 120.381,
+  "sents": [
+   {
+    "text": "Stop two.",
+    "start": 0.545,
+    "end": 1.527
+   },
+   {
+    "text": "Phobos, the bigger of the two moons of Mars.",
+    "start": 1.891,
+    "end": 4.545
+   },
+   {
+    "text": "It's a lumpy rock, about twenty-two kilometers across.",
+    "start": 4.909,
+    "end": 8.436
+   },
+   {
+    "text": "You could walk around it in a day.",
+    "start": 8.8,
+    "end": 10.509
+   },
+   {
+    "text": "And you weigh almost nothing.",
+    "start": 10.873,
+    "end": 12.509
+   },
+   {
+    "text": "Gravity here is about seventeen hundred times weaker than on Earth.",
+    "start": 12.873,
+    "end": 16.945
+   },
+   {
+    "text": "In your full spacesuit, you weigh less than a chicken egg.",
+    "start": 17.309,
+    "end": 20.365
+   },
+   {
+    "text": "So be careful how you jump.",
+    "start": 20.728,
+    "end": 22.51
+   },
+   {
+    "text": "A normal jump could send you up hundreds of meters, and you'd drift for many minutes before you came down.",
+    "start": 22.874,
+    "end": 28.874
+   },
+   {
+    "text": "Throw a stone at about forty kilometers an hour, and it escapes Phobos completely.",
+    "start": 29.237,
+    "end": 34.434
+   },
+   {
+    "text": "It never comes back.",
+    "start": 34.797,
+    "end": 36.215
+   },
+   {
+    "text": "And look up.",
+    "start": 36.579,
+    "end": 37.561
+   },
+   {
+    "text": "Mars fills a huge part of the sky, eighty times wider than our full Moon.",
+    "start": 37.925,
+    "end": 42.506
+   },
+   {
+    "text": "Phobos circles Mars three times a day.",
+    "start": 42.87,
+    "end": 45.234
+   },
+   {
+    "text": "But it's losing the race.",
+    "start": 45.597,
+    "end": 47.125
+   },
+   {
+    "text": "Every hundred years, Phobos drops about two meters closer to Mars.",
+    "start": 47.488,
+    "end": 51.779
+   },
+   {
+    "text": "In something like thirty to fifty million years, Mars will tear it apart, and it may become a ring.",
+    "start": 52.143,
+    "end": 58.15
+   },
+   {
+    "text": "You're standing on a moon that's slowly falling.",
+    "start": 58.514,
+    "end": 61.132
+   }
+  ],
+  "dur": 62.405
+ },
+ {
+  "key": "io",
+  "title": "Io: the ground breathes",
+  "start": 182.785,
+  "sents": [
+   {
+    "text": "Stop three.",
+    "start": 0.545,
+    "end": 1.6
+   },
+   {
+    "text": "Jupiter's moon Io.",
+    "start": 1.964,
+    "end": 3.455
+   },
+   {
+    "text": "It's about the size of our Moon, and it is the most volcanic place we know.",
+    "start": 3.818,
+    "end": 8.545
+   },
+   {
+    "text": "More than four hundred active volcanoes.",
+    "start": 8.908,
+    "end": 11.454
+   },
+   {
+    "text": "Some throw plumes of sulfur hundreds of kilometers into space, and they fall back as a snow of yellow frost.",
+    "start": 11.817,
+    "end": 18.622
+   },
+   {
+    "text": "The lava here can reach around sixteen hundred degrees, hotter than any lava on Earth today.",
+    "start": 18.985,
+    "end": 24.476
+   },
+   {
+    "text": "One lava lake, Loki, is about two hundred kilometers across.",
+    "start": 24.84,
+    "end": 28.777
+   },
+   {
+    "text": "Why?",
+    "start": 29.141,
+    "end": 29.795
+   },
+   {
+    "text": "Look up.",
+    "start": 30.159,
+    "end": 30.995
+   },
+   {
+    "text": "Jupiter hangs over you, thirty-seven times wider than our Moon, and it never moves.",
+    "start": 31.359,
+    "end": 36.595
+   },
+   {
+    "text": "Its gravity squeezes Io like a rubber ball.",
+    "start": 36.959,
+    "end": 39.795
+   },
+   {
+    "text": "The rock under your feet rises up to a hundred meters, then sinks again, every orbit.",
+    "start": 40.159,
+    "end": 45.577
+   },
+   {
+    "text": "The whole moon is breathing.",
+    "start": 45.941,
+    "end": 47.505
+   },
+   {
+    "text": "Your suit handles the heat and the sulfur.",
+    "start": 47.868,
+    "end": 50.341
+   },
+   {
+    "text": "But Io sits deep inside Jupiter's radiation belts, and even a good suit would let a deadly dose through within hours.",
+    "start": 50.705,
+    "end": 58.108
+   },
+   {
+    "text": "So you don't stay the full ten minutes.",
+    "start": 58.472,
+    "end": 60.617
+   },
+   {
+    "text": "You leave early, for a quieter moon.",
+    "start": 60.981,
+    "end": 63.017
+   }
+  ],
+  "dur": 64.29
+ },
+ {
+  "key": "europa",
+  "title": "Europa: an ocean under your boots",
+  "start": 247.075,
+  "sents": [
+   {
+    "text": "Stop four.",
+    "start": 0.545,
+    "end": 1.636
+   },
+   {
+    "text": "Europa.",
+    "start": 2.0,
+    "end": 2.945
+   },
+   {
+    "text": "A smooth, bright ball of ice, covered in long brown cracks.",
+    "start": 3.309,
+    "end": 7.055
+   },
+   {
+    "text": "The ice under your boots may be fifteen to twenty-five kilometers thick.",
+    "start": 7.418,
+    "end": 11.709
+   },
+   {
+    "text": "And below it, there's an ocean, with about twice as much water as all of Earth's oceans put together.",
+    "start": 12.073,
+    "end": 18.17
+   },
+   {
+    "text": "It's one of the best places in the solar system to look for life.",
+    "start": 18.534,
+    "end": 22.097
+   },
+   {
+    "text": "You jump, and gravity is so low that you rise almost four meters.",
+    "start": 22.461,
+    "end": 26.643
+   },
+   {
+    "text": "You land softly.",
+    "start": 27.006,
+    "end": 28.352
+   },
+   {
+    "text": "It's quiet, and beautiful, with Jupiter hanging huge and banded above the ice.",
+    "start": 28.715,
+    "end": 33.443
+   },
+   {
+    "text": "Then you glance at the radiation counter on your wrist.",
+    "start": 33.806,
+    "end": 37.006
+   },
+   {
+    "text": "Oh.",
+    "start": 37.37,
+    "end": 38.061
+   },
+   {
+    "text": "Oh no.",
+    "start": 38.425,
+    "end": 39.334
+   },
+   {
+    "text": "It's still climbing.",
+    "start": 39.697,
+    "end": 41.043
+   },
+   {
+    "text": "Europa is farther out than Io, but not far enough.",
+    "start": 41.406,
+    "end": 44.776
+   },
+   {
+    "text": "The European Space Agency says a person standing here would get a deadly dose within hours.",
+    "start": 45.14,
+    "end": 50.862
+   },
+   {
+    "text": "A NASA spacecraft, Europa Clipper, is on its way right now, built with a vault of thick metal just to survive here.",
+    "start": 51.225,
+    "end": 58.898
+   },
+   {
+    "text": "We keep moving.",
+    "start": 59.262,
+    "end": 60.498
+   },
+   {
+    "text": "Next is a moon bigger than a planet.",
+    "start": 60.862,
+    "end": 63.007
+   }
+  ],
+  "dur": 64.28
+ },
+ {
+  "key": "ganymede",
+  "title": "Ganymede: a moon bigger than a planet",
+  "start": 311.355,
+  "sents": [
+   {
+    "text": "Stop five.",
+    "start": 0.545,
+    "end": 1.6
+   },
+   {
+    "text": "Ganymede.",
+    "start": 1.964,
+    "end": 2.945
+   },
+   {
+    "text": "It is the biggest moon in the solar system, wider than the planet Mercury.",
+    "start": 3.309,
+    "end": 7.491
+   },
+   {
+    "text": "And it has something no other moon has.",
+    "start": 7.855,
+    "end": 10.073
+   },
+   {
+    "text": "Its own magnetic field.",
+    "start": 10.436,
+    "end": 12.036
+   },
+   {
+    "text": "That means Ganymede has auroras, glowing ribbons of light around its poles, just like the northern lights at home.",
+    "start": 12.4,
+    "end": 19.26
+   },
+   {
+    "text": "In twenty fifteen, scientists watched those auroras with the Hubble telescope.",
+    "start": 19.624,
+    "end": 24.143
+   },
+   {
+    "text": "They rocked back and forth less than they should have.",
+    "start": 24.506,
+    "end": 26.906
+   },
+   {
+    "text": "The best explanation was a huge salty ocean hidden under the ice, pushing back against Jupiter's magnetic field.",
+    "start": 27.27,
+    "end": 34.168
+   },
+   {
+    "text": "Gravity here feels like about a seventh of home.",
+    "start": 34.532,
+    "end": 37.186
+   },
+   {
+    "text": "Jupiter is smaller in the sky now, but still fifteen times wider than our Moon.",
+    "start": 37.55,
+    "end": 42.35
+   },
+   {
+    "text": "The radiation is lower here, but not zero.",
+    "start": 42.714,
+    "end": 45.368
+   },
+   {
+    "text": "A European spacecraft called Juice is already on the way.",
+    "start": 45.732,
+    "end": 49.405
+   },
+   {
+    "text": "In about twenty thirty-four, it will become the first spacecraft ever to orbit a moon other than ours.",
+    "start": 49.768,
+    "end": 55.695
+   }
+  ],
+  "dur": 56.968
+ },
+ {
+  "key": "callisto",
+  "title": "Callisto: the safest place near Jupiter",
+  "start": 368.324,
+  "sents": [
+   {
+    "text": "Stop six.",
+    "start": 0.545,
+    "end": 1.527
+   },
+   {
+    "text": "Callisto.",
+    "start": 1.891,
+    "end": 2.836
+   },
+   {
+    "text": "The last big moon of Jupiter, and it looks battered.",
+    "start": 3.2,
+    "end": 6.218
+   },
+   {
+    "text": "Callisto is covered in craters, crater on top of crater, on a surface around four billion years old.",
+    "start": 6.582,
+    "end": 12.901
+   },
+   {
+    "text": "One impact left rings across the ground about three thousand eight hundred kilometers wide.",
+    "start": 13.265,
+    "end": 18.428
+   },
+   {
+    "text": "Almost nothing has changed here since.",
+    "start": 18.792,
+    "end": 20.901
+   },
+   {
+    "text": "No volcanoes, no cracks, no tides.",
+    "start": 21.265,
+    "end": 23.701
+   },
+   {
+    "text": "But Callisto has one huge gift.",
+    "start": 24.065,
+    "end": 26.065
+   },
+   {
+    "text": "It orbits outside Jupiter's worst radiation.",
+    "start": 26.428,
+    "end": 29.119
+   },
+   {
+    "text": "Your counter finally goes quiet.",
+    "start": 29.483,
+    "end": 31.519
+   },
+   {
+    "text": "You could stay for days.",
+    "start": 31.883,
+    "end": 33.41
+   },
+   {
+    "text": "That's why, in two thousand three, a NASA study planned a crewed mission to the Jupiter system, and picked Callisto as the place for people to land.",
+    "start": 33.774,
+    "end": 42.525
+   },
+   {
+    "text": "Remember that.",
+    "start": 42.888,
+    "end": 43.979
+   },
+   {
+    "text": "It will matter at the end.",
+    "start": 44.343,
+    "end": 45.979
+   },
+   {
+    "text": "Now we leave Jupiter behind, and the next moon looks like it's made of fresh snow.",
+    "start": 46.343,
+    "end": 50.873
+   }
+  ],
+  "dur": 52.145
+ },
+ {
+  "key": "enceladus",
+  "title": "Enceladus: standing on a geyser field",
+  "start": 420.469,
+  "sents": [
+   {
+    "text": "Stop seven.",
+    "start": 0.545,
+    "end": 1.636
+   },
+   {
+    "text": "Enceladus, a small moon of Saturn, only about five hundred kilometers across.",
+    "start": 2.0,
+    "end": 7.362
+   },
+   {
+    "text": "It shines brighter than fresh snow.",
+    "start": 7.725,
+    "end": 9.798
+   },
+   {
+    "text": "Its ice reflects almost all of the sunlight that hits it.",
+    "start": 10.162,
+    "end": 13.398
+   },
+   {
+    "text": "And you are light again.",
+    "start": 13.762,
+    "end": 15.253
+   },
+   {
+    "text": "Here, seventy kilos of you weighs less than one kilo.",
+    "start": 15.616,
+    "end": 18.816
+   },
+   {
+    "text": "Jump, and you'd rise about forty meters.",
+    "start": 19.18,
+    "end": 21.616
+   },
+   {
+    "text": "Now walk south.",
+    "start": 21.98,
+    "end": 23.18
+   },
+   {
+    "text": "Close to the south pole, there are four long cracks called the tiger stripes.",
+    "start": 23.544,
+    "end": 27.725
+   },
+   {
+    "text": "And from them, geysers shoot ice and water into space.",
+    "start": 28.089,
+    "end": 31.398
+   },
+   {
+    "text": "The Cassini spacecraft counted a hundred and one of them.",
+    "start": 31.762,
+    "end": 34.962
+   },
+   {
+    "text": "Their spray is so fine and so fast that it escapes the moon and feeds one of Saturn's rings.",
+    "start": 35.325,
+    "end": 40.937
+   },
+   {
+    "text": "Cassini even flew straight through the spray, and tasted it.",
+    "start": 41.301,
+    "end": 44.61
+   },
+   {
+    "text": "It found salt, and simple organic chemicals.",
+    "start": 44.974,
+    "end": 47.81
+   },
+   {
+    "text": "And in twenty twenty-three, scientists found phosphates, one of the building blocks that life on Earth needs.",
+    "start": 48.174,
+    "end": 54.675
+   },
+   {
+    "text": "All of it comes from an ocean right under your feet.",
+    "start": 55.038,
+    "end": 57.983
+   },
+   {
+    "text": "And over the horizon, Saturn and its rings take up a huge part of the sky.",
+    "start": 58.346,
+    "end": 62.928
+   }
+  ],
+  "dur": 64.201
+ },
+ {
+  "key": "triton",
+  "title": "Triton: the coldest ground ever measured",
+  "start": 484.67,
+  "sents": [
+   {
+    "text": "Stop number eight.",
+    "start": 0.545,
+    "end": 1.818
+   },
+   {
+    "text": "Triton, the big moon of Neptune.",
+    "start": 2.182,
+    "end": 4.109
+   },
+   {
+    "text": "Four and a half billion kilometers from the Sun.",
+    "start": 4.473,
+    "end": 7.091
+   },
+   {
+    "text": "The ground under you is about minus two hundred and thirty-five degrees.",
+    "start": 7.455,
+    "end": 11.6
+   },
+   {
+    "text": "That's the coldest surface ever measured in the solar system.",
+    "start": 11.964,
+    "end": 15.418
+   },
+   {
+    "text": "The ice here is frozen nitrogen.",
+    "start": 15.782,
+    "end": 18.0
+   },
+   {
+    "text": "And yet, something is erupting.",
+    "start": 18.364,
+    "end": 20.036
+   },
+   {
+    "text": "When Voyager Two flew past in nineteen eighty-nine, it saw dark plumes shooting about eight kilometers straight up, and drifting more than a hundred kilometers on the wind.",
+    "start": 20.4,
+    "end": 30.545
+   },
+   {
+    "text": "We still don't know exactly how.",
+    "start": 30.909,
+    "end": 32.873
+   },
+   {
+    "text": "And Triton has a stranger secret.",
+    "start": 33.236,
+    "end": 35.491
+   },
+   {
+    "text": "It orbits Neptune backwards, against the way Neptune spins.",
+    "start": 35.855,
+    "end": 39.564
+   },
+   {
+    "text": "No other big moon does that.",
+    "start": 39.927,
+    "end": 41.636
+   },
+   {
+    "text": "Triton was probably not born here.",
+    "start": 42.0,
+    "end": 44.182
+   },
+   {
+    "text": "It was likely a dwarf world from the outer solar system, captured by Neptune long ago.",
+    "start": 44.545,
+    "end": 49.851
+   },
+   {
+    "text": "And Neptune isn't letting go.",
+    "start": 50.215,
+    "end": 51.996
+   },
+   {
+    "text": "Triton is slowly spiraling inward.",
+    "start": 52.36,
+    "end": 54.505
+   },
+   {
+    "text": "In a few billion years, it will be torn apart.",
+    "start": 54.869,
+    "end": 57.778
+   },
+   {
+    "text": "Voyager Two is still the only spacecraft that has ever been here.",
+    "start": 58.142,
+    "end": 62.142
+   },
+   {
+    "text": "Now, the moon I saved for last.",
+    "start": 62.505,
+    "end": 64.578
+   }
+  ],
+  "dur": 65.851
+ },
+ {
+  "key": "titan",
+  "title": "Titan: you can fly",
+  "start": 550.522,
+  "sents": [
+   {
+    "text": "Stop nine.",
+    "start": 0.545,
+    "end": 1.636
+   },
+   {
+    "text": "Titan, the biggest moon of Saturn.",
+    "start": 2.0,
+    "end": 3.927
+   },
+   {
+    "text": "And it is unlike any other moon.",
+    "start": 4.291,
+    "end": 6.255
+   },
+   {
+    "text": "It has thick air.",
+    "start": 6.618,
+    "end": 7.927
+   },
+   {
+    "text": "The air pressure on the ground is about one and a half times Earth's.",
+    "start": 8.291,
+    "end": 12.145
+   },
+   {
+    "text": "You'd feel it like the bottom of a swimming pool.",
+    "start": 12.509,
+    "end": 15.236
+   },
+   {
+    "text": "The sky is a soft orange haze.",
+    "start": 15.6,
+    "end": 17.521
+   },
+   {
+    "text": "You can't even see Saturn through it.",
+    "start": 17.885,
+    "end": 19.848
+   },
+   {
+    "text": "It rains here, but the rain is liquid methane, and the drops fall slowly, several times slower than rain on Earth.",
+    "start": 20.212,
+    "end": 27.46
+   },
+   {
+    "text": "There are rivers, and lakes, and seas.",
+    "start": 27.824,
+    "end": 29.751
+   },
+   {
+    "text": "One of them is about the size of the Caspian Sea.",
+    "start": 30.115,
+    "end": 33.06
+   },
+   {
+    "text": "It's minus one hundred and seventy-nine degrees, so you still need a warm suit and an oxygen mask.",
+    "start": 33.424,
+    "end": 39.533
+   },
+   {
+    "text": "But you don't need a pressure suit.",
+    "start": 39.896,
+    "end": 41.605
+   },
+   {
+    "text": "And here's the part that sounds impossible.",
+    "start": 41.969,
+    "end": 44.333
+   },
+   {
+    "text": "The air is about four times thicker than ours, and gravity is only about a seventh of Earth's.",
+    "start": 44.696,
+    "end": 50.347
+   },
+   {
+    "text": "Some scientists say that's enough for a person to fly.",
+    "start": 50.711,
+    "end": 53.911
+   },
+   {
+    "text": "Strap long wings to your arms, flap, and you could lift off, and glide over the methane lakes.",
+    "start": 54.275,
+    "end": 59.873
+   },
+   {
+    "text": "In two thousand five, a European probe called Huygens landed here.",
+    "start": 60.236,
+    "end": 64.6
+   },
+   {
+    "text": "It's still the most distant landing ever made.",
+    "start": 64.964,
+    "end": 67.4
+   },
+   {
+    "text": "And in twenty thirty-four, NASA plans to arrive with Dragonfly, a flying drone the size of a car.",
+    "start": 67.764,
+    "end": 74.471
+   },
+   {
+    "text": "Titan might be the one place out there where flying is easier than walking.",
+    "start": 74.835,
+    "end": 79.125
+   }
+  ],
+  "dur": 80.398
+ },
+ {
+  "key": "versions",
+  "title": "Version 1 vs 2",
+  "start": 630.92,
+  "sents": [
+   {
+    "text": "So if people ever live on one of these moons, which one will it be?",
+    "start": 0.545,
+    "end": 4.509
+   },
+   {
+    "text": "Version one.",
+    "start": 4.873,
+    "end": 5.927
+   },
+   {
+    "text": "In two thousand three, NASA's study picked Callisto.",
+    "start": 6.291,
+    "end": 9.291
+   },
+   {
+    "text": "Low radiation, solid ground, and close to Jupiter's other moons.",
+    "start": 9.655,
+    "end": 13.821
+   },
+   {
+    "text": "Version two.",
+    "start": 14.185,
+    "end": 15.203
+   },
+   {
+    "text": "In twenty sixteen, planetary scientist Amanda Hendrix and writer Charles Wohlforth argued for Titan.",
+    "start": 15.566,
+    "end": 22.185
+   },
+   {
+    "text": "Its thick air blocks radiation.",
+    "start": 22.548,
+    "end": 24.621
+   },
+   {
+    "text": "You don't need a pressure suit.",
+    "start": 24.985,
+    "end": 26.548
+   },
+   {
+    "text": "And methane is fuel, lying around in lakes.",
+    "start": 26.912,
+    "end": 29.748
+   },
+   {
+    "text": "Both ideas are real.",
+    "start": 30.112,
+    "end": 31.639
+   },
+   {
+    "text": "Neither has a launch date.",
+    "start": 32.003,
+    "end": 33.712
+   },
+   {
+    "text": "For now, the people who pick the winner might be you.",
+    "start": 34.075,
+    "end": 36.766
+   }
+  ],
+  "dur": 38.039
+ },
+ {
+  "key": "end",
+  "title": "Your pick",
+  "start": 668.959,
+  "sents": [
+   {
+    "text": "So, nine moons.",
+    "start": 0.545,
+    "end": 1.745
+   },
+   {
+    "text": "The Moon, where Earth never moves.",
+    "start": 2.109,
+    "end": 4.036
+   },
+   {
+    "text": "Phobos, where a stone thrown by hand flies into space.",
+    "start": 4.4,
+    "end": 7.818
+   },
+   {
+    "text": "Io, where the ground breathes and the volcanoes never stop.",
+    "start": 8.182,
+    "end": 11.99
+   },
+   {
+    "text": "Europa and Ganymede, with oceans hidden under the ice.",
+    "start": 12.354,
+    "end": 15.881
+   },
+   {
+    "text": "Callisto, the quiet one.",
+    "start": 16.245,
+    "end": 17.954
+   },
+   {
+    "text": "Enceladus, spraying its ocean into space.",
+    "start": 18.317,
+    "end": 21.081
+   },
+   {
+    "text": "Triton, the coldest ground ever measured.",
+    "start": 21.445,
+    "end": 23.735
+   },
+   {
+    "text": "And Titan, where you could fly.",
+    "start": 24.099,
+    "end": 26.063
+   },
+   {
+    "text": "Your turn.",
+    "start": 26.426,
+    "end": 27.372
+   },
+   {
+    "text": "If you could stand on only one, would you pick A, Phobos, and throw stones into space?",
+    "start": 27.735,
+    "end": 33.051
+   },
+   {
+    "text": "Or B, Titan, and fly over a methane sea?",
+    "start": 33.415,
+    "end": 36.251
+   },
+   {
+    "text": "Write A or B in the comments.",
+    "start": 36.615,
+    "end": 38.251
+   }
+  ],
+  "dur": 39.524
+ }
+]
