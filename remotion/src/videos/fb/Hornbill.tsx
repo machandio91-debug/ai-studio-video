@@ -5,15 +5,15 @@ import { ramp, Reel, ReelProps, SceneProps, Title, useT } from './ReelBase';
 const ACC = '#ffc23d';
 
 // One real clip, full screen, with a slow push-in so it never feels like a still.
-const Clip: React.FC<{ src: string; from?: number; zoom?: [number, number]; origin?: string; dur: number; blur?: number }> = ({
-  src, from = 0, zoom = [1, 1.08], origin = '50% 45%', dur, blur = 0,
+const Clip: React.FC<{ src: string; from?: number; zoom?: [number, number]; origin?: string; dur: number; blur?: number; rate?: number }> = ({
+  src, from = 0, zoom = [1, 1.08], origin = '50% 45%', dur, blur = 0, rate = 1,
 }) => {
   const t = useT();
   const { fps } = useVideoConfig();
   const z = zoom[0] + (zoom[1] - zoom[0]) * Math.min(1, t / dur);
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#0b120c' }}>
-      <OffthreadVideo muted src={staticFile(`fb_hornbill/clips/${src}.mp4`)} startFrom={Math.round(from * fps)}
+      <OffthreadVideo muted playbackRate={rate} src={staticFile(`fb_hornbill/clips/${src}.mp4`)} startFrom={Math.round(from * fps)}
         style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`, transformOrigin: origin,
           filter: blur ? `blur(${blur}px) brightness(0.45)` : undefined }} />
       {blur ? null : <AbsoluteFill style={{ background:
@@ -37,6 +37,7 @@ const Tag: React.FC<{ text: string; at: number; top?: number }> = ({ text, at, t
   );
 };
 
+// Great hornbill eyes: white in the female, red in the male.
 const Head: React.FC<{ flip?: boolean; berry?: boolean }> = ({ flip, berry }) => (
   <g transform={flip ? 'scale(-1,1)' : undefined}>
     <path d="M-150 260 C-170 90 -120 10 -30 0 C40 -4 70 40 62 100 C56 170 40 220 60 300 L-150 300 Z" fill="#16181b" />
@@ -44,7 +45,7 @@ const Head: React.FC<{ flip?: boolean; berry?: boolean }> = ({ flip, berry }) =>
     <path d="M20 18 C110 -6 210 30 262 128 C200 92 120 88 54 96 Z" fill="#f2a52b" />
     <path d="M50 96 C120 92 190 104 236 142 C180 128 110 130 56 124 Z" fill="#e6d9b4" />
     <path d="M-40 6 C0 -52 90 -54 134 -12 C90 -8 50 2 22 22 Z" fill="#e88a1c" />
-    <circle cx="12" cy="52" r="15" fill="#b3261e" /><circle cx="14" cy="52" r="7" fill="#0b0b0b" />
+    <circle cx="12" cy="52" r="15" fill={flip ? '#b3261e' : '#f4f1e8'} /><circle cx="14" cy="52" r="7" fill="#0b0b0b" />
     {berry ? <circle cx="262" cy="136" r="24" fill="#7d2550" /> : null}
   </g>
 );
@@ -94,8 +95,8 @@ const Seal: React.FC<SceneProps> = ({ s, dur }) => {
   const c = s(1);
   return (
     <AbsoluteFill>
-      <Clip src="b" from={0.5} zoom={[1.1, 1.25]} origin="50% 40%" dur={c} />
-      <Cut from={c} dur={dur - c}><Clip src="a" from={3} zoom={[1.4, 1.5]} dur={dur - c} blur={14} /></Cut>
+      <Clip src="a" from={2} zoom={[1.2, 1.35]} origin="52% 40%" dur={c} />
+      <Cut from={c} dur={dur - c}><Clip src="a" zoom={[1.4, 1.5]} dur={dur - c} blur={14} /></Cut>
       {t >= c ? <Nest seal={ramp(t, c + 0.2, dur - 0.3)} feed={0} t={t} /> : null}
       {t >= c ? <Title text="The door is sealed" t={t} at={c} /> : null}
     </AbsoluteFill>
@@ -106,7 +107,7 @@ const Slit: React.FC<SceneProps> = ({ s, dur }) => {
   const t = useT();
   return (
     <AbsoluteFill>
-      <Clip src="a" from={3} zoom={[1.5, 1.6]} dur={dur} blur={14} />
+      <Clip src="a" zoom={[1.5, 1.6]} dur={dur} blur={14} />
       <Nest seal={1} feed={ramp(t, s(1) - 0.1, s(1) + 0.7)} t={t} />
       <Title text="Only a slit stays open" t={t} at={0} />
     </AbsoluteFill>
@@ -117,9 +118,9 @@ const Time: React.FC<SceneProps> = ({ dur }) => {
   const t = useT();
   return (
     <AbsoluteFill>
-      <Clip src="c" dur={dur} zoom={[1, 1.1]} />
+      <Clip src="b" from={0.5} dur={dur} zoom={[1.1, 1.25]} origin="50% 40%" />
       <Title text="Up to 4 months" t={t} at={0.2} color={ACC} size={104} />
-      <Tag text="in some species" at={0.5} />
+      <Tag text="and he keeps feeding her" at={0.5} />
     </AbsoluteFill>
   );
 };
@@ -130,8 +131,8 @@ const Twist: React.FC<SceneProps> = ({ s, dur }) => {
   return (
     <AbsoluteFill>
       <Clip src="d" zoom={[1.25, 1.4]} origin="50% 42%" dur={c} />
-      <Cut from={c} dur={dur - c}><Clip src="a" from={3.5} zoom={[2.3, 2.6]} origin="52% 36%" dur={dur - c} /></Cut>
-      {t < c ? <Title text="No flight feathers" t={t} at={0.2} /> : <Title text="Her life depends on him" t={t} at={c} color={ACC} />}
+      <Cut from={c} dur={dur - c}><Clip src="c" from={0} rate={0.45} zoom={[1, 1.08]} dur={dur - c} /></Cut>
+      {t < c ? <Title text="No flight feathers" t={t} at={0.2} /> : <Title text="Her life depends on him" t={t} at={c} top={1130} color={ACC} />}
     </AbsoluteFill>
   );
 };

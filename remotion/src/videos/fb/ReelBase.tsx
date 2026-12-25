@@ -28,7 +28,7 @@ export const Title: React.FC<{ text: string; t: number; at?: number; color?: str
   return (
     <div style={{ position: 'absolute', top, left: 60, right: 60, textAlign: 'center', opacity: o,
       transform: `translateY(${(1 - o) * 30}px)`, fontFamily: 'Montserrat', fontWeight: 900, fontSize: size,
-      lineHeight: 1.05, color, WebkitTextStroke: '10px rgba(0,0,0,0.55)', paintOrder: 'stroke fill' }}>
+      lineHeight: 1.05, textWrap: 'balance', color, WebkitTextStroke: '10px rgba(0,0,0,0.55)', paintOrder: 'stroke fill' }}>
       {text}
     </div>
   );

@@ -71,6 +71,9 @@ Small numbers, and the November Reels had a month longer to collect views, so th
   fruit, a bird with a peacock's tail). Never repeat those; facts checked as always.
 - **Footage:** Pixabay (free for commercial use) through the Orshot connector: `orshot_search_stock_media` type video, then
   `orshot_use_stock_media` gives an mp4 on storage.orshot.com. Licensed stock is allowed on Pages 2 and 3 only by this owner request;
-  never other creators' clips. At least 5 different clips per Reel, our own script, voice, labels and edit. List the clip links in script.py.
+  never other creators' clips. At least 4 different clips per Reel (more is better), our own script, voice, labels and edit. List the clip links in script.py.
+- **Pixabay also holds AI-made clips.** Look at every thumbnail: too-perfect light, odd feet or feathers, a "studio" look = skip it. Never show one as real.
+- Match what is said to what is shown (male / female, species, place). Prepare clips with ffmpeg to 1080x1920, 30 fps in
+  `remotion/public/<folder>/clips/` (git-ignored: the licence does not allow sharing the files). Example: `Hornbill.tsx`.
 - **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
 - Log `look: real footage`.
