@@ -14,7 +14,7 @@ on:
       action:
         description: 'check, upload, stats or look (read-only: frames of older Reels)'
         type: choice
-        options: [check, upload, stats, look, diag]
+        options: [check, upload, stats, look, diag, views]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -90,6 +90,16 @@ jobs:
           FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
           FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
         run: python studio_agent/facebook_diag.py
+      - name: Views for the sheet
+        if: inputs.action == 'views'
+        env:
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
+        run: python studio_agent/facebook_views.py
       - name: Page + Reel stats
         if: github.event_name == 'schedule' || inputs.action == 'stats'
         env:
