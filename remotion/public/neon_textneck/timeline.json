@@ -1,0 +1,87 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Your neck could be holding sixty pounds.",
+    "start": 0.0,
+    "end": 1.851
+   }
+  ],
+  "dur": 2.151
+ },
+ {
+  "key": "tilt",
+  "title": "red",
+  "start": 2.151,
+  "sents": [
+   {
+    "text": "An adult head weighs about ten to twelve pounds.",
+    "start": 0.0,
+    "end": 2.468
+   },
+   {
+    "text": "Tilt it thirty degrees, and a computer model says forty.",
+    "start": 2.588,
+    "end": 5.806
+   },
+   {
+    "text": "Sixty degrees? Sixty pounds.",
+    "start": 5.926,
+    "end": 7.972
+   }
+  ],
+  "dur": 8.272
+ },
+ {
+  "key": "truth",
+  "title": "white",
+  "start": 10.424,
+  "sents": [
+   {
+    "text": "That's load, not proven damage.",
+    "start": 0.0,
+    "end": 2.003
+   },
+   {
+    "text": "But the fix is easy.",
+    "start": 2.123,
+    "end": 3.289
+   }
+  ],
+  "dur": 3.589
+ },
+ {
+  "key": "fix",
+  "title": "green",
+  "start": 14.013,
+  "sents": [
+   {
+    "text": "Lift the phone to eye level.",
+    "start": 0.0,
+    "end": 1.33
+   },
+   {
+    "text": "And take a break every fifteen minutes.",
+    "start": 1.45,
+    "end": 3.466
+   }
+  ],
+  "dur": 3.766
+ },
+ {
+  "key": "loop",
+  "title": "red",
+  "start": 17.779,
+  "sents": [
+   {
+    "text": "Right now, how low is your head?",
+    "start": 0.0,
+    "end": 1.695
+   }
+  ],
+  "dur": 1.995
+ }
+]
