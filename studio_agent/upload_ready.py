@@ -56,6 +56,29 @@ def main(argv=None):
         for vid, st in yt.video_status(info['check_ids']).items():
             print(f'CHECK {vid}: {st}')
         return
+    if info.get('comments'):  # comments only: post our question on videos that are public now (never twice)
+        ids = list(info['comments'])
+        if a.dry_run:
+            for v in ids:
+                print(f'dry run: would comment on {v}: {info["comments"][v]}')
+            return
+        yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
+                     os.environ.get(ch['token_secret']))
+        got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
+        print(f"verified channel: {got['title']} {got['handle']}")
+        priv = yt.privacy(ids)
+        for v in ids:
+            st = priv.get(v, 'not found')
+            if st != 'public':
+                print(f'COMMENT {v}: skipped ({st}, will post once public)'); continue
+            if yt.has_my_comment(v, got['id']):
+                print(f'COMMENT {v}: already there'); continue
+            try:
+                cid = yt.post_comment(v, info['comments'][v])
+                print(f'COMMENT {v}: POSTED {cid} -> pin it: https://www.youtube.com/watch?v={v}&lc={cid}')
+            except YouTubeError as e:
+                print(f'COMMENT {v}: FAILED {e}')
+        return
     if not os.path.exists(video):
         raise SystemExit(f'missing {video}')
     print(f"channel: {ch['handle']}\ntitle: {info['title']}\nsize: {os.path.getsize(video) / 1e6:.1f} MB")
