@@ -1,6 +1,6 @@
 # Channel stats: desertcropsworld (@desertcropsworld)
 
-Channel ID: `UCEUVs65OLNVwxOvy8XppXbA` | Updated 2026-12-25 04:30 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
+Channel ID: `UCEUVs65OLNVwxOvy8XppXbA` | Updated 2026-12-25 20:37 UTC by `studio_agent/channel_stats.py` (free, YouTube Data API).
 
 Subscribers: 13 | Total views: 516 | Videos: 13 | Usual video: 0.0 views/hour
 
@@ -10,18 +10,18 @@ Name: Desert Crops World | Profile picture: [link](https://yt3.ggpht.com/kfNEWDv
 
 | Published (UTC) | Title | Length | Privacy | Age h | Views | Likes | Comments | Views/h | vs usual | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 10:00 | [They Made Ice in the Desert 2,000 Years Ago](https://youtu.be/NSO3U1SXcW8) | 0:18 | public | 163 | 4 | 0 | 0 | 0.0 | 9.1x | too few views to judge |
-| 2026-12-17 10:00 | [How Do Date Palms Survive in Burning Sand?](https://youtu.be/FEDxzvWePcg) | 0:20 | public | 187 | 1 | 0 | 0 | 0.0 | 2.0x | too few views to judge |
-| 2026-12-16 15:00 | [Why China Covers Its Dunes in Straw](https://youtu.be/BFv4_MMbJAw) | 0:20 | public | 206 | 0 | 0 | 0 | 0.0 | 0.0x | weak: check title/thumbnail |
-| 2026-12-15 15:00 | [Farmers Bury Leaking Pots on Purpose](https://youtu.be/lI5Pind9gfk) | 0:20 | public | 230 | 2 | 0 | 0 | 0.0 | 3.2x | too few views to judge |
-| 2026-12-10 17:00 | [Europe's Sea of Plastic: How a Desert Feeds a Continent](https://youtu.be/aUMulwHfSZ4) | 9:06 | public | 348 | 4 | 0 | 0 | 0.0 | 4.3x | too few views to judge |
-| 2026-12-10 15:00 | [Fig Harvest From a Desert Tree](https://youtu.be/joccGs01zVI) | 0:33 | public | 350 | 0 | 0 | 0 | 0.0 | 0.0x | - |
-| 2026-12-09 17:00 | [6 Fruits That Love Desert Heat (And How They Survive)](https://youtu.be/kAw0a3VNXj4) | 8:37 | public | 372 | 1 | 0 | 0 | 0.0 | 1.0x | too few views to judge |
-| 2026-12-09 15:00 | [Cutting Open a Pomegranate Grown in the Desert](https://youtu.be/zJBBEERkvaU) | 0:32 | public | 374 | 0 | 0 | 0 | 0.0 | 0.0x | - |
-| 2026-12-08 15:00 | [The Real Reason Desert Farms Are Perfect Circles](https://youtu.be/miuCO1r01mQ) | 0:33 | public | 398 | 1 | 0 | 0 | 0.0 | 0.9x | too few views to judge |
-| 2026-12-07 15:00 | [They Grow Watermelons in Pure Desert Sand](https://youtu.be/egL23KJN100) | 0:33 | public | 422 | 0 | 0 | 0 | 0.0 | 0.0x | - |
-| 2026-12-07 13:00 | [How Deserts Are Turned Into Farms (6 Real Methods)](https://youtu.be/UTzNHEqkCbQ) | 8:14 | public | 424 | 5 | 0 | 0 | 0.0 | 4.4x | too few views to judge |
-| 2026-12-03 15:00 | [Cutting Open a Desert Cactus Fruit](https://youtu.be/nJCczcFc4Dk) | 0:38 | public | 518 | 1 | 0 | 0 | 0.0 | 0.7x | too few views to judge |
-| 2026-11-29 15:00 | [How Do Farmers Harvest Dates in the Desert?](https://youtu.be/b4o9Les4BaY) | 0:38 | public | 614 | 497 | 13 | 0 | 0.8 | 301.0x | - |
-| 2026-11-21 15:00 | [Can You Really Grow Dragon Fruit in the Sahara?! 🤯 Watch This! #shorts](https://youtu.be/4G5cEjQmvlU) | 0:11 | private | 806 | 181 | 3 | 0 | 0.2 | - | not public yet |
-| 2026-11-20 15:00 | [Cutting Open the World's Rarest Blue Desert Fruit! 😱 You Won't Believe Inside! #shorts](https://youtu.be/hwVFvd0kcLg) | 0:11 | private | 830 | 16 | 0 | 0 | 0.0 | - | not public yet |
+| 2026-12-18 10:00 | [They Made Ice in the Desert 2,000 Years Ago](https://youtu.be/NSO3U1SXcW8) | 0:18 | public | 179 | 4 | 0 | 0 | 0.0 | 8.7x | too few views to judge |
+| 2026-12-17 10:00 | [How Do Date Palms Survive in Burning Sand?](https://youtu.be/FEDxzvWePcg) | 0:20 | public | 203 | 1 | 0 | 0 | 0.0 | 1.9x | too few views to judge |
+| 2026-12-16 15:00 | [Why China Covers Its Dunes in Straw](https://youtu.be/BFv4_MMbJAw) | 0:20 | public | 222 | 0 | 0 | 0 | 0.0 | 0.0x | weak: check title/thumbnail |
+| 2026-12-15 15:00 | [Farmers Bury Leaking Pots on Purpose](https://youtu.be/lI5Pind9gfk) | 0:20 | public | 246 | 2 | 0 | 0 | 0.0 | 3.2x | too few views to judge |
+| 2026-12-10 17:00 | [Europe's Sea of Plastic: How a Desert Feeds a Continent](https://youtu.be/aUMulwHfSZ4) | 9:06 | public | 364 | 4 | 0 | 0 | 0.0 | 4.3x | too few views to judge |
+| 2026-12-10 15:00 | [Fig Harvest From a Desert Tree](https://youtu.be/joccGs01zVI) | 0:33 | public | 366 | 0 | 0 | 0 | 0.0 | 0.0x | - |
+| 2026-12-09 17:00 | [6 Fruits That Love Desert Heat (And How They Survive)](https://youtu.be/kAw0a3VNXj4) | 8:37 | public | 388 | 1 | 0 | 0 | 0.0 | 1.0x | too few views to judge |
+| 2026-12-09 15:00 | [Cutting Open a Pomegranate Grown in the Desert](https://youtu.be/zJBBEERkvaU) | 0:32 | public | 390 | 0 | 0 | 0 | 0.0 | 0.0x | - |
+| 2026-12-08 15:00 | [The Real Reason Desert Farms Are Perfect Circles](https://youtu.be/miuCO1r01mQ) | 0:33 | public | 414 | 1 | 0 | 0 | 0.0 | 0.9x | too few views to judge |
+| 2026-12-07 15:00 | [They Grow Watermelons in Pure Desert Sand](https://youtu.be/egL23KJN100) | 0:33 | public | 438 | 0 | 0 | 0 | 0.0 | 0.0x | - |
+| 2026-12-07 13:00 | [How Deserts Are Turned Into Farms (6 Real Methods)](https://youtu.be/UTzNHEqkCbQ) | 8:14 | public | 440 | 5 | 0 | 0 | 0.0 | 4.4x | too few views to judge |
+| 2026-12-03 15:00 | [Cutting Open a Desert Cactus Fruit](https://youtu.be/nJCczcFc4Dk) | 0:38 | public | 534 | 1 | 0 | 0 | 0.0 | 0.7x | too few views to judge |
+| 2026-11-29 15:00 | [How Do Farmers Harvest Dates in the Desert?](https://youtu.be/b4o9Les4BaY) | 0:38 | public | 630 | 497 | 13 | 0 | 0.8 | 306.0x | - |
+| 2026-11-21 15:00 | [Can You Really Grow Dragon Fruit in the Sahara?! 🤯 Watch This! #shorts](https://youtu.be/4G5cEjQmvlU) | 0:11 | private | 822 | 181 | 3 | 0 | 0.2 | - | not public yet |
+| 2026-11-20 15:00 | [Cutting Open the World's Rarest Blue Desert Fruit! 😱 You Won't Believe Inside! #shorts](https://youtu.be/hwVFvd0kcLg) | 0:11 | private | 846 | 16 | 0 | 0 | 0.0 | - | not public yet |
