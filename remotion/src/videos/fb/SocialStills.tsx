@@ -65,14 +65,14 @@ export const AuroraStory: React.FC = () => (
 export const HornbillPost: React.FC = () => (
   <AbsoluteFill><Photo src="fb_hornbill/clips/a.jpg" scale={2.1} origin="49% 40%" />
     <Tag page="Nature & Wildlife World" accent="#ffd766" top={50} />
-    <Block top={135} size={76}>Female hornbills nest sealed inside a tree</Block>
+    <Block top={135} size={68}>Most female hornbills nest sealed inside a tree</Block>
     <Block bottom={80} size={50}>In some species, the male feeds her through a narrow slit for up to <span style={{ color: '#ffd766' }}>4 months</span></Block>
   </AbsoluteFill>
 );
 export const HornbillStory: React.FC = () => (
   <AbsoluteFill><Photo src="fb_hornbill/clips/a.jpg" scale={1.8} origin="48% 38%" />
     <Tag page="Nature & Wildlife World" accent="#ffd766" top={250} />
-    <Block top={350} size={92}>Why do female hornbills nest sealed inside a tree?</Block>
+    <Block top={350} size={92}>Why do hornbills nest sealed in a tree?</Block>
     <StoryEnd accent="#ffd766" />
   </AbsoluteFill>
 );
