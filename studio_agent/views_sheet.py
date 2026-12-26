@@ -77,4 +77,5 @@ def main():
     wb.save(sys.argv[3]); print(len(videos), 'videos', totals, subs)
 
 
-main()
+if __name__ == "__main__":
+    main()

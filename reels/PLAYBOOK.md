@@ -93,6 +93,22 @@ Part of the "Daily Facebook Reels" task: do it for each Page AFTER its Reel says
    Confirm "photo post SCHEDULED" and "story LIVE". A run that fails: read the log first, never re-run a story blindly.
 6. Row in `reels/SOCIAL_LOG.md`, push. In the report: one line on posts and stories, and send the pictures.
 
+## What won last month (updated on the 1st by the monthly review; full report in `research/monthly/`)
+Use it when choosing the topic and idea type, next to the rotation and the rules above. It is a hint, not a new formula: never repeat a topic, never make several look-alikes.
+- **Page 1:** size / speed / strength ladder (fastest winds, 278 views on day 1).
+- **Page 2:** ranked list (longest animal journeys as laps of the Earth, 262 on day 1): one ranked list a week, real clips where possible.
+- **Page 3:** no winner yet.
+- Do not count 19-24 Dec Reels against any topic or look: the Meta app was only published on 25 Dec, so almost nobody could see them.
+
+## Monthly review (owner, 26 Dec 2026: "ek achha idea jo bataya hai wo kar do"), on the 1st for the month before
+1. Facebook workflow `action=views` -> `fb.jsonl` (as for the sheet). `vidiq_balance`; if 100+ credits, `vidiq_channel_videos` with popular=true for @explainerwithmr (short, long),
+   ScaleScope, NeonPulse2D and Desert (short) = 25 credits, because `research/stats` keeps only 15 videos per channel. Write them to `extra.jsonl` (format in the script).
+2. `python3 studio_agent/monthly_review.py fb.jsonl <YYYY-MM> extra.jsonl` = the tables. Then think: what do the winners share that the weak ones do not? Say how small the numbers are.
+   Compare with the month before in `research/monthly/`. Did January's advice work?
+3. Write `research/monthly/<YYYY-MM>.md` (same shape as 2026-12.md) and update "What won last month" above. Commit + push on `fb-reels-videos`.
+4. For the YouTube channels only report; do not change their videos, plans or tasks from here.
+5. Owner: short Roman Urdu report, one table (outlet, what won, what to do more), no jargon.
+
 ## Owner's views sheet (25 Dec 2026): update it every day, after the health check
 Private Google Sheet "Channels ke views" in the owner's Drive (find it by title with the Drive connector; never commit its link, never share it, never make a second one).
 1. Run the Facebook workflow on `fb-reels-videos` with `action=views` (read-only); save the JSON after each `VIEWS ` in the log to `fb.jsonl` in the scratchpad (`gh run view <id> --log | grep -o "VIEWS {.*" | cut -c7-`).
