@@ -1,0 +1,125 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do you grow lettuce where it almost never rains?",
+    "start": 0.3,
+    "end": 3.58
+   },
+   {
+    "text": "You catch the clouds.",
+    "start": 3.93,
+    "end": 5.49
+   }
+  ],
+  "dur": 6.34
+ },
+ {
+  "key": "problem",
+  "title": "The problem",
+  "start": 6.34,
+  "sents": [
+   {
+    "text": "Parts of the Atacama, in Chile, get less than five millimeters of rain in a year.",
+    "start": 0.3,
+    "end": 5.74
+   },
+   {
+    "text": "But thick fog rolls in from the ocean, and drifts right over the hills.",
+    "start": 6.09,
+    "end": 10.61
+   }
+  ],
+  "dur": 11.46
+ },
+ {
+  "key": "net",
+  "title": "The net",
+  "start": 17.799999999999997,
+  "sents": [
+   {
+    "text": "So people hang a fine mesh between two poles, facing the wind.",
+    "start": 0.3,
+    "end": 4.58
+   },
+   {
+    "text": "The fog blows through, and tiny drops stick to the threads, like dew on a spider web.",
+    "start": 4.93,
+    "end": 10.45
+   }
+  ],
+  "dur": 11.3
+ },
+ {
+  "key": "flow",
+  "title": "The gutter",
+  "start": 29.099999999999994,
+  "sents": [
+   {
+    "text": "The drops join up, and slide down into a gutter.",
+    "start": 0.3,
+    "end": 3.54
+   },
+   {
+    "text": "From there, a pipe carries the water downhill to a tank.",
+    "start": 3.89,
+    "end": 7.33
+   },
+   {
+    "text": "No pump, and no electricity.",
+    "start": 7.68,
+    "end": 9.72
+   }
+  ],
+  "dur": 10.57
+ },
+ {
+  "key": "proof",
+  "title": "The proof",
+  "start": 39.669999999999995,
+  "sents": [
+   {
+    "text": "In a year-long test, each square meter of net caught about two and a half liters a day.",
+    "start": 0.3,
+    "end": 5.78
+   },
+   {
+    "text": "Growers in Chile have used fog water for lettuce, tomatoes, and lemons.",
+    "start": 6.13,
+    "end": 10.93
+   }
+  ],
+  "dur": 11.78
+ },
+ {
+  "key": "twist",
+  "title": "The lesson",
+  "start": 51.44999999999999,
+  "sents": [
+   {
+    "text": "In the nineties, about a hundred big nets gave one fishing village fifteen thousand liters a day.",
+    "start": 0.3,
+    "end": 6.7
+   },
+   {
+    "text": "Ten years later, only nine were still hanging.",
+    "start": 7.05,
+    "end": 9.85
+   },
+   {
+    "text": "The fog never stopped.",
+    "start": 10.2,
+    "end": 11.8
+   },
+   {
+    "text": "The repairs did.",
+    "start": 12.15,
+    "end": 13.55
+   }
+  ],
+  "dur": 14.4
+ }
+]
