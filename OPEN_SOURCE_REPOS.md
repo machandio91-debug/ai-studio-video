@@ -13,6 +13,16 @@ Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Si
 | [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) ⭐17.5k | Apache-2.0 | Halka 1.3B model | engine `wan` |
 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) ⭐10.5k | Apache-2.0 | Free narrator aawaz | sab videos |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐91k | MIT | Free AI gateway: ek hi OpenAI jaisa endpoint, peeche bohat se free/paid LLM providers. Script likhne ke liye `--llm omniroute`; fail ho to khud Gemini/Groq par chala jata hai | `night_studio/script_writer.py`, `docs/OMNIROUTE.md` |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) ⭐33k | Code MIT, guides CC BY-NC (apni films banane ki khaas ijazat, commercial bhi) | 99 film styles (watercolor, woodcut, blueprint, 3D map…) jo code se bante hain, bina GPU. Banayi hui films hamari, credit zaroori nahi. Unki guides is public repo mein **commit nahi** karni | skill `film-styles`, library `~/lemo-opuscar` mein |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Apache-2.0 | Camera moves, transitions aur text reveals ki recipes (Remotion). Us ka music use **nahi** karna | skill `studio-tools` |
+| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | MIT (gallery font alag) | 244 pixel-art effects: aag, dhamaka, barish, confetti | skill `studio-tools` |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) ⭐43k | MIT | Charts, graphs aur diagram animation (LaTeX ke bina) | skill `studio-tools` |
+| [librosa/librosa](https://github.com/librosa/librosa) | ISC | Music ki beat dhoondta hai, taake cuts beat par aayen | skill `studio-tools` |
+| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | MIT (Rapier Apache-2.0) | 3D physics: girna, takrana, dher lagna | `remotion/src/components/bakedPhysics.tsx` |
+| [Blender `bpy`](https://pypi.org/project/bpy/) | GPL (renders hamare) | Asli 3D render, bina window aur bina GPU | skill `studio-tools` |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | GPL-3.0 (renders hamare) | Claude se Blender app chalana, **sirf laptop par** | skill `studio-tools` |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐7.8k | MIT (sounds bhi commercial free, credit zaroori nahi) | Sound effects likh kar banayein: whoosh, pop, dhamaka, pani, hawa. Bina GPU, seconds mein | skill `studio-tools` |
+| [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox) (naya naam Mirli) | App MIT, har model ki apni licence: sirf MiDashengLM-Gen (Apache-2.0) aur ACE-Step (MIT) | AI sound effects aur music. GPU ke baghair bohat slow. Us ki aawaz / clone **use nahi** karni | skill `studio-tools` |
 | [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
 
 **Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.
@@ -26,7 +36,6 @@ Kaggle/Colab notebooks mein "🖼️ Animate my photos" ka hissa jud gaya hai (`
 | Repo | License | Kyun abhi nahi |
 |---|---|---|
 | [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack) ⭐17k | Apache-2.0 | 6 GB GPU par lambi image-to-video. Lekin yeh ek app (Gradio) hai, library nahi; alag se Kaggle par chal sakta hai |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) ⭐43k | MIT | Charts, graphs, math aur diagram animation. LaTeX/Cairo setup bhaari hai |
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) ⭐20k | MIT | Code se animation (TypeScript). Hamara canvas engine yahi kaam karta hai |
 | [black-forest-labs/flux](https://github.com/black-forest-labs/flux) ⭐26k | Apache-2.0 (sirf FLUX.1 **schnell**) | Illustrations/keyframes banana. FLUX.1 **dev** non-commercial hai, woh mat lena |
 | [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) ⭐8k | MIT | Wan/Flux ko kam taqat wale computer par chalana |
