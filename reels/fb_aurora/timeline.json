@@ -1,0 +1,82 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do the northern lights form?",
+    "start": 0.3,
+    "end": 2.34
+   },
+   {
+    "text": "Not straight from the Sun.",
+    "start": 2.69,
+    "end": 4.29
+   }
+  ],
+  "dur": 4.92
+ },
+ {
+  "key": "tail",
+  "title": "The tail",
+  "start": 4.920000000000001,
+  "sents": [
+   {
+    "text": "The solar wind stretches Earth's magnetic field into a long tail, behind us.",
+    "start": 0.3,
+    "end": 5.02
+   }
+  ],
+  "dur": 5.65
+ },
+ {
+  "key": "snap",
+  "title": "The snap",
+  "start": 10.569999999999999,
+  "sents": [
+   {
+    "text": "Pull it too far, and it snaps.",
+    "start": 0.3,
+    "end": 2.18
+   },
+   {
+    "text": "That can happen a third of the way to the Moon.",
+    "start": 2.53,
+    "end": 5.05
+   }
+  ],
+  "dur": 5.68
+ },
+ {
+  "key": "rain",
+  "title": "The rain",
+  "start": 16.25,
+  "sents": [
+   {
+    "text": "The snap hurls particles back, and Earth's magnetic field steers them to the poles.",
+    "start": 0.3,
+    "end": 5.38
+   }
+  ],
+  "dur": 6.01
+ },
+ {
+  "key": "glow",
+  "title": "The glow",
+  "start": 22.26,
+  "sents": [
+   {
+    "text": "About a hundred kilometers up, they hit oxygen, and it glows green.",
+    "start": 0.3,
+    "end": 4.62
+   },
+   {
+    "text": "Higher still, red.",
+    "start": 4.97,
+    "end": 6.33
+   }
+  ],
+  "dur": 6.96
+ }
+]

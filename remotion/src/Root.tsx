@@ -40,6 +40,8 @@ import { Divers } from './videos/fb/Divers';
 import { Winds } from './videos/fb/Winds';
 import { Journeys } from './videos/fb/Journeys';
 import { Hornbill } from './videos/fb/Hornbill';
+import { Aurora } from './videos/fb/Aurora';
+import { FogNets } from './videos/fb/FogNets';
 import { AshVines } from './videos/fb/AshVines';
 import { Runoff } from './videos/fb/Runoff';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
@@ -154,6 +156,10 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_winds', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbJourneys" component={Journeys} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_journeys', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbAurora" component={Aurora} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_aurora', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbFogNets" component={FogNets} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_fognets', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbHornbill" component={Hornbill} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_hornbill', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbAshVines" component={AshVines} width={1080} height={1920} fps={FPS} durationInFrames={300}
