@@ -31,7 +31,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
 ## Step 0 – start (both tasks)
 1. PushNotification "… ban rahi hai …" (texts in the task prompt).
 2. `git fetch origin main && git merge --no-edit origin/main` on branch `ccr-1277ad38-ire1at`.
-3. **Find the first free day:** `for f in ready/*/info.json` → print `publish_at`. One Short per day. Long: ONE a week, exactly 7 days after the last scheduled Long (Fridays; filled to 22 Jan 2027).
+3. **Find the first free day:** `for f in ready/*/info.json` → print `publish_at`. One Short per day. Long: ONE a week, exactly 7 days after the last scheduled Long (take the real date from the "scheduled" rows in research/stats/explainerwithmr.md, see "Picking the publish date" below).
    Build for the first day after the last scheduled one of that type.
 4. `studio_agent/channels.json`: explainerwithmr / explainerwithmr_shorts must stay `enabled: false` (tell owner if not).
 
