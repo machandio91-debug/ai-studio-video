@@ -9,6 +9,8 @@ Folder layout (ready/<name>/):
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
   Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it.
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
+  {"channel": "...", "comments": {"<video id>": "<question>"}}: posts our question once on each PUBLIC video (never twice).
+  YouTube's API cannot pin: the owner pins it in the app.
 
 Run by .github/workflows/upload-ready.yml, or locally:
   python studio_agent/upload_ready.py ready/<name> [--dry-run]
@@ -33,6 +35,31 @@ def main(argv=None):
     if name not in cfg:
         raise SystemExit(f'unknown channel {name!r}; choose one of {sorted(cfg)}')
     ch = cfg[name]
+    if info.get('comments'):  # comments only: post our question on videos that are public now (never twice)
+        ids = list(info['comments'])
+        if a.dry_run:
+            for v in ids:
+                print(f'dry run: would comment on {v}: {info["comments"][v]}')
+            return
+        yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
+                     os.environ.get(ch['token_secret']))
+        got = yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
+        print(f"verified channel: {got['title']} {got['handle']}")
+        priv, failed = yt.privacy(ids), 0
+        for v in ids:
+            st = priv.get(v, 'not found')
+            if st != 'public':
+                print(f'COMMENT {v}: skipped ({st}, will post once public)'); continue
+            try:
+                if yt.has_my_comment(v, got['id']):
+                    print(f'COMMENT {v}: already there'); continue
+                cid = yt.post_comment(v, info['comments'][v])
+                print(f'COMMENT {v}: POSTED {cid} -> pin it: https://www.youtube.com/watch?v={v}&lc={cid}')
+            except YouTubeError as e:
+                print(f'COMMENT {v}: FAILED {e}'); failed += 1
+        if failed:
+            raise SystemExit(f'{failed} comment(s) failed')
+        return
     mark = info.get('watermark')
     need = mark or (thumb if info.get('video_id') else video)
     if not os.path.exists(need):
