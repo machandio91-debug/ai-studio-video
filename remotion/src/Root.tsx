@@ -40,6 +40,7 @@ import { Divers } from './videos/fb/Divers';
 import { Winds } from './videos/fb/Winds';
 import { Journeys } from './videos/fb/Journeys';
 import { Hornbill } from './videos/fb/Hornbill';
+import { AuroraPost, AuroraStory, HornbillPost, HornbillStory, FogPost, FogStory } from './videos/fb/SocialStills';
 import { Aurora } from './videos/fb/Aurora';
 import { FogNets } from './videos/fb/FogNets';
 import { AshVines } from './videos/fb/AshVines';
@@ -156,6 +157,12 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_winds', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbJourneys" component={Journeys} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_journeys', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbAuroraPost" component={AuroraPost} width={1080} height={1350} />
+    <Still id="FbAuroraStory" component={AuroraStory} width={1080} height={1920} />
+    <Still id="FbHornbillPost" component={HornbillPost} width={1080} height={1350} />
+    <Still id="FbHornbillStory" component={HornbillStory} width={1080} height={1920} />
+    <Still id="FbFogPost" component={FogPost} width={1080} height={1350} />
+    <Still id="FbFogStory" component={FogStory} width={1080} height={1920} />
     <Composition id="FbAurora" component={Aurora} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_aurora', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbFogNets" component={FogNets} width={1080} height={1920} fps={FPS} durationInFrames={300}

@@ -8,6 +8,7 @@ The workflow passes them as env vars (FB_SECRETS JSON also works locally).
 
   python studio_agent/facebook.py check                       # every Page: name, followers, token expiry, permissions
   python studio_agent/facebook.py upload ready/<name> [--dry-run]
+  python studio_agent/facebook.py post|story ready/<name> [--dry-run]   # post.jpg = scheduled photo post, story.jpg = photo story (live at once)
   python studio_agent/facebook.py stats                       # every Page: followers + each Reel's plays/reach/likes -> research/stats/facebook.md
 
 ready/<name>/info.json for Facebook:
@@ -15,7 +16,7 @@ ready/<name>/info.json for Facebook:
    "publish_at": "2026-12-20T14:00:00Z"}     # optional: schedule instead of draft (10 min to 29 days ahead)
 Reels are uploaded as DRAFT: the owner reviews, turns on "AI info" if needed, and publishes in Meta Business Suite.
 """
-import argparse, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import argparse, json, os, re, sys, urllib.error, urllib.parse, urllib.request, uuid
 from datetime import datetime, timezone
 
 GRAPH = 'https://graph.facebook.com/v21.0'
@@ -216,6 +217,54 @@ def upload_folder(folder, dry_run=False):
             print('REMINDER: turn on "AI info" for this Reel before publishing.')
 
 
+def upload_photo(page_id, token, image, fields):
+    """POST a local image to /{page}/photos (multipart). Returns the API answer (id, maybe post_id)."""
+    b = uuid.uuid4().hex
+    kind = 'image/png' if image.lower().endswith('.png') else 'image/jpeg'
+    body = b''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                    for k, v in {**fields, 'access_token': token}.items())
+    with open(image, 'rb') as f:
+        body += (f'--{b}\r\nContent-Disposition: form-data; name="source"; filename="{os.path.basename(image)}"\r\n'
+                 f'Content-Type: {kind}\r\n\r\n').encode() + f.read() + f'\r\n--{b}--\r\n'.encode()
+    return _call('POST', f'{GRAPH}/{page_id}/photos', data=body,
+                 headers={'Content-Type': f'multipart/form-data; boundary={b}'})
+
+
+def social_folder(folder, kind, dry_run=False):
+    """kind 'post': post.jpg + info["post"] {"text", "publish_at"} -> SCHEDULED photo post.
+    kind 'story': story.jpg -> photo story, LIVE at once (the API cannot schedule stories)."""
+    info = json.load(open(os.path.join(folder, 'info.json'), encoding='utf-8'))
+    key = str(info.get('facebook_page', '')).upper()
+    pages = pages_from_env()
+    if key not in pages:
+        raise SystemExit(f'unknown facebook_page {key!r}')
+    image = os.path.join(folder, f'{kind}.jpg')
+    if not os.path.exists(image):
+        raise SystemExit(f'missing {image}')
+    text, ts = '', None
+    if kind == 'post':
+        post = info.get('post') or {}
+        text = post.get('text', '')
+        probs = description_problems(text)
+        if probs:
+            raise SystemExit('refusing post: ' + '; '.join(probs))
+        ts = publish_time(post['publish_at'])
+    page = check_page(key, pages[key])
+    if not page['ok']:
+        raise SystemExit(f"Page {key} not ready: {page['problem']}")
+    pid, token = pages[key]['id'], pages[key]['token']
+    print(f"page: {page['name']} ({key})\n{kind}: {image}" + (f" for {info['post']['publish_at']} UTC" if ts else ', live at once'))
+    if dry_run:
+        print('dry run: nothing uploaded'); return
+    if kind == 'post':
+        r = upload_photo(pid, token, image, {'message': text, 'published': 'false', 'scheduled_publish_time': int(ts)})
+        print(f"photo post SCHEDULED for {info['post']['publish_at']} UTC, id {r.get('post_id') or r['id']}")
+    else:
+        photo = upload_photo(pid, token, image, {'published': 'false'})['id']
+        r = _call('POST', f'{GRAPH}/{pid}/photo_stories', {'photo_id': photo, 'access_token': token})
+        print(f"story LIVE for 24 hours: success={r.get('success')}, id {r.get('post_id')}")
+
+
 def _count(obj, edge):
     try:
         return int(obj[edge]['summary']['total_count'])
@@ -330,6 +379,10 @@ def main(argv=None):
     up = sub.add_parser('upload')
     up.add_argument('folder')
     up.add_argument('--dry-run', action='store_true')
+    for kind in ('post', 'story'):
+        x = sub.add_parser(kind)
+        x.add_argument('folder')
+        x.add_argument('--dry-run', action='store_true')
     a = ap.parse_args(argv)
     if a.cmd == 'check':
         rows = check_all()
@@ -337,6 +390,9 @@ def main(argv=None):
     if a.cmd == 'stats':
         res = stats_all()
         return 0 if res and not all(r.get('error') for r in res) else 1
+    if a.cmd in ('post', 'story'):
+        social_folder(a.folder, a.cmd, a.dry_run)
+        return 0
     upload_folder(a.folder, a.dry_run)
     return 0
 

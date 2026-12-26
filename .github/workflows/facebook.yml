@@ -14,7 +14,7 @@ on:
       action:
         description: 'check, upload, stats or look (read-only: frames of older Reels)'
         type: choice
-        options: [check, upload, stats, look, diag, views]
+        options: [check, upload, post, story, stats, look, diag, views]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -68,6 +68,19 @@ jobs:
           FOLDER: ${{ inputs.folder }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/facebook.py upload "ready/$FOLDER" $DRY
+      - name: Photo post (scheduled) or story (live at once)
+        if: inputs.action == 'post' || inputs.action == 'story'
+        env:
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_3: ${{ secrets.FB_PAGE_ID_3 }}
+          FB_PAGE_TOKEN_3: ${{ secrets.FB_PAGE_TOKEN_3 }}
+          KIND: ${{ inputs.action }}
+          FOLDER: ${{ inputs.folder }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/facebook.py "$KIND" "ready/$FOLDER" $DRY
       - name: Look at older Reels
         if: inputs.action == 'look'
         env:

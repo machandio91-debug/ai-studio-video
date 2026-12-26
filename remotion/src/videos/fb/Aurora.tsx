@@ -8,13 +8,13 @@ const GRN = '#5dffb0';
 const RED = '#ff5d7a';
 const GOLD = '#ffd766';
 
-const Stars: React.FC<{ t: number; n?: number }> = ({ t, n = 110 }) => (
+export const Stars: React.FC<{ t: number; n?: number }> = ({ t, n = 110 }) => (
   <>{Array.from({ length: n }).map((_, i) => (
     <circle key={i} cx={rand(i) * 1080} cy={rand(i + 200) * 1920} r={1 + rand(i + 40) * 2.2} fill="#fff"
       opacity={0.2 + 0.4 * Math.abs(Math.sin(t * 0.9 + i))} />
   ))}</>
 );
-const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <svg width={1080} height={1920} style={{ position: 'absolute' }}>
     <defs>
       <radialGradient id="au-e" cx="0.35" cy="0.35"><stop offset="0" stopColor="#6cc4ff" /><stop offset="0.6" stopColor="#1f6fd0" /><stop offset="1" stopColor="#0a2a66" /></radialGradient>
@@ -35,7 +35,7 @@ const Label: React.FC<{ t: number; at: number; text: string; top?: number; left?
 );
 
 // Hanging curtains: thin vertical rays whose feet follow a slow wave.
-const Curtain: React.FC<{ t: number; y: number; h: number; amp?: number; seed?: number; o?: number }> = ({ t, y, h, amp = 60, seed = 0, o = 1 }) => (
+export const Curtain: React.FC<{ t: number; y: number; h: number; amp?: number; seed?: number; o?: number }> = ({ t, y, h, amp = 60, seed = 0, o = 1 }) => (
   <g opacity={o}>
     {Array.from({ length: 74 }).map((_, i) => {
       const x = -20 + i * 15.2;
@@ -45,7 +45,7 @@ const Curtain: React.FC<{ t: number; y: number; h: number; amp?: number; seed?: 
     })}
   </g>
 );
-const Hills: React.FC = () => (
+export const Hills: React.FC = () => (
   <g>
     <path d="M0 1330 L150 1230 L300 1310 L470 1180 L640 1300 L820 1200 L960 1290 L1080 1230 V1920 H0 Z" fill="#0b1a33" />
     <path d="M0 1450 Q270 1380 540 1440 T1080 1420 V1920 H0 Z" fill="#060f20" />
