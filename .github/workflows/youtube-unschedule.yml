@@ -28,8 +28,12 @@ on:
         description: 'Turn ON "Altered or synthetic" instead: video ids, comma separated (uses token_secret)'
         required: false
         default: ''
+      comment_text:
+        description: 'Post this comment on video_id instead (video must be public; pin it in the app)'
+        required: false
+        default: ''
       dry_run:
-        description: 'fixes_file / ai_on_ids: show the changes, change nothing'
+        description: 'fixes_file / ai_on_ids / comment_text: show the changes, change nothing'
         type: boolean
         default: true
 jobs:
@@ -38,7 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Stop or re-time one video
-        if: inputs.fixes_file == '' && inputs.ai_on_ids == ''
+        if: inputs.fixes_file == '' && inputs.ai_on_ids == '' && inputs.comment_text == ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -72,3 +76,17 @@ jobs:
           TOK: ${{ inputs.token_secret }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/ai_disclose.py "$TOK" "$IDS" $DRY
+      - name: Post a comment
+        if: inputs.comment_text != '' && inputs.ai_on_ids == '' && inputs.fixes_file == ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_DESERTCROPSWORLD: ${{ secrets.YT_REFRESH_TOKEN_DESERTCROPSWORLD }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
+          VID: ${{ inputs.video_id }}
+          TOK: ${{ inputs.token_secret }}
+          TEXT: ${{ inputs.comment_text }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/post_comment.py "$TOK" "$VID" "$TEXT" $DRY
