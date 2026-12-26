@@ -29,3 +29,6 @@ Pages: 1 Science Wonders (voice am_fenrir), 2 Nature & Wildlife World (bf_emma),
 | 2026-12-26 | 2 Nature & Wildlife World | fb_hornbill | Female hornbill sealed inside a hollow tree, fed through a slit, up to 4 months in some species (30 s). ref: our own Nov 2026 bird Reels, one animal + one odd behaviour (owner clone US, hook). look: real footage (Pixabay) | 1732506278587763 |
 | 2026-12-26 | 1 Science Wonders | fb_aurora | How the northern lights form (magnetic tail, snap about 1/3 of the way to the Moon, oxygen green ~100 km up, red higher) (29 s). ref: Beyond the Observable Universe, "how does X form?" (owner clone US, hook) | 29979157418434901 |
 | 2026-12-26 | 3 Desert Crops World | fb_fognets | Fog nets in the Atacama (~2.5 L per m2 a day, Chungungo 15,000 L a day, 9 of 94 nets left by 2002) (66 s). ref: ancient-genius cluster (owner clone US, calm). look: real footage (Pixabay) + drawn net | 1491341049114158 |
+
+Posts and stories, 2026-12-26 (owner asked: "in teeno pages per post aur story bhi laga do"): photo posts scheduled 10 PM PKT: Page 1 aurora heights 122114718639566603, Page 2 hornbill nest 122116406085558392, Page 3 fog on a web 122121903759543078. Photo stories live at once (24 h) from `ready/fb_{aurora,hornbill,fognets}/story.jpg`. Workflow actions `post` / `story`.
+
