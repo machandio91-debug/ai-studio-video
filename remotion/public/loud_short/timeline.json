@@ -1,0 +1,166 @@
+[
+ {
+  "key": "hook",
+  "title": "64 KM",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're sixty-four kilometers from a volcano.",
+    "start": 0.05,
+    "end": 2.81
+   },
+   {
+    "text": "Your eardrums still burst.",
+    "start": 2.93,
+    "end": 4.57
+   },
+   {
+    "text": "So how loud is too loud?",
+    "start": 4.69,
+    "end": 6.53
+   }
+  ],
+  "dur": 6.85
+ },
+ {
+  "key": "talk",
+  "title": "60 dB",
+  "start": 6.85,
+  "sents": [
+   {
+    "text": "Sixty decibels.",
+    "start": 0.042,
+    "end": 1.142
+   },
+   {
+    "text": "Two people talking.",
+    "start": 1.242,
+    "end": 2.342
+   }
+  ],
+  "dur": 2.608
+ },
+ {
+  "key": "rock",
+  "title": "120 dB",
+  "start": 9.458,
+  "sents": [
+   {
+    "text": "One twenty.",
+    "start": 0.042,
+    "end": 0.908
+   },
+   {
+    "text": "Front row at a concert.",
+    "start": 1.008,
+    "end": 2.308
+   },
+   {
+    "text": "Now it hurts.",
+    "start": 2.408,
+    "end": 3.375
+   }
+  ],
+  "dur": 3.642
+ },
+ {
+  "key": "ear",
+  "title": "150 dB",
+  "start": 13.1,
+  "sents": [
+   {
+    "text": "One fifty.",
+    "start": 0.042,
+    "end": 0.875
+   },
+   {
+    "text": "Your eardrums can tear.",
+    "start": 0.975,
+    "end": 2.208
+   }
+  ],
+  "dur": 2.475
+ },
+ {
+  "key": "chest",
+  "title": "170 dB",
+  "start": 15.575,
+  "sents": [
+   {
+    "text": "One seventy.",
+    "start": 0.042,
+    "end": 0.942
+   },
+   {
+    "text": "The air punches your chest.",
+    "start": 1.042,
+    "end": 2.408
+   }
+  ],
+  "dur": 2.675
+ },
+ {
+  "key": "limit",
+  "title": "194 dB",
+  "start": 18.25,
+  "sents": [
+   {
+    "text": "One ninety-four.",
+    "start": 0.042,
+    "end": 1.042
+   },
+   {
+    "text": "Air can't get louder.",
+    "start": 1.142,
+    "end": 2.375
+   },
+   {
+    "text": "Sound becomes a shock wave.",
+    "start": 2.475,
+    "end": 4.042
+   }
+  ],
+  "dur": 4.308
+ },
+ {
+  "key": "twist",
+  "title": "1883",
+  "start": 22.558,
+  "sents": [
+   {
+    "text": "Krakatoa, 1883.",
+    "start": 0.042,
+    "end": 2.475
+   },
+   {
+    "text": "About one seventy-two, a hundred and sixty kilometers away.",
+    "start": 2.575,
+    "end": 5.843
+   },
+   {
+    "text": "People heard it five thousand kilometers away.",
+    "start": 5.943,
+    "end": 8.209
+   }
+  ],
+  "dur": 8.476
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 31.034,
+  "sents": [
+   {
+    "text": "Would you stand at one twenty, or one fifty?",
+    "start": 0.042,
+    "end": 2.158
+   },
+   {
+    "text": "Tell me.",
+    "start": 2.258,
+    "end": 2.925
+   }
+  ],
+  "dur": 3.192
+ }
+]
