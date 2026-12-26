@@ -78,6 +78,21 @@ Small numbers, and the November Reels had a month longer to collect views, so th
 - **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
 - Log `look: real footage`.
 
+## Daily photo post + story for every Page (owner, 26 Dec 2026: "in teeno pages per post aur story bhi laga do", daily: "Han")
+Part of the "Daily Facebook Reels" task: do it for each Page AFTER its Reel says "uploaded and SCHEDULED", before the health check. 1 post + 1 story per Page per day, never more.
+0. `reels/SOCIAL_LOG.md` already has today's row for the Page = done, skip it (a story goes LIVE at once, so a second run would post it twice).
+   If that Page has no Reel today, make no story for it (it promises a Reel); a post is fine.
+1. **Post** `ready/fb_<topic>/post.jpg` (1080x1350): one fact on the Reel's topic, but a different angle or picture than the Reel, not a copy of its title.
+   `info.json` gets `"post": {"text": "...", "publish_at": "<today>T17:00:00Z"}` (10 PM PKT; if that is under 10 minutes away or past, tomorrow).
+   Text by hand: 2-3 lines, one real question to the reader, sources, footage credit if a stock frame is used, max 3 hashtags. No "like and share" begging.
+2. **Story** `ready/fb_<topic>/story.jpg` (1080x1920): the Reel's question in big text + "New Reel today on our Page". Keep text between y 250 and y 1580.
+3. Design: `remotion/src/videos/fb/SocialStills.tsx` has the building blocks (Photo, Block, Tag, StoryEnd) and the 26 Dec examples. Vary the layout and picture from day to day
+   (photo + fact, ladder / chart, close-up, "A or B?"). Pages 2 and 3: a frame from today's real clips (save the jpg inside the git-ignored `clips/` folder). Text never on an animal's face.
+4. Facts checked like the Reel; never say something about "this" stock animal, farm or person that we do not know. LOOK at both pictures before upload.
+5. Commit + push, then the Facebook workflow on `fb-reels-videos` with `action=post` and `action=story`, `folder=fb_<topic>`: dry_run true, read the log, then false.
+   Confirm "photo post SCHEDULED" and "story LIVE". A run that fails: read the log first, never re-run a story blindly.
+6. Row in `reels/SOCIAL_LOG.md`, push. In the report: one line on posts and stories, and send the pictures.
+
 ## Owner's views sheet (25 Dec 2026): update it every day, after the health check
 Private Google Sheet "Channels ke views" in the owner's Drive (find it by title with the Drive connector; never commit its link, never share it, never make a second one).
 1. Run the Facebook workflow on `fb-reels-videos` with `action=views` (read-only); save the JSON after each `VIEWS ` in the log to `fb.jsonl` in the scratchpad (`gh run view <id> --log | grep -o "VIEWS {.*" | cut -c7-`).
