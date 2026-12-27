@@ -50,7 +50,8 @@ def check(folder):
     desc = info.get('description', '')
 
     import cta
-    problems += cta.problems(info.get('cta'), earlier_cta(folder, info))
+    if str(info.get('facebook_page')) != '4':   # Page 4 = the YouTube Short as it is (owner, 27 Dec 2026)
+        problems += cta.problems(info.get('cta'), earlier_cta(folder, info))
 
     when = info.get('publish_at')
     if when:

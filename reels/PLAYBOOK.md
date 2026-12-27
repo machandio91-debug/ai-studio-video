@@ -37,14 +37,14 @@ The Page is not deleted, and its last scheduled Reel and post (27 Dec) stay. Sta
 The YouTube channel Desert Crops World is shut down too (its chat, 27 Dec; workflow "Desert Daily Short" is disabled): no checks, and send its chat no messages.
 
 ## Page 4: Neon Pulse 2D: CONNECTED (27 Dec 2026, `action=check` OK)
-Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story. First one: `ready/fb_neon_textneck`.
+Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story. First one: `ready/fb_neon_textneck` (the only one with its own Follow ending).
 - **Content:** our own @NeonPulse2D Short from YouTube, one day after it went public there (11 PM PKT the evening before), newest not yet in `reels/LOG.md`.
   Its chat makes the Short; never change its videos, files, branch or tasks. Take the files from `origin/main`, else from its branch (`ccr-53685db4-hllimb`), read-only.
   No new Short to use = no Reel for Page 4 that day; say so. Older ones not yet used (crunches, steps7000) may fill such a day.
-- **Build:** `pipelines/neon_short/<topic>_fb/script.py` loads the Short's script (see `textneck_fb`) and adds the last scene `('cta', 'white', ["Follow for ..."])`.
-  If the Short already ends with a spoken Subscribe line or a Subscribe button, leave those out here: Facebook gets Follow only.
-  `python pipelines/neon_short/tts.py <topic>_fb` from the repo root (voice `af_bella`, NOT the clone), then `withFollow(<Short>)` from
-  `remotion/src/videos/fb/NeonFollow.tsx` in Root.tsx. LOOK at the last 3 seconds: button clear of the drawing and captions (`top` moves it).
+- **Video = the YouTube Short exactly as it is** (owner, 27 Dec 2026: "jaise hai youtube wala short banta hai us ko he upload kar diya karo, clip alag na karwao, follow ki jagah subscribe bhi chale ga").
+  No new voice, no Follow version, no edit; a Subscribe button / line in it is fine. Copy the finished file from branch `neon-videos`,
+  `ready/neonpulse2d_<topic>/video.mp4` (its chat pushes it there), to `ready/fb_neon_<topic>/video.mp4`.
+  File not there: render the same composition unchanged from its chat's files (`tts.py <topic>`, then the `Neon...` composition). LOOK at a few frames before upload.
 - **Text:** the Short's description and sources with `ready/fb_neon_<topic>/`, "Original animation by Neon Pulse 2D, computer-generated narration.",
   "General information, not medical advice. Talk to a doctor before big changes.", max 3 hashtags, `"facebook_page": "4"`, `"ai_disclosure": true`. Health rules: `channel-plan/neonpulse2d/PLAYBOOK.md`.
 - **Post + story:** black + neon, building blocks in `remotion/src/videos/fb/NeonSocial.tsx`; vary the layout; never ask for symptoms, weight or medical details.

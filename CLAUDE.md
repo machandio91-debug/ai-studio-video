@@ -27,7 +27,7 @@ style, short and clear, with exact steps (they mostly use a phone).
   `channels.json` has `"voice_clone"` (only explainerwithmr for now) and the channel's Kokoro voice everywhere else.
   **Facebook Pages too (owner, 21 Dec 2026): all 3 FB Pages' Reels use the same cloned voice** (`facebook_pages.json`
   `"voice_clone"`, `reels/tts.py` with `PAGE` in script.py; narrator name `fb1`..`fb3`). Same setup, same "never Kokoro" rule.
-  **Page 3 Desert Crops World is stopped (owner, 27 Dec 2026)**: no Reels, posts or stories. Page 4 Neon Pulse 2D is connected: our own NeonPulse2D Short with a Follow button, voice `af_bella` (`reels/PLAYBOOK.md`).
+  **Page 3 Desert Crops World is stopped (owner, 27 Dec 2026)**: no Reels, posts or stories. Page 4 Neon Pulse 2D is connected: the NeonPulse2D YouTube Short uploaded as it is, no separate Follow version (`reels/PLAYBOOK.md`).
   Reel description gets "Narration: the creator's own voice, AI-cloned." and `"ai_disclosure": true` (AI info ON).
   One-time setup per new chat (~5 min): download the owner's private recording from Google Drive with the Drive connector
   (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then

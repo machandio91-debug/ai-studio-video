@@ -37,3 +37,5 @@ Videos already uploaded or scheduled stay as they are (never re-upload one just 
 - **info.json:** `"cta": "<the spoken line>"` or `"cta": "button only"`. `preflight.py` is NOT READY without it, or when the line repeats.
 - **Desert Daily Short** (GitHub job): automatic. `"cta"` of the job in `desert_daily/jobs.json` is spoken; no `"cta"` = button only.
 - **Long videos on YouTube:** also add the clickable Subscribe in Studio → Editor → End screen (the API cannot do it): give the owner the link.
+
+**Exception:** Facebook Page 4 (Neon Pulse 2D) gets the YouTube Short as it is, Subscribe ending included (owner, 27 Dec 2026).
