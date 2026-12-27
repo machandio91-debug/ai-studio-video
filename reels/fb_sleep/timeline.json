@@ -1,0 +1,97 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Which of these four animals sleeps the least?",
+    "start": 0.3,
+    "end": 2.74
+   },
+   {
+    "text": "It is not the one you would guess.",
+    "start": 3.09,
+    "end": 4.97
+   }
+  ],
+  "dur": 5.82
+ },
+ {
+  "key": "koala",
+  "title": "Koala",
+  "start": 5.819999999999999,
+  "sents": [
+   {
+    "text": "Number four, the koala.",
+    "start": 0.3,
+    "end": 1.98
+   },
+   {
+    "text": "Up to twenty-two hours a day.",
+    "start": 2.33,
+    "end": 4.33
+   }
+  ],
+  "dur": 5.18
+ },
+ {
+  "key": "lion",
+  "title": "Lion",
+  "start": 10.999999999999998,
+  "sents": [
+   {
+    "text": "Number three, the lion.",
+    "start": 0.3,
+    "end": 1.86
+   },
+   {
+    "text": "Up to twenty hours.",
+    "start": 2.21,
+    "end": 3.73
+   }
+  ],
+  "dur": 4.58
+ },
+ {
+  "key": "giraffe",
+  "title": "Giraffe",
+  "start": 15.579999999999998,
+  "sents": [
+   {
+    "text": "Number two, the giraffe.",
+    "start": 0.3,
+    "end": 1.9
+   },
+   {
+    "text": "In one zoo study, less than five hours.",
+    "start": 2.25,
+    "end": 5.01
+   }
+  ],
+  "dur": 5.86
+ },
+ {
+  "key": "elephant",
+  "title": "Elephant",
+  "start": 21.440000000000005,
+  "sents": [
+   {
+    "text": "Number one, the African elephant.",
+    "start": 0.3,
+    "end": 2.22
+   },
+   {
+    "text": "Two wild ones, tracked in Botswana, slept about two hours a day.",
+    "start": 2.57,
+    "end": 6.73
+   },
+   {
+    "text": "And once, they went forty-six hours with no sleep at all.",
+    "start": 7.08,
+    "end": 10.24
+   }
+  ],
+  "dur": 11.09
+ }
+]

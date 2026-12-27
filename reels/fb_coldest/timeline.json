@@ -1,0 +1,77 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "What is the coldest place we know?",
+    "start": 0.3,
+    "end": 2.26
+   },
+   {
+    "text": "It is not where you think.",
+    "start": 2.61,
+    "end": 4.13
+   }
+  ],
+  "dur": 4.98
+ },
+ {
+  "key": "earth",
+  "title": "Antarctica",
+  "start": 4.98,
+  "sents": [
+   {
+    "text": "On Earth, Antarctica once hit minus eighty-nine Celsius.",
+    "start": 0.3,
+    "end": 3.94
+   }
+  ],
+  "dur": 4.79
+ },
+ {
+  "key": "moon",
+  "title": "The Moon",
+  "start": 9.77,
+  "sents": [
+   {
+    "text": "But one dark crater on the Moon sits at minus two hundred forty-eight.",
+    "start": 0.3,
+    "end": 4.54
+   }
+  ],
+  "dur": 5.39
+ },
+ {
+  "key": "nebula",
+  "title": "The nebula",
+  "start": 15.16,
+  "sents": [
+   {
+    "text": "The Boomerang Nebula is just one degree above absolute zero.",
+    "start": 0.3,
+    "end": 4.54
+   }
+  ],
+  "dur": 5.39
+ },
+ {
+  "key": "lab",
+  "title": "The lab",
+  "start": 20.55,
+  "sents": [
+   {
+    "text": "But the record belongs to Earth.",
+    "start": 0.3,
+    "end": 2.1
+   },
+   {
+    "text": "In a German lab, a cloud of atoms came within trillionths of a degree of absolute zero.",
+    "start": 2.45,
+    "end": 8.13
+   }
+  ],
+  "dur": 8.98
+ }
+]

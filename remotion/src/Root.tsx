@@ -41,6 +41,10 @@ import { Winds } from './videos/fb/Winds';
 import { Journeys } from './videos/fb/Journeys';
 import { Hornbill } from './videos/fb/Hornbill';
 import { AuroraPost, AuroraStory, HornbillPost, HornbillStory, FogPost, FogStory } from './videos/fb/SocialStills';
+import { Coldest } from './videos/fb/Coldest';
+import { SleepLeast } from './videos/fb/SleepLeast';
+import { OasisFloors } from './videos/fb/OasisFloors';
+import { ColdPost, ColdStory, SleepPost, SleepStory, OasisPost, OasisStory } from './videos/fb/SocialStills2';
 import { Aurora } from './videos/fb/Aurora';
 import { FogNets } from './videos/fb/FogNets';
 import { AshVines } from './videos/fb/AshVines';
@@ -158,6 +162,18 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_winds', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbJourneys" component={Journeys} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_journeys', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbColdest" component={Coldest} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_coldest', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbColdPost" component={ColdPost} width={1080} height={1350} />
+    <Still id="FbColdStory" component={ColdStory} width={1080} height={1920} />
+    <Composition id="FbSleepLeast" component={SleepLeast} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_sleep', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbSleepPost" component={SleepPost} width={1080} height={1350} />
+    <Still id="FbSleepStory" component={SleepStory} width={1080} height={1920} />
+    <Composition id="FbOasisFloors" component={OasisFloors} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_oasis', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbOasisPost" component={OasisPost} width={1080} height={1350} />
+    <Still id="FbOasisStory" component={OasisStory} width={1080} height={1920} />
     <Still id="FbAuroraPost" component={AuroraPost} width={1080} height={1350} />
     <Still id="FbAuroraStory" component={AuroraStory} width={1080} height={1920} />
     <Still id="FbHornbillPost" component={HornbillPost} width={1080} height={1350} />

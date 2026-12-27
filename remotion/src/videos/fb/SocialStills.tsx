@@ -4,21 +4,21 @@ import { Curtain, Hills, Stars, Svg } from './Aurora';
 
 // Facebook photo posts (1080x1350) and photo stories (1080x1920) that go with a Reel. Render with `npx remotion still`.
 const F: React.CSSProperties = { fontFamily: 'Montserrat', fontWeight: 900, color: '#fff', lineHeight: 1.08, textWrap: 'balance' };
-const Tag: React.FC<{ page: string; accent: string; top: number }> = ({ page, accent, top }) => (
+export const Tag: React.FC<{ page: string; accent: string; top: number }> = ({ page, accent, top }) => (
   <div style={{ position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
     <div style={{ ...F, fontWeight: 800, fontSize: 30, letterSpacing: 4, color: accent, background: 'rgba(5,10,25,0.6)', padding: '10px 26px', borderRadius: 40 }}>{page.toUpperCase()}</div>
   </div>
 );
-const Photo: React.FC<{ src: string; pos?: string; scale?: number; origin?: string }> = ({ src, pos = '50% 50%', scale = 1, origin = '50% 50%' }) => (
+export const Photo: React.FC<{ src: string; pos?: string; scale?: number; origin?: string }> = ({ src, pos = '50% 50%', scale = 1, origin = '50% 50%' }) => (
   <>
     <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${scale})`, transformOrigin: origin }} />
     <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(4,8,18,0.72) 0%, rgba(4,8,18,0.1) 38%, rgba(4,8,18,0.1) 58%, rgba(4,8,18,0.88) 100%)' }} />
   </>
 );
-const Block: React.FC<{ top?: number; bottom?: number; size: number; color?: string; children: React.ReactNode }> = ({ top, bottom, size, color, children }) => (
+export const Block: React.FC<{ top?: number; bottom?: number; size: number; color?: string; children: React.ReactNode }> = ({ top, bottom, size, color, children }) => (
   <div style={{ position: 'absolute', top, bottom, left: 70, right: 70, textAlign: 'center', ...F, fontSize: size, color: color ?? '#fff', textShadow: '0 4px 24px rgba(0,0,0,0.75)' }}>{children}</div>
 );
-const StoryEnd: React.FC<{ accent: string }> = ({ accent }) => (
+export const StoryEnd: React.FC<{ accent: string }> = ({ accent }) => (
   <div style={{ position: 'absolute', bottom: 370, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
     <div style={{ ...F, fontSize: 46, color: '#07101f', background: accent, padding: '22px 46px', borderRadius: 60 }}>New Reel today on our Page</div>
   </div>
