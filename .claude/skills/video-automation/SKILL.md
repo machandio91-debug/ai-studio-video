@@ -35,6 +35,9 @@ Who makes what (no doubles): the chat that owns a daily scheduled task makes tha
 | 7 | **Upload** | `python .claude/skills/video-automation/scripts/preflight.py ready/<f>` → push → workflow dry run → real run → confirm "private"/"SCHEDULED" in the log. | Private + scheduled; owner can still change it. Clone voice = `"ai_disclosure": true` + tell owner to check "Altered or synthetic" (YouTube) / "AI info" (Facebook). |
 | 8 | **Log + report** | One row in the outlet's log (date, topic, reference + idea type, voice style, video id). Commit + push. Send the mp4 with SendUserFile. | Owner watches and tells what to change. |
 
+**Subscribe / Follow (owner, 27 Dec 2026):** every new video ends with the Subscribe (YouTube) or Follow (Facebook) button and, when it fits,
+one short spoken line in our own style, new for each video. Step 2 writes the line, step 4 adds the button, step 6 puts `"cta"` in info.json. Rules: `docs/CTA.md`.
+
 ## 2. Stop rules (never break)
 - vidIQ error or < 50 credits on the explainer gate → upload nothing, tell the owner.
 - A fact that can't be verified → cut it or skip the video.

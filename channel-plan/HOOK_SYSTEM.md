@@ -49,6 +49,7 @@ Banned in the first 15 s: "Today", "In this video", "Let's", "Have you ever wond
 - Big kinetic number on the flip line (scale pop), sfx hit on each beat, music drops out for 0.4 s right before the premise
   line (silence = attention), then comes back.
 - Shorts: the loop. The last frame must cut back into frame 0 (same picture), so the replay feels seamless.
+  The Subscribe button sits on the last ~3 s; speak the line only if the loop still works (`docs/CTA.md`).
 
 ## Before/after examples (our own videos)
 **Short – Flat Edge (Short #19, H5 version):**

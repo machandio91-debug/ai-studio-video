@@ -4,7 +4,7 @@
 Works for YouTube folders (info.json has "channel") and Facebook folders (info.json has "facebook_page").
 Exit 0 = OK to upload, 1 = fix the listed problems first. Changes nothing and uploads nothing.
 """
-import json, os, subprocess, sys
+import glob, json, os, subprocess, sys
 from datetime import datetime, timezone
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..'))
@@ -22,6 +22,22 @@ def duration(path):
         return None
 
 
+def earlier_cta(folder, info, last=10):
+    """The cta lines of the last videos of the same channel / Page."""
+    key = 'facebook_page' if 'facebook_page' in info else 'channel'
+    rows = []
+    for p in glob.glob(os.path.join(ROOT, 'ready', '*', 'info.json')):
+        if os.path.abspath(os.path.dirname(p)) == os.path.abspath(folder):
+            continue
+        try:
+            d = json.load(open(p))
+        except ValueError:
+            continue
+        if d.get('cta') and str(d.get(key)) == str(info.get(key)):
+            rows.append((str(d.get('publish_at', '')), d['cta']))
+    return [c for _, c in sorted(rows)[-last:]]
+
+
 def check(folder):
     problems = []
     info_path, video = os.path.join(folder, 'info.json'), os.path.join(folder, 'video.mp4')
@@ -32,6 +48,9 @@ def check(folder):
         problems.append('no video.mp4')
     dur = duration(video) if os.path.exists(video) else None
     desc = info.get('description', '')
+
+    import cta
+    problems += cta.problems(info.get('cta'), earlier_cta(folder, info))
 
     when = info.get('publish_at')
     if when:
@@ -47,7 +66,7 @@ def check(folder):
         problems += [f'description: {p}' for p in facebook.description_problems(desc)]
         if not info.get('ai_disclosure') or AI_LINE not in desc:
             problems.append('FB Reels use the cloned voice: need "ai_disclosure": true and the line "Narration: ' + AI_LINE + '."')
-        limits = {'1': (15, 30), '2': (18, 32), '3': (40, 80)}.get(str(info['facebook_page']))
+        limits = {'1': (15, 33), '2': (18, 35), '3': (40, 83)}.get(str(info['facebook_page']))
         if dur and limits and not limits[0] <= dur <= limits[1]:
             problems.append(f'length {dur:.0f}s is outside the playbook range {limits} for Page {info["facebook_page"]}')
     elif 'channel' in info:
