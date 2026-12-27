@@ -1,4 +1,4 @@
-# Facebook Pages stats (2026-12-25 UTC)
+# Facebook Pages stats (2026-12-26 UTC)
 
 Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).
 Use it when picking the next topics: more of what is watched longest, less of what is skipped.
@@ -11,6 +11,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | [Earth's strongest measured gust outside a tornado hit 408 km/h in 1996](https://www.facebook.com/reel/1634464471783460/) | - | - | - / 27.7 | 0 | 0 |
 | 2026-12-24 | [The Moon drifts about 3.8 cm farther from Earth every year, and the oc](https://www.facebook.com/reel/1188492843563567/) | - | - | - / 26.3 | 0 | 0 |
 | 2026-12-23 | [How did Saturn get its rings? Close to a giant planet, tides pull hard](https://www.facebook.com/reel/1835640414365163/) | - | - | - / 25.2 | 0 | 0 |
 | 2026-12-22 | [How heavy is one teaspoon? About 5 grams of water, close to a kilogram](https://www.facebook.com/reel/2369571553879024/) | - | - | - / 25.9 | 0 | 0 |
@@ -26,6 +27,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | [A butterfly, a wading bird, a whale and a small seabird, and how far e](https://www.facebook.com/reel/1187995533985560/) | - | - | - / 30.5 | 0 | 0 |
 | 2026-12-24 | [They all breathe air, and they all dive incredibly deep. Here is the d](https://www.facebook.com/reel/2470697220338191/) | - | - | - / 26.5 | 0 | 0 |
 | 2026-12-23 | [Five of the fastest animals: the pronghorn, the cheetah, a free-tailed](https://www.facebook.com/reel/1914318229723067/) | - | - | - / 29.5 | 0 | 0 |
 | 2026-12-22 | [Five of the longest-living animals, from a giant tortoise hatched arou](https://www.facebook.com/reel/2250209119181299/) | - | - | - / 29.5 | 0 | 0 |
@@ -46,6 +48,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | [On Lanzarote, eruptions in the 1730s buried farmland under volcanic as](https://www.facebook.com/reel/4469093486644718/) | - | - | - / 65.7 | 0 | 0 |
 | 2026-12-24 | [Around 1,500 years ago, farmers in the Negev desert grew food where on](https://www.facebook.com/reel/2873762896412359/) | - | - | - / 56.6 | 0 | 0 |
 | 2026-12-23 | [Over 2,000 years ago a Chinese farming book described burying an ungla](https://www.facebook.com/reel/1177150555277652/) | - | - | - / 58.5 | 0 | 0 |
 | 2026-12-22 | [When drought crusted the fields of Burkina Faso, farmer Yacouba Sawado](https://www.facebook.com/reel/2034372917941706/) | - | - | - / 62.0 | 0 | 0 |
@@ -70,5 +73,4 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 | 2026-11-09 | [🌳 Who knew old wood and tree branches could turn into something this b](https://www.facebook.com/reel/2375277993246420/) | - | - | - / 20.0 | 0 | 0 |
 | 2026-11-09 | [🌱 Turning Barren Desert Land Into Green Farms! 🌾](https://www.facebook.com/reel/1167112619180393/) | - | - | - / 10.0 | 0 | 0 |
 | 2026-11-09 | [🌱 Turning Barren Desert Land Into Green Farms! 🌾](https://www.facebook.com/reel/1597811405001676/) | - | - | - / 10.0 | 0 | 0 |
-| 2026-11-06 | [🌿 What if a hidden orchard could grow in the middle of a desert? 😲 Dis](https://www.facebook.com/reel/1466285548938256/) | - | - | - / 24.6 | 0 | 0 |
 

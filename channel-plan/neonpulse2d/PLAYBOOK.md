@@ -40,7 +40,9 @@ No other channel uses this voice. Delivery: clear, warm, a little fast (speed ~1
 ## Titles and packaging
 Plain words, ≤50 characters, no emoji / `#` / clickbait. Mix shapes: "Why ...", a number, "X vs Y", a question, "Stop ...".
 Run `python studio_agent/content_rules.py "<title>" neonpulse2d` (must say OK). Cover = the hook frame with 2-3 big words.
-Tags: base_tags + 3 topic tags. Pinned comment: one question that invites a reply.
+Tags: base_tags + 3 topic tags. First comment (owner, 26 Dec 2026: "Coment ka setup bhi kar do"): one short A/B question written for that video, added to
+`ready/neonpulse2d_comments/info.json` and posted by `upload-ready.yml` (folder `neonpulse2d_comments`) once the video is public, never twice.
+Never ask viewers for symptoms, weight or medical details. The API cannot pin: give the owner the link to pin it in the app.
 
 ## Cadence and upload
 1 Short a day, publish **11 PM PKT** (`T18:00:00Z`, 1 PM US Eastern), private + scheduled via `ready/neonpulse2d_<topic>/`
