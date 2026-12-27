@@ -14,7 +14,7 @@ OUTLETS = {
     'neonpulse2d': ('ccr-53685db4-hllimb', (0,)),
     'FB1': ('fb-reels-videos', (0,)),
     'FB2': ('fb-reels-videos', (0,)),
-    'FB3': ('fb-reels-videos', (0,)),
+    # FB3 Desert Crops World: stopped by the owner, 27 Dec 2026
 }
 
 

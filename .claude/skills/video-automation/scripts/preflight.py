@@ -64,9 +64,10 @@ def check(folder):
     if 'facebook_page' in info:
         import facebook
         problems += [f'description: {p}' for p in facebook.description_problems(desc)]
-        if not info.get('ai_disclosure') or AI_LINE not in desc:
+        cloned = str(info['facebook_page']) != '4'   # Page 4 (Neon Pulse 2D) keeps its own narrator, af_bella
+        if cloned and (not info.get('ai_disclosure') or AI_LINE not in desc):
             problems.append('FB Reels use the cloned voice: need "ai_disclosure": true and the line "Narration: ' + AI_LINE + '."')
-        limits = {'1': (15, 33), '2': (18, 35), '3': (40, 83)}.get(str(info['facebook_page']))
+        limits = {'1': (15, 33), '2': (18, 35), '3': (40, 83), '4': (15, 35)}.get(str(info['facebook_page']))
         if dur and limits and not limits[0] <= dur <= limits[1]:
             problems.append(f'length {dur:.0f}s is outside the playbook range {limits} for Page {info["facebook_page"]}')
     elif 'channel' in info:

@@ -31,7 +31,15 @@ Numbers: vidIQ, 21 Dec 2026 (earnings = vidIQ estimate, not the channel's real r
 - Hook = the category in the first second ("Animals with the strongest ...").
 - Voice style: `hook`. Every number checked (sources in the description).
 
-## Page 3: Desert Crops World  ←  "ancient desert-farming genius" Shorts cluster
+## Page 3 is STOPPED (owner, 27 Dec 2026: "Desert wala page ab band kar do")
+No new Reel, post or story for Desert Crops World. 28 public Reels had 71 views in all; on 25 and 26 Dec its Reels got 0 while Pages 1 and 2 got about 250 each.
+The Page is not deleted, and its last scheduled Reel and post (27 Dec) stay. Start again only when the owner asks. The YouTube channel Desert Crops World is separate and goes on.
+
+## Page 4: Neon Pulse 2D (owner, 27 Dec 2026), not connected yet
+New Page for the @NeonPulse2D videos: our own Short, with the Follow button instead of Subscribe, narrator `af_bella` (not the clone), same health safety rules.
+Nothing goes out before the secrets `FB_PAGE_ID_4` / `FB_PAGE_TOKEN_4` pass `action=check`.
+
+## Page 3 (old notes): Desert Crops World  ←  "ancient desert-farming genius" Shorts cluster
 - No big monetized channel does animated desert farming. The big monetized farming channels (Pro Horizon Farming 1.36M subs,
   est. ~$8.4k/month; 100M Growing 948K) use real filmed footage, which we do not copy.
 - The format that is breaking out with millions of views right now (Shorts, Nov-Dec 2026, vidIQ outliers):
