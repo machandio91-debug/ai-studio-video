@@ -7,3 +7,4 @@
 | 2026-12-27 | 1 | fb_coldest | The coldest places we know: ladder from a freezer to a German lab (122115001989566603) | What is the coldest place we know? (1453201570355139) |
 | 2026-12-27 | 2 | fb_sleep | Who sleeps the least: hours for koala, lion, giraffe, elephant (122116657473558392) | Lions can sleep 20 hours a day. Who sleeps only 2? (4244394515695646) |
 | 2026-12-27 | 3 | fb_oasis | One desert garden, three floors, drawn (122122128939543078) | How do you get 3 harvests from 1 piece of desert? (1715963533364070) |
+| 2026-12-27 | 4 | fb_neon_textneck | Looking down adds up: three neon bars, 10-12 / 40 / 60 lb (122102630109595311) | How heavy is your head when you text? (1861118741777798) |
