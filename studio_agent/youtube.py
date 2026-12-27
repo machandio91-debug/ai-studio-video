@@ -82,6 +82,37 @@ class YouTube:
                                f"expected {expected_handle or ''} {expected_id or ''}. Nothing was uploaded.")
         return ch
 
+    # -------------------------------------------------------------- comments
+    def privacy(self, ids):
+        """{id: privacyStatus} ('public', 'private', 'unlisted'); missing ids are left out."""
+        q = urllib.parse.quote(','.join(ids))
+        code, _, raw = _req('GET', f'{API}/videos?part=status&id={q}', headers=self._auth())
+        if code != 200:
+            raise YouTubeError(f'could not read videos (HTTP {code}): {raw[:300]!r}')
+        return {it['id']: it['status'].get('privacyStatus') for it in json.loads(raw).get('items') or []}
+
+    def has_my_comment(self, video_id, channel_id):
+        """True if this channel already left a top-level comment on the video (so we never post twice)."""
+        code, _, raw = _req('GET', f'{API}/commentThreads?part=snippet&maxResults=100&videoId={video_id}',
+                            headers=self._auth())
+        if code != 200:
+            raise YouTubeError(f'could not read comments of {video_id} (HTTP {code}): {raw[:300]!r}')
+        for it in json.loads(raw).get('items') or []:
+            top = it['snippet']['topLevelComment']['snippet']
+            if (top.get('authorChannelId') or {}).get('value') == channel_id:
+                return True
+        return False
+
+    def post_comment(self, video_id, text):
+        """Top-level comment as the channel (needs the youtube.force-ssl scope). Returns the comment id.
+        The YouTube API cannot PIN a comment: the owner pins it in the app (3 dots > Pin)."""
+        body = {'snippet': {'videoId': video_id, 'topLevelComment': {'snippet': {'textOriginal': text}}}}
+        code, _, raw = _req('POST', f'{API}/commentThreads?part=snippet', json.dumps(body).encode(),
+                            self._auth({'Content-Type': 'application/json'}))
+        if code not in (200, 201):
+            raise YouTubeError(f'could not comment on {video_id} (HTTP {code}): {raw[:300]!r}')
+        return json.loads(raw)['id']
+
     # ---------------------------------------------------------------- upload
     def upload(self, path, title, description, tags, category_id='27', privacy='private',
                made_for_kids=False, ai_disclosure=True, publish_at=None, language='en'):
