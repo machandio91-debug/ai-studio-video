@@ -15,12 +15,12 @@
     "end": 4.97
    }
   ],
-  "dur": 5.82
+  "dur": 5.6
  },
  {
   "key": "koala",
   "title": "Koala",
-  "start": 5.819999999999999,
+  "start": 5.6000000000000005,
   "sents": [
    {
     "text": "Number four, the koala.",
@@ -33,12 +33,12 @@
     "end": 4.33
    }
   ],
-  "dur": 5.18
+  "dur": 4.96
  },
  {
   "key": "lion",
   "title": "Lion",
-  "start": 10.999999999999998,
+  "start": 10.559999999999999,
   "sents": [
    {
     "text": "Number three, the lion.",
@@ -51,12 +51,12 @@
     "end": 3.73
    }
   ],
-  "dur": 4.58
+  "dur": 4.36
  },
  {
   "key": "giraffe",
   "title": "Giraffe",
-  "start": 15.579999999999998,
+  "start": 14.92,
   "sents": [
    {
     "text": "Number two, the giraffe.",
@@ -69,12 +69,12 @@
     "end": 5.01
    }
   ],
-  "dur": 5.86
+  "dur": 5.64
  },
  {
   "key": "elephant",
   "title": "Elephant",
-  "start": 21.440000000000005,
+  "start": 20.560000000000002,
   "sents": [
    {
     "text": "Number one, the African elephant.",
@@ -92,6 +92,6 @@
     "end": 10.24
    }
   ],
-  "dur": 11.09
+  "dur": 10.87
  }
 ]
