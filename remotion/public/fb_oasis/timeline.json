@@ -1,0 +1,133 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How do desert farmers get three harvests from one piece of land?",
+    "start": 0.3,
+    "end": 4.46
+   },
+   {
+    "text": "They stack them, like floors in a house.",
+    "start": 4.81,
+    "end": 7.17
+   }
+  ],
+  "dur": 8.02
+ },
+ {
+  "key": "problem",
+  "title": "The problem",
+  "start": 8.02,
+  "sents": [
+   {
+    "text": "Out in the open, the sun burns young plants, and the hot wind dries the soil.",
+    "start": 0.3,
+    "end": 5.82
+   },
+   {
+    "text": "Most vegetables would struggle here.",
+    "start": 6.17,
+    "end": 8.37
+   }
+  ],
+  "dur": 9.22
+ },
+ {
+  "key": "top",
+  "title": "Top floor",
+  "start": 17.24,
+  "sents": [
+   {
+    "text": "So the top floor comes first.",
+    "start": 0.3,
+    "end": 2.46
+   },
+   {
+    "text": "Date palms, about ten meters high, take the full heat of the sun.",
+    "start": 2.81,
+    "end": 7.21
+   }
+  ],
+  "dur": 8.06
+ },
+ {
+  "key": "middle",
+  "title": "Middle floor",
+  "start": 25.3,
+  "sents": [
+   {
+    "text": "Under them grow smaller fruit trees, like pomegranate, apricot, and olive.",
+    "start": 0.3,
+    "end": 5.54
+   },
+   {
+    "text": "They live in the broken shade.",
+    "start": 5.89,
+    "end": 7.65
+   }
+  ],
+  "dur": 8.5
+ },
+ {
+  "key": "ground",
+  "title": "Ground floor",
+  "start": 33.800000000000004,
+  "sents": [
+   {
+    "text": "And on the ground, where it is coolest, come vegetables, grain, and food for the animals.",
+    "start": 0.3,
+    "end": 5.86
+   },
+   {
+    "text": "Water the ground, and all three floors can drink.",
+    "start": 6.21,
+    "end": 9.33
+   }
+  ],
+  "dur": 10.18
+ },
+ {
+  "key": "proof",
+  "title": "The proof",
+  "start": 43.98,
+  "sents": [
+   {
+    "text": "Does it really work?",
+    "start": 0.3,
+    "end": 1.78
+   },
+   {
+    "text": "In Tunisia, scientists put one weather station among palms alone, and one in a three-floor garden.",
+    "start": 2.13,
+    "end": 9.21
+   },
+   {
+    "text": "Over three years, the three-floor garden was cooler, more humid, and less windy.",
+    "start": 9.56,
+    "end": 14.88
+   }
+  ],
+  "dur": 15.73
+ },
+ {
+  "key": "twist",
+  "title": "The twist",
+  "start": 59.709999999999994,
+  "sents": [
+   {
+    "text": "But many newer plantations grow only palms, because dates sell well.",
+    "start": 0.3,
+    "end": 4.86
+   },
+   {
+    "text": "They kept the roof, and gave up the rooms below.",
+    "start": 5.21,
+    "end": 8.25
+   }
+  ],
+  "dur": 9.1
+ }
+]
