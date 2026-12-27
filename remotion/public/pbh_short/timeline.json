@@ -1,0 +1,125 @@
+[
+ {
+  "key": "hook",
+  "title": "100 TRILLION KG",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You just got hit by a hundred trillion kilos.",
+    "start": 0.05,
+    "end": 2.81
+   },
+   {
+    "text": "But nothing touched your skin.",
+    "start": 2.93,
+    "end": 4.61
+   },
+   {
+    "text": "It was a black hole, smaller than an atom.",
+    "start": 4.73,
+    "end": 7.33
+   }
+  ],
+  "dur": 7.65
+ },
+ {
+  "key": "light",
+  "title": "LIGHTER",
+  "start": 7.65,
+  "sents": [
+   {
+    "text": "A lighter one?",
+    "start": 0.043,
+    "end": 1.122
+   },
+   {
+    "text": "It passes right through you.",
+    "start": 1.226,
+    "end": 2.687
+   },
+   {
+    "text": "You'd never know.",
+    "start": 2.791,
+    "end": 3.8
+   }
+  ],
+  "dur": 4.078
+ },
+ {
+  "key": "shot",
+  "title": "= A BULLET",
+  "start": 11.728,
+  "sents": [
+   {
+    "text": "This one weighs as much as an asteroid.",
+    "start": 0.043,
+    "end": 2.304
+   },
+   {
+    "text": "Its gravity yanks your cells.",
+    "start": 2.409,
+    "end": 3.974
+   },
+   {
+    "text": "It hits like a rifle bullet.",
+    "start": 4.078,
+    "end": 5.678
+   }
+  ],
+  "dur": 5.957
+ },
+ {
+  "key": "brain",
+  "title": "50x HEAVIER",
+  "start": 17.685,
+  "sents": [
+   {
+    "text": "Fifty times heavier?",
+    "start": 0.043,
+    "end": 1.261
+   },
+   {
+    "text": "It can pull the cells in your brain apart.",
+    "start": 1.365,
+    "end": 3.383
+   }
+  ],
+  "dur": 3.661
+ },
+ {
+  "key": "rare",
+  "title": "RARE",
+  "start": 21.346,
+  "sents": [
+   {
+    "text": "Relax.",
+    "start": 0.043,
+    "end": 0.809
+   },
+   {
+    "text": "They're so rare, a physicist found it should never happen to anyone.",
+    "start": 0.913,
+    "end": 4.352
+   }
+  ],
+  "dur": 4.63
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 25.976,
+  "sents": [
+   {
+    "text": "Bullet or brain?",
+    "start": 0.043,
+    "end": 1.122
+   },
+   {
+    "text": "Which one scares you more?",
+    "start": 1.226,
+    "end": 2.617
+   }
+  ],
+  "dur": 2.896
+ }
+]
