@@ -162,6 +162,9 @@ def cmd_build(clip_dir, out):
     j = current_job()
     tmp = os.path.join(WORK, 'build'); os.makedirs(tmp, exist_ok=True)
     k = Kokoro(*kokoro_paths())
+    cta = (j.get('cta') or '').strip()   # spoken "Subscribe for ..." after the last line; without it only the button (docs/CTA.md)
+    if cta:
+        j = dict(j, lines=j['lines'][:-1] + [j['lines'][-1] + ' ' + cta])
     lines = []
     for i, t in enumerate(j['lines']):
         a, sr = k.create(t.replace('*', ''), voice=j.get('voice', 'am_michael'), speed=j.get('speed', 0.95), lang='en-us')
@@ -252,7 +255,7 @@ def cmd_build(clip_dir, out):
     mus = short_music(j, total, tmp) if fast else None
     if mus:   # v2: light music bed, ~18-20 dB under the voice, ducked further while the voice speaks
         inputs += ['-i', mus]; mi = na + n
-        save(os.path.join(WORK, 'job.json'), j)          # keeps music_credit for `ready`
+        save(os.path.join(WORK, 'job.json'), dict(current_job(), music_credit=j['music_credit']))   # for `ready`
         ai.append('[vo]asplit=2[vo1][key]')
         ai.append(f'[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,highpass=f=60,loudnorm=I=-16:TP=-2,'
                   f'volume=0.13,afade=t=in:d=0.3,afade=t=out:st={total - 1.0:.2f}:d=1.0[m0]')
@@ -306,6 +309,18 @@ def short_music(j, seconds, tmp):
     return None
 
 
+def cmd_cta(out):
+    """Subscribe button on the last seconds. A problem here must never cost the day's video."""
+    tmp = os.path.join(WORK, 'with_button.mp4')
+    try:
+        run([sys.executable, os.path.join(ROOT, 'studio_agent', 'cta.py'), out, tmp, '--kind', 'subscribe',
+             '--at', f'{max(0, dur(out) - 3.2):.2f}', '--y', '0.665'])   # just under the captions
+        os.replace(tmp, out)
+        print('Subscribe button added')
+    except (subprocess.CalledProcessError, OSError) as e:
+        print(f'::warning::Subscribe button not added: {e}')
+
+
 # ------------------------------------------------------------------ ready / done
 def publish_time(date):
     """8 PM PKT that day; if the run finished later than that, 30 minutes from now (YouTube needs a future time)."""
@@ -326,7 +341,7 @@ def cmd_ready(video, date, clip_dir=None):
     save(os.path.join(folder, 'info.json'), {
         'channel': 'desertcropsworld', 'title': j['title'],
         'description': j['description'] + ('\n\nMusic:\n' + j['music_credit'] if j.get('music_credit') else ''),
-        'tags': j['tags'], 'ai_disclosure': True,
+        'tags': j['tags'], 'ai_disclosure': True, 'cta': j.get('cta') or 'button only',
         'publish_at': publish_time(date)})          # 8 PM Pakistan time; stays private until then
     print(f'ready/desert-{j["id"]}')
 
@@ -354,5 +369,5 @@ def cmd_done(date='', video_url=''):
 if __name__ == '__main__':
     a = sys.argv[1:]
     {'next': lambda: cmd_next(), 'kernel': lambda: cmd_kernel(a[1], a[2], *(a[3:4])), 'dummy-clips': lambda: cmd_dummy(a[1]),
-     'build': lambda: cmd_build(a[1], a[2]), 'ready': lambda: cmd_ready(a[1], a[2], *(a[3:4])), 'cover': lambda: cmd_cover(a[1], a[2]),
+     'build': lambda: (cmd_build(a[1], a[2]), cmd_cta(a[2])), 'ready': lambda: cmd_ready(a[1], a[2], *(a[3:4])), 'cover': lambda: cmd_cover(a[1], a[2]),
      'done': lambda: cmd_done(*(a[1:3])), 'check': lambda: cmd_check(a[1])}[a[0]]()

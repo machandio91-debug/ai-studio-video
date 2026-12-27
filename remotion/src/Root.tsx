@@ -41,6 +41,7 @@ import { Winds } from './videos/fb/Winds';
 import { Journeys } from './videos/fb/Journeys';
 import { Hornbill } from './videos/fb/Hornbill';
 import { AuroraPost, AuroraStory, HornbillPost, HornbillStory, FogPost, FogStory } from './videos/fb/SocialStills';
+import { CtaOverlay } from './components/CtaButton';
 import { Coldest } from './videos/fb/Coldest';
 import { SleepLeast } from './videos/fb/SleepLeast';
 import { OasisFloors } from './videos/fb/OasisFloors';
@@ -162,6 +163,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_winds', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbJourneys" component={Journeys} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_journeys', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="CtaOverlay" component={CtaOverlay} width={1080} height={300} fps={30} durationInFrames={66} defaultProps={{ kind: 'subscribe' as const }} />
     <Composition id="FbColdest" component={Coldest} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_coldest', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="FbColdPost" component={ColdPost} width={1080} height={1350} />

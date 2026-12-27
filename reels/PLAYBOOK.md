@@ -47,6 +47,8 @@ Numbers: vidIQ, 21 Dec 2026 (earnings = vidIQ estimate, not the channel's real r
 - Voice style: `calm` (teaching) with a `hook` first line.
 
 ## Every Reel, every Page
+- **Follow line + button (owner, 27 Dec 2026):** last SCENES entry `('cta', 'Follow', "Follow for ...")`, new words each time, `"cta"` in info.json (`docs/CTA.md`).
+  It may add up to 3 s to the length ranges above.
 - Check `reels/LOG.md` so the topic is new for that Page; log the row with "ref: <channel> formula <type>".
 - **Look (owner, 25 Dec 2026):** see "Real film look" below for Pages 2 and 3. Page 1 (space) stays animated and can use a style from the
   `film-styles` skill (Lemo-Opuscar, 99 looks); not one used on that Page in the last 7 days; log `look: lemo <slug>`.

@@ -24,6 +24,7 @@ neck, sleep, hydration and energy, beginner workout form mistakes.
 | 3-14 s | Why: 1-2 simple facts with a number from a trusted source | white |
 | 14-22 s | Fix: one habit, concrete and safe ("Walk 20-30 minutes after dinner.") | green |
 | last 1 s | Loop line back into the hook, or a comment question | white |
+| last ~3 s | Subscribe button, one short spoken line if it fits (`docs/CTA.md`) | red button |
 
 ## Voice
 Its own narrator: Kokoro `af_bella` (channels.json `voice`; get it with `narrator.speak('neonpulse2d', lines)`).
