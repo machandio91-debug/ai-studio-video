@@ -36,9 +36,18 @@ No new Reel, post or story for Desert Crops World. 28 public Reels had 71 views 
 The Page is not deleted, and its last scheduled Reel and post (27 Dec) stay. Start again only when the owner asks.
 The YouTube channel Desert Crops World is shut down too (its chat, 27 Dec; workflow "Desert Daily Short" is disabled): no checks, and send its chat no messages.
 
-## Page 4: Neon Pulse 2D (owner, 27 Dec 2026), not connected yet
-New Page for the @NeonPulse2D videos: our own Short, with the Follow button instead of Subscribe, narrator `af_bella` (not the clone), same health safety rules.
-Nothing goes out before the secrets `FB_PAGE_ID_4` / `FB_PAGE_TOKEN_4` pass `action=check`.
+## Page 4: Neon Pulse 2D: CONNECTED (27 Dec 2026, `action=check` OK)
+Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story. First one: `ready/fb_neon_textneck`.
+- **Content:** our own @NeonPulse2D Short from YouTube, one day after it went public there (11 PM PKT the evening before), newest not yet in `reels/LOG.md`.
+  Its chat makes the Short; never change its videos, files, branch or tasks. Take the files from `origin/main`, else from its branch (`ccr-53685db4-hllimb`), read-only.
+  No new Short to use = no Reel for Page 4 that day; say so. Older ones not yet used (crunches, steps7000) may fill such a day.
+- **Build:** `pipelines/neon_short/<topic>_fb/script.py` loads the Short's script (see `textneck_fb`) and adds the last scene `('cta', 'white', ["Follow for ..."])`.
+  If the Short already ends with a spoken Subscribe line or a Subscribe button, leave those out here: Facebook gets Follow only.
+  `python pipelines/neon_short/tts.py <topic>_fb` from the repo root (voice `af_bella`, NOT the clone), then `withFollow(<Short>)` from
+  `remotion/src/videos/fb/NeonFollow.tsx` in Root.tsx. LOOK at the last 3 seconds: button clear of the drawing and captions (`top` moves it).
+- **Text:** the Short's description and sources with `ready/fb_neon_<topic>/`, "Original animation by Neon Pulse 2D, computer-generated narration.",
+  "General information, not medical advice. Talk to a doctor before big changes.", max 3 hashtags, `"facebook_page": "4"`, `"ai_disclosure": true`. Health rules: `channel-plan/neonpulse2d/PLAYBOOK.md`.
+- **Post + story:** black + neon, building blocks in `remotion/src/videos/fb/NeonSocial.tsx`; vary the layout; never ask for symptoms, weight or medical details.
 
 ## Page 3 (old notes): Desert Crops World  ←  "ancient desert-farming genius" Shorts cluster
 - No big monetized channel does animated desert farming. The big monetized farming channels (Pro Horizon Farming 1.36M subs,
