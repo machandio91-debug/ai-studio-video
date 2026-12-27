@@ -4,3 +4,6 @@
 | 2026-12-26 | 1 | fb_aurora | How high are the northern lights: height ladder (122114718639566603) | What makes the sky glow green? (1514737797273816) |
 | 2026-12-26 | 2 | fb_hornbill | Most female hornbills nest sealed inside a tree (122116406085558392) | Why do hornbills nest sealed in a tree? (1164527686435574) |
 | 2026-12-26 | 3 | fb_fognets | A spider web shows how to water a desert (122121903759543078) | How do you grow lettuce where it almost never rains? (29353799740957552) |
+| 2026-12-27 | 1 | fb_coldest | The coldest places we know: ladder from a freezer to a German lab (122115001989566603) | What is the coldest place we know? (1453201570355139) |
+| 2026-12-27 | 2 | fb_sleep | Who sleeps the least: hours for koala, lion, giraffe, elephant (122116657473558392) | Lions can sleep 20 hours a day. Who sleeps only 2? (4244394515695646) |
+| 2026-12-27 | 3 | fb_oasis | One desert garden, three floors, drawn (122122128939543078) | How do you get 3 harvests from 1 piece of desert? (1715963533364070) |
