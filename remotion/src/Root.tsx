@@ -30,6 +30,7 @@ import { ShrinkShort, ShrinkShortProps, ShrinkShortCover } from './videos/Shrink
 import { NightSky } from './videos/fb/NightSky';
 import { Octopus } from './videos/fb/Octopus';
 import { DatePalm } from './videos/fb/DatePalm';
+import { CtaOverlay } from './components/CtaButton';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
@@ -128,6 +129,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_night_sky', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbOctopus" component={Octopus} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_octopus', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="CtaOverlay" component={CtaOverlay} width={1080} height={300} fps={30} durationInFrames={66} defaultProps={{ kind: 'subscribe' as const }} />
     <Composition id="FbDatePalm" component={DatePalm} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_date_palm', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="MoonBornShort" component={MoonBornShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
