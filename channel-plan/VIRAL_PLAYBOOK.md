@@ -74,6 +74,10 @@ Shorts:
 - What If the Sun Vanished? Your First 8 Minutes (YOU + second ladder; light takes ~8 min 20 s to arrive, gravity change too) — weekly test 20 Dec winner type ✅ (Short #22, 22 Dec)
 - What If You Sank Into Titan's Methane Sea? (YOU + depth ladder; Kraken/Ligeia Mare, about −180 C, liquid methane) — weekly test 20 Dec winner type
 - What If You Jumped Off the Tallest Cliff in the Solar System? (YOU + time ladder; Verona Rupes on Miranda, ~20 km, check fall time) — weekly test 20 Dec winner type
+- How Long Can You Hold Your Breath? (YOUR body limit + seconds ladder: urge to breathe ~30–60 s, blackout risk, record with pure oxygen ~24 min, check Guinness) — weekly test 27 Dec winner type
+- How Cold Can Your Body Get Before It Stops? (YOUR body + temperature ladder: 35 C shivering, 32 C confusion, 28 C heart rhythm, survivor record ~13.7 C, check sources) — weekly test 27 Dec winner type
+- How Hot Can Air Get Before It Kills You? (YOUR body + heat ladder: sweat, wet-bulb 35 C limit, dry sauna ~90–110 C for minutes, check sources) — weekly test 27 Dec winner type
+- ⬇ Demoted (27 Dec test): place-first Shorts where the title names a place, not what happens to YOUR body ("You Fall Off a Cliff for 12 Minutes" 29, "5 Steps to the Edge of a Flat Earth" 74 vs G-force 452 in 57 h). Lead with the body limit, the place comes second.
 - ⬇ Demoted (20 Dec test): object-only Shorts with no "you" ("What If a Black Hole Came for Earth?", "Earth Shrank 1%") — 112–144 views vs 503–1,131 for YOU-body ones. Put "you" and the body in the title.
 - ⬇ Demoted (13 Dec test): news / current-event / biology Shorts (dengue, meteor-shower news) — use only if they fit "planet + one weird number".
 

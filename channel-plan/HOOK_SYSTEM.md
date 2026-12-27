@@ -62,6 +62,15 @@ Banned in the first 15 s: "Today", "In this video", "Let's", "Have you ever wond
   one giant striped cloud. And a minute ago, you weighed seventy. (flip) This isn't Earth anymore. (premise) Every planet in
   the solar system just landed on top of it, one by one. Rewind to the first one." + 3 promises.
 
+## Study 27 Dec: Kurzgesagt (10.3M) + ASTRO ALEXANDRA (fastest-growing similar space channel) – vidIQ weekly hook watch
+Mechanism only – never their words, characters, art or music.
+- **Villain-name reveal (Kurzgesagt "The Most Terrifying Virus on Earth", 15 Dec, 10.3M):** opens on a scary nickname + damage numbers
+  in short present-tense lines, and only names the familiar thing ~55 s in. For our Shorts: say what it DOES to your body first, name it at
+  the twist ("…it was a black hole, smaller than an atom" in Short #28 already works this way).
+- **"It just happened" + myth question (ASTRO ALEXANDRA, 797K subs, +4.8% views in 30 days):** her biggest Shorts are fresh real events
+  (new mini moon 1.75M) and a myth asked as a question ("Did NASA lose the technology…?" 1.4M; moon-landing debunk 27.8M). For us: when a
+  real 2026 space event fits "what would it do to YOU", open on "This happened last week." (hedged, sourced).
+
 ## Study 20 Dec: Kurzgesagt (25.8M) + Beyond the Observable Universe (2.1M, fastest-growing space Shorts) – vidIQ
 Owner (20 Dec): "Is channel ke hook, music isi tarah ke hon… isi niche ke aur channels bhi check karte raho, hook par zor do."
 Studied (genre/mechanism only – never their words, characters, art or music): Kurzgesagt "Something Is Very Wrong Inside

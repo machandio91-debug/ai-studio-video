@@ -914,6 +914,25 @@ Public numbers (vidIQ, 10 Dec raat):
 - Built in Remotion (`remotion/src/videos/MoonFall.tsx`), audio/script in `pipelines/moonfall_long/` (mix.sh, CRF 27). Render ~1.5 h (chalk feTurbulence filter is slow — next time pre-render the texture as an image).
 - Formula: escalation "…and Couldn't Stop?" with a distance ruler (384,400 → 200,000 → 100,000 → 42,164 → 25,000 → 21,000 → 18,000 km). Cold open = flash-forward (Moon cracking, rising in the west); open loop "how long would a broken Moon last?"; Version 1 (rings last billions of years, Hyodo et al. 2024 Nature Geoscience) vs Version 2 (ring rain, Saturn ~300 million years, NASA/Cassini/Keck 2018); A/B "Moon 9× wider or a ring across the sky?".
 
+## 📊 Weekly test 27 Dec 2026 (vidIQ public numbers + our daily API stats, read 27 Dec 06:20 UTC)
+| Video | Type | Formula | Views / likes / comments |
+|---|---|---|---|
+| You Fell 12,742 km Through Earth (20 Dec) | Short 54 s | YOU journey + distance/time ladder | **1,026** / 5 / 0 (3.3x usual) |
+| Born on the Moon: Your First 18 Years (21 Dec) | Short 55 s | YOU + body, year ladder | **700** / 4 / 2 (2.7x) |
+| How Many G Can Your Body Survive? (24 Dec) | Short 37 s | YOUR body limit + number ladder + record holder | **452** / 6 / 0 in ~57 h (3.9x, best pace 7.9/h) |
+| You Have 15 Seconds in Space Without a Suit (23 Dec) | Short 38 s | YOU + seconds ladder | 152 / 1 / 0 (0.9x) |
+| How High Can You Climb Without Oxygen? (25 Dec) | Short 34 s | YOUR body limit + height ladder | 86 / 0 / 0 (~44 h) |
+| 5 Steps to the Edge of a Flat Earth (20 Dec) | Short 52 s | place-first steps, teaser of a Long | 74 / 1 / 2 (0.2x) |
+| What 6 Months in Space Does to Your Body (26 Dec) | Short 35 s | YOUR body over time | 58 / 0 / 0 (~20 h, 2.8x pace so far) |
+| You Fall Off a Cliff for 12 Minutes (22 Dec) | Short 53 s | place-first (Miranda cliff), time ladder | 29 / 0 / 0 (0.1x) |
+| The Sky You'd See From 9 Other Worlds (22 Dec) | Long 10:58 | place-by-place tour (Kokoro voice) | 1 / 0 / 0 |
+(Your Speed Doubles Every Second, QloxvEncfgw, 23 Dec: not readable by vidIQ and not in our stats list – private or removed. The Sound That Can Burst Your Eardrums publishes today 3 PM; Short #28 tomorrow. No Studio screenshot came from the owner this week.)
+
+**Nateeja:** jeetne wala formula = **"YOUR body + uski had (limit) + number ki seedhi"** (G-force 452 sab se tez raftaar, Fell Through Earth 1,026, Born on Moon 700). Haarne wala = **jagah pehle, jism baad me** (Miranda cliff 29, Flat Earth edge 74): title me jagah ka naam hai, "aap ke jism ko kya hoga" nahi. Long ab bhi ~0 (1 view in 4 days): longs sirf hafte me 1, Stargaze POV setup, aur Short se unka koi link nahi chal raha.
+**Agle hafte:** 3 naye body-limit topics bank me (How long can you hold your breath, How cold can your body get, How hot can air get before it kills you). Place-first Shorts demote. Shorts 25–35 s rakho (BOU 15–26 s).
+**Hook watch:** Kurzgesagt "The Most Terrifying Virus on Earth" (15 Dec, 10.3M) = villain ka darawna naam + nuksan ke number pehle, asli naam 0:55 par reveal. ASTRO ALEXANDRA (similar_channels sort viewsGrowth30d, 797K subs, +4.8% views in 30 days) = sab se bade hits "abhi hua" khabar (new mini moon 1.75M) aur myth sawal ("Did NASA lose the technology to go to the moon?" 1.4M). Lessons in HOOK_SYSTEM.md "Study 27 Dec".
+**Owner se chahiye:** Studio → Analytics → Content → Shorts "Viewed vs swiped away" (G-force aur Cliff ka farq), aur long videos ka impressions CTR + average view duration screenshot.
+
 ## 📊 Weekly test 20 Dec 2026 (vidIQ public numbers, read 20 Dec 06:20 UTC)
 | Video | Type | Formula | Views / likes / comments |
 |---|---|---|---|
