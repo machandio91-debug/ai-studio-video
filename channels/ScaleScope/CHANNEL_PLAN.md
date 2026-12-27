@@ -359,6 +359,11 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 5. Guess A/B/C sirf AAKHIR mein (comments ke liye), shuru mein nahi. Aakhir mein chhota CTA: "Follow for more size comparisons".
 6. QA: frame 0, 0.5, 1.0 stills dekho: kya bina awaaz ke 1 s mein samajh aata hai ke kya compare ho raha hai? Nahi to fix.
 7. Har video ke 48 h baad stayed-to-watch dekho (owner Studio se ya Channel Stats); 50%+ target.
+8. **SUBSCRIBE BUTTON (27 Dec, FB chat ne owner ki taraf se bataya; main par docs/CTA.md, PR 53): agli NAYI video se, har video ke aakhri ~3 s mein.**
+   Hamari videos mein voice nahi, is liye hamesha **button only**: `python studio_agent/cta.py final.mp4 video.mp4 --kind subscribe` (`--y` / `--at` se jagah),
+   info.json mein `"cta": "button only"` (is ke baghair main ka preflight NOT READY). Hook mein kabhi nahi. Aakhri 2 s ka still dekho: button sawal, "COMMENT",
+   numbers ya labels ko na dhake, is liye end card mein us ki jagah khaali chhoro (y ~1150–1400) aur "FOLLOW FOR MORE" text hata do (button wahi kaam karta hai).
+   Loop frame (aakhri 0.25 s) par button na ho. Uploaded / scheduled videos ko dobara mat banao.
 
 ## 3. Schedule
 
