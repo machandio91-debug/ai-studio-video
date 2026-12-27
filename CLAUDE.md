@@ -39,6 +39,9 @@ style, short and clear, with exact steps (they mostly use a phone).
   then ChatterboxVC (MIT) converts it into the owner's voice. Still the owner's cloned voice, not plain Kokoro. `NARRATOR_ACCENT=own` = old direct clone.
   Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
   by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
+- **Subscribe / Follow at the end (owner, 27 Dec 2026):** every new YouTube video (all channels, Short and long) shows our Subscribe button at the end,
+  every Facebook Reel a Follow button, and the narrator says ONE short line in our own style when it fits (new words every video, tied to its topic).
+  Follow `docs/CTA.md`; `info.json` needs `"cta": "<spoken line>"` or `"button only"` (preflight checks it).
 - **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
   1. Topic: check the channel's last 14 days (`research/stats/<channel>.md`) so it is new for this channel; check it fits the channel's niche.
   2. Script: written for this one video, facts checked, sources listed; no copy-paste lines from earlier videos.

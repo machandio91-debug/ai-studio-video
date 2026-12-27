@@ -1,5 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { CtaButton } from '../../components/CtaButton';
 import { Captions } from '../../components/Captions';
 import { Timeline, toWords } from '../../timeline';
 
@@ -35,13 +36,17 @@ export const Title: React.FC<{ text: string; t: number; at?: number; color?: str
 };
 
 export const Reel: React.FC<ReelProps & {
-  scenes: Record<string, React.FC<SceneProps>>; accent: string; hot: RegExp; page: string; bg: string; musicVolume?: number;
-}> = ({ folder, timeline, scenes, accent, hot, page, bg, musicVolume = 0.14 }) => {
+  scenes: Record<string, React.FC<SceneProps>>; accent: string; hot: RegExp; page: string; bg: string; musicVolume?: number; ctaTop?: number;
+}> = ({ folder, timeline, scenes, accent, hot, page, bg, musicVolume = 0.14, ctaTop = 1150 }) => {
   const { fps } = useVideoConfig();
   const words = toWords(timeline);
+  // Last scene ('cta', 'Follow', "Follow for ...") in script.py = the spoken Follow line: the picture of the scene before it
+  // keeps running under it and the Follow button pops in (docs/CTA.md).
+  const cta = timeline.length > 1 && timeline[timeline.length - 1].key === 'cta' ? timeline[timeline.length - 1] : null;
+  const shown = cta ? timeline.slice(0, -1).map((sc, i, a) => (i === a.length - 1 ? { ...sc, dur: sc.dur + cta.dur } : sc)) : timeline;
   return (
     <AbsoluteFill style={{ background: bg }}>
-      {timeline.map((sc) => {
+      {shown.map((sc) => {
         const Comp = scenes[sc.key];
         const s = (i: number) => (sc.sents[i] ? sc.sents[i].start : sc.dur);
         return (
@@ -57,6 +62,7 @@ export const Reel: React.FC<ReelProps & {
       <Audio src={staticFile(`${folder}/narration.mp3`)} />
       <Audio src={staticFile(`${folder}/music.mp3`)} volume={musicVolume} />
       <Captions words={words} hot={hot} accent={accent} bottom={330} size={76} />
+      {cta ? <CtaButton kind="follow" at={cta.start + 0.15} top={ctaTop} /> : null}
     </AbsoluteFill>
   );
 };
