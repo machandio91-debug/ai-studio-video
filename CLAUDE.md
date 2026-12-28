@@ -64,6 +64,16 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 - **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
   "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
 
+## No look-alike videos (owner, 28 Dec 2026): every YouTube channel, every chat
+YouTube judges the whole channel; one template repeated can cost the monetization. Checked by `studio_agent/variety.py` (upload stops, preflight says NOT READY).
+- **Before planning:** `python studio_agent/variety.py <channel>` + the newest `research/risk/*.md`. Pick a story, look and length the last videos did not use.
+- **`info.json` needs** `"variety": {"structure", "ending", "look"}`: write what the video really does. Not twice in a row the same structure,
+  "A or B?" ending at most 1 of 3, a new look each time, not the same length again and again, no cover on the same template. Never fill in a false value to pass.
+- **@ScaleScopeShort:** the old news-bar cover and layout (`ss_news.news_wrap`) is retired. One growing picture per video, new setting each time. Money sums at most
+  1 a week (owner, 25 Dec); the channel is size and speed comparisons: animals, space, sea, nature. 3 to 4 good videos a week: no good idea today = no video today.
+- **@explainerwithmr:** the numbered ladder is one format of many; mix one question, story, before / after. **@NeonPulse2D:** not always red myth → study → green fix; never a doctor-like character.
+- **Make videos private / change an About text:** `studio_agent/channel_care.py` with a JSON file, workflow "YouTube - stop or re-time" → `care_file` (dry run first). `care_file=list` shows every upload.
+
 ## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
@@ -96,6 +106,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
 | `.claude/skills/film-styles/` | **99 film looks made in code** (Lemo-Opuscar library, added 25 Dec 2026 on the owner's ask). `scripts/setup.sh` downloads it to `~/lemo-opuscar`; use a style's look, never commit their guides here (CC BY-NC, public repo). For FB Reels and new projects; the YouTube channels keep their locked house styles unless the owner asks |
+| `.claude/skills/viral-research/` | **Winner study + risk check** (owner, 28 Dec 2026): how a viral video is built (beats, title formula, thumbnail pattern) on our own vidIQ plan, max 25 credits a study, only when needed. `scripts/risk_check.py <channel>` = free repetition check. **Before planning a new YouTube video read the newest `research/risk/*.md`** and apply its fixes for that channel |
 | `.claude/skills/studio-tools/` | **Extra tools, set up and tested** (owner, 25 Dec 2026): Manim, Blender (`bpy`), Librosa beat sync, PixelFX, Rapier physics in Remotion (`bakedPhysics.tsx`), Video Shotcraft, Earshot (sound effects from words), Soundbox / Mirli (AI sounds + music, slow without GPU); Blender MCP on the laptop only. Optional, for a scene that needs it; house styles, voices and schedules stay. `scripts/setup.sh <tool>` installs to `~/studio-tools` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 | `channel-plan/HOOK_SYSTEM.md` + `channel-plan/tools/hook_check.py` | LOCKED hook rules for every @explainerwithmr video (5 templates, 10-point score, checker run before TTS) |
