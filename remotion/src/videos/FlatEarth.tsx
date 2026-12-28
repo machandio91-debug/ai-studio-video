@@ -392,3 +392,16 @@ export const FlatThumbArt: React.FC = () => <AbsoluteFill><svg width={W} height=
   <Disc cx={1240} cy={470} R={660} k={0.34} th={110} t={0} />
   <You x={1650} y={330} s={0.9} rot={20} t={0} />
   <Diver x={560} y={860} s={0.8} t={0} wow={1} tilt={-12} /></svg></AbsoluteFill>;
+
+// Thumbnail v2 (28 Dec, CTR fix): round globe → arrow → big cracking flat disc with YOU on the rim. One clear idea.
+export const FlatThumbArt2: React.FC = () => <AbsoluteFill><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs />
+  <Space t={0.5} />
+  <circle cx={1240} cy={620} r={760} fill="url(#glowG)" opacity={0.4} />
+  <Disc cx={1240} cy={640} R={600} k={0.36} th={110} t={0} crack={0.55} />
+  <You x={1720} y={520} s={1.1} rot={16} t={0} />
+  <g transform="translate(330,800)">
+    <Disc cx={0} cy={0} R={210} k={0.38} th={40} t={0} ball={1} />
+  </g>
+  <path d="M560,800 Q620,740 700,740" stroke="#ffd21f" strokeWidth={26} fill="none" strokeLinecap="round" />
+  <path d="M672,700 L730,742 L676,790" stroke="#ffd21f" strokeWidth={26} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+</svg></AbsoluteFill>;

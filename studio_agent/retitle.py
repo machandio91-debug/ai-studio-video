@@ -3,6 +3,7 @@
 Fixes come from a JSON file (one entry per video), so every change is written down in the repo first:
   [{"channel": "scalescope", "id": "vK17xBMeAPs", "title": "How Long to Count $1 Trillion at $1 a Second?"},
    {"channel": "explainerwithmr", "id": "n4sndQm9iqE", "title": "strip"}]      # "strip" = only remove emoji / #hashtags
+  optional "thumbnail": "path/in/repo.jpg" also sets a new cover (same video, same token)
 
   python studio_agent/retitle.py research/title_fixes.json [--dry-run]
 
@@ -50,6 +51,15 @@ def main(argv):
         probs = content_rules.title_problems(title)
         if probs:
             print(f"SKIP {fx['id']}: new title has problems {probs}: {title!r}"); failed += 1; continue
+        thumb = fx.get('thumbnail')  # optional: repo path of a new .jpg cover for this video
+        if thumb and not os.path.isfile(thumb):
+            print(f"SKIP {fx['id']}: thumbnail file not found: {thumb}"); failed += 1; continue
+        if thumb:
+            print(f"{'would set' if dry else 'set'} thumbnail {fx['id']}: {thumb}")
+            if not dry and not yt.set_thumbnail(fx['id'], thumb):
+                failed += 1
+            elif not dry:
+                print(f"   thumbnail: SET")
         if title == old:
             print(f"ok   {fx['id']} ({state}) already fine: {old}"); continue
         print(f"{'would change' if dry else 'change'} {fx['id']} ({state})\n   old: {old}\n   new: {title}")

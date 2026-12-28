@@ -21,7 +21,7 @@ import { LoudShort, LoudShortProps, LoudShortCover } from './videos/LoudShort';
 import { PbhShort, PbhShortProps, PbhShortCover } from './videos/PbhShort';
 import { HeatShort, HeatShortProps, HeatShortCover } from './videos/HeatShort';
 import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
-import { FlatEarth, FlatEarthProps, FlatThumbArt } from './videos/FlatEarth';
+import { FlatEarth, FlatEarthProps, FlatThumbArt, FlatThumbArt2 } from './videos/FlatEarth';
 import { Merge, MergeProps, MergeThumbArt } from './videos/Merge';
 import { Skies, SkiesProps, SkiesThumbArt } from './videos/Skies';
 import { Air, AirProps, AirThumbArt } from './videos/Air';
@@ -109,6 +109,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FlatEarth" component={FlatEarth} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'flat_long', timeline: [] } as FlatEarthProps} calculateMetadata={fromTimeline} />
     <Still id="FlatThumbArt" component={FlatThumbArt} width={1920} height={1080} />
+    <Still id="FlatThumbArt2" component={FlatThumbArt2} width={1920} height={1080} />
     <Composition id="Merge" component={Merge} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'merge_long', timeline: [] } as MergeProps} calculateMetadata={fromTimeline} />
     <Still id="MergeThumbArt" component={MergeThumbArt} width={1920} height={1080} />
