@@ -33,7 +33,7 @@ def main(path, dry):
             note = 'NOT from November'
         elif r.get('keep'):
             t = have[r['page']].get(r['keep'])
-            if not t or r['keep'] in gone or t.get('description') != x.get('description') or abs(float(t['length']) - float(x['length'])) > .1:
+            if not t or r['keep'] in gone or (t.get('description') or '').split() != (x.get('description') or '').split() or abs(float(t['length']) - float(x['length'])) > .1:
                 note = 'TWIN does not match'
             if t:
                 print('TWIN', json.dumps([[v['id'], v['length'], v.get('description')] for v in (x, t)], ensure_ascii=False))
