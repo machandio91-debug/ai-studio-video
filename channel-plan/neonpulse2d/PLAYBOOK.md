@@ -71,3 +71,7 @@ after 13 h (123 views, 39 engaged). 96% of views come from the Shorts feed, 80% 
   and hardest at ~11-14 s, right after the payoff "Sixty pounds" ("That's load, not proven damage. But the fix is easy."). About 25% reach the end.
   So: no plain fact line at 3-5 s (escalate at once), keep the biggest reveal for ~10-12 s, go from it straight into the fix with no bridge line, and try 15-18 s in total.
   A needed caution goes inside the reveal line ("a computer model says...") or in the description, never dropped.
+
+**Not one template (owner, 28 Dec 2026, `research/risk/2026-12-28.md`):** this goes above the fixed 3-beat order. Run `python studio_agent/variety.py neonpulse2d`
+before the script and fill `"variety"` in info.json truthfully. The five Shorts of 24-28 Dec were all "myth fix", so start with a "viewer test", "fix first",
+"one question" or "before after". Never a doctor-like character or voice claim. Black + neon line art, voice, sources and safety rules stay.
