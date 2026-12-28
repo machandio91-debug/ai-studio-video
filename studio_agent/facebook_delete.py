@@ -35,6 +35,10 @@ def main(path, dry):
             t = have[r['page']].get(r['keep'])
             if not t or r['keep'] in gone or t.get('description') != x.get('description') or abs(float(t['length']) - float(x['length'])) > .1:
                 note = 'TWIN does not match'
+            if t:
+                print('TWIN', json.dumps([[v['id'], v['length'], v.get('description')] for v in (x, t)], ensure_ascii=False))
+                with urllib.request.urlopen(t['source'], timeout=60) as u, open(f"fb_backup/twin_{t['id']}.mp4", 'wb') as o:
+                    o.write(u.read())
         if note == 'ok':
             f = f"fb_backup/page{r['page']}_{r['id']}.mp4"
             with urllib.request.urlopen(x['source'], timeout=60) as u, open(f, 'wb') as o:
