@@ -37,7 +37,7 @@ for key, p in sorted(fb.pages_from_env().items()):
     new = [r for r in rs if '2026-12-01' < r['created_time'] < '2026-12-25']
     old = [r for r in rs if r['created_time'] < '2026-12-01']
     now = [r for r in rs if r['created_time'] >= '2026-12-25']
-    print('   page', {k: v for k, v in get(p, p['id'], 'is_published,verification_status,has_transitioned_to_new_page_experience,error').items() if k != 'id'})
+    print('   page', {k: v for k, v in get(p, p['id'], 'is_published,verification_status').items() if k != 'id'})
     for tag, group in (('newest', now[:2]), ('app upload', new[:2]), ('older', old[:1])):
         for r in group:
             print('  ', tag, r['created_time'][:10], r['id'], 'views', r.get('views'), '| no login:', stranger(r['id'], p['id']))

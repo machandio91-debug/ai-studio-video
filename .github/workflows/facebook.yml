@@ -100,7 +100,7 @@ jobs:
           FB_PAGE_TOKEN_4: ${{ secrets.FB_PAGE_TOKEN_4 }}
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
-          python studio_agent/facebook_look.py 1,2,3 2026-12-26
+          python studio_agent/facebook_look.py 2 2026-12-01 & python studio_agent/facebook_look.py 3 2026-12-01 > p3.txt; wait; cat p3.txt
       - name: Why no views
         if: inputs.action == 'diag'
         env:
