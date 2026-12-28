@@ -18,6 +18,7 @@
 > 3. `ss_news` ka news-bar cover/layout (upar bar, neeche patti) RETIRED: har video ka naya cover, background, camera, text ki jagah. Ek barhti hui tasveer behtar.
 > 4. Money hafte mein max 1. "How long/much/far" title kam. Length har dafa 24–26 s nahi: idea jitni maange (18–25 s hook rule 2m ke andar).
 > 5. Hafte mein 3–4 achhi videos; achha naya idea na ho to us din video nahi, owner ko batao.
+> 6. Optional structure (28 Dec, PR 61, `.claude/skills/viral-research/references/proof-structure.md`): "same test, bigger" = ek hi tasveer, ek cheez barhti hui, counter, aur sab se aakhir mein sachcha sourced surprise (variety: "one growing picture"). Sirf jab topic par fit ho; hamare liye untested, natija log karo.
 > **Private kar di gayi (dobara public NA karo, delete na karo):** Backpack zOYaDDKDlCA, Football GSm_g9katpE, Reach NE14rT_pS3g, Spend bdoq_VsbBnQ, Wage HaYoKeWl0mA, Weigh anAPByZkzlk, Grow mEFCNKpXjHg. Is liye 30 Dec aur 2 Jan bhi khaali hain. 31 Dec phone test ka hai.
 
 ## 1. Niche
