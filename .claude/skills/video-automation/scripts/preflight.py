@@ -77,6 +77,9 @@ def check(folder):
                            capture_output=True, text=True, cwd=ROOT)
         if r.returncode != 0:
             problems.append('upload_ready.py --dry-run failed:\n' + (r.stdout + r.stderr).strip()[-800:])
+        if dur:
+            import variety
+            problems += variety.length_problems(dur, variety.recent_lengths(ch)) if dur < 180 else []
         if ch in CLONE_CHANNELS and (not info.get('ai_disclosure') or AI_LINE not in desc):
             problems.append('cloned voice: need "ai_disclosure": true and the line "Narration: ' + AI_LINE + '."')
         if dur and info.get('format', 'short' if dur < 60 else 'long') == 'short' and dur > 45:

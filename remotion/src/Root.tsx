@@ -52,6 +52,7 @@ import { AshVines } from './videos/fb/AshVines';
 import { Runoff } from './videos/fb/Runoff';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { FatBreath, FatBreathCover } from './videos/neon/FatBreath';
+import { SecondHeart, SecondHeartCover } from './videos/neon/SecondHeart';
 import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { withFollow } from './videos/fb/NeonFollow';
 import { Mercury } from './videos/fb/Mercury';
@@ -221,6 +222,9 @@ export const RemotionRoot: React.FC = () => (
     <Still id="FbNeonFatStory" component={NeonFatStory} width={1080} height={1920} />
     <Still id="FbNeonNeckPost" component={NeonNeckPost} width={1080} height={1350} />
     <Still id="FbNeonNeckStory" component={NeonNeckStory} width={1080} height={1920} />
+    <Composition id="NeonSecondHeart" component={SecondHeart} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'neon_secondheart', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="NeonSecondHeartCover" component={SecondHeartCover} width={1080} height={1920} />
     <Composition id="NeonTextNeck" component={TextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_textneck', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonTextNeckCover" component={TextNeckCover} width={1080} height={1920} />

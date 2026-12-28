@@ -43,6 +43,9 @@ Kaggle/Colab notebooks mein "🖼️ Animate my photos" ka hissa jud gaya hai (`
 | [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) ⭐10k | code Apache-2.0 | Aawaz + video ek saath. Weights ka license aur GPU zaroorat check karni hai |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ⭐77k | Special | Akele creator ya 3 logon tak ki company ke liye free, bari company ke liye paid |
 
+## Viral research ka tareeqa
+[TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) (MIT, (c) 2026 TubeLab): sirf tareeqa liya, apne lafzon mein `.claude/skills/viral-research/`. Un ka paid data nahi, kaam hamare vidIQ se.
+
 ## ❌ Jaan boojh kar nahi lagaye
 
 | Repo | Wajah |
