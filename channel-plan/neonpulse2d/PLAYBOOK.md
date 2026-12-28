@@ -50,6 +50,9 @@ Never ask viewers for symptoms, weight or medical details. The API cannot pin: g
 and `upload-ready.yml`. `"ai_disclosure": false` (no realistic AI people; synthetic voice is TTS narration) unless realistic
 AI imagery is ever used. Log every video in `research/neonpulse2d.md`.
 
+**After every upload (owner, 27 Dec 2026):** `bash pipelines/neon_short/keep_video.sh neonpulse2d_<topic>` puts the same video.mp4 on the
+branch `neon-videos`, so the Facebook chat can post it on the Page "Neon Pulse 2D". Keep that branch; never merge it into main.
+
 ## Reference winners (vidIQ, 23 Dec 2026, Shorts 1M+, channels < 500K): mechanism only, never their words or look
 - "10,000 steps was never science. It was an ad." (Quiet Wolf, 2.2M): myth-bust hook that names a famous number.
 - "Can You Starve to Death While Still Fat?" (27.6K subs, 1.2M): a surprising question about the body.
