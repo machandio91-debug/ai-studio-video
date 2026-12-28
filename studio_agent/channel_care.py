@@ -4,7 +4,8 @@ Nothing is ever deleted. Every change is written in a JSON file in the repo firs
   python studio_agent/channel_care.py list                       # every upload of every channel (changes nothing)
   python studio_agent/channel_care.py research/risk/care_X.json [--dry-run]
 
-File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>"}]
+File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>",
+        "covers": {"<video id>": "<jpg in the repo>"}}]
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 """
 import json, os, sys, time
@@ -81,6 +82,25 @@ def make_private(yt, ids, own_id, dry):
     return bad
 
 
+def set_covers(yt, covers, own_id, dry):
+    """New thumbnail for videos that are already on YouTube. Checks every video and file before the first change."""
+    jobs, bad = [], 0
+    for vid, path in covers.items():
+        items = _get(yt, f'videos?part=snippet,status&id={vid}')['items']
+        if not items or items[0]['snippet']['channelId'] != own_id:
+            print(f'SKIP {vid}: not on this channel'); bad += 1; continue
+        if not os.path.exists(path) or os.path.getsize(path) > 2_000_000 or open(path, 'rb').read(2) != b'\xff\xd8':
+            print(f'SKIP {vid}: {path} is missing, over 2 MB or not a jpg'); bad += 1; continue
+        jobs.append((vid, path))
+        print(f"{'would set' if dry else 'set'} cover: {vid} ({privacy_text(items[0]['status'])}) {items[0]['snippet']['title']} <- {path}")
+    if dry or bad:
+        return bad
+    for vid, path in jobs:
+        ok = yt.set_thumbnail(vid, path)
+        print(f"   COVER {'SAVED' if ok else 'FAILED'} {vid}"); bad += not ok
+    return bad
+
+
 def set_about(yt, text, dry):
     if len(text) > 1000:
         print('SKIP about: longer than 1000 characters'); return 1
@@ -123,6 +143,8 @@ def main(argv):
         print(f"== {job['channel']}: {job.get('why', '')}")
         yt = client(ch)
         bad += make_private(yt, job.get('private', []), ch['expected_channel_id'], dry)
+        if job.get('covers'):
+            bad += set_covers(yt, job['covers'], ch['expected_channel_id'], dry)
         if job.get('about'):
             bad += set_about(yt, job['about'], dry)
     return 1 if bad else 0
