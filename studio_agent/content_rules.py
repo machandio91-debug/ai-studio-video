@@ -149,8 +149,8 @@ def shape_problems(title, channel, rows=None):
         out.append('ScaleScope title must be a question or "X vs Y" (the scale-battle series), not a flat statement')
     if channel.split('_')[0] == 'scalescope':
         recent = [t for _, t in (stats_rows(channel) if rows is None else rows)[:5]]
-        if MONEY.search(title) and sum(bool(MONEY.search(t)) for t in recent) >= 2:
-            out.append('2+ of the last 5 ScaleScope videos are already about money sums: take animals, space, buildings or the sea')
+        if MONEY.search(title) and sum(bool(MONEY.search(t)) for t in recent) >= 1:
+            out.append('one of the last 5 ScaleScope videos is already a money sum (max 1 a week): take animals, space, buildings or the sea')
         how = re.compile(r'how (long|much|many|far|big|tall)\b', re.I)
         if how.match(title) and sum(bool(how.match(t)) for t in recent) >= 2:
             out.append('2+ of the last 5 ScaleScope titles already start with "How long / much / far": use another title shape')

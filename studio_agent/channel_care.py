@@ -7,12 +7,13 @@ Nothing is ever deleted. Every change is written in a JSON file in the repo firs
 File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>"}]
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 """
-import json, os, sys
+import json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_rules
 from channel_stats import _get, channels_to_check, dur_text, privacy_text
 from youtube import YouTube, YouTubeError, API, _req
 
+WAITS = (2, 5, 10)
 READ_ONLY = ('uploadStatus', 'failureReason', 'rejectionReason', 'madeForKids')
 
 
@@ -70,8 +71,12 @@ def make_private(yt, ids, own_id, dry):
         if dry or now == 'private':
             continue
         put(yt, 'videos:status', private_body(v))
-        after = _get(yt, f'videos?part=status&id={vid}')['items'][0]['status']
-        ok = after['privacyStatus'] == 'private' and not after.get('publishAt')
+        for wait in WAITS:      # YouTube shows the old state for a moment after a change
+            time.sleep(wait)
+            after = _get(yt, f'videos?part=status&id={vid}')['items'][0]['status']
+            ok = after['privacyStatus'] == 'private' and not after.get('publishAt')
+            if ok:
+                break
         print('   now:', privacy_text(after)); bad += not ok
     return bad
 
@@ -86,7 +91,11 @@ def set_about(yt, text, dry):
     if dry or old.get('description') == text:
         return 0
     put(yt, 'channels:brandingSettings', about_body(ch, text))
-    new = read()['brandingSettings']
+    for wait in WAITS:
+        time.sleep(wait)
+        new = read()['brandingSettings']
+        if new['channel'].get('description', '').strip() == text.strip():
+            break
     changed = [k for k in set(old) | set(new.get('channel', {})) if k != 'description' and old.get(k) != new['channel'].get(k)]
     if ch['brandingSettings'].get('image') != new.get('image'):
         changed.append('image')

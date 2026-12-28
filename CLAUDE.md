@@ -70,7 +70,7 @@ YouTube judges the whole channel; one template repeated can cost the monetizatio
 - **`info.json` needs** `"variety": {"structure", "ending", "look"}`: write what the video really does. Not twice in a row the same structure,
   "A or B?" ending at most 1 of 3, a new look each time, not the same length again and again, no cover on the same template. Never fill in a false value to pass.
 - **@ScaleScopeShort:** the old news-bar cover and layout (`ss_news.news_wrap`) is retired. One growing picture per video, new setting each time. Money sums at most
-  2 of any 5 videos; animals, space, sea, buildings in between. 3 to 4 good videos a week: no good idea today = no video today.
+  1 a week (owner, 25 Dec); the channel is size and speed comparisons: animals, space, sea, nature. 3 to 4 good videos a week: no good idea today = no video today.
 - **@explainerwithmr:** the numbered ladder is one format of many; mix one question, story, before / after. **@NeonPulse2D:** not always red myth → study → green fix; never a doctor-like character.
 - **Make videos private / change an About text:** `studio_agent/channel_care.py` with a JSON file, workflow "YouTube - stop or re-time" → `care_file` (dry run first). `care_file=list` shows every upload.
 

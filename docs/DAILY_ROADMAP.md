@@ -74,7 +74,7 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
   topics left it with 0 subscribers. One series lets the algorithm learn the audience.
 - **Format:** ~30 s vertical. Two things side by side → the obvious guess → the scale reveal shows the guess is wrong (twist)
   → one last even bigger comparison. Clean flat-vector, Remotion. **A new look for every video** (setting, background, camera; owner, 28 Dec 2026): one growing picture, not the old news-bar template.
-- **Topics:** animals, space, buildings, nature, and money battles ("$1 trillion vs ...") as part of the same series, at most 2 money videos in any 5.
+- **Topics:** animals, space, buildings, nature, and money battles ("$1 trillion vs ...") as part of the same series, at most 1 money video a week.
 - **Title:** a question or "X vs Y" with a hint of the twist, ≤50 characters ("Blue Whale vs Megalodon: Who's Bigger?").
   Never a flat statement. Queue `studio_agent/queue/scalescope.txt`.
 - **Rules:** real numbers with source and year in the description, "about" when estimated. Money ones: no financial advice,
