@@ -8,3 +8,6 @@
 | 2026-12-27 | 2 | fb_sleep | Who sleeps the least: hours for koala, lion, giraffe, elephant (122116657473558392) | Lions can sleep 20 hours a day. Who sleeps only 2? (4244394515695646) |
 | 2026-12-27 | 3 | fb_oasis | One desert garden, three floors, drawn (122122128939543078) | How do you get 3 harvests from 1 piece of desert? (1715963533364070) |
 | 2026-12-27 | 4 | fb_neon_textneck | Looking down adds up: three neon bars, 10-12 / 40 / 60 lb (122102630109595311) | How heavy is your head when you text? (1861118741777798) |
+| 2026-12-28 | 1 | fb_mercury | Small planet, giant metal heart: Earth and Mercury cut open, to scale (122115284319566603) | Which planet is mostly metal inside? (3672038539626214) |
+| 2026-12-28 | 2 | fb_meerkat | Meerkat school menu: three lessons on a photo (122116921917558392) | Which animal teaches its babies to eat this? UV scorpion (1157084736932957) |
+| 2026-12-28 | 4 | fb_neon_fatbreath | Burn 10 kg of fat: 8.4 kg CO2, 1.6 kg water (122103535515595311) | Where does burned fat mostly go? A/B/C (2090146208367619) |

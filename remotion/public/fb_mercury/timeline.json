@@ -1,0 +1,87 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Mercury is mostly a giant ball of metal.",
+    "start": 0.3,
+    "end": 3.14
+   },
+   {
+    "text": "So where did its rock go?",
+    "start": 3.39,
+    "end": 5.11
+   }
+  ],
+  "dur": 5.64
+ },
+ {
+  "key": "cut",
+  "title": "Cut open",
+  "start": 5.64,
+  "sents": [
+   {
+    "text": "Earth's metal core reaches just over halfway to the surface.",
+    "start": 0.3,
+    "end": 4.18
+   },
+   {
+    "text": "In Mercury, it reaches eighty-five percent of the way.",
+    "start": 4.43,
+    "end": 7.67
+   }
+  ],
+  "dur": 8.2
+ },
+ {
+  "key": "crash",
+  "title": "The crash",
+  "start": 13.84,
+  "sents": [
+   {
+    "text": "One big idea says young Mercury was twice as heavy, until another world hit it and blasted the rock away.",
+    "start": 0.3,
+    "end": 7.02
+   }
+  ],
+  "dur": 7.55
+ },
+ {
+  "key": "doubt",
+  "title": "The problem",
+  "start": 21.39,
+  "sents": [
+   {
+    "text": "But a space probe found sulfur and potassium there.",
+    "start": 0.3,
+    "end": 3.26
+   },
+   {
+    "text": "Such a hot crash should have boiled them off.",
+    "start": 3.51,
+    "end": 5.83
+   },
+   {
+    "text": "So the case is still open.",
+    "start": 6.08,
+    "end": 7.84
+   }
+  ],
+  "dur": 8.37
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 29.760000000000005,
+  "sents": [
+   {
+    "text": "Follow for the next planet mystery.",
+    "start": 0.3,
+    "end": 2.38
+   }
+  ],
+  "dur": 2.91
+ }
+]
