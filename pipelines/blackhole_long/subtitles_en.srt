@@ -1,0 +1,439 @@
+1
+00:00:00,600 --> 00:00:02,371
+Look up at the night sky.
+
+2
+00:00:02,821 --> 00:00:07,151
+In one corner, the stars are bending, stretching into little arcs.
+
+3
+00:00:07,601 --> 00:00:08,775
+Nothing is there.
+
+4
+00:00:09,225 --> 00:00:10,654
+You cannot see it.
+
+5
+00:00:11,104 --> 00:00:13,856
+But it is pulling on every planet you know.
+
+6
+00:00:14,306 --> 00:00:18,957
+A black hole is crossing the Solar System, and it is heading for the Sun.
+
+7
+00:00:19,407 --> 00:00:22,116
+Today you will see which planet goes first.
+
+8
+00:00:22,566 --> 00:00:27,793
+You will see the exact distance where it pulls on Earth as hard as the Sun does.
+
+9
+00:00:28,243 --> 00:00:30,419
+And you will see what happens to us.
+
+10
+00:00:30,869 --> 00:00:33,493
+So let's start long before it arrives.
+
+11
+00:00:35,943 --> 00:00:37,266
+First, the rules.
+
+12
+00:00:37,716 --> 00:00:39,785
+Our black hole is not made up.
+
+13
+00:00:40,235 --> 00:00:49,046
+In twenty twenty two, astronomers announced the first black hole ever found drifting alone in space, with no star around it.
+
+14
+00:00:49,496 --> 00:00:55,981
+It is about five thousand light years away, and it has about seven times the mass of the Sun.
+
+15
+00:00:56,431 --> 00:00:59,140
+So ours has seven Suns of mass too.
+
+16
+00:00:59,590 --> 00:01:04,454
+But all of that is packed into a ball only about forty kilometres wide.
+
+17
+00:01:04,904 --> 00:01:07,102
+It gives off no light at all.
+
+18
+00:01:07,552 --> 00:01:14,677
+We give it a normal speed for things moving through our part of the galaxy, fifty kilometres every second.
+
+19
+00:01:15,127 --> 00:01:20,183
+That is about ten times the distance from Earth to the Sun, every single year.
+
+20
+00:01:20,633 --> 00:01:28,761
+And keep watching to the end, because there is one question here that even computer simulations answer in two different ways.
+
+21
+00:01:31,211 --> 00:01:35,499
+Two hundred years before it arrives, nobody notices anything.
+
+22
+00:01:35,949 --> 00:01:40,258
+The black hole is still two thousand times farther away than the Sun.
+
+23
+00:01:40,708 --> 00:01:46,980
+But out there is the Oort cloud, a giant shell of icy comets around the Solar System.
+
+24
+00:01:47,430 --> 00:01:50,289
+The black hole's gravity starts to nudge them.
+
+25
+00:01:50,739 --> 00:01:54,110
+Some slow down, and fall inward, toward the Sun.
+
+26
+00:01:54,560 --> 00:01:59,189
+For the next two centuries, more comets than usual light up our skies.
+
+27
+00:01:59,639 --> 00:02:01,047
+Most of them miss.
+
+28
+00:02:01,497 --> 00:02:04,548
+But a sky full of comets is a warning sign.
+
+29
+00:02:04,998 --> 00:02:07,280
+And it is not the strangest one.
+
+30
+00:02:09,730 --> 00:02:11,245
+Ten years before.
+
+31
+00:02:11,695 --> 00:02:15,769
+The black hole is now about a hundred times farther than the Sun.
+
+32
+00:02:16,219 --> 00:02:17,990
+It is still invisible.
+
+33
+00:02:18,440 --> 00:02:21,064
+But astronomers can find it another way.
+
+34
+00:02:21,514 --> 00:02:27,466
+When it passes in front of distant stars, its gravity bends their light, like a lens.
+
+35
+00:02:27,916 --> 00:02:30,561
+The stars brighten, and smear into rings.
+
+36
+00:02:31,011 --> 00:02:37,774
+This is exactly how the real lonely black hole was found, with the help of the Hubble Space Telescope.
+
+37
+00:02:38,224 --> 00:02:40,101
+So we would know it is coming.
+
+38
+00:02:40,551 --> 00:02:42,471
+We would calculate its path.
+
+39
+00:02:42,921 --> 00:02:46,079
+And we could do absolutely nothing to stop it.
+
+40
+00:02:48,529 --> 00:02:49,809
+Year zero.
+
+41
+00:02:50,259 --> 00:02:53,822
+It crosses the orbit of Neptune, the farthest planet.
+
+42
+00:02:54,272 --> 00:03:00,394
+Neptune is thirty times farther from the Sun than Earth, so the Sun holds it with a weak grip.
+
+43
+00:03:00,844 --> 00:03:06,839
+Now imagine the black hole passes five times the Earth Sun distance away from Neptune.
+
+44
+00:03:07,289 --> 00:03:10,382
+Seven Suns of mass, six times closer.
+
+45
+00:03:10,832 --> 00:03:15,910
+It pulls on Neptune about two hundred and fifty times harder than the Sun does.
+
+46
+00:03:16,360 --> 00:03:19,282
+The Sun loses that tug of war instantly.
+
+47
+00:03:19,732 --> 00:03:21,908
+Neptune is yanked off its orbit.
+
+48
+00:03:22,358 --> 00:03:25,238
+It might be thrown out of the Solar System.
+
+49
+00:03:25,688 --> 00:03:28,718
+Or it might start circling the black hole instead.
+
+50
+00:03:29,168 --> 00:03:31,322
+And the black hole is still coming.
+
+51
+00:03:33,772 --> 00:03:34,775
+Year one.
+
+52
+00:03:35,225 --> 00:03:36,249
+Uranus.
+
+53
+00:03:36,699 --> 00:03:37,808
+Year two.
+
+54
+00:03:38,258 --> 00:03:39,175
+Saturn.
+
+55
+00:03:39,625 --> 00:03:41,972
+Each giant planet gets a turn.
+
+56
+00:03:42,422 --> 00:03:49,227
+And each one feels the same thing: a sudden extra pull, much stronger than the Sun's, for a few months.
+
+57
+00:03:49,677 --> 00:03:54,989
+Orbits that were stable for four billion years get stretched into long ovals.
+
+58
+00:03:55,439 --> 00:03:57,167
+Saturn's moons wobble.
+
+59
+00:03:57,617 --> 00:04:00,412
+Comets and asteroids are scattered everywhere.
+
+60
+00:04:00,862 --> 00:04:04,169
+Then it reaches Jupiter, the biggest planet of all.
+
+61
+00:04:04,619 --> 00:04:13,131
+If the black hole passes one Earth Sun distance from Jupiter, it pulls on Jupiter almost two hundred times harder than the Sun.
+
+62
+00:04:13,581 --> 00:04:17,442
+Even the king of the planets can be thrown away like a pebble.
+
+63
+00:04:17,892 --> 00:04:19,833
+But that's not the worst part.
+
+64
+00:04:22,283 --> 00:04:26,486
+About two point six years after Neptune, it is Earth's turn.
+
+65
+00:04:26,936 --> 00:04:29,304
+Here is the number I promised.
+
+66
+00:04:29,754 --> 00:04:38,799
+When the black hole is two point six five times the Earth Sun distance from us, it pulls on Earth exactly as hard as the Sun does.
+
+67
+00:04:39,249 --> 00:04:40,444
+Do the math.
+
+68
+00:04:40,894 --> 00:04:45,374
+Seven Suns of mass, but farther away, and the two pulls are equal.
+
+69
+00:04:45,824 --> 00:04:49,493
+From that moment, Earth is being tugged in two directions.
+
+70
+00:04:49,943 --> 00:04:52,908
+Our nearly circular orbit starts to stretch.
+
+71
+00:04:53,358 --> 00:04:57,540
+Some months we swing closer to the Sun, and the oceans warm up.
+
+72
+00:04:57,990 --> 00:05:01,360
+Other months we are pulled far away, into the cold.
+
+73
+00:05:01,810 --> 00:05:03,816
+Seasons stop making sense.
+
+74
+00:05:04,266 --> 00:05:06,612
+And the year itself changes length.
+
+75
+00:05:09,063 --> 00:05:10,791
+Then it reaches the Sun.
+
+76
+00:05:11,241 --> 00:05:12,841
+Would the Sun be eaten?
+
+77
+00:05:13,291 --> 00:05:23,296
+Only if the black hole came very, very close, within about one point three million kilometres of the Sun's centre, roughly two Sun widths.
+
+78
+00:05:23,746 --> 00:05:30,402
+Inside that distance, the black hole's gravity would tear the Sun apart into a long glowing stream.
+
+79
+00:05:30,852 --> 00:05:33,455
+Most paths would miss by far more than that.
+
+80
+00:05:33,905 --> 00:05:39,196
+But even a miss is a disaster, because the black hole drags the Sun itself.
+
+81
+00:05:39,646 --> 00:05:45,086
+The Sun gets pulled off its path, and every planet still circling it has to follow.
+
+82
+00:05:47,535 --> 00:05:50,180
+And what if you, personally, fell toward it?
+
+83
+00:05:50,630 --> 00:05:52,678
+You would not make it to the edge.
+
+84
+00:05:53,128 --> 00:06:02,750
+At about one thousand five hundred kilometres away, the pull on your feet would be so much stronger than the pull on your head that you would be stretched apart.
+
+85
+00:06:03,200 --> 00:06:06,037
+Scientists really call this spaghettification.
+
+86
+00:06:06,487 --> 00:06:11,906
+For our black hole, it happens long before the forty kilometre ball of darkness.
+
+87
+00:06:12,356 --> 00:06:15,449
+You would never even see the point of no return.
+
+88
+00:06:17,899 --> 00:06:20,395
+So, what happens to the planets in the end?
+
+89
+00:06:20,845 --> 00:06:23,064
+This is the question with two answers.
+
+90
+00:06:23,514 --> 00:06:26,458
+Version one: the black hole kidnaps them.
+
+91
+00:06:26,908 --> 00:06:37,468
+In twenty twenty one, two astronomers, Pavlik and Shore, ran computer simulations of the real Solar System meeting a black hole of ten Suns.
+
+92
+00:06:37,918 --> 00:06:47,859
+In some runs, planets were pulled away from the Sun and ended up circling the black hole instead, forming a brand new, dark planetary system.
+
+93
+00:06:48,309 --> 00:07:00,170
+Version two: in other runs, the system is torn apart, and planets are flung out into the galaxy, as rogue planets with no sun at all, frozen and dark forever.
+
+94
+00:07:00,620 --> 00:07:09,495
+And in some runs, when the black hole passes far enough away, the planets barely notice, and their orbits change only a little.
+
+95
+00:07:09,945 --> 00:07:11,673
+Which version is ours?
+
+96
+00:07:12,123 --> 00:07:15,110
+It depends on one thing: the exact path.
+
+97
+00:07:15,560 --> 00:07:20,680
+A few Earth Sun distances to the left or right, and you get a different ending.
+
+98
+00:07:23,130 --> 00:07:24,581
+So, should you worry?
+
+99
+00:07:25,031 --> 00:07:25,777
+No.
+
+100
+00:07:26,227 --> 00:07:31,646
+The nearest black hole we know is about one thousand five hundred light years away.
+
+101
+00:07:32,096 --> 00:07:42,016
+Space is so empty that a black hole passing through our Solar System is extremely unlikely, and nothing we have found is heading our way.
+
+102
+00:07:42,466 --> 00:07:48,546
+And if one ever did, telescopes would see it bending starlight many years before it arrived.
+
+103
+00:07:50,996 --> 00:07:52,553
+So, that was the trip.
+
+104
+00:07:53,003 --> 00:07:57,526
+The first warning is a sky full of comets, two hundred years early.
+
+105
+00:07:57,976 --> 00:07:59,555
+Neptune goes first.
+
+106
+00:08:00,005 --> 00:08:07,194
+And at two point six five times the Earth Sun distance, the black hole pulls on Earth as hard as the Sun.
+
+107
+00:08:07,644 --> 00:08:09,073
+Now your turn.
+
+108
+00:08:09,523 --> 00:08:17,118
+If Earth had to choose, would you rather be kidnapped by the black hole, or flung into space as a rogue planet?
+
+109
+00:08:17,568 --> 00:08:20,768
+Comment A for the black hole, B for rogue planet.
+
+110
+00:08:21,218 --> 00:08:25,634
+And if you want to go somewhere hot instead, we fell into the Sun too.

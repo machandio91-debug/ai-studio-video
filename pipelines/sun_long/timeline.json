@@ -1,0 +1,712 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Imagine you step off a spaceship, right next to Earth, and start falling toward the Sun.",
+    "start": 0.6,
+    "end": 6.403
+   },
+   {
+    "text": "Nothing pushes you.",
+    "start": 6.853,
+    "end": 8.218
+   },
+   {
+    "text": "Nothing pulls you back.",
+    "start": 8.668,
+    "end": 10.161
+   },
+   {
+    "text": "Just the Sun, getting bigger, every single day.",
+    "start": 10.611,
+    "end": 13.534
+   },
+   {
+    "text": "At first you have weeks of waiting.",
+    "start": 13.984,
+    "end": 16.288
+   },
+   {
+    "text": "Then hours.",
+    "start": 16.738,
+    "end": 17.954
+   },
+   {
+    "text": "Then, in the last moments, you are moving faster than anything people have ever built.",
+    "start": 18.404,
+    "end": 23.737
+   },
+   {
+    "text": "And when you reach the Sun, there is no ground to hit.",
+    "start": 24.187,
+    "end": 27.601
+   },
+   {
+    "text": "You just keep sinking, through fire that gets thicker, and hotter, and stranger, all the way to the centre.",
+    "start": 28.051,
+    "end": 34.899
+   },
+   {
+    "text": "There is also a strange puzzle on the way, one that scientists still argue about today.",
+    "start": 35.349,
+    "end": 41.407
+   },
+   {
+    "text": "So let's fall into the Sun, layer by layer.",
+    "start": 41.857,
+    "end": 44.972
+   },
+   {
+    "text": "Some of this is solid science.",
+    "start": 45.422,
+    "end": 47.598
+   },
+   {
+    "text": "Some of it is still a mystery, and we'll tell you which is which.",
+    "start": 48.048,
+    "end": 51.717
+   }
+  ],
+  "dur": 53.567
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 53.567333333333345,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "This is a thought experiment.",
+    "start": 2.373,
+    "end": 4.25
+   },
+   {
+    "text": "You wear a magic suit that can survive any heat and any pressure.",
+    "start": 4.7,
+    "end": 9.116
+   },
+   {
+    "text": "In real life, nothing could.",
+    "start": 9.566,
+    "end": 11.593
+   },
+   {
+    "text": "We start at Earth's distance, about one hundred and fifty million kilometres away.",
+    "start": 12.043,
+    "end": 17.611
+   },
+   {
+    "text": "And we start with no sideways speed at all.",
+    "start": 18.061,
+    "end": 20.855
+   },
+   {
+    "text": "That part matters.",
+    "start": 21.305,
+    "end": 22.649
+   },
+   {
+    "text": "Earth is not falling into the Sun, because it is moving sideways, fast enough to keep missing.",
+    "start": 23.099,
+    "end": 29.627
+   },
+   {
+    "text": "Take that speed away, and you fall straight in.",
+    "start": 30.077,
+    "end": 33.064
+   },
+   {
+    "text": "So how long does the fall take?",
+    "start": 33.514,
+    "end": 35.818
+   },
+   {
+    "text": "About sixty five days.",
+    "start": 36.268,
+    "end": 38.188
+   },
+   {
+    "text": "Two months of falling, with nothing to do but watch the Sun grow.",
+    "start": 38.638,
+    "end": 42.841
+   }
+  ],
+  "dur": 44.691
+ },
+ {
+  "key": "fall",
+  "title": "The Long Fall",
+  "start": 98.25800000000007,
+  "sents": [
+   {
+    "text": "For the first few weeks, almost nothing seems to happen.",
+    "start": 0.6,
+    "end": 4.205
+   },
+   {
+    "text": "The Sun just looks a little bigger each morning.",
+    "start": 4.655,
+    "end": 7.535
+   },
+   {
+    "text": "You pass the orbit of Venus after about six weeks.",
+    "start": 7.985,
+    "end": 11.676
+   },
+   {
+    "text": "Then the orbit of Mercury.",
+    "start": 12.126,
+    "end": 14.046
+   },
+   {
+    "text": "And now everything speeds up.",
+    "start": 14.496,
+    "end": 16.715
+   },
+   {
+    "text": "In real life, we have sent one machine this close.",
+    "start": 17.165,
+    "end": 20.578
+   },
+   {
+    "text": "In December twenty twenty four, the Parker Solar Probe passed just six point one million kilometres above the Sun.",
+    "start": 21.028,
+    "end": 28.559
+   },
+   {
+    "text": "It was moving at about six hundred and ninety two thousand kilometres per hour.",
+    "start": 29.009,
+    "end": 34.278
+   },
+   {
+    "text": "That made it the fastest object people have ever built.",
+    "start": 34.728,
+    "end": 38.248
+   },
+   {
+    "text": "Its heat shield faced temperatures of around fourteen hundred degrees.",
+    "start": 38.698,
+    "end": 43.221
+   },
+   {
+    "text": "But you are falling straight in, with no sideways speed.",
+    "start": 43.671,
+    "end": 47.233
+   },
+   {
+    "text": "By the time you reach the Sun, you are moving at about six hundred kilometres every second.",
+    "start": 47.683,
+    "end": 53.678
+   },
+   {
+    "text": "That is over two million kilometres per hour, about three times faster than the probe.",
+    "start": 54.128,
+    "end": 59.824
+   },
+   {
+    "text": "And now, you hit the outer layer.",
+    "start": 60.274,
+    "end": 62.535
+   }
+  ],
+  "dur": 64.385
+ },
+ {
+  "key": "corona",
+  "title": "The Corona",
+  "start": 162.64333333333335,
+  "sents": [
+   {
+    "text": "This first layer is called the corona.",
+    "start": 0.6,
+    "end": 3.203
+   },
+   {
+    "text": "It is the glowing crown you can see during a total solar eclipse.",
+    "start": 3.653,
+    "end": 8.111
+   },
+   {
+    "text": "And here is the strange part.",
+    "start": 8.561,
+    "end": 10.652
+   },
+   {
+    "text": "The corona is over one million degrees.",
+    "start": 11.102,
+    "end": 14.025
+   },
+   {
+    "text": "But the surface below it is only about five thousand five hundred degrees.",
+    "start": 14.475,
+    "end": 19.531
+   },
+   {
+    "text": "It is like walking away from a campfire, and the air getting hotter instead of colder.",
+    "start": 19.981,
+    "end": 25.442
+   },
+   {
+    "text": "Even stranger, you might not feel that heat very much.",
+    "start": 25.892,
+    "end": 29.775
+   },
+   {
+    "text": "The corona is incredibly thin.",
+    "start": 30.225,
+    "end": 32.55
+   },
+   {
+    "text": "There are so few particles that they cannot pass much heat into you.",
+    "start": 33.0,
+    "end": 37.288
+   },
+   {
+    "text": "This is why the Parker probe could fly through it.",
+    "start": 37.738,
+    "end": 40.639
+   },
+   {
+    "text": "So why is the outer layer hundreds of times hotter than the surface?",
+    "start": 41.089,
+    "end": 45.441
+   },
+   {
+    "text": "Remember that question.",
+    "start": 45.891,
+    "end": 47.619
+   },
+   {
+    "text": "We will come back to it at the end.",
+    "start": 48.069,
+    "end": 50.373
+   }
+  ],
+  "dur": 52.223
+ },
+ {
+  "key": "surface",
+  "title": "The Surface",
+  "start": 214.86666666666653,
+  "sents": [
+   {
+    "text": "Now you reach the surface, called the photosphere.",
+    "start": 0.6,
+    "end": 3.715
+   },
+   {
+    "text": "This is the layer we see from Earth.",
+    "start": 4.165,
+    "end": 6.554
+   },
+   {
+    "text": "But it is not solid at all.",
+    "start": 7.004,
+    "end": 9.031
+   },
+   {
+    "text": "It is glowing gas, about five thousand five hundred degrees.",
+    "start": 9.481,
+    "end": 13.854
+   },
+   {
+    "text": "Up close, it looks like boiling rice.",
+    "start": 14.304,
+    "end": 16.736
+   },
+   {
+    "text": "Bright bubbles called granules rise up, cool down, and sink again.",
+    "start": 17.186,
+    "end": 21.687
+   },
+   {
+    "text": "Each one is about as wide as France, and lasts only minutes.",
+    "start": 22.137,
+    "end": 26.361
+   },
+   {
+    "text": "Here and there, you see dark patches called sunspots.",
+    "start": 26.811,
+    "end": 30.161
+   },
+   {
+    "text": "They look black, but they are still around three and a half thousand degrees.",
+    "start": 30.611,
+    "end": 35.112
+   },
+   {
+    "text": "They only look dark because everything around them is even brighter.",
+    "start": 35.562,
+    "end": 39.85
+   },
+   {
+    "text": "Gravity here is about twenty eight times stronger than on Earth.",
+    "start": 40.3,
+    "end": 44.14
+   },
+   {
+    "text": "If you could stand, you would weigh as much as a small car.",
+    "start": 44.59,
+    "end": 48.409
+   },
+   {
+    "text": "But there is nothing to stand on.",
+    "start": 48.859,
+    "end": 50.992
+   },
+   {
+    "text": "So you keep sinking.",
+    "start": 51.442,
+    "end": 52.935
+   }
+  ],
+  "dur": 54.785
+ },
+ {
+  "key": "convection",
+  "title": "The Boiling Layer",
+  "start": 269.65199999999965,
+  "sents": [
+   {
+    "text": "Below the surface is the convection zone.",
+    "start": 0.6,
+    "end": 3.416
+   },
+   {
+    "text": "It is about two hundred thousand kilometres deep.",
+    "start": 3.866,
+    "end": 7.237
+   },
+   {
+    "text": "You could stack around fifteen Earths in it.",
+    "start": 7.687,
+    "end": 10.183
+   },
+   {
+    "text": "This whole layer is churning, like a giant pot of boiling soup.",
+    "start": 10.633,
+    "end": 14.814
+   },
+   {
+    "text": "Hot gas rises to the top, cools, and sinks back down, again and again.",
+    "start": 15.264,
+    "end": 20.405
+   },
+   {
+    "text": "The bubbles you saw on the surface are the tops of these giant currents.",
+    "start": 20.855,
+    "end": 25.378
+   },
+   {
+    "text": "The deeper you go, the hotter it gets.",
+    "start": 25.828,
+    "end": 28.388
+   },
+   {
+    "text": "At the bottom of this layer, it is around two million degrees.",
+    "start": 28.838,
+    "end": 32.891
+   },
+   {
+    "text": "And all this moving gas does something else.",
+    "start": 33.341,
+    "end": 36.072
+   },
+   {
+    "text": "It twists the Sun's magnetic field, like rubber bands wound too tight.",
+    "start": 36.522,
+    "end": 41.429
+   },
+   {
+    "text": "When those bands snap, they can throw out huge flares and solar storms.",
+    "start": 41.879,
+    "end": 46.7
+   },
+   {
+    "text": "Some of those storms reach Earth, and light up the northern lights.",
+    "start": 47.15,
+    "end": 51.267
+   }
+  ],
+  "dur": 53.117
+ },
+ {
+  "key": "radiation",
+  "title": "The Light Maze",
+  "start": 322.7693333333327,
+  "sents": [
+   {
+    "text": "Next comes the radiative zone.",
+    "start": 0.6,
+    "end": 2.733
+   },
+   {
+    "text": "Here the gas stops boiling.",
+    "start": 3.183,
+    "end": 5.167
+   },
+   {
+    "text": "It is so dense that it just sits still.",
+    "start": 5.617,
+    "end": 8.113
+   },
+   {
+    "text": "Energy can only move one way now, as light.",
+    "start": 8.563,
+    "end": 11.678
+   },
+   {
+    "text": "But the light cannot travel straight.",
+    "start": 12.128,
+    "end": 14.389
+   },
+   {
+    "text": "It hits a particle, bounces in a random direction, hits another, and bounces again.",
+    "start": 14.839,
+    "end": 20.642
+   },
+   {
+    "text": "Trillions of times.",
+    "start": 21.092,
+    "end": 22.543
+   },
+   {
+    "text": "It is like trying to leave a crowded stadium with your eyes closed.",
+    "start": 22.993,
+    "end": 27.345
+   },
+   {
+    "text": "Because of this maze, light made in the centre can take a very long time to escape.",
+    "start": 27.795,
+    "end": 33.384
+   },
+   {
+    "text": "One well known estimate is around one hundred and seventy thousand years.",
+    "start": 33.834,
+    "end": 38.933
+   },
+   {
+    "text": "Other estimates are much shorter, and scientists still debate the exact number.",
+    "start": 39.383,
+    "end": 44.503
+   },
+   {
+    "text": "But either way, the sunlight on your face today started its journey long before you were born.",
+    "start": 44.953,
+    "end": 50.777
+   }
+  ],
+  "dur": 52.627
+ },
+ {
+  "key": "core",
+  "title": "The Core",
+  "start": 375.39599999999916,
+  "sents": [
+   {
+    "text": "And finally, you reach the core.",
+    "start": 0.6,
+    "end": 2.797
+   },
+   {
+    "text": "It is about fifteen million degrees.",
+    "start": 3.247,
+    "end": 5.679
+   },
+   {
+    "text": "The gas here is squeezed so hard that it is about one hundred and fifty times denser than water.",
+    "start": 6.129,
+    "end": 12.721
+   },
+   {
+    "text": "And this is where the magic happens.",
+    "start": 13.171,
+    "end": 15.667
+   },
+   {
+    "text": "Hydrogen is crushed together to make helium.",
+    "start": 16.117,
+    "end": 18.891
+   },
+   {
+    "text": "This is called nuclear fusion.",
+    "start": 19.341,
+    "end": 21.367
+   },
+   {
+    "text": "Every second, the core fuses about six hundred million tonnes of hydrogen.",
+    "start": 21.817,
+    "end": 27.279
+   },
+   {
+    "text": "About four million tonnes of it turns into pure energy.",
+    "start": 27.729,
+    "end": 31.483
+   },
+   {
+    "text": "That energy is what lights up every day on Earth.",
+    "start": 31.933,
+    "end": 35.261
+   },
+   {
+    "text": "The Sun has been doing this for about four point six billion years.",
+    "start": 35.711,
+    "end": 40.106
+   },
+   {
+    "text": "And it has enough fuel for billions of years more.",
+    "start": 40.556,
+    "end": 43.521
+   },
+   {
+    "text": "You have reached the very centre of our star.",
+    "start": 43.971,
+    "end": 46.681
+   },
+   {
+    "text": "But remember that puzzle from the corona?",
+    "start": 47.131,
+    "end": 49.861
+   }
+  ],
+  "dur": 51.711
+ },
+ {
+  "key": "versions",
+  "title": "Two Versions",
+  "start": 427.1073333333323,
+  "sents": [
+   {
+    "text": "Why is the outer layer of the Sun hundreds of times hotter than its surface?",
+    "start": 0.6,
+    "end": 5.549
+   },
+   {
+    "text": "Nobody knows for sure.",
+    "start": 5.999,
+    "end": 7.578
+   },
+   {
+    "text": "But there are two main ideas.",
+    "start": 8.028,
+    "end": 10.012
+   },
+   {
+    "text": "Version one says waves.",
+    "start": 10.462,
+    "end": 12.169
+   },
+   {
+    "text": "The Sun's boiling surface shakes its magnetic field lines, like someone shaking a long rope.",
+    "start": 12.619,
+    "end": 18.997
+   },
+   {
+    "text": "Those waves travel up into the corona, and dump their energy there as heat.",
+    "start": 19.447,
+    "end": 24.311
+   },
+   {
+    "text": "Version two says tiny explosions.",
+    "start": 24.761,
+    "end": 27.343
+   },
+   {
+    "text": "Back in the nineteen eighties, the physicist Eugene Parker suggested millions of small flares, called nanoflares.",
+    "start": 27.793,
+    "end": 35.963
+   },
+   {
+    "text": "Each one is too small to see clearly.",
+    "start": 36.413,
+    "end": 38.952
+   },
+   {
+    "text": "But together, they could keep the corona boiling hot.",
+    "start": 39.402,
+    "end": 42.666
+   },
+   {
+    "text": "In twenty nineteen, the probe named after him found sudden flips in the solar wind, called switchbacks.",
+    "start": 43.116,
+    "end": 50.135
+   },
+   {
+    "text": "They may be clues for both ideas.",
+    "start": 50.585,
+    "end": 52.953
+   },
+   {
+    "text": "Maybe the answer is a mix of both.",
+    "start": 53.403,
+    "end": 55.899
+   },
+   {
+    "text": "The data is still coming in.",
+    "start": 56.349,
+    "end": 58.333
+   }
+  ],
+  "dur": 60.183
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 487.2899999999987,
+  "sents": [
+   {
+    "text": "So that is what it would be like to fall into the Sun.",
+    "start": 0.6,
+    "end": 3.949
+   },
+   {
+    "text": "Two months of falling, a crown of fire, a boiling surface, a maze of light, and a fusion furnace at the centre.",
+    "start": 4.399,
+    "end": 11.973
+   },
+   {
+    "text": "Now it is your turn.",
+    "start": 12.423,
+    "end": 14.129
+   },
+   {
+    "text": "What do you think heats the corona?",
+    "start": 14.579,
+    "end": 16.841
+   },
+   {
+    "text": "Version one, the waves?",
+    "start": 17.291,
+    "end": 18.848
+   },
+   {
+    "text": "Or version two, the tiny explosions?",
+    "start": 19.298,
+    "end": 22.05
+   },
+   {
+    "text": "Tell us in the comments.",
+    "start": 22.5,
+    "end": 24.079
+   },
+   {
+    "text": "And which world should we fall into next?",
+    "start": 24.529,
+    "end": 26.982
+   },
+   {
+    "text": "See you on the next journey.",
+    "start": 27.432,
+    "end": 29.395
+   }
+  ],
+  "dur": 31.245
+ }
+]

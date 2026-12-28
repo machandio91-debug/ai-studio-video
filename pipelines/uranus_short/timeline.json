@@ -1,0 +1,163 @@
+[
+ {
+  "key": "hook",
+  "title": "ENTRY",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You just fell into Uranus.",
+    "start": 0.12,
+    "end": 2.083
+   },
+   {
+    "text": "And it stinks.",
+    "start": 2.333,
+    "end": 3.613
+   }
+  ],
+  "dur": 4.083
+ },
+ {
+  "key": "one",
+  "title": "21 KM/S",
+  "start": 4.082666666666666,
+  "sents": [
+   {
+    "text": "One.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "You hit the air at twenty one kilometers per second.",
+    "start": 1.117,
+    "end": 4.402
+   },
+   {
+    "text": "Twenty times faster than a bullet.",
+    "start": 4.652,
+    "end": 6.828
+   }
+  ],
+  "dur": 7.298
+ },
+ {
+  "key": "two",
+  "title": "-224 \u00b0C",
+  "start": 11.380666666666668,
+  "sents": [
+   {
+    "text": "Two.",
+    "start": 0.12,
+    "end": 0.867
+   },
+   {
+    "text": "Minus two hundred twenty four degrees.",
+    "start": 1.117,
+    "end": 3.677
+   },
+   {
+    "text": "The coldest air of any planet, even colder than Neptune.",
+    "start": 3.927,
+    "end": 7.937
+   }
+  ],
+  "dur": 8.407
+ },
+ {
+  "key": "three",
+  "title": "900 KM/H",
+  "start": 19.788,
+  "sents": [
+   {
+    "text": "Three.",
+    "start": 0.12,
+    "end": 0.952
+   },
+   {
+    "text": "Winds of nine hundred kilometers per hour throw you sideways.",
+    "start": 1.202,
+    "end": 5.405
+   },
+   {
+    "text": "Triple a monster hurricane.",
+    "start": 5.655,
+    "end": 7.745
+   }
+  ],
+  "dur": 8.215
+ },
+ {
+  "key": "four",
+  "title": "H2S",
+  "start": 28.003333333333334,
+  "sents": [
+   {
+    "text": "Four.",
+    "start": 0.12,
+    "end": 0.973
+   },
+   {
+    "text": "Then the smell.",
+    "start": 1.223,
+    "end": 2.418
+   },
+   {
+    "text": "Clouds of hydrogen sulfide, the rotten egg gas.",
+    "start": 2.668,
+    "end": 6.401
+   },
+   {
+    "text": "Telescopes found it in 2018.",
+    "start": 6.651,
+    "end": 9.297
+   }
+  ],
+  "dur": 9.767
+ },
+ {
+  "key": "twist",
+  "title": "DIAMONDS",
+  "start": 37.769999999999996,
+  "sents": [
+   {
+    "text": "Five.",
+    "start": 0.12,
+    "end": 0.995
+   },
+   {
+    "text": "There is no ground.",
+    "start": 1.245,
+    "end": 2.781
+   },
+   {
+    "text": "The air just gets thicker and hotter, until scientists think it may rain diamonds.",
+    "start": 3.031,
+    "end": 8.407
+   }
+  ],
+  "dur": 8.877
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 46.64666666666666,
+  "sents": [
+   {
+    "text": "Freeze at the top, or sink with the diamonds?",
+    "start": 0.12,
+    "end": 3.085
+   },
+   {
+    "text": "A or B?",
+    "start": 3.335,
+    "end": 4.509
+   },
+   {
+    "text": "You just fell into Uranus.",
+    "start": 4.759,
+    "end": 6.721
+   }
+  ],
+  "dur": 7.191
+ }
+]

@@ -1,0 +1,1424 @@
+{
+  "style": "realistic documentary footage, natural bright sunlight, wide cinematic landscape shot, sharp detail, real textures, no text",
+  "negative": "worst quality, low quality, blurry, distorted, deformed, watermark, text, logo, subtitles, cartoon, illustration, 3d render, extra limbs, bad hands, extra fingers, morphing",
+  "start_date": "2027-03-01",
+  "every_days": 7,
+  "music_tracks": ["Inspired", "Ascending the Vale", "Wholesome", "Floating Cities", "Clean Soul"],
+  "jobs": [
+    {
+      "id": "L1-desert-to-farm",
+      "title": "How Deserts Are Turned Into Farms (6 Real Methods) 🌵➡️🌾",
+      "thumb_text": "SAND TO FARM",
+      "thumb_shot": 1,
+      "tags": [
+        "desert farming",
+        "farming in the desert",
+        "drip irrigation",
+        "center pivot irrigation",
+        "desert agriculture",
+        "Thal desert",
+        "Cholistan",
+        "greenhouse farming",
+        "date palm farming",
+        "agriculture documentary"
+      ],
+      "description": "How do farmers grow food where it almost never rains? In this video we look at 6 real methods used to turn sand into farmland: drip irrigation, center pivot circles, greenhouses, shade and windbreaks, crops that love heat, and Pakistan's own Thal desert, where chickpeas grow on rain and stored soil moisture.\n\nChapters are shown in the video.\n\nWhich method do you think is best? Tell me in the comments 👇\n\nSources:\n- NASA Earth Observatory, Wadi As-Sirhan pivot fields: https://earthobservatory.nasa.gov/images/145975/desert-crops-thrive-as-the-aquifer-shrinks\n- USGS, Saudi wheat and fossil water: https://www.usgs.gov/news/earthview-saudi-wheat-experiment-relied-fossil-water\n- Simcha Blass and Netafim (founded 1965): https://en.wikipedia.org/wiki/Simcha_Blass\n- Thal desert and chickpeas: https://www.dawn.com/news/1623034\n- Gram output in Punjab: https://www.thenews.com.pk/print/1186793-gram-chickpea-output-slumps-for-third-year-on-climate-change\n- Cholistan desert: https://en.wikipedia.org/wiki/Cholistan_Desert\n\nVisuals are AI-generated to show the methods, they are not footage of the exact places named. Voice: Kokoro TTS. Music: original, made with code.\n\n#desertfarming #agriculture #dripirrigation #farming",
+      "sections": [
+        {
+          "title": "Sand to farm",
+          "lines": [
+            [
+              "Look at this land. Sand, wind, and a sun that burns all day.",
+              "endless golden sand dunes under a hard blue sky, heat haze, slow aerial drone move",
+              "clip"
+            ],
+            [
+              "Almost no rain falls here. And yet, people grow food in places like this.",
+              "a single green farm field surrounded by bare desert sand, aerial view",
+              "img"
+            ],
+            [
+              "Watermelons, dates, wheat, vegetables, all coming out of sand.",
+              "a pile of fresh watermelons and dates on a wooden table at the edge of a desert farm",
+              "img"
+            ],
+            [
+              "So how do you turn a desert into a farm?",
+              "a farmer in a cloth turban standing at the border between green crops and bare sand, looking at the horizon",
+              "img"
+            ],
+            [
+              "There is no single trick. There are several, and farmers often use them together.",
+              "green crop rows running straight into the sand dunes, sunset light",
+              "img"
+            ],
+            [
+              "Each one solves a different problem. Heat, wind, poor soil, and above all, too little water.",
+              "a dry riverbed crossing a sandy plain under strong sunlight",
+              "img"
+            ],
+            [
+              "In this video we will look at six real methods, one by one.",
+              "wide shot of a desert farm with water pipes, greenhouses and palm trees",
+              "img"
+            ],
+            [
+              "And at the end, we will travel to the Thal desert in Pakistan, where a tough little seed feeds millions.",
+              "golden sandy fields with small green chickpea plants, Punjab countryside, morning light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "1. Drip irrigation",
+          "lines": [
+            [
+              "The first method is the most important one. Drip irrigation.",
+              "close-up of a black drip pipe on sand with a water drop forming at the emitter",
+              "clip"
+            ],
+            [
+              "In normal farming, water floods the whole field. In a desert, a lot of that water is lost.",
+              "a flooded farm field shining under the hot sun, water evaporating",
+              "img"
+            ],
+            [
+              "The sun heats the surface, and much of the water simply rises back into the air.",
+              "cracked dry earth after water has evaporated, harsh sunlight",
+              "img"
+            ],
+            [
+              "Sand also lets water sink fast, deeper than the roots can reach.",
+              "cross-section of sandy soil with water draining down past young plant roots",
+              "img"
+            ],
+            [
+              "So farmers lay thin plastic pipes along every row of plants.",
+              "a farmer unrolling a thin black drip pipe along a row of young plants in sandy soil",
+              "img"
+            ],
+            [
+              "Every few centimetres there is a tiny hole, called an emitter.",
+              "macro shot of a drip emitter on a black pipe releasing a small drop of water",
+              "img"
+            ],
+            [
+              "Water comes out drop by drop, right next to the roots, where the plant needs it.",
+              "wet circle of dark sand around the base of a young green plant, drip pipe beside it",
+              "img"
+            ],
+            [
+              "Modern drip systems were developed in Israel by an engineer named Simcha Blass.",
+              "an old workshop with coils of irrigation tubing and hand tools on a wooden bench",
+              "img"
+            ],
+            [
+              "The company built on his work, Netafim, was founded in 1965.",
+              "rows of black irrigation tubes in a desert farm in the 1960s style, vintage photo look",
+              "img"
+            ],
+            [
+              "Today drip irrigation is used on farms in many countries.",
+              "a huge farm with hundreds of parallel drip lines across sandy rows, aerial view",
+              "img"
+            ],
+            [
+              "It can save a lot of water compared to flooding a field, and fertiliser can be added to the same water.",
+              "a small fertiliser tank connected to irrigation pipes at the edge of a sandy field",
+              "img"
+            ],
+            [
+              "Because the water goes only where it is needed, fewer weeds grow between the rows.",
+              "clean dry sand between rows of green plants with drip lines",
+              "img"
+            ],
+            [
+              "The leaves also stay dry, which can mean fewer plant diseases.",
+              "close-up of dry healthy green leaves above a drip line",
+              "img"
+            ],
+            [
+              "Many systems now use timers or sensors, so water flows only at the right time.",
+              "a small irrigation controller box with a timer on a pole in a farm",
+              "img"
+            ],
+            [
+              "It does cost money to set up, and the pipes must be kept clean, or the tiny holes get blocked.",
+              "a farmer flushing a drip pipe with water at the end of a row",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "2. Center pivot circles",
+          "lines": [
+            [
+              "Now look at the desert from above. Sometimes you see giant green circles.",
+              "aerial view of many perfect green circular fields in a brown desert",
+              "clip"
+            ],
+            [
+              "These are center pivot farms. A long metal arm turns slowly around a central point.",
+              "a long metal center pivot irrigation arm on wheels spraying water over a green field in the desert",
+              "img"
+            ],
+            [
+              "As it turns, it sprays water over the crops, drawing a perfect circle.",
+              "water sprinklers hanging from a pivot irrigation arm, droplets shining in the sun",
+              "img"
+            ],
+            [
+              "In Saudi Arabia, in a valley called Wadi As-Sirhan, many of these fields are about one kilometre across.",
+              "rows of green circular pivot fields next to each other in a rocky desert valley, aerial",
+              "img"
+            ],
+            [
+              "But here is the hard truth. Much of that water came from deep underground.",
+              "a deep water well pump in the desert with a pipe going into the ground",
+              "img"
+            ],
+            [
+              "Scientists say some of it is fossil water, tens of thousands of years old, and it does not refill.",
+              "a dim underground rock cavern with still water, light from above",
+              "img"
+            ],
+            [
+              "Saudi Arabia once grew huge amounts of wheat this way, then decided to phase it out to protect its water.",
+              "a golden wheat field in a desert circle, with dry abandoned circles nearby",
+              "img"
+            ],
+            [
+              "So green circles can feed people, but only if the water is used carefully.",
+              "half green and half brown pivot circles in the desert, aerial view",
+              "img"
+            ],
+            [
+              "Some farmers have also switched from wheat to crops that need less water, or to drip systems.",
+              "a farmer standing in a pivot field looking at young plants",
+              "img"
+            ],
+            [
+              "From space, these circles are one of the clearest signs of people farming the desert.",
+              "satellite style view of green circles in a desert, seen from very high above",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "3. Greenhouses",
+          "lines": [
+            [
+              "The third method is to build a protected room for the plants. A greenhouse.",
+              "rows of white greenhouses stretching across a desert plain, aerial",
+              "clip"
+            ],
+            [
+              "Inside, the plants are shaded from the hardest sun and protected from wind and sand.",
+              "inside a greenhouse with tall tomato plants, soft diffused light",
+              "img"
+            ],
+            [
+              "Less water is lost to the air, because the air inside stays more humid.",
+              "water droplets on green leaves inside a greenhouse",
+              "img"
+            ],
+            [
+              "Many desert greenhouses grow tomatoes, cucumbers and peppers.",
+              "a worker picking red tomatoes inside a greenhouse",
+              "img"
+            ],
+            [
+              "Some use special nets instead of glass, which let in light but block some of the heat.",
+              "a shade net house with green vegetables under it in sandy land",
+              "img"
+            ],
+            [
+              "The catch is cost. Greenhouses and cooling need money and energy.",
+              "a farmer checking a small fan and cooling pad system on a greenhouse wall",
+              "img"
+            ],
+            [
+              "That is why many farmers now pair them with solar panels.",
+              "solar panels standing next to a row of greenhouses in the desert",
+              "img"
+            ],
+            [
+              "Some desert greenhouses even catch the water that plants breathe out, and use it again.",
+              "condensation dripping into a collection gutter inside a greenhouse",
+              "img"
+            ],
+            [
+              "A small greenhouse can grow much more food per square metre than an open field.",
+              "a dense greenhouse full of cucumber vines climbing strings",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "4. Shade and windbreaks",
+          "lines": [
+            [
+              "In the desert, wind is a big enemy. It carries sand that can bury and cut young plants.",
+              "wind blowing sand across a field of young plants, dust in the air",
+              "clip"
+            ],
+            [
+              "So farmers plant lines of tough trees around their fields. These are called windbreaks.",
+              "a line of tall trees protecting a green field from the desert, aerial",
+              "img"
+            ],
+            [
+              "The trees slow the wind, keep the sand in place, and give a little shade.",
+              "palm trees and shrubs shading crops in a sandy farm",
+              "img"
+            ],
+            [
+              "Some farmers also cover the soil with straw or plastic, called mulch.",
+              "dry straw mulch spread around vegetable plants in sandy soil",
+              "img"
+            ],
+            [
+              "Mulch keeps the soil cooler and stops water from escaping so fast.",
+              "close-up of a hand lifting straw mulch to show damp soil underneath",
+              "img"
+            ],
+            [
+              "Small things like this can make a big difference in a hot, dry place.",
+              "a healthy green vegetable patch surrounded by bare sand",
+              "img"
+            ],
+            [
+              "In some deserts, people also build simple fences of dry palm leaves to stop moving sand.",
+              "a fence made of dry palm leaves standing in sand dunes",
+              "img"
+            ],
+            [
+              "Over time, the sand behind the fence becomes calmer, and plants can take hold.",
+              "small green shrubs growing behind a palm leaf sand fence",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "5. Crops that love heat",
+          "lines": [
+            [
+              "The fifth method is simple. Grow plants that already like the desert.",
+              "tall date palm trees heavy with fruit in a sandy oasis",
+              "clip"
+            ],
+            [
+              "The date palm is the classic. It handles strong heat and can grow in sandy soil.",
+              "bunches of orange and brown dates hanging from a palm tree",
+              "img"
+            ],
+            [
+              "People have grown dates in desert oases for thousands of years.",
+              "an old desert oasis with mud houses and palm trees",
+              "img"
+            ],
+            [
+              "Pomegranates and figs can also do well in hot, dry places once they are established.",
+              "pomegranates and figs on branches in a sunny dry orchard",
+              "img"
+            ],
+            [
+              "Watermelons and melons love the heat too, if their roots get steady water.",
+              "watermelons growing on vines in sandy rows with drip pipes",
+              "img"
+            ],
+            [
+              "And cactus fruit, also called prickly pear, grows where many other crops would fail.",
+              "prickly pear cactus with red fruits growing in dry rocky land",
+              "img"
+            ],
+            [
+              "Choosing the right crop is often cheaper than fighting the desert.",
+              "a farmer holding a basket of dates and pomegranates, smiling, desert farm behind",
+              "img"
+            ],
+            [
+              "Olives are another old desert friend. Their small leaves lose less water.",
+              "an old olive tree with silver green leaves in dry rocky land",
+              "img"
+            ],
+            [
+              "And jojoba, a desert shrub, gives seeds full of a liquid wax used in skin care.",
+              "a jojoba shrub with green seed pods in a dry sandy field",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "6. Pakistan's Thal desert",
+          "lines": [
+            [
+              "Now let's go to Pakistan. Between the Indus and Jhelum rivers lies the Thal desert.",
+              "sandy plains with low dunes and scattered shrubs in Punjab, Pakistan, aerial",
+              "clip"
+            ],
+            [
+              "It is sandy land in Punjab, with districts like Bhakkar and Layyah.",
+              "a small village road through sandy fields in rural Punjab",
+              "img"
+            ],
+            [
+              "For a long time, much of it was too dry for most crops.",
+              "dry sandy land with thorny bushes under a pale sky",
+              "img"
+            ],
+            [
+              "Canals were built here in the last century, and some areas turned green.",
+              "an irrigation canal running between green fields and sandy land",
+              "img"
+            ],
+            [
+              "But in many parts of Thal, farmers still depend on rain and moisture stored in the soil.",
+              "a farmer kneeling and holding a handful of sandy soil, looking at the sky",
+              "img"
+            ],
+            [
+              "And the crop that suits this sand best is the chickpea, called chana or gram.",
+              "green chickpea plants with small pods growing in sandy soil",
+              "img"
+            ],
+            [
+              "Reports say most of Pakistan's chickpeas come from Thal.",
+              "a heap of dried chickpeas in a market sack",
+              "img"
+            ],
+            [
+              "Chickpeas need little water, and their roots help add nitrogen to poor soil.",
+              "close-up of chickpea plant roots pulled from sandy soil",
+              "img"
+            ],
+            [
+              "But they depend on the weather. In some recent years, too little rain or untimely rain has hurt the harvest.",
+              "dark rain clouds over a sandy chickpea field",
+              "img"
+            ],
+            [
+              "So the government has been testing solar-powered sprinklers to help farmers through dry spells.",
+              "a solar panel powering a sprinkler over a sandy field",
+              "img"
+            ],
+            [
+              "Most farmers here work small plots, and a good year can change a family's whole income.",
+              "a farmer family sitting near a pile of harvested chickpea plants",
+              "img"
+            ],
+            [
+              "That is why water, roads and fair prices matter as much as seeds.",
+              "a tractor trolley loaded with sacks on a sandy village road",
+              "img"
+            ],
+            [
+              "Further south, in the Cholistan desert, big new farming plans have been announced.",
+              "wide sandy desert with a few new green fields near the horizon",
+              "img"
+            ],
+            [
+              "They are debated, mostly because of one big question: where will the water come from?",
+              "a dry canal bed running through the desert",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "The real secret",
+          "lines": [
+            [
+              "So what is the real secret of desert farming?",
+              "a farmer walking between green rows at sunset in the desert",
+              "clip"
+            ],
+            [
+              "It is not magic. It is water, used carefully, drop by drop.",
+              "a single drop of water falling onto sand next to a green sprout, macro",
+              "img"
+            ],
+            [
+              "Drip pipes, shade, tough crops, and farmers who know their land.",
+              "a family of farmers working together in a sandy green field",
+              "img"
+            ],
+            [
+              "The desert can grow food. But it never forgives waste.",
+              "golden dunes meeting a green farm at sunset, wide shot",
+              "img"
+            ],
+            [
+              "Every one of these methods is a way of making each drop of water count.",
+              "water droplets on a green leaf with desert dunes blurred behind",
+              "img"
+            ],
+            [
+              "And the best farms usually mix several of them together.",
+              "a desert farm with drip lines, a windbreak of trees and a greenhouse in one wide shot",
+              "img"
+            ],
+            [
+              "Which method do you think is the best? Tell me in the comments.",
+              "a smiling farmer holding fresh produce at the edge of a desert farm",
+              "img"
+            ],
+            [
+              "And subscribe for more stories of crops that grow where they shouldn't.",
+              "aerial view of a green farm in the middle of the desert at golden hour",
+              "img"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-desert-fruits",
+      "title": "6 Fruits That Love Desert Heat (And How They Survive) 🌴🍉",
+      "thumb_text": "DESERT FRUITS",
+      "thumb_shot": 3,
+      "tags": [
+        "desert fruits",
+        "fruits that grow in the desert",
+        "date palm",
+        "watermelon origin",
+        "ber fruit",
+        "pomegranate farming",
+        "prickly pear cactus",
+        "fig tree",
+        "desert farming",
+        "Khairpur dates",
+        "agriculture documentary"
+      ],
+      "description": "Fifty degrees in the shade and almost no rain, yet some fruit trees love it. In this video: dates, watermelon, ber (the desert apple), pomegranate, prickly pear cactus fruit and figs. How they survive the heat, where they come from, and why the sun makes them sweeter.\n\nChapters are shown in the video.\n\nWhich one is your favourite? Tell me in the comments 👇\n\nSources:\n- FAO, Date palm cultivation (Zaid & de Wet), climate and heat requirements: https://www.fao.org/4/Y4360E/y4360e08.htm\n- Date palm farming in Pakistan (Khairpur, Aseel): https://en.wikipedia.org/wiki/Date_palm_farming_in_Pakistan\n- Dawn, The golden harvest of Khairpur: https://www.dawn.com/news/647053/the-golden-harvest-of-khairpur\n- Renner et al. 2021, PNAS, Kordofan melon genome and watermelon origin: https://pmc.ncbi.nlm.nih.gov/articles/PMC8201767\n- Smithsonian, Researchers uncover the watermelon's origins: https://www.smithsonianmag.com/smart-news/researchers-uncover-watermelons-origins-180977872/\n- Winrock, Ziziphus mauritiana, a valuable tree for arid lands: https://winrock.org/ziziphus-mauritiana-a-valuable-tree-for-arid-and-semi-arid-lands/\n- Ziziphus mauritiana: https://en.wikipedia.org/wiki/Ziziphus_mauritiana\n- Pomegranate: https://en.wikipedia.org/wiki/Pomegranate\n- Opuntia (prickly pear): https://en.wikipedia.org/wiki/Opuntia\n- Crassulacean acid metabolism (CAM): https://en.wikipedia.org/wiki/Crassulacean_acid_metabolism\n- Kislev et al. 2006, Science, Early domesticated fig in the Jordan Valley: https://www.science.org/doi/10.1126/science.1125910\n\nVisuals in this video are AI-generated illustrations, not real footage of the places named.",
+      "sections": [
+        {
+          "title": "Fruits of the heat",
+          "lines": [
+            [
+              "Summer in the desert. Fifty degrees in the shade, and almost no rain.",
+              "heat haze rising over golden sand dunes at noon, slow aerial drone move",
+              "clip"
+            ],
+            [
+              "Most plants would dry up and die here in a few days. The ground cracks, and the wind steals every bit of moisture.",
+              "a dried dead shrub on cracked desert ground under harsh sunlight",
+              "img"
+            ],
+            [
+              "But some fruit trees do not just survive this heat. They need it.",
+              "a green fruit orchard at the edge of the desert, bright sun, wide shot",
+              "img"
+            ],
+            [
+              "Their sweetest fruit comes from the hottest, driest places on Earth. The harder the summer, the sweeter the harvest.",
+              "a wooden table at a desert farm with dates, watermelon, pomegranates and figs, golden light",
+              "img"
+            ],
+            [
+              "Today we look at six fruits that love desert heat.",
+              "a farmer carrying a basket of fresh fruit between rows of trees in a sunny desert farm",
+              "img"
+            ],
+            [
+              "How they survive, where they come from, and why the heat makes them sweeter.",
+              "close-up of ripe fruit glowing in warm late afternoon sunlight",
+              "img"
+            ],
+            [
+              "Some of them you eat every week. One of them grows on a cactus.",
+              "a prickly pear cactus with red fruits on its pads, desert background",
+              "img"
+            ],
+            [
+              "Let us start with the king of the desert.",
+              "a tall date palm silhouetted against a desert sunrise",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "1. Dates",
+          "lines": [
+            [
+              "Number one. The date palm.",
+              "a grove of tall date palms with heavy orange fruit bunches, slow camera move between trunks",
+              "clip"
+            ],
+            [
+              "People have grown dates in desert oases for thousands of years. Whole towns grew up around these trees.",
+              "an old desert oasis with date palms around a small pool of water",
+              "img"
+            ],
+            [
+              "Dates need long, very hot summers. Without strong heat, the fruit does not ripen properly.",
+              "bunches of yellow and red dates ripening on a palm under strong sun",
+              "img"
+            ],
+            [
+              "Farmers even measure the heat a date crop gets, adding it up day by day until harvest.",
+              "a farmer looking up at date bunches high in a palm tree on a hot day",
+              "img"
+            ],
+            [
+              "There is an old saying about the date palm.",
+              "a single date palm in the middle of sand, wide shot, clear sky",
+              "img"
+            ],
+            [
+              "Its feet must stand in water, and its head in the fire of the sun.",
+              "the base of date palms standing in irrigation water, bright sun overhead",
+              "img"
+            ],
+            [
+              "That is the secret. The leaves can take the heat, but the roots still need water. In fact, a date farm uses a lot of water, so farmers try to give it carefully.",
+              "water flowing in a small channel between date palm trunks",
+              "img"
+            ],
+            [
+              "Here is something surprising. Date palms are either male or female.",
+              "a male date palm flower cluster and a female flower cluster side by side, close-up",
+              "img"
+            ],
+            [
+              "Only female trees give fruit, so farmers often pollinate them by hand.",
+              "a farmer high up on a date palm tying male flower strands into a female flower cluster",
+              "img"
+            ],
+            [
+              "They climb the tree, and place pollen from a male tree into the female flowers.",
+              "a man climbing a tall date palm trunk with a rope belt, blue sky",
+              "img"
+            ],
+            [
+              "Pakistan is one of the biggest date growers in the world.",
+              "a large date farm in Sindh with rows of palms and drying mats",
+              "img"
+            ],
+            [
+              "A big part of it comes from Khairpur in Sindh.",
+              "workers spreading dates on mats to dry in the sun at a farm",
+              "img"
+            ],
+            [
+              "The famous variety there is Aseel, and a lot of it is dried into chuhara.",
+              "piles of dried brown dates on a mat in bright sunlight, close-up",
+              "img"
+            ],
+            [
+              "One tree can keep giving fruit for decades. Many farmers plant a palm for their children and grandchildren.",
+              "an old thick date palm trunk with fresh green fronds on top",
+              "img"
+            ],
+            [
+              "Sweet, full of energy, and easy to store. No wonder it is called the bread of the desert.",
+              "a bowl of shiny dates on a wooden plate, soft warm light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "2. Watermelon",
+          "lines": [
+            [
+              "Number two. The watermelon.",
+              "a watermelon field on sandy soil with big striped fruits among green vines, slow drone move",
+              "clip"
+            ],
+            [
+              "A watermelon is around ninety percent water.",
+              "a watermelon cut open showing juicy red flesh with drops of water",
+              "img"
+            ],
+            [
+              "So it sounds strange that it comes from hot, dry Africa. But that is exactly why it is so useful there. It is food and drink in one fruit.",
+              "a dry savanna landscape in Africa with scattered trees and red sand",
+              "img"
+            ],
+            [
+              "For a long time, people thought its wild ancestor was from southern Africa.",
+              "a small wild bitter melon on a vine in dry grass",
+              "img"
+            ],
+            [
+              "But a genetic study in 2021 pointed somewhere else.",
+              "a scientist in a lab cutting a small melon next to a microscope",
+              "img"
+            ],
+            [
+              "Its closest wild relative was found in Sudan, a melon called the Kordofan melon.",
+              "a pale green wild melon with white flesh cut open on a rock, desert background",
+              "img"
+            ],
+            [
+              "Ancient Egyptian paintings may even show watermelons, more than four thousand years ago.",
+              "an ancient Egyptian tomb wall painting style scene of fruit offerings on a table",
+              "img"
+            ],
+            [
+              "In sandy soil, watermelon vines spread fast, and their roots chase water deep down.",
+              "young watermelon vines spreading over sand with drip pipes beside them",
+              "img"
+            ],
+            [
+              "Hot days help the fruit build sugar, and that is why desert watermelons can taste so sweet.",
+              "a farmer knocking on a large watermelon in a sandy field to check if it is ripe",
+              "img"
+            ],
+            [
+              "In Pakistan, sandy river lands and desert edges grow huge amounts of it every summer. Trucks full of watermelons fill the roads in early summer.",
+              "a pile of watermelons on a roadside stall in summer heat",
+              "img"
+            ],
+            [
+              "Water in a bottle, made by the sun.",
+              "a slice of watermelon held up against the bright desert sun",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "3. Ber, the desert apple",
+          "lines": [
+            [
+              "Number three. A fruit many people grew up eating. Ber.",
+              "a ber tree full of small round yellow green fruits, slow camera move through branches",
+              "clip"
+            ],
+            [
+              "Its scientific name is Ziziphus mauritiana, and it grows across South Asia.",
+              "close-up of small shiny ber fruits on a thorny branch",
+              "img"
+            ],
+            [
+              "Some call it the king of arid fruits, or the desert apple.",
+              "a ber tree growing alone in dry sandy land under blue sky",
+              "img"
+            ],
+            [
+              "Its secret is underground. A taproot that grows deep and fast.",
+              "cross-section of dry soil showing a long deep tree root reaching downward",
+              "img"
+            ],
+            [
+              "That root reaches moisture far below the dry surface. So even when the top soil is dust, the tree still drinks.",
+              "cracked dry ground with a thorny tree standing strong, low angle",
+              "img"
+            ],
+            [
+              "In the hottest, driest months, the tree can drop its leaves to save water.",
+              "a thorny tree with few leaves in a hot dusty landscape",
+              "img"
+            ],
+            [
+              "Then it waits, and grows again when water returns.",
+              "fresh green leaves sprouting on a thorny branch, soft morning light",
+              "img"
+            ],
+            [
+              "It also handles wind, poor soil and high heat.",
+              "wind blowing dust across a dry field with ber trees in a row",
+              "img"
+            ],
+            [
+              "That makes it a gift for farmers in dry areas who cannot water often. Farmers can also graft better varieties onto wild ber trees, to get bigger, sweeter fruit.",
+              "a village farmer picking ber fruits into a cloth bag",
+              "img"
+            ],
+            [
+              "Small fruit, tough tree, and a taste many people remember from childhood.",
+              "a child holding a handful of ber fruits, smiling, rural background",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "4. Pomegranate",
+          "lines": [
+            [
+              "Number four. The pomegranate, or anar.",
+              "a pomegranate orchard with red fruits hanging from branches, slow drone move",
+              "clip"
+            ],
+            [
+              "It is believed to come from the region around Iran, a land of hot summers and dry air.",
+              "dry rocky hills with an orchard of fruit trees in a valley, warm light",
+              "img"
+            ],
+            [
+              "The pomegranate tree is tough. Once its roots are settled, it can handle drought well.",
+              "a pomegranate tree growing on dry stony ground",
+              "img"
+            ],
+            [
+              "Its leaves are small and shiny, which helps cut water loss.",
+              "close-up of small glossy pomegranate leaves in sunlight",
+              "img"
+            ],
+            [
+              "But here is the farmer trick. Too little water while the fruit grows, then sudden water, and the fruit can crack.",
+              "a cracked open pomegranate on the tree showing red seeds",
+              "img"
+            ],
+            [
+              "So farmers water it slowly and evenly, often with drip lines.",
+              "drip irrigation pipes running along a row of pomegranate trees",
+              "img"
+            ],
+            [
+              "Strong sun gives the skin its deep red color. That is one reason the best pomegranates often come from dry, sunny hills.",
+              "a deep red pomegranate glowing in strong sunlight on a branch",
+              "img"
+            ],
+            [
+              "Inside, hundreds of seeds, each one wrapped in juice.",
+              "a pomegranate cut open showing hundreds of shining red seeds, macro",
+              "img"
+            ],
+            [
+              "In Pakistan, pomegranates grow in dry hilly areas like parts of Balochistan. Many people also know the famous Kandhari anar from across the border.",
+              "a fruit market stall stacked with pomegranates in a dry hilly town",
+              "img"
+            ],
+            [
+              "A fruit that lives with very little and still gives so much.",
+              "hands breaking a pomegranate open over a bowl",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "5. Prickly pear",
+          "lines": [
+            [
+              "Number five. A fruit that grows on a cactus. The prickly pear.",
+              "a prickly pear cactus covered in red and orange fruits, slow camera move",
+              "clip"
+            ],
+            [
+              "It comes from the Americas, especially Mexico, and is now grown in dry lands around the world.",
+              "a field of prickly pear cactus plants in a dry landscape",
+              "img"
+            ],
+            [
+              "Cactus pads are thick and full of stored water.",
+              "close-up of a green cactus pad with small spines and a waxy surface",
+              "img"
+            ],
+            [
+              "And they have a clever trick for breathing.",
+              "cactus pads in the desert at dusk, sky turning orange",
+              "img"
+            ],
+            [
+              "Most plants open tiny pores in the day to take in air, and lose water while doing it.",
+              "macro of a green leaf surface with tiny pores, scientific style",
+              "img"
+            ],
+            [
+              "Cactus plants open their pores at night, when the air is cool, and keep them closed in the hot day.",
+              "a cactus under a starry night sky in the desert",
+              "img"
+            ],
+            [
+              "This saves a huge amount of water. Scientists call this trick CAM, and many desert plants use it.",
+              "a cactus standing tall at noon in harsh sunlight with no shade",
+              "img"
+            ],
+            [
+              "The fruit is sweet, juicy, and covered in tiny spines.",
+              "close-up of a red prickly pear fruit with small spines",
+              "img"
+            ],
+            [
+              "People pick them with tongs or thick gloves, then peel them carefully. The tiny spines are hard to see, and they sting for hours.",
+              "gloved hands picking a prickly pear fruit with metal tongs",
+              "img"
+            ],
+            [
+              "Inside is bright red or orange flesh, like a desert candy.",
+              "a peeled prickly pear cut open showing bright pink flesh and seeds",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "6. Figs",
+          "lines": [
+            [
+              "Number six. The fig, or anjeer.",
+              "a fig tree with large leaves and purple figs in warm sunlight, slow camera move",
+              "clip"
+            ],
+            [
+              "Figs are one of the oldest fruits people ever grew.",
+              "an old fig tree with twisted branches near ancient stone ruins",
+              "img"
+            ],
+            [
+              "Archaeologists found figs in the Jordan Valley that are around eleven thousand years old.",
+              "archaeologists brushing soil at a dig site in a dry valley",
+              "img"
+            ],
+            [
+              "The fig tree loves heat and sun, and once grown, its roots spread wide and deep.",
+              "a fig tree growing on a dry rocky slope, wide shot",
+              "img"
+            ],
+            [
+              "Hot, dry summers help the fruit ripen and become very sweet. Rain at harvest time is actually bad for figs, because the fruit can split and spoil.",
+              "ripe purple figs splitting open on a branch in the sun",
+              "img"
+            ],
+            [
+              "And dry air is perfect for drying figs in the sun.",
+              "figs drying on wooden racks under the sun",
+              "img"
+            ],
+            [
+              "Dried figs can last for months, which made them perfect food for desert travellers. Like dates, they gave energy on long journeys across the sand.",
+              "a caravan of camels crossing desert dunes at sunset",
+              "img"
+            ],
+            [
+              "A fresh fig is soft and full of tiny seeds.",
+              "a fig cut in half showing pink flesh and tiny seeds, macro",
+              "img"
+            ],
+            [
+              "Old, tough, and sweet. A true desert survivor.",
+              "a basket of fresh figs on a stone wall, warm light",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "The secret of the heat",
+          "lines": [
+            [
+              "So what do all these fruits have in common?",
+              "a table with dates, watermelon, ber, pomegranates, prickly pears and figs, golden light, slow push in",
+              "clip"
+            ],
+            [
+              "Deep roots, or stored water, or leaves that save every drop.",
+              "a collage style scene of a deep root, a cactus pad and small shiny leaves",
+              "img"
+            ],
+            [
+              "And the heat is not their enemy. Strong sun helps them build the sugar we love. More sunlight means more energy for the plant, and some of that energy ends up stored as sugar in the fruit.",
+              "sunlight shining through fruit tree leaves in a desert orchard",
+              "img"
+            ],
+            [
+              "But even these tough plants need some water.",
+              "a drip emitter dropping water at the base of a young fruit tree in sand",
+              "img"
+            ],
+            [
+              "That is why smart watering is the real key to desert fruit farming. Drip lines, mulch, and the right tree in the right place can turn dry land into an orchard.",
+              "rows of young fruit trees with drip lines in a desert farm, aerial view",
+              "img"
+            ],
+            [
+              "Which of these six fruits is your favourite? Tell me in the comments.",
+              "a farmer smiling and holding a basket of mixed fruit in a desert orchard",
+              "img"
+            ],
+            [
+              "If you enjoyed this, subscribe for more stories from the desert farms of the world.",
+              "a desert farm at sunset with long shadows of fruit trees",
+              "img"
+            ],
+            [
+              "See you in the next one.",
+              "golden sand dunes at dusk with a single date palm on the horizon",
+              "img"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-sea-of-plastic",
+      "title": "Europe's Sea of Plastic: How a Desert Feeds a Continent 🍅🌍",
+      "thumb_text": "SEA OF PLASTIC",
+      "thumb_headline": "EUROPE'S *SEA OF PLASTIC*",
+      "thumb_shot": 2,
+      "tags": [
+        "Almeria greenhouses",
+        "sea of plastic",
+        "desert farming",
+        "greenhouse farming",
+        "Spain agriculture",
+        "drip irrigation",
+        "biological pest control",
+        "desert agriculture documentary",
+        "how Europe gets vegetables in winter",
+        "El Ejido"
+      ],
+      "description": "A corner of southern Spain shines white from space. It is not snow: it is a \"sea of plastic\", tens of thousands of greenhouses in one of the driest places in Europe. In this video: how farmers in Almería turned poor desert land into Europe's winter vegetable garden with a simple sand trick and cheap plastic roofs, where the water comes from, the problems (groundwater, plastic waste, hard work conditions) and why the greenhouses may even cool the local climate.\n\nChapters are shown in the video.\n\nWould this work in your country? Tell me in the comments 👇\n\nSources:\n- NASA Earth Observatory, Almería's sea of greenhouses: https://science.nasa.gov/earth/earth-observatory/almerias-sea-of-greenhouses-150070/\n- Copernicus, the Poniente Almeriense greenhouses: https://dataspace.copernicus.eu/node/2746\n- Intensive farming in Almería: https://en.wikipedia.org/wiki/Intensive_farming_in_Almer%C3%ADa\n- Arcadia (Environment & Society Portal), Revealing the Almerian miracle: https://www.environmentandsociety.org/arcadia/revealing-almerian-miracle-materiality-agrarian-modernization-campo-de-dalias\n- Visit Andalucía, The plastic revolution in Almería: https://www.visit-andalucia.com/plastic-revolution-almeria\n- Campra et al. 2008, Journal of Geophysical Research 113, D18109 (greenhouse albedo and cooling): https://modis.gsfc.nasa.gov/sci_team/pubs/abstract_new.php?id=01508\n- Campra & Millstein 2013, Mesoscale simulation of cooling by reflective greenhouses: https://buildings.lbl.gov/publications/mesoscale-climatic-simulation-surface\n- John Deere, The Furrow, Miracle plastic (biological control, recycling): https://deere.com/en/publications/the-furrow/2024/november-2024/miracle-plastic\n\nFigures are rounded; estimates of the greenhouse area differ between sources.\n\nVisuals in this video are AI-generated illustrations, not real footage of the places named.",
+      "sections": [
+        {
+          "title": "A sea in the desert",
+          "lines": [
+            [
+              "From space, one corner of southern Spain looks strange. It shines white, like a frozen lake.",
+              "satellite view of a coastline with a huge white area of greenhouse roofs shining in the sun",
+              "clip"
+            ],
+            [
+              "But it is not water, and it is not snow.",
+              "close-up of white plastic greenhouse roofs reflecting bright sunlight",
+              "img"
+            ],
+            [
+              "It is plastic. Tens of thousands of greenhouses, roof after roof, stretching to the mountains.",
+              "endless rows of white plastic greenhouses reaching to brown mountains, aerial view",
+              "img"
+            ],
+            [
+              "This is Almería. Locals call it the sea of plastic.",
+              "aerial view of a town surrounded on all sides by white greenhouse roofs",
+              "img"
+            ],
+            [
+              "And here is the surprise. This land is one of the driest places in Europe. Rain falls on only a few days a year.",
+              "dry rocky hills with sparse bushes under a clear blue sky in southern Spain",
+              "img"
+            ],
+            [
+              "Sixty years ago it was poor, empty land. Today it helps feed a whole continent in winter.",
+              "a split view of empty dry land and green vegetable rows inside a greenhouse",
+              "img"
+            ],
+            [
+              "Tomatoes, peppers, cucumbers, watermelons. Some of the salad on a winter table in Germany or Britain may have grown here.",
+              "a winter dinner table with a fresh salad of tomatoes, peppers and cucumbers",
+              "img"
+            ],
+            [
+              "So how did a desert become Europe's vegetable garden? And what did it cost?",
+              "a farmer standing at the door of a greenhouse looking out at dry hills",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "1. A dry, sunny corner",
+          "lines": [
+            [
+              "Almería sits in the far south east of Spain, by the Mediterranean Sea.",
+              "a map style view of the southern coast of Spain with the sea glowing blue",
+              "clip"
+            ],
+            [
+              "Mountains block most of the rain clouds, so the land behind them stays dry.",
+              "rain clouds stopping over a mountain ridge while the land below stays sunny and dry",
+              "img"
+            ],
+            [
+              "On the coastal plain, rain is often around two hundred millimetres a year. That is close to desert level.",
+              "cracked dry earth with a few small thorny plants, harsh sunlight",
+              "img"
+            ],
+            [
+              "Not far inland is the Tabernas area, often called the only true desert in Europe.",
+              "badlands with bare eroded hills and dry riverbeds under a hot sky",
+              "img"
+            ],
+            [
+              "Old western films were shot there, because it looked just like the American Wild West.",
+              "a dusty old wooden film set town in a dry valley",
+              "img"
+            ],
+            [
+              "But this dry land has one huge gift. Sun.",
+              "the sun blazing in a clear sky over dry coastal hills",
+              "img"
+            ],
+            [
+              "Almería gets around three thousand hours of sunshine a year, among the most in Europe.",
+              "long shadows and bright light over a dry plain at golden hour",
+              "img"
+            ],
+            [
+              "Winters are mild. It almost never freezes on the coast.",
+              "mild winter morning on the coast with calm sea and clear sky",
+              "img"
+            ],
+            [
+              "Plants love that warmth and light. What they could not get here was water, and good soil.",
+              "a single young plant growing in dry stony soil",
+              "img"
+            ],
+            [
+              "For a long time, people farmed very little here. Many families left to find work in other places.",
+              "an old abandoned farmhouse in a dry field",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "2. The sand trick",
+          "lines": [
+            [
+              "Then farmers found a clever trick. It is called enarenado, which means sanding.",
+              "a farmer spreading a layer of sand over a field with a shovel",
+              "clip"
+            ],
+            [
+              "First they bring in a layer of good soil. On top of it, a layer of manure.",
+              "layers of soil and dark manure being spread on a bare field",
+              "img"
+            ],
+            [
+              "And on top of everything, a layer of sand, a few centimetres thick.",
+              "a field covered with a smooth even layer of sand",
+              "img"
+            ],
+            [
+              "It sounds simple, but that sand does three jobs.",
+              "close-up of grains of sand on top of dark soil",
+              "img"
+            ],
+            [
+              "It keeps the soil below from drying out. Studies say it can cut evaporation from the soil by around a fifth or more.",
+              "water drops soaking into sand with damp soil visible underneath",
+              "img"
+            ],
+            [
+              "It stops salt from rising to the surface, so farmers can use water that is a little salty.",
+              "a white salty crust on bare soil next to a clean sanded field",
+              "img"
+            ],
+            [
+              "And it warms up quickly in the sun, keeping the roots warm on winter nights.",
+              "morning sun warming a sanded field, light steam rising",
+              "img"
+            ],
+            [
+              "Sanded fields like this were being used here by the 1950s.",
+              "an old style farm with sanded plots and low stone walls",
+              "img"
+            ],
+            [
+              "The crops grew earlier and better. But the wind still damaged them, and nights could still be cold.",
+              "strong wind bending young vegetable plants in an open field",
+              "img"
+            ],
+            [
+              "Farmers needed a roof.",
+              "a farmer looking at the sky with plastic sheeting rolled up beside him",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "3. Plastic roofs",
+          "lines": [
+            [
+              "In the early 1960s, the first plastic greenhouses went up here.",
+              "a simple early greenhouse made of wooden poles and clear plastic sheets",
+              "clip"
+            ],
+            [
+              "They were cheap. Wooden or metal poles, wires, and a thin sheet of plastic on top.",
+              "inside a simple greenhouse showing poles, wires and plastic roof",
+              "img"
+            ],
+            [
+              "No heating, no glass. Just the sun doing the work.",
+              "sunlight streaming through a plastic roof onto green plants",
+              "img"
+            ],
+            [
+              "Inside, the air stayed warm and calm. The plants were safe from the wind.",
+              "rows of tomato plants inside a warm greenhouse, still air, soft light",
+              "img"
+            ],
+            [
+              "Even in December, tomatoes and peppers could ripen.",
+              "red tomatoes and green peppers ripening on plants inside a greenhouse",
+              "img"
+            ],
+            [
+              "One small greenhouse could feed a family. Then neighbours copied it. Then the next village.",
+              "a row of small greenhouses next to simple village houses",
+              "img"
+            ],
+            [
+              "Through the 1970s and 1980s, greenhouses spread across the plain like a wave.",
+              "aerial view of greenhouses spreading across a plain toward the sea",
+              "img"
+            ],
+            [
+              "Today estimates go from about thirty thousand to over forty thousand hectares under plastic.",
+              "vast aerial view of greenhouse roofs covering the whole landscape",
+              "img"
+            ],
+            [
+              "That is bigger than many whole cities. You can see it clearly from satellites.",
+              "satellite image of a bright white patch on a brown coastline",
+              "img"
+            ],
+            [
+              "Poor villages became some of the richest farming towns in Spain.",
+              "a busy modern farm town with trucks and packing houses",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "4. Feeding Europe in winter",
+          "lines": [
+            [
+              "So what grows under all that plastic?",
+              "inside a huge modern greenhouse full of vegetable plants",
+              "clip"
+            ],
+            [
+              "Tomatoes, peppers, cucumbers, aubergines, courgettes, melons and watermelons.",
+              "a colourful pile of tomatoes, peppers, cucumbers, aubergines and melons",
+              "img"
+            ],
+            [
+              "When northern Europe is cold and dark, these greenhouses are full of fresh vegetables.",
+              "snowy northern town contrasted with a bright green greenhouse in the sun",
+              "img"
+            ],
+            [
+              "Some reports say that up to half of the fresh vegetables Europe eats in autumn and winter come from this area.",
+              "a supermarket shelf full of fresh vegetables in winter",
+              "img"
+            ],
+            [
+              "Every year, millions of tonnes of fruit and vegetables leave Almería.",
+              "workers loading boxes of vegetables into a refrigerated truck",
+              "img"
+            ],
+            [
+              "Trucks drive day and night to Germany, France, Britain and beyond.",
+              "a line of trucks on a highway at night with headlights",
+              "img"
+            ],
+            [
+              "Inside the packing houses, vegetables are washed, sorted and boxed within hours of picking.",
+              "a packing house with a conveyor belt of red peppers being sorted",
+              "img"
+            ],
+            [
+              "This land, that once could barely feed its own people, now sends food across a continent.",
+              "a wide view of greenhouses at sunset with the sea behind them",
+              "img"
+            ],
+            [
+              "But all of this needs one thing the desert does not have. Water.",
+              "a single drop of water falling onto dry sand",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "5. Water from deep below",
+          "lines": [
+            [
+              "Where does the water come from, in a place with so little rain?",
+              "a deep well pump in a dry field surrounded by greenhouses",
+              "clip"
+            ],
+            [
+              "Mostly from underground. Water stored in rock layers deep below, called aquifers.",
+              "a cross section illustration of rock layers holding underground water",
+              "img"
+            ],
+            [
+              "Farmers pump it up and send it through pipes to every greenhouse.",
+              "irrigation pipes running along the ground between greenhouses",
+              "img"
+            ],
+            [
+              "Inside, almost nothing is wasted. Most farms use drip irrigation.",
+              "thin black drip pipes running along rows of plants inside a greenhouse",
+              "img"
+            ],
+            [
+              "Thin pipes give each plant small drops of water, right at its roots.",
+              "close-up of a water drop falling from a drip emitter onto the base of a plant",
+              "img"
+            ],
+            [
+              "Many farms also use computers to mix water and fertiliser exactly as the plants need it.",
+              "a small control room with screens and water tanks beside a greenhouse",
+              "img"
+            ],
+            [
+              "Compared with open fields, a greenhouse can grow far more food with each litre of water.",
+              "a large healthy cucumber plant with many fruits inside a greenhouse",
+              "img"
+            ],
+            [
+              "But there is a problem. So many farms pump so much water that the aquifers are not refilling fast enough.",
+              "a dry well with a low water level and rusty pipe",
+              "img"
+            ],
+            [
+              "By the 1980s, officials were already warning about falling groundwater, and in some places sea water started to creep in.",
+              "sea water meeting the coast near farmland, waves on a sandy shore",
+              "img"
+            ],
+            [
+              "Now some of the water comes from plants that remove salt from sea water, and from cleaned waste water.",
+              "a desalination plant by the sea with large pipes and tanks",
+              "img"
+            ],
+            [
+              "Water is the biggest question for the future of this desert farm.",
+              "a farmer kneeling to touch the soil inside a greenhouse, thoughtful",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "6. Bugs, plastic and people",
+          "lines": [
+            [
+              "A greenhouse full of food also attracts pests. Tiny insects that can destroy a whole crop.",
+              "close-up of small insects on a green leaf",
+              "clip"
+            ],
+            [
+              "For years farmers sprayed a lot of chemicals. Then buyers in Europe started asking for cleaner food.",
+              "a farmer in protective clothing spraying plants inside a greenhouse",
+              "img"
+            ],
+            [
+              "So many Almería farmers switched to a smarter idea. Good bugs that eat the bad bugs.",
+              "a ladybug-like predator insect on a pepper leaf hunting smaller insects",
+              "img"
+            ],
+            [
+              "They release helpful insects into the greenhouse, and the insects do the pest control.",
+              "a farmer opening a small cardboard box of beneficial insects among pepper plants",
+              "img"
+            ],
+            [
+              "Today biological control is used on a large part of the crops here, especially peppers.",
+              "healthy green pepper plants with shiny peppers, no damage",
+              "img"
+            ],
+            [
+              "But the sea of plastic has other problems too. The plastic roofs wear out and must be replaced every few years.",
+              "old torn plastic sheets flapping on a greenhouse frame",
+              "img"
+            ],
+            [
+              "Tens of thousands of tonnes of plastic waste are made every year. Much is now recycled, but some still ends up on beaches and in dry riverbeds.",
+              "plastic waste caught in bushes in a dry riverbed",
+              "img"
+            ],
+            [
+              "And the farms depend on thousands of workers, many from Africa and Eastern Europe, and many face hard conditions and low pay.",
+              "workers picking vegetables inside a hot greenhouse",
+              "img"
+            ],
+            [
+              "Food is never just about plants. It is also about water, land, and people.",
+              "a worker holding a box of tomatoes at the end of a greenhouse row",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "7. Did the plastic cool the land?",
+          "lines": [
+            [
+              "Now for the strangest part of this story.",
+              "aerial view of shining greenhouse roofs at midday",
+              "img"
+            ],
+            [
+              "In much of Spain, temperatures have gone up over the last decades.",
+              "a thermometer in the sun showing a high temperature",
+              "img"
+            ],
+            [
+              "But scientists noticed that around these greenhouses, average temperatures went down.",
+              "a weather station standing among greenhouses",
+              "img"
+            ],
+            [
+              "A study from 2008 found a cooling of about zero point three degrees per decade since the early 1980s at local weather stations.",
+              "a simple line chart going down, drawn in white on a dark background",
+              "img"
+            ],
+            [
+              "Their explanation? All that white plastic reflects sunlight back into the sky, like a giant mirror.",
+              "sun rays bouncing off white greenhouse roofs back to the sky",
+              "img"
+            ],
+            [
+              "Many farmers also paint the roofs white in summer to keep the plants cool, which reflects even more.",
+              "a worker painting a greenhouse roof white with a long roller",
+              "img"
+            ],
+            [
+              "The researchers were careful to say more study is needed. Other things can change local temperature too.",
+              "scientists looking at satellite images on a computer screen",
+              "img"
+            ],
+            [
+              "But it is a surprising idea. Farmland that cools the air around it.",
+              "white greenhouse roofs glowing under a soft evening sky",
+              "img"
+            ]
+          ]
+        },
+        {
+          "title": "Lessons for every desert",
+          "lines": [
+            [
+              "So what can other deserts learn from Almería?",
+              "a dry desert plain with a few green farms in the distance",
+              "clip"
+            ],
+            [
+              "The sun and dry air can be a gift, not only a problem.",
+              "bright sun over a desert farm with green rows",
+              "img"
+            ],
+            [
+              "Simple ideas, like a layer of sand or a cheap plastic roof, can change everything.",
+              "a simple low cost greenhouse standing alone in a dry field",
+              "img"
+            ],
+            [
+              "But water must be used carefully, or the desert will take its price later.",
+              "a small amount of water flowing in a drip pipe at sunset",
+              "img"
+            ],
+            [
+              "From poor dry land to Europe's winter kitchen in about sixty years. Few places on Earth changed so fast.",
+              "a wide sunset view of the sea of plastic meeting the Mediterranean",
+              "img"
+            ],
+            [
+              "Would you like to see a sea of plastic like this in your own country? Tell me in the comments.",
+              "a farmer smiling inside a greenhouse holding fresh tomatoes",
+              "img"
+            ],
+            [
+              "If you enjoyed this, subscribe for more stories from the desert farms of the world.",
+              "greenhouses at dusk with warm lights glowing inside",
+              "img"
+            ],
+            [
+              "See you in the next one.",
+              "the sun setting over white greenhouse roofs and the sea",
+              "img"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

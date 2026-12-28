@@ -15,5 +15,10 @@
   ],
   "ai_disclosure": true,
   "skip_base_tags": true,
-  "publish_at": "2026-12-28T22:00:00+05:00"
+  "publish_at": "2026-12-28T22:00:00+05:00",
+  "variety": {
+    "structure": "versus",
+    "ending": "a or b",
+    "look": "dark space, big Moon on top and Earth below, six racers in dotted lanes, running clock"
+  }
 }

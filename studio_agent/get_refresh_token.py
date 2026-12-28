@@ -11,7 +11,9 @@ the refresh token. Save it as a GitHub secret (see README).
 """
 import argparse, http.server, json, threading, urllib.parse, urllib.request
 
-SCOPES = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly'
+# youtube.force-ssl lets retitle.py / unschedule.py edit titles and schedules of videos already uploaded (added 19 Dec 2026)
+SCOPES = ('https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly '
+          'https://www.googleapis.com/auth/youtube.force-ssl')
 REDIRECT = 'http://localhost:8765'
 
 

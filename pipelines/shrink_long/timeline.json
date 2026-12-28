@@ -1,0 +1,686 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Day eight hundred and fifteen.",
+    "start": 0.6,
+    "end": 2.648
+   },
+   {
+    "text": "You bend your knees, you jump, and you never come down.",
+    "start": 3.098,
+    "end": 6.703
+   },
+   {
+    "text": "You just keep rising, and the planet under you falls away, because Earth is now only three and a half kilometres wide.",
+    "start": 7.153,
+    "end": 15.153
+   },
+   {
+    "text": "Two years ago it was a normal planet.",
+    "start": 15.603,
+    "end": 18.163
+   },
+   {
+    "text": "Then it started shrinking, by one percent every single day, and it could not stop.",
+    "start": 18.613,
+    "end": 24.181
+   },
+   {
+    "text": "Today you will see the day the Moon leaves us, the day the air everywhere becomes as thin as the top of Mount Everest, and the day you can jump off the planet.",
+    "start": 24.631,
+    "end": 35.127
+   },
+   {
+    "text": "So let's go back to day zero.",
+    "start": 35.577,
+    "end": 37.625
+   }
+  ],
+  "dur": 39.475
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 39.47533333333333,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "Every day, Earth gets one percent narrower.",
+    "start": 2.373,
+    "end": 5.317
+   },
+   {
+    "text": "Rock, oceans and air all vanish evenly, so the planet keeps the same density, there is just less of it.",
+    "start": 5.767,
+    "end": 13.255
+   },
+   {
+    "text": "One percent sounds small, but it stacks up.",
+    "start": 13.705,
+    "end": 16.777
+   },
+   {
+    "text": "Every sixty nine days, Earth is half as wide as before.",
+    "start": 17.227,
+    "end": 21.365
+   },
+   {
+    "text": "We keep the day at twenty four hours, and Earth stays on its path around the Sun.",
+    "start": 21.815,
+    "end": 27.17
+   },
+   {
+    "text": "Here is the key idea.",
+    "start": 27.62,
+    "end": 29.327
+   },
+   {
+    "text": "On a planet like this, gravity goes down with the width.",
+    "start": 29.777,
+    "end": 33.574
+   },
+   {
+    "text": "Half as wide, half the gravity.",
+    "start": 34.024,
+    "end": 36.328
+   },
+   {
+    "text": "And keep one question in mind.",
+    "start": 36.778,
+    "end": 38.975
+   },
+   {
+    "text": "At the end, there is a part scientists still argue about: why do some small worlds keep their air, while others lose it?",
+    "start": 39.425,
+    "end": 47.383
+   }
+  ],
+  "dur": 49.233
+ },
+ {
+  "key": "day1",
+  "title": "Day 1",
+  "start": 88.70800000000004,
+  "sents": [
+   {
+    "text": "Day one.",
+    "start": 0.6,
+    "end": 1.581
+   },
+   {
+    "text": "Earth's radius drops by sixty four kilometres.",
+    "start": 2.031,
+    "end": 5.423
+   },
+   {
+    "text": "That sounds like a lot, but it is six thousand three hundred and seventy one kilometres from the centre of Earth to the surface.",
+    "start": 5.873,
+    "end": 13.873
+   },
+   {
+    "text": "Nobody feels it.",
+    "start": 14.323,
+    "end": 15.689
+   },
+   {
+    "text": "Bathroom scales show one percent less, and most people blame the scale.",
+    "start": 16.139,
+    "end": 20.939
+   },
+   {
+    "text": "The first people who notice are not on the ground at all.",
+    "start": 21.389,
+    "end": 25.122
+   },
+   {
+    "text": "They run the satellites.",
+    "start": 25.572,
+    "end": 27.151
+   },
+   {
+    "text": "Every satellite was placed for Earth's old mass.",
+    "start": 27.601,
+    "end": 30.779
+   },
+   {
+    "text": "Now the planet pulls a little less, and within days, their orbits start to drift.",
+    "start": 31.229,
+    "end": 36.435
+   },
+   {
+    "text": "GPS needs constant fixes.",
+    "start": 36.885,
+    "end": 39.423
+   },
+   {
+    "text": "But that's only the beginning.",
+    "start": 39.873,
+    "end": 41.623
+   }
+  ],
+  "dur": 43.473
+ },
+ {
+  "key": "day10",
+  "title": "Day 10",
+  "start": 132.18066666666672,
+  "sents": [
+   {
+    "text": "Day ten.",
+    "start": 0.6,
+    "end": 1.603
+   },
+   {
+    "text": "Earth is ten percent narrower.",
+    "start": 2.053,
+    "end": 4.101
+   },
+   {
+    "text": "You weigh ten percent less, and you can jump about ten percent higher.",
+    "start": 4.551,
+    "end": 9.137
+   },
+   {
+    "text": "Athletes start breaking records every week, and nobody trusts them.",
+    "start": 9.587,
+    "end": 14.003
+   },
+   {
+    "text": "Rivers flow a little slower, because water is pulled downhill more gently.",
+    "start": 14.453,
+    "end": 19.381
+   },
+   {
+    "text": "Rain falls more softly too.",
+    "start": 19.831,
+    "end": 21.965
+   },
+   {
+    "text": "It almost feels fun.",
+    "start": 22.415,
+    "end": 24.185
+   },
+   {
+    "text": "Then astronomers start measuring the Moon.",
+    "start": 24.635,
+    "end": 27.131
+   },
+   {
+    "text": "And the Moon is moving away.",
+    "start": 27.581,
+    "end": 29.587
+   }
+  ],
+  "dur": 31.437
+ },
+ {
+  "key": "moon",
+  "title": "Day 16 \u00b7 The Moon",
+  "start": 163.6173333333333,
+  "sents": [
+   {
+    "text": "Earth's grip on the Moon depends on Earth's mass.",
+    "start": 0.6,
+    "end": 3.821
+   },
+   {
+    "text": "And when the width drops, the mass drops much faster.",
+    "start": 4.271,
+    "end": 7.77
+   },
+   {
+    "text": "Ten percent narrower means about twenty seven percent less mass.",
+    "start": 8.22,
+    "end": 12.807
+   },
+   {
+    "text": "By our rough math, somewhere around day sixteen, Earth's pull is no longer enough to hold on.",
+    "start": 13.257,
+    "end": 19.827
+   },
+   {
+    "text": "The Moon drifts away, and becomes its own tiny planet, circling the Sun.",
+    "start": 20.277,
+    "end": 25.291
+   },
+   {
+    "text": "Night skies go dark.",
+    "start": 25.741,
+    "end": 27.597
+   },
+   {
+    "text": "Ocean tides shrink to about a third of their size, because only the Sun's pull is left to raise them.",
+    "start": 28.047,
+    "end": 34.788
+   },
+   {
+    "text": "And without the Moon, things on the ground are about to get much harder.",
+    "start": 35.238,
+    "end": 39.739
+   }
+  ],
+  "dur": 41.589
+ },
+ {
+  "key": "air",
+  "title": "Day 31 \u00b7 Thin Air",
+  "start": 205.2066666666665,
+  "sents": [
+   {
+    "text": "Day thirty one.",
+    "start": 0.6,
+    "end": 2.008
+   },
+   {
+    "text": "Now the air itself gets thinner.",
+    "start": 2.458,
+    "end": 4.655
+   },
+   {
+    "text": "Fewer air molecules sit above every square metre, and they are pulled down more weakly.",
+    "start": 5.105,
+    "end": 10.823
+   },
+   {
+    "text": "Air pressure at sea level falls to about half.",
+    "start": 11.273,
+    "end": 14.174
+   },
+   {
+    "text": "That is the air you would breathe five kilometres up a mountain, as high as the highest towns on Earth.",
+    "start": 14.624,
+    "end": 21.216
+   },
+   {
+    "text": "Millions of people get altitude sickness at the beach.",
+    "start": 21.666,
+    "end": 25.229
+   },
+   {
+    "text": "Headaches.",
+    "start": 25.679,
+    "end": 26.596
+   },
+   {
+    "text": "Shortness of breath.",
+    "start": 27.046,
+    "end": 28.497
+   },
+   {
+    "text": "Water boils at about eighty three degrees, so cooking takes longer.",
+    "start": 28.947,
+    "end": 33.619
+   },
+   {
+    "text": "Airplanes need longer runways.",
+    "start": 34.069,
+    "end": 36.223
+   },
+   {
+    "text": "And it keeps going.",
+    "start": 36.673,
+    "end": 38.167
+   }
+  ],
+  "dur": 40.017
+ },
+ {
+  "key": "everest",
+  "title": "Day 55 \u00b7 Everest Everywhere",
+  "start": 245.22333333333307,
+  "sents": [
+   {
+    "text": "Day fifty five.",
+    "start": 0.6,
+    "end": 2.029
+   },
+   {
+    "text": "Air pressure falls to one third.",
+    "start": 2.479,
+    "end": 4.762
+   },
+   {
+    "text": "That is the top of Mount Everest, the place climbers call the death zone.",
+    "start": 5.212,
+    "end": 9.905
+   },
+   {
+    "text": "Now it is everywhere, at every beach and in every city.",
+    "start": 10.355,
+    "end": 14.067
+   },
+   {
+    "text": "Most people can only survive with oxygen tanks.",
+    "start": 14.517,
+    "end": 17.845
+   },
+   {
+    "text": "Whole cities move into sealed buildings with pumped air.",
+    "start": 18.295,
+    "end": 21.709
+   },
+   {
+    "text": "And Earth is still a little wider than half its old size.",
+    "start": 22.159,
+    "end": 25.679
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 26.129,
+    "end": 28.07
+   }
+  ],
+  "dur": 29.92
+ },
+ {
+  "key": "mars",
+  "title": "Day 63 \u00b7 Mars Size",
+  "start": 275.1433333333329,
+  "sents": [
+   {
+    "text": "Day sixty three.",
+    "start": 0.6,
+    "end": 2.136
+   },
+   {
+    "text": "Earth is now as wide as Mars.",
+    "start": 2.586,
+    "end": 4.847
+   },
+   {
+    "text": "But it does not feel like Mars.",
+    "start": 5.297,
+    "end": 7.409
+   },
+   {
+    "text": "Mars has only about thirty eight percent of Earth's gravity, because its rock is lighter.",
+    "start": 7.859,
+    "end": 13.619
+   },
+   {
+    "text": "Our shrunken Earth is denser, so it still pulls at fifty three percent.",
+    "start": 14.069,
+    "end": 18.784
+   },
+   {
+    "text": "You weigh half as much.",
+    "start": 19.234,
+    "end": 20.877
+   },
+   {
+    "text": "A basketball dunk is easy.",
+    "start": 21.327,
+    "end": 23.332
+   },
+   {
+    "text": "A fall from a ladder hurts less.",
+    "start": 23.782,
+    "end": 25.894
+   },
+   {
+    "text": "And the sky starts turning darker, because there is less and less air to scatter sunlight into blue.",
+    "start": 26.344,
+    "end": 32.595
+   }
+  ],
+  "dur": 34.445
+ },
+ {
+  "key": "moonsize",
+  "title": "Day 129 \u00b7 Moon Size",
+  "start": 309.58799999999957,
+  "sents": [
+   {
+    "text": "Day one hundred and twenty nine.",
+    "start": 0.6,
+    "end": 2.904
+   },
+   {
+    "text": "Earth is the size of the Moon.",
+    "start": 3.354,
+    "end": 5.445
+   },
+   {
+    "text": "Gravity is twenty seven percent, more than on the real Moon, because Earth rock is denser.",
+    "start": 5.895,
+    "end": 12.145
+   },
+   {
+    "text": "Ten days later, air pressure drops below a line called the Armstrong limit.",
+    "start": 12.595,
+    "end": 17.374
+   },
+   {
+    "text": "Below it, water boils at body temperature.",
+    "start": 17.824,
+    "end": 20.768
+   },
+   {
+    "text": "Without a pressure suit, the water in your mouth and eyes would start to boil.",
+    "start": 21.218,
+    "end": 25.997
+   },
+   {
+    "text": "From here on, everyone outside wears a space suit, on their own planet.",
+    "start": 26.447,
+    "end": 31.289
+   }
+  ],
+  "dur": 33.139
+ },
+ {
+  "key": "ceres",
+  "title": "Day 259 \u00b7 Ceres Size",
+  "start": 342.7273333333328,
+  "sents": [
+   {
+    "text": "Day two hundred and fifty nine.",
+    "start": 0.6,
+    "end": 2.904
+   },
+   {
+    "text": "Earth is as wide as Ceres, the biggest object in the asteroid belt.",
+    "start": 3.354,
+    "end": 8.389
+   },
+   {
+    "text": "Gravity is about seven percent.",
+    "start": 8.839,
+    "end": 11.1
+   },
+   {
+    "text": "A seventy kilogram person weighs as much as a five kilogram bag of rice.",
+    "start": 11.55,
+    "end": 16.99
+   },
+   {
+    "text": "You can jump about seven metres high, and float down slowly.",
+    "start": 17.44,
+    "end": 21.621
+   },
+   {
+    "text": "The horizon is only about one kilometre away, so you can see the ground curving away around you.",
+    "start": 22.071,
+    "end": 28.813
+   },
+   {
+    "text": "And now we have to stop, and answer the question from the start.",
+    "start": 29.263,
+    "end": 33.465
+   }
+  ],
+  "dur": 35.315
+ },
+ {
+  "key": "versions",
+  "title": "Two Versions",
+  "start": 378.04266666666604,
+  "sents": [
+   {
+    "text": "Suppose the shrinking stopped right here.",
+    "start": 0.6,
+    "end": 2.947
+   },
+   {
+    "text": "Would this little world keep its thin air, or lose it?",
+    "start": 3.397,
+    "end": 6.725
+   },
+   {
+    "text": "Version one: it keeps it.",
+    "start": 7.175,
+    "end": 8.988
+   },
+   {
+    "text": "Titan, a moon of Saturn, is even smaller than Mars.",
+    "start": 9.438,
+    "end": 13.214
+   },
+   {
+    "text": "Yet in two thousand five, the Huygens probe landed there and measured air about one and a half times thicker than Earth's.",
+    "start": 13.664,
+    "end": 21.579
+   },
+   {
+    "text": "Titan is so cold that its air molecules move slowly, and they stay.",
+    "start": 22.029,
+    "end": 26.722
+   },
+   {
+    "text": "Version two: it loses it.",
+    "start": 27.172,
+    "end": 29.199
+   },
+   {
+    "text": "In twenty eighteen, scientists from NASA's MAVEN mission reported that Mars lost most of its air to space, stripped away over billions of years, partly by the solar wind.",
+    "start": 29.649,
+    "end": 42.214
+   },
+   {
+    "text": "Which way would our little Earth go?",
+    "start": 42.664,
+    "end": 44.947
+   },
+   {
+    "text": "It depends on things scientists still argue about, like how warm the air stays, and whether the planet keeps its magnetic shield.",
+    "start": 45.397,
+    "end": 54.549
+   },
+   {
+    "text": "Either way, it would take a very long time.",
+    "start": 54.999,
+    "end": 57.836
+   },
+   {
+    "text": "And our Earth does not stop.",
+    "start": 58.286,
+    "end": 60.355
+   }
+  ],
+  "dur": 62.205
+ },
+ {
+  "key": "jump",
+  "title": "Day 815 \u00b7 Jump Off",
+  "start": 440.24799999999925,
+  "sents": [
+   {
+    "text": "Day eight hundred and fifteen.",
+    "start": 0.6,
+    "end": 2.648
+   },
+   {
+    "text": "Earth is only three and a half kilometres wide, smaller than many towns.",
+    "start": 3.098,
+    "end": 7.941
+   },
+   {
+    "text": "Its escape speed, the speed you need to leave forever, is now about three metres per second.",
+    "start": 8.391,
+    "end": 14.705
+   },
+   {
+    "text": "That is a good jump.",
+    "start": 15.155,
+    "end": 16.713
+   },
+   {
+    "text": "So you jump, and you never come down.",
+    "start": 17.163,
+    "end": 19.659
+   },
+   {
+    "text": "And the shrinking still does not stop.",
+    "start": 20.109,
+    "end": 22.583
+   },
+   {
+    "text": "Every sixty nine days, it is half as wide again.",
+    "start": 23.033,
+    "end": 26.703
+   },
+   {
+    "text": "After about eleven years, the whole Earth would be smaller than a single atom.",
+    "start": 27.153,
+    "end": 32.23
+   }
+  ],
+  "dur": 34.08
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 474.3279999999992,
+  "sents": [
+   {
+    "text": "So, here is what we promised.",
+    "start": 0.6,
+    "end": 2.541
+   },
+   {
+    "text": "The Moon leaves us around day sixteen.",
+    "start": 2.991,
+    "end": 5.679
+   },
+   {
+    "text": "The air becomes Everest air on day fifty five.",
+    "start": 6.129,
+    "end": 9.244
+   },
+   {
+    "text": "And on day eight hundred and fifteen, you can jump off the planet.",
+    "start": 9.694,
+    "end": 13.854
+   },
+   {
+    "text": "Now your turn.",
+    "start": 14.304,
+    "end": 15.733
+   },
+   {
+    "text": "If Earth started shrinking tomorrow, would you stay until the end, or leave on the last rocket?",
+    "start": 16.183,
+    "end": 22.711
+   },
+   {
+    "text": "Comment A to stay, B for the rocket.",
+    "start": 23.161,
+    "end": 25.679
+   },
+   {
+    "text": "And if you want a planet that does the opposite and spins too fast, we made that one too.",
+    "start": 26.129,
+    "end": 31.91
+   }
+  ],
+  "dur": 33.76
+ }
+]

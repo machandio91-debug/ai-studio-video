@@ -1,0 +1,603 @@
+1
+00:00:00,600 --> 00:00:02,285
+It is day nineteen.
+
+2
+00:00:02,735 --> 00:00:04,826
+Earth is now heavier than the Sun.
+
+3
+00:00:05,276 --> 00:00:13,703
+It has been crushed into a glowing white ball, and its pull is half a million times stronger than the gravity you feel right now.
+
+4
+00:00:14,153 --> 00:00:17,075
+Nineteen days ago, everything was normal.
+
+5
+00:00:17,525 --> 00:00:22,667
+Then Earth's gravity started doubling every single day, and it could not stop.
+
+6
+00:00:23,117 --> 00:00:25,165
+Today you will see three things.
+
+7
+00:00:25,615 --> 00:00:28,729
+The day every satellite falls out of the sky.
+
+8
+00:00:29,179 --> 00:00:31,654
+The day the air you breathe turns poisonous.
+
+9
+00:00:32,104 --> 00:00:35,325
+And the day Earth becomes something that should not exist.
+
+10
+00:00:35,775 --> 00:00:37,567
+Let's start at the beginning.
+
+11
+00:00:40,017 --> 00:00:41,340
+First, the rules.
+
+12
+00:00:41,790 --> 00:00:45,011
+Every twenty four hours, Earth's mass doubles.
+
+13
+00:00:45,461 --> 00:00:50,816
+At first its size stays the same, so the pull you feel on the ground doubles too.
+
+14
+00:00:51,266 --> 00:00:53,740
+Everything else follows real physics.
+
+15
+00:00:54,190 --> 00:00:56,900
+Two, then four, then eight, then sixteen.
+
+16
+00:00:57,350 --> 00:01:00,699
+Doubling looks slow at the start, and then it explodes.
+
+17
+00:01:01,149 --> 00:01:03,346
+And keep one question in mind.
+
+18
+00:01:03,796 --> 00:01:08,852
+At the very end, Earth reaches a weight where physics itself gets uncertain.
+
+19
+00:01:09,302 --> 00:01:15,617
+There is a number scientists still argue about, and we will find out which side of it Earth lands on.
+
+20
+00:01:18,067 --> 00:01:19,198
+Day zero.
+
+21
+00:01:19,648 --> 00:01:22,720
+This is the gravity you have known your whole life.
+
+22
+00:01:23,170 --> 00:01:28,524
+If you weigh seventy kilograms, Earth pulls on you with seventy kilograms of force.
+
+23
+00:01:28,974 --> 00:01:32,110
+A ball you throw up comes back in a second or two.
+
+24
+00:01:32,560 --> 00:01:39,686
+The air above you weighs about one kilogram on every square centimetre of your skin, and you never notice it.
+
+25
+00:01:40,136 --> 00:01:49,373
+And about four hundred kilometres up, the International Space Station races around Earth at seven point seven kilometres every second.
+
+26
+00:01:49,823 --> 00:01:55,476
+That speed is exactly fast enough to keep falling around the planet, instead of into it.
+
+27
+00:01:55,926 --> 00:01:57,142
+Remember that.
+
+28
+00:01:57,592 --> 00:01:59,278
+Then the doubling begins.
+
+29
+00:02:01,728 --> 00:02:02,709
+Day one.
+
+30
+00:02:03,159 --> 00:02:05,314
+Gravity is two times stronger.
+
+31
+00:02:05,764 --> 00:02:10,308
+You wake up, and your body feels like it is wearing a second person.
+
+32
+00:02:10,758 --> 00:02:14,555
+Seventy kilograms now feel like one hundred and forty.
+
+33
+00:02:15,005 --> 00:02:18,483
+Climbing stairs is like carrying a friend on your back.
+
+34
+00:02:18,933 --> 00:02:22,794
+Your heart has to pump harder just to push blood up to your head.
+
+35
+00:02:23,244 --> 00:02:30,113
+A fall from a table hits like a fall from twice as high, so the hospitals fill up with broken wrists.
+
+36
+00:02:30,563 --> 00:02:37,433
+The air presses down twice as hard too, like standing ten metres underwater, but that's still fine.
+
+37
+00:02:37,883 --> 00:02:39,056
+Then look up.
+
+38
+00:02:39,506 --> 00:02:42,578
+The space station is no longer fast enough.
+
+39
+00:02:43,028 --> 00:02:47,572
+Heavier Earth needs a faster orbit, so it starts spiralling down.
+
+40
+00:02:48,022 --> 00:02:52,182
+Within hours, the low satellites drop into the air and burn.
+
+41
+00:02:52,632 --> 00:02:54,659
+G P S maps freeze.
+
+42
+00:02:55,109 --> 00:02:57,093
+Weather satellites go dark.
+
+43
+00:02:57,543 --> 00:03:02,108
+And the high satellites, far out at thirty six thousand kilometres?
+
+44
+00:03:02,558 --> 00:03:04,051
+They are falling too.
+
+45
+00:03:04,501 --> 00:03:08,640
+By day three, every satellite humans ever launched is gone.
+
+46
+00:03:09,090 --> 00:03:11,031
+But that's not the worst part.
+
+47
+00:03:13,481 --> 00:03:14,548
+Day two.
+
+48
+00:03:14,998 --> 00:03:17,003
+Four times your normal weight.
+
+49
+00:03:17,453 --> 00:03:21,933
+A seventy kilogram person now feels like two hundred and eighty.
+
+50
+00:03:22,383 --> 00:03:27,908
+Fighter pilots train for years to handle forces like this, and only for seconds.
+
+51
+00:03:28,358 --> 00:03:32,817
+Standing up, an ordinary heart cannot push enough blood to the brain.
+
+52
+00:03:33,267 --> 00:03:35,742
+Your vision turns grey, then black.
+
+53
+00:03:36,192 --> 00:03:39,008
+So everyone lies down, and stays down.
+
+54
+00:03:39,458 --> 00:03:44,962
+Old bridges and roofs were built to hold their own weight with some extra margin.
+
+55
+00:03:45,412 --> 00:03:47,758
+Four times is beyond many of them.
+
+56
+00:03:48,208 --> 00:03:49,638
+Cranes topple.
+
+57
+00:03:50,088 --> 00:03:52,861
+Tree branches snap under their own leaves.
+
+58
+00:03:53,311 --> 00:03:55,892
+And the air is now four times denser.
+
+59
+00:03:56,342 --> 00:04:00,118
+That is like breathing at the bottom of a thirty metre dive.
+
+60
+00:04:00,568 --> 00:04:02,510
+Divers know what happens there.
+
+61
+00:04:02,960 --> 00:04:06,458
+The nitrogen in the air starts to act like a drug.
+
+62
+00:04:06,908 --> 00:04:09,340
+People feel drunk, slow, confused.
+
+63
+00:04:09,790 --> 00:04:11,305
+And it keeps doubling.
+
+64
+00:04:13,755 --> 00:04:14,843
+Day three.
+
+65
+00:04:15,293 --> 00:04:16,424
+Eight g.
+
+66
+00:04:16,874 --> 00:04:21,780
+Five hundred and sixty kilograms press on a seventy kilogram body.
+
+67
+00:04:22,230 --> 00:04:28,140
+Even breathing is hard work now, because every breath has to lift the weight of your own chest.
+
+68
+00:04:28,590 --> 00:04:30,808
+But the real danger is the air.
+
+69
+00:04:31,258 --> 00:04:36,080
+At eight times the pressure, the oxygen you breathe becomes too strong.
+
+70
+00:04:36,530 --> 00:04:43,356
+Above about one and a half atmospheres of oxygen, it attacks the nervous system and can cause seizures.
+
+71
+00:04:43,806 --> 00:04:46,644
+Divers call it oxygen toxicity.
+
+72
+00:04:47,094 --> 00:04:51,211
+The air that kept you alive your whole life has turned poisonous.
+
+73
+00:04:51,661 --> 00:04:59,981
+Water now boils at around one hundred and seventy degrees, so a pot on the stove gets hotter than ever before it bubbles.
+
+74
+00:05:00,431 --> 00:05:03,012
+On the surface, nobody lasts long.
+
+75
+00:05:03,462 --> 00:05:09,542
+From here on, we watch from far away, from a spaceship that left before the satellites fell.
+
+76
+00:05:09,992 --> 00:05:12,638
+And something is coming for Earth from above.
+
+77
+00:05:15,088 --> 00:05:16,176
+Day four.
+
+78
+00:05:16,626 --> 00:05:17,906
+Sixteen g.
+
+79
+00:05:18,356 --> 00:05:22,260
+A seventy kilogram person would now weigh more than a tonne.
+
+80
+00:05:22,710 --> 00:05:26,721
+No one could survive this for long, not even lying down.
+
+81
+00:05:27,171 --> 00:05:33,827
+Tall buildings were designed to carry their own weight with a safety margin, often around two times.
+
+82
+00:05:34,277 --> 00:05:35,621
+Not sixteen.
+
+83
+00:05:36,071 --> 00:05:40,017
+One by one, towers fold and sink into their own floors.
+
+84
+00:05:40,467 --> 00:05:42,089
+Forests lie flat.
+
+85
+00:05:42,539 --> 00:05:47,808
+Rivers still run, but waterfalls now slam into the rocks below like hammers.
+
+86
+00:05:48,258 --> 00:05:50,178
+Even the ocean changes.
+
+87
+00:05:50,628 --> 00:05:56,495
+Waves still roll, but they move faster, and every splash falls back almost at once.
+
+88
+00:05:56,945 --> 00:06:00,102
+Earth is starting to look like a different kind of world.
+
+89
+00:06:00,552 --> 00:06:02,579
+And that is only day four.
+
+90
+00:06:05,029 --> 00:06:06,096
+Day five.
+
+91
+00:06:06,546 --> 00:06:07,868
+Thirty two g.
+
+92
+00:06:08,318 --> 00:06:11,796
+The atmosphere has been squashed into a thin, heavy skin.
+
+93
+00:06:12,246 --> 00:06:17,195
+Today, air thins out by about two thirds every eight kilometres you climb.
+
+94
+00:06:17,645 --> 00:06:22,360
+At thirty two g, that happens every two hundred and seventy metres.
+
+95
+00:06:22,810 --> 00:06:27,140
+The top of Mount Everest now sticks out into almost empty space.
+
+96
+00:06:27,590 --> 00:06:34,161
+Deep under the mountains, rock is pushed far past what it was built for, and slopes start to slide.
+
+97
+00:06:34,611 --> 00:06:36,744
+Meanwhile the Moon is in trouble.
+
+98
+00:06:37,194 --> 00:06:44,234
+It takes a whole month to go around Earth, far too slow to adjust to a planet that doubles every day.
+
+99
+00:06:44,684 --> 00:06:49,506
+So its orbit stretches into a long oval that dives closer and closer.
+
+100
+00:06:49,956 --> 00:06:52,686
+And Earth's tidal reach grows with its mass.
+
+101
+00:06:53,136 --> 00:07:00,155
+A rough estimate: within about a week, the Moon dives inside the zone where Earth's pull stretches it apart.
+
+102
+00:07:00,605 --> 00:07:05,448
+The Moon that lit every night of human history breaks into a ring of rubble.
+
+103
+00:07:05,898 --> 00:07:08,223
+But Earth is only getting started.
+
+104
+00:07:10,673 --> 00:07:11,676
+Day ten.
+
+105
+00:07:12,126 --> 00:07:16,008
+One thousand and twenty four times Earth's normal pull.
+
+106
+00:07:16,458 --> 00:07:21,877
+Earth now weighs more than three Jupiters, packed into a ball the size of Earth.
+
+107
+00:07:22,327 --> 00:07:27,660
+Its own weight starts crushing it smaller, and all that squeezing heats the inside.
+
+108
+00:07:28,110 --> 00:07:34,382
+To escape from this world, a rocket would need around three hundred and sixty kilometres per second.
+
+109
+00:07:34,832 --> 00:07:39,867
+That is more than twenty times faster than any spacecraft has ever left Earth.
+
+110
+00:07:40,317 --> 00:07:43,794
+The planet starts to glow dull red, then orange.
+
+111
+00:07:44,244 --> 00:07:46,100
+And the doubling does not care.
+
+112
+00:07:48,550 --> 00:07:49,809
+Day seventeen.
+
+113
+00:07:50,259 --> 00:07:53,203
+Earth now weighs about four tenths of the Sun.
+
+114
+00:07:53,653 --> 00:07:55,274
+Rock cannot hold this.
+
+115
+00:07:55,724 --> 00:08:00,951
+Atoms are squeezed so tightly that their electrons are packed shoulder to shoulder.
+
+116
+00:08:01,401 --> 00:08:09,486
+This is exactly what a white dwarf is: the dead core of a star, as heavy as a Sun, but only as big as Earth.
+
+117
+00:08:09,936 --> 00:08:17,339
+Our planet has become one, a white hot ball, with a teaspoon of its matter weighing as much as an elephant.
+
+118
+00:08:17,789 --> 00:08:18,983
+And the Sun?
+
+119
+00:08:19,433 --> 00:08:22,505
+It is no longer the boss of the solar system.
+
+120
+00:08:22,955 --> 00:08:25,515
+Two days from now, Earth outweighs it.
+
+121
+00:08:25,965 --> 00:08:32,600
+The Sun and Earth pull on each other almost equally, and start swinging around a shared point between them.
+
+122
+00:08:33,050 --> 00:08:35,439
+Which brings us back to day nineteen.
+
+123
+00:08:37,889 --> 00:08:39,126
+Day nineteen.
+
+124
+00:08:39,576 --> 00:08:41,646
+Earth weighs one and a half Suns.
+
+125
+00:08:42,096 --> 00:08:52,954
+In nineteen thirty one, a young physicist named Subrahmanyan Chandrasekhar worked out that a white dwarf cannot be heavier than about one point four Suns.
+
+126
+00:08:53,404 --> 00:08:55,708
+Past that, nothing can hold it up.
+
+127
+00:08:56,158 --> 00:08:59,316
+So in a fraction of a second, Earth collapses.
+
+128
+00:08:59,766 --> 00:09:02,774
+Its electrons are forced into its protons.
+
+129
+00:09:03,224 --> 00:09:09,197
+What is left is a neutron star, about twenty kilometres across, spinning wildly.
+
+130
+00:09:09,647 --> 00:09:11,802
+Now the question from the start.
+
+131
+00:09:12,252 --> 00:09:15,153
+Day twenty: Earth weighs over three Suns.
+
+132
+00:09:15,603 --> 00:09:17,822
+Can a neutron star hold that?
+
+133
+00:09:18,272 --> 00:09:21,194
+Version one comes from nineteen thirty nine.
+
+134
+00:09:21,644 --> 00:09:28,855
+Robert Oppenheimer and George Volkoff calculated that neutron stars top out at less than one Sun.
+
+135
+00:09:29,305 --> 00:09:32,313
+By that answer, Earth should have collapsed already.
+
+136
+00:09:32,763 --> 00:09:35,579
+Version two comes from real measurements.
+
+137
+00:09:36,029 --> 00:09:44,413
+In twenty twenty two, astronomers weighed the heaviest neutron star ever found, at about two point three five Suns.
+
+138
+00:09:44,863 --> 00:09:52,351
+Most scientists now think the limit is somewhere between two and two and a half, but nobody knows the exact number.
+
+139
+00:09:52,801 --> 00:09:55,105
+Either way, three Suns is too much.
+
+140
+00:09:55,555 --> 00:10:01,208
+On day twenty, Earth becomes a black hole, about nineteen kilometres across.
+
+141
+00:10:01,658 --> 00:10:03,130
+Smaller than a city.
+
+142
+00:10:05,581 --> 00:10:07,458
+So here is what we saw.
+
+143
+00:10:07,908 --> 00:10:11,108
+On day one, every satellite starts to fall.
+
+144
+00:10:11,558 --> 00:10:14,012
+On day three, the air turns poisonous.
+
+145
+00:10:14,462 --> 00:10:20,968
+And by day twenty, the planet you are standing on has become a black hole that could fit inside a city.
+
+146
+00:10:21,418 --> 00:10:24,298
+All from one rule that doubles every day.
+
+147
+00:10:24,748 --> 00:10:26,028
+Now your pick.
+
+148
+00:10:26,478 --> 00:10:31,257
+If you could watch just one day of this from a safe spaceship, which would it be?
+
+149
+00:10:31,707 --> 00:10:34,224
+A, the day the Moon breaks into a ring.
+
+150
+00:10:34,674 --> 00:10:38,002
+Or B, the day Earth collapses into a black hole.
+
+151
+00:10:38,452 --> 00:10:40,778
+Tell me in the comments, A or B.

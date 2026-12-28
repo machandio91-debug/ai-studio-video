@@ -14,5 +14,6 @@
   ],
   "ai_disclosure": true,
   "skip_base_tags": true,
-  "publish_at": "2026-12-30T22:00:00+05:00"
+  "publish_at": "2026-12-30T22:00:00+05:00",
+  "stopped": true
 }

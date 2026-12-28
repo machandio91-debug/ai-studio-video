@@ -12,6 +12,14 @@
 > Faisla **2 Jan 10 PM PKT** (48 h): views ka muqabla GitHub wali videos se. Saaf zyada = upload ka tareeqa badlo; wahan bhi ~0 = masla ghaliban channel ka. Ek video pakka saboot nahi.
 > Wajah: Pluto HC_Py4syPAk (2m hook) 14 h par 0 views, koi traffic source nahi, Notices khaali, Public; Grow 38 h par 0; Reach 62 h par 3 (1 engaged). Is liye hook ka faisla Pluto se nahi ho sakta.
 
+> 🛡️ **LOOK-ALIKE RULE (28 Dec 2026, risk check, main par PR 59 + 60, `research/risk/2026-12-28.md`):** channel par "template jaisa" hone ka khatra HIGH hai. Agli NAYI video se:
+> 1. Build se pehle `git fetch origin main && git merge origin/main`, phir `python studio_agent/variety.py scalescope` (pichhli videos se alag structure, ending, look, length chuno).
+> 2. info.json mein sach likha `"variety": {"structure", "ending", "look"}` laazmi; warna upload ruk jata hai.
+> 3. `ss_news` ka news-bar cover/layout (upar bar, neeche patti) RETIRED: har video ka naya cover, background, camera, text ki jagah. Ek barhti hui tasveer behtar.
+> 4. Money hafte mein max 1. "How long/much/far" title kam. Length har dafa 24–26 s nahi: idea jitni maange (18–25 s hook rule 2m ke andar).
+> 5. Hafte mein 3–4 achhi videos; achha naya idea na ho to us din video nahi, owner ko batao.
+> **Private kar di gayi (dobara public NA karo, delete na karo):** Backpack zOYaDDKDlCA, Football GSm_g9katpE, Reach NE14rT_pS3g, Spend bdoq_VsbBnQ, Wage HaYoKeWl0mA, Weigh anAPByZkzlk, Grow mEFCNKpXjHg. Is liye 30 Dec aur 2 Jan bhi khaali hain. 31 Dec phone test ka hai.
+
 ## 1. Niche
 
 **25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:

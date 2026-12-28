@@ -1,0 +1,10 @@
+*.mp4
+*.wav
+*.log
+segs.txt
+models/
+models
+stills/
+sheet*.jpg
+list.txt
+times.txt

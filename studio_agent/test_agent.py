@@ -69,7 +69,7 @@ def unit_tests(tmp):
     import agent
     agent.STATE = os.path.join(tmp, 'state'); agent.QUEUE = os.path.join(tmp, 'queue'); os.makedirs(agent.QUEUE)
     cfg = agent.load_config()
-    ch = cfg['channels']['explainerwithmr']
+    ch = dict(cfg['channels']['explainerwithmr'], enabled=True)   # tests the schedule logic even while the channel is switched off
     tue = dt.date(2026, 12, 1)                       # a Tuesday (upload day 1)
     check('due on an upload day with no history', agent.due_reason('explainerwithmr', ch, tue) is None)
     check('not due on a non-upload day', agent.due_reason('explainerwithmr', ch, tue + dt.timedelta(days=1)) is not None)
@@ -90,6 +90,22 @@ def unit_tests(tmp):
     check('finance disclaimer added', agent.DISCLAIMER in p['scenes'][-1]['narration'])
     d = agent.build_description(p, fin, [{'start': 0, 'title': 'A'}, {'start': 75, 'title': 'B'}])
     check('description has chapters + disclaimer', '0:00 A' in d and '1:15 B' in d and agent.DISCLAIMER in d)
+    sh = dict(cfg['channels']['explainerwithmr_shorts'], enabled=True)  # scheduling logic; the channel itself may be disabled in channels.json
+    check('Short is due every day', all(agent.due_reason('explainerwithmr_shorts', sh, tue + dt.timedelta(days=i)) is None for i in range(7)))
+    check('Shorts use the same channel token', sh['token_secret'] == ch['token_secret'] and sh['aspect'] == '9:16')
+    agent.save_state('explainerwithmr_shorts', {'videos': []})
+    check('a Short may NOT repeat a long video subject', agent.too_similar('What if the Moon vanished', agent.all_used_topics(cfg, 'short')))
+    open(os.path.join(agent.QUEUE, 'explainerwithmr_shorts.txt'), 'w').write('# x\nWhat if you stayed awake 3 days?\n')
+    check('Short topic comes from its own queue', agent.choose_topic('explainerwithmr_shorts', sh, cfg, 'auto', '')[0] == 'What if you stayed awake 3 days?')
+    ps = {'title': 'What If You Stayed Awake 3 Days?', 'description': 'D', 'hashtags': ['#Science'],
+          'scenes': [{'title': 'A', 'narration': 'word ' * 100}, {'title': 'B', 'narration': 'end.'}]}
+    ok, _ = agent.quality_check(ps, sh)
+    check('Short title has no #Shorts (description only)', ok and '#' not in ps['title'])
+    ds = agent.build_description(ps, sh, [{'start': 0, 'title': 'A'}])
+    check('Short description has no chapters, has #Shorts', 'Chapters' not in ds and '#Shorts' in ds)
+    check('morning run schedules public at 20:00 PKT same day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 4, 0)) == '2026-12-09T15:00:00Z')
+    check('run after 20:00 PKT schedules next day', agent.publish_at(sh, cfg, dt.datetime(2026, 12, 9, 15, 30)) == '2026-12-10T15:00:00Z')
+    check('no publish_time = stays private', agent.publish_at({}, cfg) is None)
 
 
 def upload_tests(tmp):
@@ -103,6 +119,12 @@ def upload_tests(tmp):
         yt.verify_channel('', '@ScaleScope-l3g'); check('wrong channel blocked', False)
     except youtube.YouTubeError as e:
         check('wrong channel blocked', 'WRONG CHANNEL' in str(e))
+    me = yt.verify_channel('UCtest123', '@OldHandleRenamed')
+    check('renamed handle OK when channel ID matches', me['id'] == 'UCtest123')
+    try:
+        yt.verify_channel('UCother999', '@ExplainerWithMR'); check('wrong channel ID blocked', False)
+    except youtube.YouTubeError as e:
+        check('wrong channel ID blocked', 'WRONG CHANNEL' in str(e))
     v = yt.upload(vid, 'T', 'D', ['a'], '28', 'private')
     check('resumable upload in 3 chunks completes', v == 'VID123' and len(UPLOADED['bytes']) == os.path.getsize(vid))
     check('uploaded as private with AI disclosure', UPLOADED['meta']['status'] == {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True})
@@ -270,10 +292,116 @@ def omniroute_tests():
         srv.shutdown()
 
 
+def rules_tests():
+    import agent
+    import content_rules as cr
+    check('every channel has its own voice', cr.voice_problems() == [])
+    check('shared voice is caught', cr.voice_problems({'a': {'handle': '@a', 'voice': 'x'}, 'b': {'handle': '@b', 'voice': 'x'}}) != [])
+    check('same channel (long + Shorts) may share its voice', cr.voice_problems({'a': {'handle': '@a', 'voice': 'x'}, 'b': {'handle': '@a', 'voice': 'x'}}) == [])
+    check('emoji + #shorts + clickbait caught', len(cr.title_problems("Everyone Laughed at His Holes 🌳😱 #shorts")) == 3)
+    check('plain question title passes', cr.title_problems('How Did One Farmer Turn Dead Land Into a Forest?') == [])
+    rows = [('2026-12-16', 'What If Earth Shrank 1% Every Day?'), ('2026-12-16', 'What If a Black Hole Came for Earth?')]
+    check('same topic (Short + long) caught', cr.repeat_problems('What If Earth Shrank Every Day and Couldn\'t Stop?', 'x', '2026-12-17', rows) != [])
+    check('different topic passes', cr.repeat_problems('What If the Moon Came 20x Closer?', 'x', '2026-12-17', rows) == [])
+    check('3rd upload on one day caught', any('a day' in p for p in cr.repeat_problems('Why Do Cats Purr?', 'x', '2026-12-16', rows)))
+    check('shorts tag on a long video caught', cr.tag_problems(['farming', 'shorts'], is_short=False) != [])
+    wi = [('2026-12-18', 'What If the Moon Came 20x Closer?'), ('2026-12-17', 'What If Earth Shrank 1% Every Day?'),
+          ('2026-12-16', 'What If a Black Hole Came for Earth?')]
+    check('same title opening 3 of 5 times blocked', cr.shape_problems('What If You Fell Into Uranus?', 'explainerwithmr', wi) != [])
+    check('a different opening passes', cr.shape_problems('Why Do Astronauts Grow Taller in Space?', 'explainerwithmr', wi) == [])
+    check('ScaleScope flat statement blocked', cr.shape_problems('A Tree 75 Ft Taller Than the Statue of Liberty', 'scalescope', []) != [])
+    check('ScaleScope battle title passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', []) == [])
+    check('clock emoji caught', cr.title_problems('What If Gravity Doubled? ⏱') != [])
+    import title_audit as ta
+    old_rows = ta.rows
+    ta.rows = lambda k: {'scalescope': [('2026-12-18', 'A Cat Beats a Human 🐈 #shorts', 'a1', 'public'),
+                                        ('2026-12-18', 'Gold Fits in One Cube', 'a2', 'scheduled 22 Dec 10:00 PM PKT'),
+                                        ('2026-11-01', 'Old 🐍', 'a3', 'public'),
+                                        ('2026-12-18', "You Won't Believe This", 'a4', 'private')]}.get(k, [])
+    try:
+        fx, rep = ta.audit(today=__import__('datetime').date(2026, 12, 19))
+    finally:
+        ta.rows = old_rows
+    check('title audit: emoji title auto-fixed, old + private skipped', [f['id'] for f in fx] == ['a1'])
+    check('title audit: flat scheduled ScaleScope title reported', len(rep) == 1 and 'a2' in rep[0])
+    check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
+
+
+def variety_tests(tmp):
+    import content_rules as cr
+    import variety as va
+    import channel_care as cc
+    from PIL import Image
+    V = lambda s, e='fact', l='a kitchen table seen from above': {'variety': {'structure': s, 'ending': e, 'look': l}}
+    old = [('d', V('ladder', 'a or b')), ('d', V('versus')), ('d', V('ladder'))]
+    check('variety: missing block caught', len(va.story_problems({}, [])) == 1)
+    check('variety: same structure as the last video caught', va.story_problems(V('ladder', l='deep sea, slow fall'), old) != [])
+    check('variety: second "A or B?" in 3 videos caught', any('A or B' in p for p in va.story_problems(V('journey', 'a or b', 'deep sea, slow fall'), old)))
+    check('variety: a different story passes', va.story_problems(V('journey', 'fact', 'deep sea, slow fall'), old) == [])
+    check('variety: fourth Short of the same length caught', va.length_problems(26.2, [26, 26, 25, 26]) and not va.length_problems(31, [26, 26, 26]))
+    check('variety: thumbnail-only folder is skipped', va.problems('x', {'channel': 'scalescope', 'title': 't', 'video_id': 'a'}) == [])
+    a, b = os.path.join(tmp, 'a.png'), os.path.join(tmp, 'b.png')
+    im = Image.linear_gradient('L').convert('RGB'); im.save(a); im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).save(b)
+    check('variety: same cover found, other cover not', va.cover_likeness(a, a)[0] > .99 and va.cover_likeness(a, b)[0] < .1)
+    money = [('2026-12-20', 'A Penny Doubled Daily vs $1 Million: Which Wins?'), ('2026-12-21', 'How Long to Count $1 Trillion?')]
+    check('ScaleScope: third money sum in a row blocked', cr.shape_problems('How Tall Is $1 Billion?', 'scalescope', money) != [])
+    check('ScaleScope: another subject passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', money) == [])
+    v = {'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'containsSyntheticMedia': True}}
+    check('channel care: private stops the schedule, keeps the AI label', cc.private_body(v)['status'] == {'privacyStatus': 'private', 'containsSyntheticMedia': True})
+    ch = {'id': 'c', 'brandingSettings': {'channel': {'title': 'T', 'keywords': 'k', 'description': 'old'}, 'image': {'bannerExternalUrl': 'u'}}}
+    new = cc.about_body(ch, 'new')['brandingSettings']
+    check('channel care: About changes, name + banner stay', new == {'channel': {'title': 'T', 'keywords': 'k', 'description': 'new'}, 'image': {'bannerExternalUrl': 'u'}})
+
+
+def facebook_tests():
+    import facebook as fb
+    env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
+                                     'YT_CLIENT_ID': 'x'}), 'FB_PAGE_TOKEN_NATURE': 'tok2'}
+    pages = fb.pages_from_env(env)
+    check('facebook: pages found from secrets JSON + env', pages == {'DIY': {'id': '111', 'token': 'tok'},
+                                                                    'NATURE': {'id': '222', 'token': 'tok2'}})
+    check('facebook: missing token reported', 'missing' in fb.check_page('X', {'id': '1'})['problem'])
+    check('facebook: >3 hashtags refused', fb.description_problems('a #a #b #c #d') != [])
+    check('facebook: schedule time in range ok', fb.publish_time('2026-12-20T14:00:00Z', now=1797660000) > 0)
+    try:
+        fb.publish_time('2026-12-19T00:00:00Z', now=1797660000); ok = False
+    except SystemExit:
+        ok = True
+    check('facebook: schedule time in the past refused', ok)
+    check('facebook: normal description ok', fb.description_problems('Candle from jar wax. #diy #candle') == [])
+    # stats with a fake Graph API (no network)
+    def fake(method, url, params=None, data=None, headers=None):
+        if url.endswith('/video_reels'):
+            return {'data': [{'id': '9', 'description': 'Why is the sky dark?\nSources...', 'created_time': '2026-12-19T14:00:00+0000',
+                              'permalink_url': '/reel/9/', 'length': 29.97, 'likes': {'summary': {'total_count': 4}},
+                              'comments': {'summary': {'total_count': 1}}}]}
+        if url.endswith('/video_insights'):
+            m = params['metric']
+            if m == 'blue_reels_play_count':
+                raise fb.FacebookError('HTTP 400: (#100) The value must be a valid insights metric')
+            vals = {'fb_reels_total_plays': 120, 'post_video_avg_time_watched': 12400}
+            return {'data': [{'name': m, 'values': [{'value': vals[m]}]}]} if m in vals else {'data': []}
+        return {'name': 'Science Wonders ', 'followers_count': 3, 'fan_count': 2, 'link': 'https://fb/p'}
+    real, fb._call = fb._call, fake
+    try:
+        r = fb.page_stats('1', {'id': '5', 'token': 't'})
+        md = fb.stats_markdown([r, {'key': '2', 'error': 'HTTP 400: bad'}], today='2026-12-20')
+    finally:
+        fb._call = real
+    check('facebook stats: reel plays, avg watch, likes read',
+          r['reels'][0]['plays'] == 120 and r['reels'][0]['avg_watch_s'] == 12.4 and r['reels'][0]['likes'] == 4
+          and r['reels'][0]['link'] == 'https://www.facebook.com/reel/9/')
+    check('facebook stats: markdown has page + reel row + error',
+          'Science Wonders (Page 1)' in md and '| 120 |' in md and 'Could not read this Page' in md)
+
+
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
     start_mock()
     unit_tests(tmp)
+    rules_tests()
+    variety_tests(tmp)
+    facebook_tests()
     upload_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()

@@ -1,0 +1,17 @@
+name: Kaggle status (check GPU queue)
+on:
+  workflow_dispatch:
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q kaggle
+      - name: Show my Kaggle notebooks and their status
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          kaggle --version || true
+          kaggle kernels list --mine --page-size 20 || true
+          for s in desert-daily-clips desert-long-shots; do echo "== $s"; kaggle kernels status "$KAGGLE_USERNAME/$s" || true; done

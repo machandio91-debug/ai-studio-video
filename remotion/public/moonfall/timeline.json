@@ -1,0 +1,696 @@
+[
+ {
+  "key": "hook",
+  "title": "What If?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "The Moon is rising in the west.",
+    "start": 0.6,
+    "end": 2.733
+   },
+   {
+    "text": "It fills a huge part of the sky, it moves so fast you can watch it climb, and you can see cracks running across its face.",
+    "start": 3.183,
+    "end": 11.909
+   },
+   {
+    "text": "Two years ago, it was the small, quiet Moon you know.",
+    "start": 12.359,
+    "end": 15.687
+   },
+   {
+    "text": "Then it started falling toward Earth, and it could not stop.",
+    "start": 16.137,
+    "end": 20.233
+   },
+   {
+    "text": "Today you will see three things.",
+    "start": 20.683,
+    "end": 22.731
+   },
+   {
+    "text": "The day the tides freeze.",
+    "start": 23.181,
+    "end": 24.909
+   },
+   {
+    "text": "The day the Moon starts rising in the west.",
+    "start": 25.359,
+    "end": 28.004
+   },
+   {
+    "text": "And the day the Moon breaks apart.",
+    "start": 28.454,
+    "end": 30.63
+   },
+   {
+    "text": "Let's start at the beginning.",
+    "start": 31.08,
+    "end": 32.872
+   }
+  ],
+  "dur": 34.722
+ },
+ {
+  "key": "rules",
+  "title": "The Rules",
+  "start": 34.721999999999994,
+  "sents": [
+   {
+    "text": "First, the rules.",
+    "start": 0.6,
+    "end": 1.923
+   },
+   {
+    "text": "Imagine something keeps stealing a little of the Moon's speed.",
+    "start": 2.373,
+    "end": 5.893
+   },
+   {
+    "text": "Slower means it sinks into a lower orbit, closer to us, year after year.",
+    "start": 6.343,
+    "end": 11.313
+   },
+   {
+    "text": "Earth still spins once every twenty four hours.",
+    "start": 11.763,
+    "end": 14.921
+   },
+   {
+    "text": "Everything else follows real physics.",
+    "start": 15.371,
+    "end": 17.845
+   },
+   {
+    "text": "Two numbers matter.",
+    "start": 18.295,
+    "end": 19.789
+   },
+   {
+    "text": "When the Moon is twice as close, it looks twice as wide.",
+    "start": 20.239,
+    "end": 24.185
+   },
+   {
+    "text": "But its tidal pull, the stretch it puts on our oceans, grows eight times.",
+    "start": 24.635,
+    "end": 29.457
+   },
+   {
+    "text": "Closeness wins in a big way.",
+    "start": 29.907,
+    "end": 32.019
+   },
+   {
+    "text": "And keep one question in mind.",
+    "start": 32.469,
+    "end": 34.666
+   },
+   {
+    "text": "At the end, there is a part scientists still argue about: how long would a broken Moon last in our sky?",
+    "start": 35.116,
+    "end": 42.113
+   }
+  ],
+  "dur": 43.963
+ },
+ {
+  "key": "today",
+  "title": "384,400 km \u00b7 Today",
+  "start": 78.68533333333336,
+  "sents": [
+   {
+    "text": "Today, the Moon is three hundred and eighty four thousand kilometres away.",
+    "start": 0.6,
+    "end": 5.613
+   },
+   {
+    "text": "Thirty Earths could fit in the gap.",
+    "start": 6.063,
+    "end": 8.197
+   },
+   {
+    "text": "In the open ocean, it raises a bulge of water only about half a metre high.",
+    "start": 8.647,
+    "end": 14.257
+   },
+   {
+    "text": "Coasts with funnel-shaped bays turn that into bigger tides.",
+    "start": 14.707,
+    "end": 18.377
+   },
+   {
+    "text": "The real Moon is actually moving away from us, by about three point eight centimetres a year.",
+    "start": 18.827,
+    "end": 25.013
+   },
+   {
+    "text": "We know this because Apollo astronauts left mirrors on its surface, and we still bounce lasers off them.",
+    "start": 25.463,
+    "end": 32.653
+   },
+   {
+    "text": "But in our story, the Moon turns around and starts coming in.",
+    "start": 33.103,
+    "end": 37.092
+   }
+  ],
+  "dur": 38.942
+ },
+ {
+  "key": "half",
+  "title": "200,000 km",
+  "start": 117.62733333333338,
+  "sents": [
+   {
+    "text": "Two hundred thousand kilometres.",
+    "start": 0.6,
+    "end": 2.733
+   },
+   {
+    "text": "The Moon is about half as far away.",
+    "start": 3.183,
+    "end": 5.701
+   },
+   {
+    "text": "It looks almost twice as wide, and a full moon is almost four times brighter.",
+    "start": 6.151,
+    "end": 11.591
+   },
+   {
+    "text": "A month is now only ten days long, because a closer moon orbits faster.",
+    "start": 12.041,
+    "end": 17.161
+   },
+   {
+    "text": "And the tides are about seven times stronger.",
+    "start": 17.611,
+    "end": 20.64
+   },
+   {
+    "text": "Places that see a three metre tide today now see something like twenty metres, twice a day.",
+    "start": 21.09,
+    "end": 27.469
+   },
+   {
+    "text": "Harbours, beach towns and river deltas start moving inland.",
+    "start": 27.919,
+    "end": 32.164
+   },
+   {
+    "text": "And it keeps coming.",
+    "start": 32.614,
+    "end": 34.107
+   }
+  ],
+  "dur": 35.957
+ },
+ {
+  "key": "hundred",
+  "title": "100,000 km",
+  "start": 153.5846666666667,
+  "sents": [
+   {
+    "text": "One hundred thousand kilometres.",
+    "start": 0.6,
+    "end": 2.904
+   },
+   {
+    "text": "The Moon now looks almost four times wider than today.",
+    "start": 3.354,
+    "end": 6.981
+   },
+   {
+    "text": "A full moon is about fifteen times brighter, bright enough to read a book outside at midnight.",
+    "start": 7.431,
+    "end": 13.596
+   },
+   {
+    "text": "It circles Earth in about three and a half days, so the phases flash by: new moon to full moon in under two days.",
+    "start": 14.046,
+    "end": 22.174
+   },
+   {
+    "text": "And the tidal pull is about fifty seven times stronger.",
+    "start": 22.624,
+    "end": 26.507
+   },
+   {
+    "text": "The ocean's bulge is now tens of metres high in the open ocean.",
+    "start": 26.957,
+    "end": 31.671
+   },
+   {
+    "text": "The ground itself flexes too.",
+    "start": 32.121,
+    "end": 34.233
+   },
+   {
+    "text": "Earth's rock rises and falls a little twice a day even now.",
+    "start": 34.683,
+    "end": 39.249
+   },
+   {
+    "text": "Now it heaves much more, and scientists would expect more earthquakes along stressed faults.",
+    "start": 39.699,
+    "end": 45.416
+   },
+   {
+    "text": "But that's not the worst part.",
+    "start": 45.866,
+    "end": 47.807
+   }
+  ],
+  "dur": 49.657
+ },
+ {
+  "key": "sync",
+  "title": "42,164 km \u00b7 Tides Freeze",
+  "start": 203.24199999999993,
+  "sents": [
+   {
+    "text": "Forty two thousand kilometres.",
+    "start": 0.6,
+    "end": 2.733
+   },
+   {
+    "text": "This is a special height.",
+    "start": 3.183,
+    "end": 4.847
+   },
+   {
+    "text": "It is where our weather satellites sit, the ones that hover over one spot.",
+    "start": 5.297,
+    "end": 10.204
+   },
+   {
+    "text": "Here, an orbit takes one day, exactly as long as Earth takes to spin.",
+    "start": 10.654,
+    "end": 15.497
+   },
+   {
+    "text": "So the Moon stops moving across the sky.",
+    "start": 15.947,
+    "end": 18.912
+   },
+   {
+    "text": "It hangs over one half of the planet, nine times wider than today.",
+    "start": 19.362,
+    "end": 24.013
+   },
+   {
+    "text": "And the tides freeze.",
+    "start": 24.463,
+    "end": 26.148
+   },
+   {
+    "text": "The water piles up into a permanent bulge, hundreds of metres high, under the Moon and on the far side of Earth.",
+    "start": 26.598,
+    "end": 34.129
+   },
+   {
+    "text": "The oceans drain away from the regions in between.",
+    "start": 34.579,
+    "end": 37.949
+   },
+   {
+    "text": "On one half of the world, nobody ever sees the Moon again.",
+    "start": 38.399,
+    "end": 42.602
+   },
+   {
+    "text": "On the other half, it never sets.",
+    "start": 43.052,
+    "end": 45.164
+   }
+  ],
+  "dur": 47.014
+ },
+ {
+  "key": "west",
+  "title": "25,000 km \u00b7 Rising in the West",
+  "start": 250.25599999999977,
+  "sents": [
+   {
+    "text": "Then the Moon drops below that special height, and something strange happens.",
+    "start": 0.6,
+    "end": 5.485
+   },
+   {
+    "text": "Now it orbits faster than Earth spins.",
+    "start": 5.935,
+    "end": 8.538
+   },
+   {
+    "text": "In twenty five thousand kilometres, one lap takes only about eleven hours.",
+    "start": 8.988,
+    "end": 14.321
+   },
+   {
+    "text": "From the ground, it overtakes the sky.",
+    "start": 14.771,
+    "end": 17.587
+   },
+   {
+    "text": "It rises in the west and sets in the east, about once every twenty hours.",
+    "start": 18.037,
+    "end": 23.136
+   },
+   {
+    "text": "Mars already has a moon that does this.",
+    "start": 23.586,
+    "end": 26.125
+   },
+   {
+    "text": "It's called Phobos, and it is also slowly falling toward its planet.",
+    "start": 26.575,
+    "end": 31.353
+   },
+   {
+    "text": "The frozen water bulges come loose and start to chase the Moon around the world.",
+    "start": 31.803,
+    "end": 37.051
+   },
+   {
+    "text": "Every coast gets a giant wave train, again and again.",
+    "start": 37.501,
+    "end": 41.469
+   }
+  ],
+  "dur": 43.319
+ },
+ {
+  "key": "cracks",
+  "title": "Cracks",
+  "start": 293.5753333333329,
+  "sents": [
+   {
+    "text": "Now Earth starts doing to the Moon what the Moon did to our oceans.",
+    "start": 0.6,
+    "end": 4.995
+   },
+   {
+    "text": "Earth's pull on the near side of the Moon is much stronger than on the far side.",
+    "start": 5.445,
+    "end": 10.501
+   },
+   {
+    "text": "The Moon is stretched like a rugby ball.",
+    "start": 10.951,
+    "end": 13.404
+   },
+   {
+    "text": "Its rock groans.",
+    "start": 13.854,
+    "end": 15.347
+   },
+   {
+    "text": "Moonquakes, which are rare and weak today, become strong and constant.",
+    "start": 15.797,
+    "end": 20.256
+   },
+   {
+    "text": "Long cracks open across its face, and old lava channels split.",
+    "start": 20.706,
+    "end": 25.25
+   },
+   {
+    "text": "The Moon is about to reach a line it cannot survive.",
+    "start": 25.7,
+    "end": 29.369
+   },
+   {
+    "text": "It's called the Roche limit.",
+    "start": 29.819,
+    "end": 31.611
+   }
+  ],
+  "dur": 33.461
+ },
+ {
+  "key": "roche",
+  "title": "18,000 km \u00b7 The Roche Limit",
+  "start": 327.03666666666606,
+  "sents": [
+   {
+    "text": "About eighteen thousand kilometres up, the difference in Earth's pull across the Moon becomes stronger than the gravity holding the Moon together.",
+    "start": 0.6,
+    "end": 10.029
+   },
+   {
+    "text": "In eighteen forty eight, the French astronomer Edouard Roche worked out this limit.",
+    "start": 10.479,
+    "end": 16.111
+   },
+   {
+    "text": "A big moon that crosses it is torn apart.",
+    "start": 16.561,
+    "end": 19.249
+   },
+   {
+    "text": "Our Moon starts breaking into pieces.",
+    "start": 19.699,
+    "end": 22.11
+   },
+   {
+    "text": "First the loose surface lifts off as dust.",
+    "start": 22.56,
+    "end": 25.248
+   },
+   {
+    "text": "Then mountains.",
+    "start": 25.698,
+    "end": 26.935
+   },
+   {
+    "text": "Then giant blocks the size of countries, each one moving on its own orbit.",
+    "start": 27.385,
+    "end": 32.612
+   },
+   {
+    "text": "In the sky, the Moon looks more than twenty times wider than today, and it is coming apart.",
+    "start": 33.062,
+    "end": 39.057
+   }
+  ],
+  "dur": 40.907
+ },
+ {
+  "key": "ring",
+  "title": "A Ring Around Earth",
+  "start": 367.9433333333326,
+  "sents": [
+   {
+    "text": "The pieces don't fall down all at once.",
+    "start": 0.6,
+    "end": 3.288
+   },
+   {
+    "text": "They keep orbiting, and they spread out along the old path of the Moon.",
+    "start": 3.738,
+    "end": 8.175
+   },
+   {
+    "text": "Within a short time, Earth has a ring, and over time, the bulge around Earth's middle pulls it in line with the equator.",
+    "start": 8.625,
+    "end": 16.604
+   },
+   {
+    "text": "Seen from the equator, it is a thin bright line straight up across the sky.",
+    "start": 17.054,
+    "end": 22.003
+   },
+   {
+    "text": "Seen from far north or south, it is a giant glowing arch, with Earth's shadow cutting across it at night.",
+    "start": 22.453,
+    "end": 30.005
+   },
+   {
+    "text": "Saturn has the most famous rings in the Solar System.",
+    "start": 30.455,
+    "end": 33.719
+   },
+   {
+    "text": "Now we have one too.",
+    "start": 34.169,
+    "end": 35.791
+   },
+   {
+    "text": "And the big question is, how long would it last?",
+    "start": 36.241,
+    "end": 39.505
+   }
+  ],
+  "dur": 41.355
+ },
+ {
+  "key": "versions",
+  "title": "Two Versions",
+  "start": 409.2979999999992,
+  "sents": [
+   {
+    "text": "Version one: a ring could last a very long time.",
+    "start": 0.6,
+    "end": 4.141
+   },
+   {
+    "text": "Saturn's rings are mostly ice, and for years they looked young, maybe a few hundred million years old, because they are so clean.",
+    "start": 4.591,
+    "end": 13.21
+   },
+   {
+    "text": "But in twenty twenty four, a team led by Ryuki Hyodo published a study in Nature Geoscience.",
+    "start": 13.66,
+    "end": 20.295
+   },
+   {
+    "text": "Their simulations suggested the dust that falls onto the rings is mostly vaporised and swept away, so rings can stay clean, and could be billions of years old.",
+    "start": 20.745,
+    "end": 32.137
+   },
+   {
+    "text": "Version two: a ring rains away.",
+    "start": 32.587,
+    "end": 35.061
+   },
+   {
+    "text": "In twenty eighteen, a NASA-led team measured ring rain: ice from Saturn's rings falling into the planet.",
+    "start": 35.511,
+    "end": 42.893
+   },
+   {
+    "text": "They estimated the rings could be gone in about three hundred million years.",
+    "start": 43.343,
+    "end": 48.249
+   },
+   {
+    "text": "Our ring is rock, not ice, and it is much closer to a planet with air.",
+    "start": 48.699,
+    "end": 53.883
+   },
+   {
+    "text": "So which way would it go?",
+    "start": 54.333,
+    "end": 56.104
+   },
+   {
+    "text": "Scientists don't agree on the rings of Saturn yet.",
+    "start": 56.554,
+    "end": 59.562
+   },
+   {
+    "text": "And for a broken Moon, nobody knows.",
+    "start": 60.012,
+    "end": 62.807
+   }
+  ],
+  "dur": 64.657
+ },
+ {
+  "key": "rain",
+  "title": "Moon Rain",
+  "start": 473.9546666666658,
+  "sents": [
+   {
+    "text": "What we can say is this.",
+    "start": 0.6,
+    "end": 2.328
+   },
+   {
+    "text": "Some pieces would drift low, touch the top of our atmosphere and fall.",
+    "start": 2.778,
+    "end": 7.386
+   },
+   {
+    "text": "For a long time, the night sky would be full of shooting stars.",
+    "start": 7.836,
+    "end": 11.868
+   },
+   {
+    "text": "Most would burn up.",
+    "start": 12.318,
+    "end": 13.79
+   },
+   {
+    "text": "The biggest blocks would not.",
+    "start": 14.24,
+    "end": 16.011
+   },
+   {
+    "text": "Each big impact would be a disaster on its own, like the one that ended the dinosaurs, sixty six million years ago.",
+    "start": 16.461,
+    "end": 24.845
+   },
+   {
+    "text": "Life on Earth would face a long, dangerous rain from the sky.",
+    "start": 25.295,
+    "end": 29.775
+   },
+   {
+    "text": "Now let's answer the three questions from the start.",
+    "start": 30.225,
+    "end": 33.51
+   }
+  ],
+  "dur": 35.36
+ },
+ {
+  "key": "end",
+  "title": "Your Turn",
+  "start": 509.3146666666657,
+  "sents": [
+   {
+    "text": "The tides freeze at forty two thousand kilometres, when the Moon matches Earth's spin.",
+    "start": 0.6,
+    "end": 6.381
+   },
+   {
+    "text": "The Moon rises in the west once it drops below that line.",
+    "start": 6.831,
+    "end": 10.842
+   },
+   {
+    "text": "And the Moon breaks apart at about eighteen thousand kilometres, the Roche limit.",
+    "start": 11.292,
+    "end": 16.583
+   },
+   {
+    "text": "The good news?",
+    "start": 17.033,
+    "end": 18.163
+   },
+   {
+    "text": "None of this is happening.",
+    "start": 18.613,
+    "end": 20.32
+   },
+   {
+    "text": "The real Moon is moving away from us, a few centimetres every year.",
+    "start": 20.77,
+    "end": 25.378
+   },
+   {
+    "text": "So here's my question.",
+    "start": 25.828,
+    "end": 27.599
+   },
+   {
+    "text": "Which sky would you rather see for one night: a giant Moon nine times wider, or a bright ring across the sky?",
+    "start": 28.049,
+    "end": 36.091
+   },
+   {
+    "text": "Write A or B in the comments.",
+    "start": 36.541,
+    "end": 38.419
+   },
+   {
+    "text": "And if you want to see what happens when the whole planet shrinks, watch this one next.",
+    "start": 38.869,
+    "end": 43.903
+   }
+  ],
+  "dur": 45.753
+ }
+]

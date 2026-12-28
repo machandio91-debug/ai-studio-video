@@ -1,0 +1,463 @@
+1
+00:00:00,600 --> 00:00:02,648
+Day eight hundred and fifteen.
+
+2
+00:00:03,098 --> 00:00:06,703
+You bend your knees, you jump, and you never come down.
+
+3
+00:00:07,153 --> 00:00:15,153
+You just keep rising, and the planet under you falls away, because Earth is now only three and a half kilometres wide.
+
+4
+00:00:15,603 --> 00:00:18,163
+Two years ago it was a normal planet.
+
+5
+00:00:18,613 --> 00:00:24,181
+Then it started shrinking, by one percent every single day, and it could not stop.
+
+6
+00:00:24,631 --> 00:00:35,127
+Today you will see the day the Moon leaves us, the day the air everywhere becomes as thin as the top of Mount Everest, and the day you can jump off the planet.
+
+7
+00:00:35,577 --> 00:00:37,625
+So let's go back to day zero.
+
+8
+00:00:40,075 --> 00:00:41,398
+First, the rules.
+
+9
+00:00:41,848 --> 00:00:44,792
+Every day, Earth gets one percent narrower.
+
+10
+00:00:45,242 --> 00:00:52,730
+Rock, oceans and air all vanish evenly, so the planet keeps the same density, there is just less of it.
+
+11
+00:00:53,180 --> 00:00:56,252
+One percent sounds small, but it stacks up.
+
+12
+00:00:56,702 --> 00:01:00,840
+Every sixty nine days, Earth is half as wide as before.
+
+13
+00:01:01,290 --> 00:01:06,645
+We keep the day at twenty four hours, and Earth stays on its path around the Sun.
+
+14
+00:01:07,095 --> 00:01:08,802
+Here is the key idea.
+
+15
+00:01:09,252 --> 00:01:13,049
+On a planet like this, gravity goes down with the width.
+
+16
+00:01:13,499 --> 00:01:15,803
+Half as wide, half the gravity.
+
+17
+00:01:16,253 --> 00:01:18,450
+And keep one question in mind.
+
+18
+00:01:18,900 --> 00:01:26,858
+At the end, there is a part scientists still argue about: why do some small worlds keep their air, while others lose it?
+
+19
+00:01:29,308 --> 00:01:30,289
+Day one.
+
+20
+00:01:30,739 --> 00:01:34,131
+Earth's radius drops by sixty four kilometres.
+
+21
+00:01:34,581 --> 00:01:42,581
+That sounds like a lot, but it is six thousand three hundred and seventy one kilometres from the centre of Earth to the surface.
+
+22
+00:01:43,031 --> 00:01:44,397
+Nobody feels it.
+
+23
+00:01:44,847 --> 00:01:49,647
+Bathroom scales show one percent less, and most people blame the scale.
+
+24
+00:01:50,097 --> 00:01:53,830
+The first people who notice are not on the ground at all.
+
+25
+00:01:54,280 --> 00:01:55,859
+They run the satellites.
+
+26
+00:01:56,309 --> 00:01:59,487
+Every satellite was placed for Earth's old mass.
+
+27
+00:01:59,937 --> 00:02:05,143
+Now the planet pulls a little less, and within days, their orbits start to drift.
+
+28
+00:02:05,593 --> 00:02:08,131
+GPS needs constant fixes.
+
+29
+00:02:08,581 --> 00:02:10,331
+But that's only the beginning.
+
+30
+00:02:12,781 --> 00:02:13,784
+Day ten.
+
+31
+00:02:14,234 --> 00:02:16,282
+Earth is ten percent narrower.
+
+32
+00:02:16,732 --> 00:02:21,318
+You weigh ten percent less, and you can jump about ten percent higher.
+
+33
+00:02:21,768 --> 00:02:26,184
+Athletes start breaking records every week, and nobody trusts them.
+
+34
+00:02:26,634 --> 00:02:31,562
+Rivers flow a little slower, because water is pulled downhill more gently.
+
+35
+00:02:32,012 --> 00:02:34,146
+Rain falls more softly too.
+
+36
+00:02:34,596 --> 00:02:36,366
+It almost feels fun.
+
+37
+00:02:36,816 --> 00:02:39,312
+Then astronomers start measuring the Moon.
+
+38
+00:02:39,762 --> 00:02:41,768
+And the Moon is moving away.
+
+39
+00:02:44,217 --> 00:02:47,438
+Earth's grip on the Moon depends on Earth's mass.
+
+40
+00:02:47,888 --> 00:02:51,387
+And when the width drops, the mass drops much faster.
+
+41
+00:02:51,837 --> 00:02:56,424
+Ten percent narrower means about twenty seven percent less mass.
+
+42
+00:02:56,874 --> 00:03:03,444
+By our rough math, somewhere around day sixteen, Earth's pull is no longer enough to hold on.
+
+43
+00:03:03,894 --> 00:03:08,908
+The Moon drifts away, and becomes its own tiny planet, circling the Sun.
+
+44
+00:03:09,358 --> 00:03:11,214
+Night skies go dark.
+
+45
+00:03:11,664 --> 00:03:18,405
+Ocean tides shrink to about a third of their size, because only the Sun's pull is left to raise them.
+
+46
+00:03:18,855 --> 00:03:23,356
+And without the Moon, things on the ground are about to get much harder.
+
+47
+00:03:25,807 --> 00:03:27,215
+Day thirty one.
+
+48
+00:03:27,665 --> 00:03:29,862
+Now the air itself gets thinner.
+
+49
+00:03:30,312 --> 00:03:36,030
+Fewer air molecules sit above every square metre, and they are pulled down more weakly.
+
+50
+00:03:36,480 --> 00:03:39,381
+Air pressure at sea level falls to about half.
+
+51
+00:03:39,831 --> 00:03:46,423
+That is the air you would breathe five kilometres up a mountain, as high as the highest towns on Earth.
+
+52
+00:03:46,873 --> 00:03:50,436
+Millions of people get altitude sickness at the beach.
+
+53
+00:03:50,886 --> 00:03:51,803
+Headaches.
+
+54
+00:03:52,253 --> 00:03:53,704
+Shortness of breath.
+
+55
+00:03:54,154 --> 00:03:58,826
+Water boils at about eighty three degrees, so cooking takes longer.
+
+56
+00:03:59,276 --> 00:04:01,430
+Airplanes need longer runways.
+
+57
+00:04:01,880 --> 00:04:03,374
+And it keeps going.
+
+58
+00:04:05,823 --> 00:04:07,252
+Day fifty five.
+
+59
+00:04:07,702 --> 00:04:09,985
+Air pressure falls to one third.
+
+60
+00:04:10,435 --> 00:04:15,128
+That is the top of Mount Everest, the place climbers call the death zone.
+
+61
+00:04:15,578 --> 00:04:19,290
+Now it is everywhere, at every beach and in every city.
+
+62
+00:04:19,740 --> 00:04:23,068
+Most people can only survive with oxygen tanks.
+
+63
+00:04:23,518 --> 00:04:26,932
+Whole cities move into sealed buildings with pumped air.
+
+64
+00:04:27,382 --> 00:04:30,902
+And Earth is still a little wider than half its old size.
+
+65
+00:04:31,352 --> 00:04:33,293
+But that's not the worst part.
+
+66
+00:04:35,743 --> 00:04:37,279
+Day sixty three.
+
+67
+00:04:37,729 --> 00:04:39,990
+Earth is now as wide as Mars.
+
+68
+00:04:40,440 --> 00:04:42,552
+But it does not feel like Mars.
+
+69
+00:04:43,002 --> 00:04:48,762
+Mars has only about thirty eight percent of Earth's gravity, because its rock is lighter.
+
+70
+00:04:49,212 --> 00:04:53,927
+Our shrunken Earth is denser, so it still pulls at fifty three percent.
+
+71
+00:04:54,377 --> 00:04:56,020
+You weigh half as much.
+
+72
+00:04:56,470 --> 00:04:58,475
+A basketball dunk is easy.
+
+73
+00:04:58,925 --> 00:05:01,037
+A fall from a ladder hurts less.
+
+74
+00:05:01,487 --> 00:05:07,738
+And the sky starts turning darker, because there is less and less air to scatter sunlight into blue.
+
+75
+00:05:10,188 --> 00:05:12,492
+Day one hundred and twenty nine.
+
+76
+00:05:12,942 --> 00:05:15,033
+Earth is the size of the Moon.
+
+77
+00:05:15,483 --> 00:05:21,733
+Gravity is twenty seven percent, more than on the real Moon, because Earth rock is denser.
+
+78
+00:05:22,183 --> 00:05:26,962
+Ten days later, air pressure drops below a line called the Armstrong limit.
+
+79
+00:05:27,412 --> 00:05:30,356
+Below it, water boils at body temperature.
+
+80
+00:05:30,806 --> 00:05:35,585
+Without a pressure suit, the water in your mouth and eyes would start to boil.
+
+81
+00:05:36,035 --> 00:05:40,877
+From here on, everyone outside wears a space suit, on their own planet.
+
+82
+00:05:43,327 --> 00:05:45,631
+Day two hundred and fifty nine.
+
+83
+00:05:46,081 --> 00:05:51,116
+Earth is as wide as Ceres, the biggest object in the asteroid belt.
+
+84
+00:05:51,566 --> 00:05:53,827
+Gravity is about seven percent.
+
+85
+00:05:54,277 --> 00:05:59,717
+A seventy kilogram person weighs as much as a five kilogram bag of rice.
+
+86
+00:06:00,167 --> 00:06:04,348
+You can jump about seven metres high, and float down slowly.
+
+87
+00:06:04,798 --> 00:06:11,540
+The horizon is only about one kilometre away, so you can see the ground curving away around you.
+
+88
+00:06:11,990 --> 00:06:16,192
+And now we have to stop, and answer the question from the start.
+
+89
+00:06:18,643 --> 00:06:20,990
+Suppose the shrinking stopped right here.
+
+90
+00:06:21,440 --> 00:06:24,768
+Would this little world keep its thin air, or lose it?
+
+91
+00:06:25,218 --> 00:06:27,031
+Version one: it keeps it.
+
+92
+00:06:27,481 --> 00:06:31,257
+Titan, a moon of Saturn, is even smaller than Mars.
+
+93
+00:06:31,707 --> 00:06:39,622
+Yet in two thousand five, the Huygens probe landed there and measured air about one and a half times thicker than Earth's.
+
+94
+00:06:40,072 --> 00:06:44,765
+Titan is so cold that its air molecules move slowly, and they stay.
+
+95
+00:06:45,215 --> 00:06:47,242
+Version two: it loses it.
+
+96
+00:06:47,692 --> 00:07:00,257
+In twenty eighteen, scientists from NASA's MAVEN mission reported that Mars lost most of its air to space, stripped away over billions of years, partly by the solar wind.
+
+97
+00:07:00,707 --> 00:07:02,990
+Which way would our little Earth go?
+
+98
+00:07:03,440 --> 00:07:12,592
+It depends on things scientists still argue about, like how warm the air stays, and whether the planet keeps its magnetic shield.
+
+99
+00:07:13,042 --> 00:07:15,879
+Either way, it would take a very long time.
+
+100
+00:07:16,329 --> 00:07:18,398
+And our Earth does not stop.
+
+101
+00:07:20,848 --> 00:07:22,896
+Day eight hundred and fifteen.
+
+102
+00:07:23,346 --> 00:07:28,189
+Earth is only three and a half kilometres wide, smaller than many towns.
+
+103
+00:07:28,639 --> 00:07:34,953
+Its escape speed, the speed you need to leave forever, is now about three metres per second.
+
+104
+00:07:35,403 --> 00:07:36,961
+That is a good jump.
+
+105
+00:07:37,411 --> 00:07:39,907
+So you jump, and you never come down.
+
+106
+00:07:40,357 --> 00:07:42,831
+And the shrinking still does not stop.
+
+107
+00:07:43,281 --> 00:07:46,951
+Every sixty nine days, it is half as wide again.
+
+108
+00:07:47,401 --> 00:07:52,478
+After about eleven years, the whole Earth would be smaller than a single atom.
+
+109
+00:07:54,928 --> 00:07:56,869
+So, here is what we promised.
+
+110
+00:07:57,319 --> 00:08:00,007
+The Moon leaves us around day sixteen.
+
+111
+00:08:00,457 --> 00:08:03,572
+The air becomes Everest air on day fifty five.
+
+112
+00:08:04,022 --> 00:08:08,182
+And on day eight hundred and fifteen, you can jump off the planet.
+
+113
+00:08:08,632 --> 00:08:10,061
+Now your turn.
+
+114
+00:08:10,511 --> 00:08:17,039
+If Earth started shrinking tomorrow, would you stay until the end, or leave on the last rocket?
+
+115
+00:08:17,489 --> 00:08:20,007
+Comment A to stay, B for the rocket.
+
+116
+00:08:20,457 --> 00:08:26,238
+And if you want a planet that does the opposite and spins too fast, we made that one too.

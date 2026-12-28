@@ -1,0 +1,1006 @@
+[
+ {
+  "key": "hook",
+  "title": "Io",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're standing on a moon, and Jupiter fills your sky.",
+    "start": 0.6,
+    "end": 4.077
+   },
+   {
+    "text": "But it never moves.",
+    "start": 4.527,
+    "end": 5.935
+   },
+   {
+    "text": "It's thirty-six times wider than our Moon looks from Earth.",
+    "start": 6.385,
+    "end": 9.927
+   },
+   {
+    "text": "It just hangs there, turning.",
+    "start": 10.377,
+    "end": 12.297
+   },
+   {
+    "text": "Every forty-two hours, it swallows the Sun.",
+    "start": 12.747,
+    "end": 15.968
+   },
+   {
+    "text": "Ten minutes ago, the Sun was three times bigger than you've ever seen it.",
+    "start": 16.418,
+    "end": 20.663
+   },
+   {
+    "text": "This isn't one sky.",
+    "start": 21.113,
+    "end": 22.863
+   },
+   {
+    "text": "It's nine.",
+    "start": 23.313,
+    "end": 24.486
+   },
+   {
+    "text": "On one world, the sunset is blue.",
+    "start": 24.936,
+    "end": 27.197
+   },
+   {
+    "text": "On another, you could fly with your own arms.",
+    "start": 27.647,
+    "end": 30.634
+   },
+   {
+    "text": "And on the last one, the Sun is just a star, but you can still read a book.",
+    "start": 31.084,
+    "end": 36.14
+   },
+   {
+    "text": "Rewind to the first one.",
+    "start": 36.59,
+    "end": 38.425
+   }
+  ],
+  "dur": 40.275
+ },
+ {
+  "key": "rules",
+  "title": "The rules",
+  "start": 40.27466666666666,
+  "sents": [
+   {
+    "text": "Here are the rules.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "You visit nine worlds, from the Sun outward.",
+    "start": 2.543,
+    "end": 5.658
+   },
+   {
+    "text": "Your suit keeps you alive everywhere, even where nothing could live.",
+    "start": 6.108,
+    "end": 10.417
+   },
+   {
+    "text": "At every stop, we look up and compare one thing: the Sun, as you see it from Earth.",
+    "start": 10.867,
+    "end": 16.35
+   },
+   {
+    "text": "This size.",
+    "start": 16.8,
+    "end": 17.909
+   },
+   {
+    "text": "This brightness.",
+    "start": 18.359,
+    "end": 19.554
+   },
+   {
+    "text": "Watch what happens to it.",
+    "start": 20.004,
+    "end": 21.689
+   },
+   {
+    "text": "Each stop has one surprise you won't expect.",
+    "start": 22.139,
+    "end": 25.062
+   },
+   {
+    "text": "Your first stop is the closest world of all.",
+    "start": 25.512,
+    "end": 28.541
+   },
+   {
+    "text": "And its sky is the one most people get wrong.",
+    "start": 28.991,
+    "end": 32.213
+   }
+  ],
+  "dur": 34.063
+ },
+ {
+  "key": "moon",
+  "title": "The Moon",
+  "start": 74.33733333333336,
+  "sents": [
+   {
+    "text": "World one.",
+    "start": 0.6,
+    "end": 1.773
+   },
+   {
+    "text": "The Moon.",
+    "start": 2.223,
+    "end": 3.205
+   },
+   {
+    "text": "It's noon, the Sun is blazing, and the sky is black.",
+    "start": 3.655,
+    "end": 7.324
+   },
+   {
+    "text": "Not dark blue.",
+    "start": 7.774,
+    "end": 9.161
+   },
+   {
+    "text": "Black.",
+    "start": 9.611,
+    "end": 10.4
+   },
+   {
+    "text": "On Earth, air scatters sunlight and paints the whole sky.",
+    "start": 10.85,
+    "end": 14.498
+   },
+   {
+    "text": "The Moon has almost no air, so there's nothing to paint.",
+    "start": 14.948,
+    "end": 18.681
+   },
+   {
+    "text": "You can see stars at midday, if you shade your eyes.",
+    "start": 19.131,
+    "end": 22.737
+   },
+   {
+    "text": "And there's something else up there.",
+    "start": 23.187,
+    "end": 25.235
+   },
+   {
+    "text": "Earth.",
+    "start": 25.685,
+    "end": 26.517
+   },
+   {
+    "text": "It looks almost four times wider than the Moon does from home.",
+    "start": 26.967,
+    "end": 30.892
+   },
+   {
+    "text": "And here's the strange part.",
+    "start": 31.342,
+    "end": 33.283
+   },
+   {
+    "text": "On this side of the Moon, Earth never rises and never sets.",
+    "start": 33.733,
+    "end": 37.808
+   },
+   {
+    "text": "It just hangs in one spot, turning, for your whole life.",
+    "start": 38.258,
+    "end": 42.034
+   },
+   {
+    "text": "A day here lasts about twenty-nine and a half Earth days.",
+    "start": 42.484,
+    "end": 46.153
+   },
+   {
+    "text": "Two weeks of light, then two weeks of night.",
+    "start": 46.603,
+    "end": 49.206
+   },
+   {
+    "text": "But the Moon is easy.",
+    "start": 49.656,
+    "end": 51.32
+   },
+   {
+    "text": "The next world wants to cook you.",
+    "start": 51.77,
+    "end": 53.882
+   }
+  ],
+  "dur": 55.732
+ },
+ {
+  "key": "mercury",
+  "title": "Mercury",
+  "start": 130.0693333333334,
+  "sents": [
+   {
+    "text": "World two.",
+    "start": 0.6,
+    "end": 1.795
+   },
+   {
+    "text": "Mercury.",
+    "start": 2.245,
+    "end": 3.247
+   },
+   {
+    "text": "The Sun is now up to three times wider than on Earth, and up to ten times brighter.",
+    "start": 3.697,
+    "end": 9.265
+   },
+   {
+    "text": "Again, the sky is black.",
+    "start": 9.715,
+    "end": 11.529
+   },
+   {
+    "text": "No air, no blue.",
+    "start": 11.979,
+    "end": 13.429
+   },
+   {
+    "text": "The ground is around four hundred and thirty degrees.",
+    "start": 13.879,
+    "end": 17.165
+   },
+   {
+    "text": "And the days are wild.",
+    "start": 17.615,
+    "end": 19.321
+   },
+   {
+    "text": "One sunrise to the next takes a hundred and seventy-six Earth days.",
+    "start": 19.771,
+    "end": 24.401
+   },
+   {
+    "text": "On some spots, the Sun rises, stops, slides back down, and then rises again.",
+    "start": 24.851,
+    "end": 30.867
+   },
+   {
+    "text": "Two sunrises in one morning.",
+    "start": 31.317,
+    "end": 33.386
+   },
+   {
+    "text": "Your shadow is razor sharp, and the stars are out at noon here too.",
+    "start": 33.836,
+    "end": 38.593
+   },
+   {
+    "text": "You'd see it happen in super slow motion, over days.",
+    "start": 39.043,
+    "end": 42.649
+   },
+   {
+    "text": "But on the next world, you can't see the Sun at all.",
+    "start": 43.099,
+    "end": 46.427
+   }
+  ],
+  "dur": 48.277
+ },
+ {
+  "key": "venus",
+  "title": "Venus",
+  "start": 178.34599999999995,
+  "sents": [
+   {
+    "text": "World three.",
+    "start": 0.6,
+    "end": 1.837
+   },
+   {
+    "text": "Venus.",
+    "start": 2.287,
+    "end": 3.247
+   },
+   {
+    "text": "You land, and the sky is orange.",
+    "start": 3.697,
+    "end": 6.044
+   },
+   {
+    "text": "Thick yellow clouds cover everything, from about fifty to seventy kilometers up.",
+    "start": 6.494,
+    "end": 11.913
+   },
+   {
+    "text": "No Sun.",
+    "start": 12.363,
+    "end": 13.429
+   },
+   {
+    "text": "Just a dim glow, like a stormy afternoon, from horizon to horizon.",
+    "start": 13.879,
+    "end": 19.085
+   },
+   {
+    "text": "The air is ninety times heavier than Earth's, and it's hotter than a pizza oven.",
+    "start": 19.535,
+    "end": 24.719
+   },
+   {
+    "text": "Your suit is the only reason you're not crushed flat.",
+    "start": 25.169,
+    "end": 28.582
+   },
+   {
+    "text": "And if you could see through the clouds, the Sun would rise in the west.",
+    "start": 29.032,
+    "end": 33.341
+   },
+   {
+    "text": "Venus spins backward.",
+    "start": 33.791,
+    "end": 35.647
+   },
+   {
+    "text": "One day here lasts about a hundred and seventeen Earth days.",
+    "start": 36.097,
+    "end": 40.065
+   },
+   {
+    "text": "The Soviet Venera landers took pictures of this exact sky.",
+    "start": 40.515,
+    "end": 44.633
+   },
+   {
+    "text": "None of them lasted more than about two hours.",
+    "start": 45.083,
+    "end": 48.24
+   },
+   {
+    "text": "So let's leave, fast, for the world that feels almost like home.",
+    "start": 48.69,
+    "end": 53.085
+   }
+  ],
+  "dur": 54.935
+ },
+ {
+  "key": "mars",
+  "title": "Mars",
+  "start": 233.28066666666643,
+  "sents": [
+   {
+    "text": "World four.",
+    "start": 0.6,
+    "end": 1.816
+   },
+   {
+    "text": "Mars.",
+    "start": 2.266,
+    "end": 3.226
+   },
+   {
+    "text": "The Sun is smaller now, about two thirds the size you know.",
+    "start": 3.676,
+    "end": 7.687
+   },
+   {
+    "text": "The daytime sky is not blue.",
+    "start": 8.137,
+    "end": 10.355
+   },
+   {
+    "text": "It's a pale butterscotch, the color of the dust that floats in the air.",
+    "start": 10.805,
+    "end": 15.285
+   },
+   {
+    "text": "But wait for the evening.",
+    "start": 15.735,
+    "end": 17.25
+   },
+   {
+    "text": "As the Sun goes down, a blue glow spreads around it.",
+    "start": 17.7,
+    "end": 21.433
+   },
+   {
+    "text": "On Mars, sunsets are blue.",
+    "start": 21.883,
+    "end": 24.145
+   },
+   {
+    "text": "In 2015, the Curiosity rover photographed one.",
+    "start": 24.595,
+    "end": 28.989
+   },
+   {
+    "text": "Fine dust lets blue light pass forward, toward your eyes, while the red light spreads away.",
+    "start": 29.439,
+    "end": 35.434
+   },
+   {
+    "text": "And look up at night.",
+    "start": 35.884,
+    "end": 37.441
+   },
+   {
+    "text": "One of the two little moons, Phobos, rises in the west and crosses the sky about twice a day.",
+    "start": 37.891,
+    "end": 44.547
+   },
+   {
+    "text": "And low in the west, there's a tiny bright dot.",
+    "start": 44.997,
+    "end": 48.133
+   },
+   {
+    "text": "That's Earth, the evening star of Mars.",
+    "start": 48.583,
+    "end": 51.079
+   },
+   {
+    "text": "But the next sky has no Sun problem.",
+    "start": 51.529,
+    "end": 54.217
+   },
+   {
+    "text": "It has a planet problem.",
+    "start": 54.667,
+    "end": 56.609
+   }
+  ],
+  "dur": 58.459
+ },
+ {
+  "key": "io",
+  "title": "Io (Jupiter)",
+  "start": 291.7393333333329,
+  "sents": [
+   {
+    "text": "World five.",
+    "start": 0.6,
+    "end": 1.816
+   },
+   {
+    "text": "Io, a moon of Jupiter.",
+    "start": 2.266,
+    "end": 4.207
+   },
+   {
+    "text": "This is where we started.",
+    "start": 4.657,
+    "end": 6.428
+   },
+   {
+    "text": "You look up, and Jupiter fills the sky.",
+    "start": 6.878,
+    "end": 9.502
+   },
+   {
+    "text": "It's about thirty-six times wider than the Moon looks from Earth.",
+    "start": 9.952,
+    "end": 13.963
+   },
+   {
+    "text": "Its stripes move.",
+    "start": 14.413,
+    "end": 15.885
+   },
+   {
+    "text": "Its storms spin.",
+    "start": 16.335,
+    "end": 17.892
+   },
+   {
+    "text": "And just like Earth from the Moon, it never moves from its spot.",
+    "start": 18.342,
+    "end": 22.566
+   },
+   {
+    "text": "Every forty-two hours, Io slides into Jupiter's shadow, and the Sun goes out for about two hours.",
+    "start": 23.016,
+    "end": 30.547
+   },
+   {
+    "text": "Under your feet, the ground is not quiet.",
+    "start": 30.997,
+    "end": 34.026
+   },
+   {
+    "text": "Io has around four hundred active volcanoes, more than any world we know.",
+    "start": 34.476,
+    "end": 39.639
+   },
+   {
+    "text": "And Jupiter blasts Io with so much radiation that, without your suit, you'd get a deadly dose in less than a day.",
+    "start": 40.089,
+    "end": 48.153
+   },
+   {
+    "text": "Some throw plumes of gas and dust hundreds of kilometers high.",
+    "start": 48.603,
+    "end": 52.976
+   },
+   {
+    "text": "But you're about to trade this black sky for the thickest sky in the solar system.",
+    "start": 53.426,
+    "end": 58.781
+   }
+  ],
+  "dur": 60.631
+ },
+ {
+  "key": "titan",
+  "title": "Titan (Saturn)",
+  "start": 352.3699999999995,
+  "sents": [
+   {
+    "text": "World six.",
+    "start": 0.6,
+    "end": 1.795
+   },
+   {
+    "text": "Titan, the biggest moon of Saturn.",
+    "start": 2.245,
+    "end": 4.421
+   },
+   {
+    "text": "The sky is orange.",
+    "start": 4.871,
+    "end": 6.513
+   },
+   {
+    "text": "A thick haze hides everything above it, even Saturn, even though it's right there.",
+    "start": 6.963,
+    "end": 12.681
+   },
+   {
+    "text": "The Sun is a dim smudge, about ten times narrower than at home, and about ninety times dimmer.",
+    "start": 13.131,
+    "end": 20.064
+   },
+   {
+    "text": "Now, here's the best part.",
+    "start": 20.514,
+    "end": 22.37
+   },
+   {
+    "text": "The air on Titan is one and a half times thicker than Earth's, and gravity is only about one seventh.",
+    "start": 22.82,
+    "end": 29.881
+   },
+   {
+    "text": "Strap wings to your arms, flap, and you could fly.",
+    "start": 30.331,
+    "end": 33.766
+   },
+   {
+    "text": "There are lakes here, but not of water.",
+    "start": 34.216,
+    "end": 36.712
+   },
+   {
+    "text": "Liquid methane.",
+    "start": 37.162,
+    "end": 38.527
+   },
+   {
+    "text": "It even rains, slowly, in big drops.",
+    "start": 38.977,
+    "end": 41.772
+   },
+   {
+    "text": "In 2005, the European probe Huygens landed here and photographed pebbles of ice, rounded like river stones.",
+    "start": 42.222,
+    "end": 51.161
+   },
+   {
+    "text": "And the next world doesn't have a ground at all.",
+    "start": 51.611,
+    "end": 54.619
+   }
+  ],
+  "dur": 56.469
+ },
+ {
+  "key": "uranus",
+  "title": "Uranus",
+  "start": 408.838666666666,
+  "sents": [
+   {
+    "text": "World seven.",
+    "start": 0.6,
+    "end": 1.88
+   },
+   {
+    "text": "Uranus.",
+    "start": 2.33,
+    "end": 3.354
+   },
+   {
+    "text": "There is no surface, so you float on a balloon in the cloud tops.",
+    "start": 3.804,
+    "end": 8.007
+   },
+   {
+    "text": "The sky is blue-green.",
+    "start": 8.457,
+    "end": 10.142
+   },
+   {
+    "text": "Methane gas soaks up the red part of sunlight, and the rest bounces around you.",
+    "start": 10.592,
+    "end": 15.968
+   },
+   {
+    "text": "The air is around minus two hundred degrees.",
+    "start": 16.418,
+    "end": 19.597
+   },
+   {
+    "text": "The Sun is now nineteen times narrower than at home.",
+    "start": 20.047,
+    "end": 23.545
+   },
+   {
+    "text": "Just a bright dot.",
+    "start": 23.995,
+    "end": 25.489
+   },
+   {
+    "text": "But it's still brighter than a thousand full Moons.",
+    "start": 25.939,
+    "end": 28.861
+   },
+   {
+    "text": "And the seasons are insane.",
+    "start": 29.311,
+    "end": 31.381
+   },
+   {
+    "text": "Uranus is tipped on its side.",
+    "start": 31.831,
+    "end": 33.921
+   },
+   {
+    "text": "So near the poles, the Sun stays up for about forty-two years, and then sets for forty-two years of night.",
+    "start": 34.371,
+    "end": 41.838
+   },
+   {
+    "text": "A whole childhood of daylight.",
+    "start": 42.288,
+    "end": 44.272
+   },
+   {
+    "text": "But the next world is supposed to be the bluest of them all.",
+    "start": 44.722,
+    "end": 48.221
+   }
+  ],
+  "dur": 50.071
+ },
+ {
+  "key": "neptune",
+  "title": "Neptune",
+  "start": 458.9093333333325,
+  "sents": [
+   {
+    "text": "World eight.",
+    "start": 0.6,
+    "end": 1.816
+   },
+   {
+    "text": "Neptune.",
+    "start": 2.266,
+    "end": 3.29
+   },
+   {
+    "text": "The Sun is thirty times narrower than at home.",
+    "start": 3.74,
+    "end": 6.556
+   },
+   {
+    "text": "And yet, the Sun is still brighter than four hundred full Moons.",
+    "start": 7.006,
+    "end": 10.974
+   },
+   {
+    "text": "The wind is the strongest in the solar system, up to two thousand kilometers per hour.",
+    "start": 11.424,
+    "end": 17.312
+   },
+   {
+    "text": "Your balloon is thrown around like a leaf.",
+    "start": 17.762,
+    "end": 20.322
+   },
+   {
+    "text": "And Neptune's biggest moon, Triton, circles it backward, slowly falling closer.",
+    "start": 20.772,
+    "end": 26.276
+   },
+   {
+    "text": "And the sky, everyone says, is deep, deep blue.",
+    "start": 26.726,
+    "end": 30.075
+   },
+   {
+    "text": "Every poster shows it.",
+    "start": 30.525,
+    "end": 32.253
+   },
+   {
+    "text": "Hold that thought.",
+    "start": 32.703,
+    "end": 34.069
+   },
+   {
+    "text": "We'll come back to it.",
+    "start": 34.519,
+    "end": 36.055
+   },
+   {
+    "text": "Because first, there's one more stop.",
+    "start": 36.505,
+    "end": 38.894
+   },
+   {
+    "text": "The coldest one.",
+    "start": 39.344,
+    "end": 40.709
+   }
+  ],
+  "dur": 42.559
+ },
+ {
+  "key": "pluto",
+  "title": "Pluto",
+  "start": 501.46866666666574,
+  "sents": [
+   {
+    "text": "World nine.",
+    "start": 0.6,
+    "end": 1.816
+   },
+   {
+    "text": "Pluto.",
+    "start": 2.266,
+    "end": 3.162
+   },
+   {
+    "text": "The last stop.",
+    "start": 3.612,
+    "end": 4.977
+   },
+   {
+    "text": "It's around minus two hundred and thirty degrees.",
+    "start": 5.427,
+    "end": 8.67
+   },
+   {
+    "text": "The Sun is a tiny, sharp star.",
+    "start": 9.12,
+    "end": 11.317
+   },
+   {
+    "text": "But look at the ground.",
+    "start": 11.767,
+    "end": 13.282
+   },
+   {
+    "text": "You can still read a book.",
+    "start": 13.732,
+    "end": 15.417
+   },
+   {
+    "text": "NASA calls it Pluto time.",
+    "start": 15.867,
+    "end": 18.065
+   },
+   {
+    "text": "Noon here is as bright as Earth just after sunset.",
+    "start": 18.515,
+    "end": 22.056
+   },
+   {
+    "text": "Above the horizon, there's a thin blue haze, in layers.",
+    "start": 22.506,
+    "end": 26.175
+   },
+   {
+    "text": "New Horizons photographed it in 2015.",
+    "start": 26.625,
+    "end": 30.231
+   },
+   {
+    "text": "And behind you, the moon Charon.",
+    "start": 30.681,
+    "end": 32.857
+   },
+   {
+    "text": "Almost seven times wider than our Moon looks.",
+    "start": 33.307,
+    "end": 36.229
+   },
+   {
+    "text": "Pluto and Charon always face each other, so Charon never rises and never sets.",
+    "start": 36.679,
+    "end": 42.183
+   },
+   {
+    "text": "It just waits there, forever.",
+    "start": 42.633,
+    "end": 44.639
+   },
+   {
+    "text": "So now, back to that blue planet.",
+    "start": 45.089,
+    "end": 47.393
+   },
+   {
+    "text": "Because in 2024, scientists found out the pictures were wrong.",
+    "start": 47.843,
+    "end": 52.813
+   }
+  ],
+  "dur": 54.663
+ },
+ {
+  "key": "versions",
+  "title": "Version 1 vs 2",
+  "start": 556.1319999999997,
+  "sents": [
+   {
+    "text": "Version one.",
+    "start": 0.6,
+    "end": 1.752
+   },
+   {
+    "text": "In 1986 and 1989, Voyager 2 flew past Uranus and Neptune.",
+    "start": 2.202,
+    "end": 9.413
+   },
+   {
+    "text": "Its pictures showed Uranus pale blue-green, and Neptune a deep, rich blue.",
+    "start": 9.863,
+    "end": 15.047
+   },
+   {
+    "text": "For thirty-five years, that's what every book showed.",
+    "start": 15.497,
+    "end": 18.718
+   },
+   {
+    "text": "Version two.",
+    "start": 19.168,
+    "end": 20.341
+   },
+   {
+    "text": "In 2024, a team led by Patrick Irwin at Oxford measured both planets again, with the Hubble telescope and a big telescope in Chile.",
+    "start": 20.791,
+    "end": 31.693
+   },
+   {
+    "text": "Their answer: both planets are almost the same color.",
+    "start": 32.143,
+    "end": 35.62
+   },
+   {
+    "text": "A pale greenish blue.",
+    "start": 36.07,
+    "end": 37.734
+   },
+   {
+    "text": "The old Neptune pictures had been boosted, to make faint clouds easier to see.",
+    "start": 38.184,
+    "end": 43.261
+   },
+   {
+    "text": "Like an old photo filter that nobody turned off.",
+    "start": 43.711,
+    "end": 47.103
+   },
+   {
+    "text": "Neptune is only a little bluer, because its haze is thinner.",
+    "start": 47.553,
+    "end": 51.521
+   },
+   {
+    "text": "So the deep blue planet was never that blue.",
+    "start": 51.971,
+    "end": 54.894
+   },
+   {
+    "text": "And its sky probably isn't either.",
+    "start": 55.344,
+    "end": 57.755
+   }
+  ],
+  "dur": 59.605
+ },
+ {
+  "key": "end",
+  "title": "Your pick",
+  "start": 615.7366666666669,
+  "sents": [
+   {
+    "text": "So, nine skies.",
+    "start": 0.6,
+    "end": 2.093
+   },
+   {
+    "text": "The black noon on the Moon and Mercury.",
+    "start": 2.543,
+    "end": 4.847
+   },
+   {
+    "text": "The orange gloom of Venus.",
+    "start": 5.297,
+    "end": 7.132
+   },
+   {
+    "text": "A blue sunset on Mars.",
+    "start": 7.582,
+    "end": 9.651
+   },
+   {
+    "text": "A giant that never sets over Io.",
+    "start": 10.101,
+    "end": 12.725
+   },
+   {
+    "text": "Wings on Titan.",
+    "start": 13.175,
+    "end": 14.775
+   },
+   {
+    "text": "Forty-two years of daylight on Uranus.",
+    "start": 15.225,
+    "end": 17.935
+   },
+   {
+    "text": "And a tiny Sun on Pluto that still lets you read.",
+    "start": 18.385,
+    "end": 21.755
+   },
+   {
+    "text": "And out of all of them, only one sky is blue all day, and lets you breathe.",
+    "start": 22.205,
+    "end": 27.56
+   },
+   {
+    "text": "Ours.",
+    "start": 28.01,
+    "end": 28.991
+   },
+   {
+    "text": "Now, your pick.",
+    "start": 29.441,
+    "end": 30.764
+   },
+   {
+    "text": "Would you rather stand under Jupiter on Io, A, or fly through the orange sky of Titan, B?",
+    "start": 31.214,
+    "end": 38.105
+   },
+   {
+    "text": "Tell me in the comments.",
+    "start": 38.555,
+    "end": 40.069
+   }
+  ],
+  "dur": 41.919
+ }
+]

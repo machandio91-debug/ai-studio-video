@@ -1,0 +1,178 @@
+[
+ {
+  "key": "hook",
+  "title": "38:00",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You jump into a hole through the whole Earth.",
+    "start": 0.12,
+    "end": 2.808
+   },
+   {
+    "text": "Thirty-eight minutes to the other side.",
+    "start": 3.058,
+    "end": 5.298
+   },
+   {
+    "text": "But you never land.",
+    "start": 5.548,
+    "end": 6.935
+   }
+  ],
+  "dur": 7.405
+ },
+ {
+  "key": "one",
+  "title": "1 MIN",
+  "start": 7.4046666666666665,
+  "sents": [
+   {
+    "text": "Minute one.",
+    "start": 0.12,
+    "end": 1.187
+   },
+   {
+    "text": "No air, so nothing slows you.",
+    "start": 1.437,
+    "end": 3.463
+   },
+   {
+    "text": "Two thousand kilometers per hour.",
+    "start": 3.713,
+    "end": 6.081
+   }
+  ],
+  "dur": 6.551
+ },
+ {
+  "key": "two",
+  "title": "10 MIN",
+  "start": 13.956000000000001,
+  "sents": [
+   {
+    "text": "Minute ten.",
+    "start": 0.12,
+    "end": 1.293
+   },
+   {
+    "text": "About seventeen hundred kilometers down.",
+    "start": 1.543,
+    "end": 4.231
+   },
+   {
+    "text": "The walls glow orange.",
+    "start": 4.481,
+    "end": 6.167
+   },
+   {
+    "text": "Around two thousand degrees.",
+    "start": 6.417,
+    "end": 8.486
+   }
+  ],
+  "dur": 8.956
+ },
+ {
+  "key": "three",
+  "title": "19 MIN",
+  "start": 22.912,
+  "sents": [
+   {
+    "text": "Minute nineteen.",
+    "start": 0.12,
+    "end": 1.528
+   },
+   {
+    "text": "The center.",
+    "start": 1.778,
+    "end": 2.781
+   },
+   {
+    "text": "More than twenty-eight thousand kilometers per hour.",
+    "start": 3.031,
+    "end": 6.209
+   },
+   {
+    "text": "And you weigh nothing.",
+    "start": 6.459,
+    "end": 8.017
+   }
+  ],
+  "dur": 8.487
+ },
+ {
+  "key": "four",
+  "title": "30 MIN",
+  "start": 31.398666666666664,
+  "sents": [
+   {
+    "text": "Minute thirty.",
+    "start": 0.12,
+    "end": 1.357
+   },
+   {
+    "text": "Gravity pulls you back now.",
+    "start": 1.607,
+    "end": 3.506
+   },
+   {
+    "text": "You slow down.",
+    "start": 3.756,
+    "end": 5.057
+   }
+  ],
+  "dur": 5.527
+ },
+ {
+  "key": "twist",
+  "title": "38 MIN",
+  "start": 36.925999999999995,
+  "sents": [
+   {
+    "text": "Minute thirty-eight.",
+    "start": 0.12,
+    "end": 1.549
+   },
+   {
+    "text": "You reach the other side, and stop.",
+    "start": 1.799,
+    "end": 4.231
+   },
+   {
+    "text": "Grab the edge, or you fall all the way back.",
+    "start": 4.481,
+    "end": 7.617
+   },
+   {
+    "text": "Forever.",
+    "start": 7.867,
+    "end": 8.785
+   }
+  ],
+  "dur": 9.255
+ },
+ {
+  "key": "end",
+  "title": "PICK",
+  "start": 46.18066666666666,
+  "sents": [
+   {
+    "text": "Grab the edge, or fall forever?",
+    "start": 0.12,
+    "end": 2.339
+   },
+   {
+    "text": "A or B?",
+    "start": 2.589,
+    "end": 3.762
+   },
+   {
+    "text": "You jump into a hole through the whole Earth.",
+    "start": 4.012,
+    "end": 6.7
+   }
+  ],
+  "dur": 7.17
+ }
+]

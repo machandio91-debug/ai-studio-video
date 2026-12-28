@@ -1,7 +1,7 @@
 # @explainerwithmr house style (use this for EVERY video for this channel)
 
 When the user says "video bana do / video chahiye" for **@explainerwithmr** (science, space, "what if"),
-in any chat, build it in this style. Template code: `pipelines/venus_video/` (copy the folder, change script + scenes).
+in any chat, build it in this style. Build new videos in **Remotion** (`remotion/`, see its README) in this look; `pipelines/venus_video/` is the visual reference (diver, HUD, scenes) to port.
 
 Inspiration = only the **genre** of big science-animation channels (the user shared screenshots of one).
 Never copy their birds, characters, logo, script, music or exact look.
@@ -20,7 +20,7 @@ Never copy their birds, characters, logo, script, music or exact look.
 2. **5-6 chapters**, one place or layer each (40-60 s). Compare every big number to something familiar (oven, ocean depth, a movie).
 3. **Open question:** "Version 1 vs Version 2" split screen, with the real studies and their years.
 4. **Ending:** why it matters to us + "which X should we try next? comment" + subscribe.
-- Length: 7-9 min (~140 words per min). Voice: Kokoro `am_michael`, speed 0.92. Music + SFX made by code (`audio.py`).
+- Length: 7-9 min (~140 words per min). Voice: **the owner's own cloned voice** since 21 Dec 2026 (`studio_agent/narrator.py`, see CLAUDE.md "Owner's voice"); never Kokoro for this channel. Music + SFX made by code (`audio.py`).
 
 ## Thumbnail
 - Dark space background, one big glowing object, our diver, a **red arrow** pointing at the danger.

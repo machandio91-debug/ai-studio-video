@@ -1,0 +1,29 @@
+{
+  "name": "ai-studio-remotion",
+  "private": true,
+  "description": "Remotion (React) video templates for the AI Studio channels. Remotion is free for individuals / teams up to 3 people, commercial use allowed (see remotion.dev/license).",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render --license-key=free-license",
+    "still": "remotion still --license-key=free-license",
+    "compositions": "remotion compositions"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.19.2",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/rapier": "2.2.0",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.180.0",
+    "typescript": "5.8.3"
+  }
+}

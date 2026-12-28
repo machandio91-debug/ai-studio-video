@@ -1,7 +1,8 @@
 # AI Studio Video: instructions for Claude
 
 This repo is a free, open-source video studio for one creator who runs two YouTube channels
-(**@explainerwithmr**: science / "what if" explainers, **@ScaleScope-l3g**: "Money at Scale" Shorts since 15 Dec 2026)
+(**@explainerwithmr**: science / "what if" explainers, **@ScaleScopeShort**: "Money at Scale" Shorts, money numbers shown as size comparisons,
+**@NeonPulse2D** (new 23 Dec 2026): health & fitness myth-vs-fact Shorts in black + neon line art, playbook `channel-plan/neonpulse2d/PLAYBOOK.md`)
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
@@ -15,12 +16,82 @@ style, short and clear, with exact steps (they mostly use a phone).
 - **AI disclosure:** realistic AI clips/images → tell the user to turn on YouTube "altered or synthetic" / Facebook "AI info".
 - **Secrets:** never ask for keys or tokens in chat. They go in GitHub / Kaggle / Colab Secrets.
 - Uploads are **private** by default; the user reviews and publishes.
+- **Never mass-produced / repetitive (owner, 18 Dec 2026):** every channel has its OWN narrator voice
+  (`voice` in `studio_agent/channels.json`: explainerwithmr `am_michael`, ScaleScope `bm_george`, Desert `af_heart`, NeonPulse2D `af_bella`; get it with
+  `content_rules.voice_for(channel)`, never hard-code another channel's voice). No Short + long on the same topic, max 2 uploads a day
+  per channel, vary title shapes, no emoji / `#shorts` / clickbait in titles, no "shorts" tag on long videos, only our own footage.
+  `studio_agent/content_rules.py` checks this and `upload_ready.py` refuses an upload that breaks it.
+- **Owner's voice on @explainerwithmr (owner, 20 Dec 2026): every @explainerwithmr video (Short AND long, any chat, any style)
+  is narrated in the OWNER'S OWN cloned voice, not Kokoro.** Everything else (style, format, schedule) stays as it is.
+  In every tts.py use `narrator.speak(CHANNEL, sentences)` (`studio_agent/narrator.py`): it gives the cloned voice where
+  `channels.json` has `"voice_clone"` (only explainerwithmr for now) and the channel's Kokoro voice everywhere else.
+  **Facebook Pages too (owner, 21 Dec 2026): all 3 FB Pages' Reels use the same cloned voice** (`facebook_pages.json`
+  `"voice_clone"`, `reels/tts.py` with `PAGE` in script.py; narrator name `fb1`..`fb3`). Same setup, same "never Kokoro" rule.
+  Reel description gets "Narration: the creator's own voice, AI-cloned." and `"ai_disclosure": true` (AI info ON).
+  One-time setup per new chat (~5 min): download the owner's private recording from Google Drive with the Drive connector
+  (`download_file_content`, file id in `narrator.DRIVE_FILE_ID`, "clone k liye.mp3"), then
+  `python studio_agent/narrator.py setup <file.mp3>`. If it can't be set up, STOP and tell the owner; never fall back to Kokoro.
+  **The repo is public: never commit, upload or share the recording, `~/.cache/voice_clone/` or any voice embedding.**
+  **Delivery style (same voice), chosen by Claude for every video:** `narrator.speak(..., style=, fmt=)`:
+  `hook` (fast, energetic), `calm` (teaching), `suspense` (slow, dramatic). Match the delivery of the vidIQ winner studied in
+  roadmap step 4 (never its voice); unsure = `hook` for Shorts, `calm` for longs. Write the style in the research log line.
+  **American accent (owner, 21 Dec 2026):** default `ACCENT='us'` in narrator.py: an American Kokoro voice (am_michael) says the line,
+  then ChatterboxVC (MIT) converts it into the owner's voice. Still the owner's cloned voice, not plain Kokoro. `NARRATOR_ACCENT=own` = old direct clone.
+  Uploads keep "altered or synthetic" ON (cloned voice). Chatterbox (MIT) + faster-whisper (MIT): every line is checked
+  by speech recognition; read any "WARNING: best take only" line and listen/fix before upload.
+- **Subscribe / Follow at the end (owner, 27 Dec 2026):** every new YouTube video (all channels, Short and long) shows our Subscribe button at the end,
+  every Facebook Reel a Follow button, and the narrator says ONE short line in our own style when it fits (new words every video, tied to its topic).
+  Follow `docs/CTA.md`; `info.json` needs `"cta": "<spoken line>"` or `"button only"` (preflight checks it).
+- **Work like a real creator, not a content farm (owner, 18 Dec 2026).** Every video is made one at a time, with care:
+  1. Topic: check the channel's last 14 days (`research/stats/<channel>.md`) so it is new for this channel; check it fits the channel's niche.
+  2. Script: written for this one video, facts checked, sources listed; no copy-paste lines from earlier videos.
+  3. Title: written by hand for a viewer, plain words, no emoji, no `#shorts`, no clickbait; it must match what the video shows.
+     Run `python studio_agent/content_rules.py "<title>" <channel>` before you put it in `info.json`.
+  4. Description: what this video is about in 2 lines, sources, AI note, max 3 hashtags at the end. Not a template pasted for every video.
+  5. Video: watch the stills / a preview yourself before upload (wrong text, broken frames, bad audio = fix first).
+  6. Fewer, better videos: if a video is not good enough, do not upload it. Never batch-make several videos on one template in one go.
+
+## YouTube algorithm fixes (owner, 19 Dec 2026): apply to EVERY new video, in every chat
+From the channel review (`research/stats/*.md`): Shorts get the views, long videos and look-alike titles do not.
+- **Check every title first:** `python studio_agent/content_rules.py "<title>" <channel> [--long]` must say OK.
+  It now BLOCKS: emoji (also ⏱ ⏳), `#` in titles, clickbait, the same topic as a Short or long in the last 14 days,
+  the same opening as 3 of the last 5 titles ("What If..." every day), and ScaleScope titles that are not a question or "X vs Y".
+- **@explainerwithmr:** Shorts are the engine. Long video max 1 a week, on a topic with NO Short in the last 14 days
+  (no Black Hole Short + Black Hole long). Mix title openings: Why / How / a number / "X vs Y" / What If.
+- **@ScaleScopeShort:** one series, "X vs Y: who wins?" scale battles (animals, space, buildings, money). Title = question or "vs", ≤50 characters.
+- **@NeonPulse2D:** 1 Short a day (11 PM PKT), health safety rules in its playbook; `content_rules` blocks cure / detox / "lose X kg in Y days" titles.
+- **Desert Crops World:** 1 Short every 2 days, question title, real process (see roadmap). Views fell to ~0 since 3 Dec: fewer, better Shorts.
+- **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
+  "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
+
+## No look-alike videos (owner, 28 Dec 2026): every YouTube channel, every chat
+YouTube judges the whole channel; one template repeated can cost the monetization. Checked by `studio_agent/variety.py` (upload stops, preflight says NOT READY).
+- **Before planning:** `python studio_agent/variety.py <channel>` + the newest `research/risk/*.md`. Pick a story, look and length the last videos did not use.
+- **`info.json` needs** `"variety": {"structure", "ending", "look"}`: write what the video really does. Not twice in a row the same structure,
+  "A or B?" ending at most 1 of 3, a new look each time, not the same length again and again, no cover on the same template. Never fill in a false value to pass.
+- **@ScaleScopeShort:** the old news-bar cover and layout (`ss_news.news_wrap`) is retired. One growing picture per video, new setting each time. Money sums at most
+  1 a week (owner, 25 Dec); the channel is size and speed comparisons: animals, space, sea, nature. 3 to 4 good videos a week: no good idea today = no video today.
+- **@explainerwithmr:** the numbered ladder is one format of many; mix one question, story, before / after. **@NeonPulse2D:** not always red myth → study → green fix; never a doctor-like character.
+- **Make videos private / change an About text:** `studio_agent/channel_care.py` with a JSON file, workflow "YouTube - stop or re-time" → `care_file` (dry run first). `care_file=list` shows every upload.
+
+## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
+| When (PKT) | Job | What it does + which rules it applies |
+|---|---|---|
+| Every day ~7:47 AM | **Facebook Pages** workflow (`stats`) | Page + Reel numbers → `research/stats/facebook.md` |
+| Every day 8:39 AM | **"Daily Facebook Reels"** scheduled task (Claude session) | 1 new Reel per Page (owner's cloned voice, new topic from `reels/LOG.md`, facts checked, stills checked) → scheduled 7 PM. Branch `fb-reels-videos`. Don't make a second one in another chat |
+| Odd dates ~8:13 AM | **Desert Daily Short** | `content_rules.check` (full rules) before upload, else it stops |
+| Every day ~8:17 PM | **Channel Stats** + **title check** | stats → `research/stats/<channel>.md`; `title_audit.py` removes emoji / #hashtags from titles by itself and lists titles that need a hand-written fix in `research/stats/title_audit.md` |
+| Every upload | **Upload Ready Video** / Studio Agent | `content_rules.check` blocks a title or upload that breaks the rules |
+- **Start of every YouTube chat:** read `research/stats/title_audit.md`; if it lists titles, write new ones (for the viewer), add them to
+  `research/title_fixes.json` and run the "YouTube - stop or re-time" workflow with `fixes_file` (dry run first).
+- **YouTube tokens** need the scopes `youtube.upload youtube.readonly youtube.force-ssl` (force-ssl = edit titles). New tokens on
+  19 Dec 2026 for all 3 channels. If a job says `invalid_grant`, the user makes a new token (`studio_agent/README.md` step 4B).
 
 ## Map of the repo
 | Path | What it is |
 |---|---|
-| `studio_agent/` | Daily agent on GitHub Actions: picks a topic, writes, renders, uploads to the right channel (private). Setup in `studio_agent/README.md`. Config `channels.json`, topic queues `queue/*.txt`, memory `state/*.json`. Tests: `python studio_agent/test_agent.py` |
-| `.github/workflows/studio-agent.yml` | Runs the agent every day 17:23 PKT, or manually (channel / topic / dry run) |
+| `studio_agent/` | Daily agent on GitHub Actions: picks a topic, writes, renders, uploads to the right channel (private). @explainerwithmr also gets a daily Short (`explainerwithmr_shorts`, queue `queue/explainerwithmr_shorts.txt`). Setup in `studio_agent/README.md`. Config `channels.json`, topic queues `queue/*.txt`, memory `state/*.json`. Tests: `python studio_agent/test_agent.py` |
+| `.github/workflows/studio-agent.yml` | Runs the agent every day ~9 AM PKT (cron 03:53 UTC); uploads private and scheduled public at `publish_time` (20:00 PKT) in channels.json, or manually (channel / topic / dry run) |
 | `night_studio/` | The video engine: `script_writer.py` (free LLM: Gemini `GEMINI_API_KEY`, Groq `GROQ_API_KEY`, OmniRoute, or Ollama; GitHub Models was retired July 2026), `pipeline.py` (Kokoro voice → clips → edit → music → captions), engines `anim2d` (2D, no GPU), `ltx` / `wan` / `wan22` (AI video, GPU), `stock` (Pexels/Pixabay) |
 | `night_studio/anim2d/` | 2D flat-vector templates (`anim.html`) + `icons.py` (Fluent Emoji, MIT, auto-downloaded) |
 | `night_studio/animate_images.py` | User photos + motion prompts → real AI clips (LTX / Wan 2.2) → one labeled video with music |
@@ -31,10 +102,50 @@ style, short and clear, with exact steps (they mostly use a phone).
 | `projects/<name>/` | One folder per photo-to-video project: `photos/`, `prompts.txt`, `labels.txt`, `music.mp3`, caption. See `projects/README.md` |
 | `pipelines/` | Hand-made animated videos (canvas + Playwright renderers) from earlier chats, reusable as references |
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
+| `studio_agent/channel_stats.py` + `.github/workflows/channel-stats.yml` | Free daily stats for every channel (YouTube Data API, existing tokens): views/hour and "vs usual" per video → `research/stats/<channel>.md` |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
+| `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
+| `.claude/skills/film-styles/` | **99 film looks made in code** (Lemo-Opuscar library, added 25 Dec 2026 on the owner's ask). `scripts/setup.sh` downloads it to `~/lemo-opuscar`; use a style's look, never commit their guides here (CC BY-NC, public repo). For FB Reels and new projects; the YouTube channels keep their locked house styles unless the owner asks |
+| `.claude/skills/viral-research/` | **Winner study + risk check** (owner, 28 Dec 2026): how a viral video is built (beats, title formula, thumbnail pattern) on our own vidIQ plan, max 25 credits a study, only when needed. `scripts/risk_check.py <channel>` = free repetition check. **Before planning a new YouTube video read the newest `research/risk/*.md`** and apply its fixes for that channel |
+| `.claude/skills/studio-tools/` | **Extra tools, set up and tested** (owner, 25 Dec 2026): Manim, Blender (`bpy`), Librosa beat sync, PixelFX, Rapier physics in Remotion (`bakedPhysics.tsx`), Video Shotcraft, Earshot (sound effects from words), Soundbox / Mirli (AI sounds + music, slow without GPU); Blender MCP on the laptop only. Optional, for a scene that needs it; house styles, voices and schedules stay. `scripts/setup.sh <tool>` installs to `~/studio-tools` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
+| `channel-plan/HOOK_SYSTEM.md` + `channel-plan/tools/hook_check.py` | LOCKED hook rules for every @explainerwithmr video (5 templates, 10-point score, checker run before TTS) |
+| `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 
 ## Common tasks
+- **Any video for any outlet (owner, 22 Dec 2026):** use the `video-automation` skill (`.claude/skills/video-automation/`, auto-loads in every chat):
+  it routes @explainerwithmr / @ScaleScopeShort / the 3 FB Pages to their playbook, runs the 8 steps with the human checks and stop rules,
+  and `python .claude/skills/video-automation/scripts/preflight.py ready/<f>` must say READY before any upload.
+- **Daily roadmap (all chats, all channels):** follow `docs/DAILY_ROADMAP.md` every day: vidIQ outliers → keywords → winner's structure → original script → scored title + thumbnail (algorithm checklist) → Remotion video → private upload → log in `research/<channel>.md`. Each channel uses its own playbook there. Don't change the roadmap unless truly needed; log any change.
+  **Owner's standing yes (21 Dec 2026):** every chat runs its own channel/page on its own: take the idea from vidIQ, make the video
+  and upload it (private + scheduled, as today) without asking for a topic OK. Ask only when something cannot be undone or breaks a hard rule.
+- **Follow what is going viral, fully (owner, 21 Dec 2026):** pick ideas from vidIQ outliers with millions of views in the channel's niche
+  (`vidiq_outliers`, this month) and keep the WHOLE winning formula: the idea, hook, story structure, length, pacing, title shape,
+  thumbnail style. Do not water it down or drop parts of it. Only these stay ours, by law and YouTube policy: our own script words,
+  our own visuals / footage / voice (never their clips, characters or logos), and the hard rules above (no emoji / `#shorts` / clickbait lies in titles).
+- **Remotion first (all chats):** for every NEW hand-made video, short, intro, thumbnail animation or motion graphic, build it in `remotion/`
+  (read `remotion/README.md`, follow the `remotion-best-practices` skill), keep our Kokoro voice + original mascots/styles, render with `--license-key=free-license`.
+  In this cloud sandbox add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell` (remotion.media is blocked).
+  Older canvas pipelines (`pipelines/*`) stay as references; the daily agent keeps its own engine until it is moved.
+- **@explainerwithmr daily Short + Long (locked, owner 15 Dec):** follow `channel-plan/DAILY_SOP.md` step by step (vidIQ check + viral reference, Remotion, BIG HERO covers, mix check, caption-safe QA, upload). It overrides older notes.
+- **@explainerwithmr automation (owner, 21 Dec 2026: "jo bhi bane aaj k baad isi instruction k tour per bane", ALL chats, new and old):**
+  every @explainerwithmr Short and Long follows `channel-plan/DAILY_SOP.md` Step 0 → 9, including:
+  - **vidIQ GATE first** (no script/voice/render before): `vidiq_balance` → (Short) `vidiq_channel_videos` daily check row in
+    `channel-plan/DAILY_CHECK.md` → viral reference → its `vidiq_video_transcript` saved → `python channel-plan/tools/ref_pace.py <file> [--short]`
+    (NARRATOR_STYLE + TARGET_WPM) → 2 more winners' hooks. vidIQ error or credits < 50 = STOP, upload nothing, tell the owner.
+  - **Reference rule:** only a channel in OUR niche (space / physics / "What if YOU…" science animation) with a **1,000,000+ view** video
+    (`vidiq_outliers` minViews 1000000, thisMonth → threeMonths → oneYear). Take only pace, hook mechanism, structure.
+  - **Benchmark channels (setup only, never their script/look/titles):** Shorts = **Beyond the Observable Universe** setup:
+    **20–35 s (never over 45 s)**, one idea, fast ladder (step, step, step, payoff) told as "YOU + your body", plain question or bold-claim title.
+    Longs = **Stargaze** setup: **8–12 min** first-person "YOU" journey step by step, one clear title shape ("Falling Into X", "What If X Entered…", "Standing on X", in our words).
+    Log "Benchmark: BOU / Stargaze" in the research line.
+  - **Hook workshop** (`channel-plan/HOOK_SYSTEM.md`): 10 hooks, pick ≥9/10 with `channel-plan/tools/hook_check.py`, first-3-seconds check, stills 0/0.5/1/2/3 s. Weak hook = no upload.
+  - **Voice:** owner's cloned voice, American accent (do not set NARRATOR_ACCENT); every line whisper-checked, retake clipped starts. Templates:
+    `pipelines/cliff_short/` (Short), `pipelines/air_long/` (Long). Mix check `channel-plan/tools/check_mix.py` (Short 14–18 dB under speech, Long 18–22 dB).
+  - **Schedule (never change by yourself):** Short publishes next day 3 PM PKT (`T10:00:00Z`); Long weekly Friday 10 PM PKT (`T17:00:00Z`), 7 days after the last Long.
+    `"ai_disclosure": true`, description line "Narration: the creator's own voice, AI-cloned.", give the owner the Studio link to tick "Altered or synthetic".
+  - Only the session that owns the daily scheduled tasks ("explainerwithmr daily Short", "WEEKLY LONG") makes the daily videos; another chat asked for
+    an @explainerwithmr video follows these same rules and checks `research/explainerwithmr.md` + `ready/*/info.json` first so it never doubles a day.
 - **"Video bana do" for @explainerwithmr (any chat):** always use the house style in `docs/EXPLAINERWITHMR_STYLE.md`
   (flat vector, dark space + glowing object, our bubble-diver mascot, "What If / Journey Down" story, bold 2-3 word thumbnail).
   Template: `pipelines/venus_video/`. Ask for the topic first, then render stills to check, then the full video, then upload private via `ready/`.

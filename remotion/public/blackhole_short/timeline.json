@@ -1,0 +1,139 @@
+[
+ {
+  "key": "hook",
+  "title": "A BLACK HOLE IS COMING",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "An invisible black hole is coming for your planet.",
+    "start": 0.15,
+    "end": 3.478
+   }
+  ],
+  "dur": 4.128
+ },
+ {
+  "key": "mass",
+  "title": "7 SUNS",
+  "start": 4.127999999999999,
+  "sents": [
+   {
+    "text": "It has seven Suns of mass, and it gives off no light.",
+    "start": 0.15,
+    "end": 3.926
+   }
+  ],
+  "dur": 4.576
+ },
+ {
+  "key": "comets",
+  "title": "YEAR -200",
+  "start": 8.703999999999999,
+  "sents": [
+   {
+    "text": "Two hundred years out, comets start falling toward the Sun.",
+    "start": 0.15,
+    "end": 4.033
+   }
+  ],
+  "dur": 4.683
+ },
+ {
+  "key": "lens",
+  "title": "YEAR -10",
+  "start": 13.386666666666667,
+  "sents": [
+   {
+    "text": "Ten years out, the stars behind it bend into glowing rings.",
+    "start": 0.15,
+    "end": 4.203
+   }
+  ],
+  "dur": 4.853
+ },
+ {
+  "key": "neptune",
+  "title": "YEAR 0",
+  "start": 18.240000000000002,
+  "sents": [
+   {
+    "text": "Year zero.",
+    "start": 0.15,
+    "end": 1.43
+   },
+   {
+    "text": "Neptune gets ripped off its orbit.",
+    "start": 1.73,
+    "end": 4.034
+   }
+  ],
+  "dur": 4.684
+ },
+ {
+  "key": "jupiter",
+  "title": "YEAR 2",
+  "start": 22.924000000000003,
+  "sents": [
+   {
+    "text": "Year two.",
+    "start": 0.15,
+    "end": 1.259
+   },
+   {
+    "text": "Even Jupiter can be thrown like a pebble.",
+    "start": 1.559,
+    "end": 4.375
+   }
+  ],
+  "dur": 5.025
+ },
+ {
+  "key": "earth",
+  "title": "YEAR 2.6",
+  "start": 27.949333333333335,
+  "sents": [
+   {
+    "text": "Year two point six.",
+    "start": 0.15,
+    "end": 1.793
+   },
+   {
+    "text": "It pulls on Earth as hard as the Sun.",
+    "start": 2.093,
+    "end": 4.802
+   }
+  ],
+  "dur": 5.452
+ },
+ {
+  "key": "twist",
+  "title": "WAIT...",
+  "start": 33.40133333333333,
+  "sents": [
+   {
+    "text": "And all that power fits in a ball just forty kilometres wide.",
+    "start": 0.15,
+    "end": 4.353
+   }
+  ],
+  "dur": 5.003
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 38.403999999999996,
+  "sents": [
+   {
+    "text": "Kidnapped by it, or flung into the dark?",
+    "start": 0.15,
+    "end": 3.051
+   },
+   {
+    "text": "Comment A or B.",
+    "start": 3.351,
+    "end": 4.909
+   }
+  ],
+  "dur": 5.559
+ }
+]

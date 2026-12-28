@@ -1,0 +1,103 @@
+[
+ {
+  "key": "hook",
+  "title": "A LIZARD?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Could a lizard help us fight dengue?",
+    "start": 0.15,
+    "end": 2.241
+   }
+  ],
+  "dur": 2.891
+ },
+ {
+  "key": "dengue",
+  "title": "DENGUE",
+  "start": 2.8906666666666663,
+  "sents": [
+   {
+    "text": "Dengue infects millions of people every year, and there is still no simple cure.",
+    "start": 0.15,
+    "end": 5.377
+   }
+  ],
+  "dur": 6.027
+ },
+ {
+  "key": "lab",
+  "title": "THE EXPERIMENT",
+  "start": 8.917333333333334,
+  "sents": [
+   {
+    "text": "Scientists put genes from iguanas into human cells in the lab, then exposed them to the dengue virus.",
+    "start": 0.15,
+    "end": 7.638
+   }
+  ],
+  "dur": 8.288
+ },
+ {
+  "key": "cells",
+  "title": "ONE GENE",
+  "start": 17.205333333333336,
+  "sents": [
+   {
+    "text": "Almost all the cells died, except the ones carrying one special iguana gene.",
+    "start": 0.15,
+    "end": 5.803
+   }
+  ],
+  "dur": 6.453
+ },
+ {
+  "key": "more",
+  "title": "MORE VIRUSES",
+  "start": 23.65866666666667,
+  "sents": [
+   {
+    "text": "That gene also protected cells from yellow fever and West Nile virus.",
+    "start": 0.15,
+    "end": 5.419
+   }
+  ],
+  "dur": 6.069
+ },
+ {
+  "key": "careful",
+  "title": "STILL EARLY",
+  "start": 29.728,
+  "sents": [
+   {
+    "text": "It's still early.",
+    "start": 0.15,
+    "end": 1.643
+   },
+   {
+    "text": "This only worked in lab cells, and nobody will get an iguana gene.",
+    "start": 1.943,
+    "end": 6.935
+   },
+   {
+    "text": "But it could help scientists design new antiviral drugs.",
+    "start": 7.235,
+    "end": 10.99
+   }
+  ],
+  "dur": 11.64
+ },
+ {
+  "key": "end",
+  "title": "A LIZARD!",
+  "start": 41.367999999999995,
+  "sents": [
+   {
+    "text": "So yes, one day, a lizard might help us fight dengue.",
+    "start": 0.15,
+    "end": 3.883
+   }
+  ],
+  "dur": 4.533
+ }
+]

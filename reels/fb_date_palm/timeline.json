@@ -1,0 +1,69 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Date farmers climb their palm trees by hand every spring.",
+    "start": 0.3,
+    "end": 3.5
+   },
+   {
+    "text": "Here is why.",
+    "start": 3.85,
+    "end": 4.81
+   }
+  ],
+  "dur": 5.66
+ },
+ {
+  "key": "two",
+  "title": "Male and female",
+  "start": 5.66,
+  "sents": [
+   {
+    "text": "Date palms are either male or female.",
+    "start": 0.3,
+    "end": 2.412
+   },
+   {
+    "text": "Only the female trees grow dates.",
+    "start": 2.762,
+    "end": 4.746
+   }
+  ],
+  "dur": 5.596
+ },
+ {
+  "key": "wind",
+  "title": "Wind",
+  "start": 11.255999999999998,
+  "sents": [
+   {
+    "text": "Wind can carry the pollen, but then a farm would need almost as many male trees as female ones.",
+    "start": 0.3,
+    "end": 6.06
+   }
+  ],
+  "dur": 6.91
+ },
+ {
+  "key": "hand",
+  "title": "By hand",
+  "start": 18.166,
+  "sents": [
+   {
+    "text": "So farmers keep just a few males and tie their flower strands into each female tree by hand.",
+    "start": 0.3,
+    "end": 5.655
+   },
+   {
+    "text": "One male can pollinate about fifty females.",
+    "start": 6.005,
+    "end": 8.501
+   }
+  ],
+  "dur": 9.351
+ }
+]

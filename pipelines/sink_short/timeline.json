@@ -1,0 +1,169 @@
+[
+ {
+  "key": "hook",
+  "title": "WHAT IF YOU SANK 11 KM?",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You just dropped into the deepest ocean on Earth.",
+    "start": 0.15,
+    "end": 3.137
+   }
+  ],
+  "dur": 3.787
+ },
+ {
+  "key": "light",
+  "title": "1,000 m",
+  "start": 3.7866666666666666,
+  "sents": [
+   {
+    "text": "One thousand metres.",
+    "start": 0.15,
+    "end": 1.665
+   },
+   {
+    "text": "The last sunlight is gone.",
+    "start": 1.965,
+    "end": 3.949
+   },
+   {
+    "text": "Forever.",
+    "start": 4.249,
+    "end": 5.166
+   }
+  ],
+  "dur": 5.816
+ },
+ {
+  "key": "whale",
+  "title": "3,000 m",
+  "start": 9.602666666666668,
+  "sents": [
+   {
+    "text": "Three thousand metres.",
+    "start": 0.15,
+    "end": 1.771
+   },
+   {
+    "text": "A whale dives this deep on one breath.",
+    "start": 2.071,
+    "end": 4.695
+   }
+  ],
+  "dur": 5.345
+ },
+ {
+  "key": "titanic",
+  "title": "3,800 m",
+  "start": 14.948000000000004,
+  "sents": [
+   {
+    "text": "Three thousand eight hundred.",
+    "start": 0.15,
+    "end": 2.006
+   },
+   {
+    "text": "You pass the Titanic.",
+    "start": 2.306,
+    "end": 4.077
+   }
+  ],
+  "dur": 4.727
+ },
+ {
+  "key": "cup",
+  "title": "6,000 m",
+  "start": 19.674666666666674,
+  "sents": [
+   {
+    "text": "Six thousand.",
+    "start": 0.15,
+    "end": 1.494
+   },
+   {
+    "text": "Foam cups sent this deep come back shrunk.",
+    "start": 1.794,
+    "end": 4.269
+   }
+  ],
+  "dur": 4.919
+ },
+ {
+  "key": "fish",
+  "title": "8,336 m",
+  "start": 24.593333333333344,
+  "sents": [
+   {
+    "text": "Eight thousand three hundred.",
+    "start": 0.15,
+    "end": 1.921
+   },
+   {
+    "text": "The deepest fish ever filmed.",
+    "start": 2.221,
+    "end": 4.29
+   }
+  ],
+  "dur": 4.94
+ },
+ {
+  "key": "bottom",
+  "title": "10,935 m",
+  "start": 29.533333333333346,
+  "sents": [
+   {
+    "text": "Ten thousand nine hundred.",
+    "start": 0.15,
+    "end": 2.049
+   },
+   {
+    "text": "The bottom.",
+    "start": 2.349,
+    "end": 3.458
+   },
+   {
+    "text": "Over a thousand atmospheres.",
+    "start": 3.758,
+    "end": 5.891
+   }
+  ],
+  "dur": 6.541
+ },
+ {
+  "key": "twist",
+  "title": "WAIT\u2026",
+  "start": 36.07466666666667,
+  "sents": [
+   {
+    "text": "And lying in the mud, a camera found a plastic bag.",
+    "start": 0.15,
+    "end": 3.905
+   }
+  ],
+  "dur": 4.555
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 40.629333333333335,
+  "sents": [
+   {
+    "text": "The fish, or the bottom?",
+    "start": 0.15,
+    "end": 1.857
+   },
+   {
+    "text": "Comment A or B.",
+    "start": 2.157,
+    "end": 3.714
+   },
+   {
+    "text": "Now drop again.",
+    "start": 4.014,
+    "end": 5.422
+   }
+  ],
+  "dur": 6.072
+ }
+]

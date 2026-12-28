@@ -1,0 +1,471 @@
+1
+00:00:00,600 --> 00:00:02,733
+The Moon is rising in the west.
+
+2
+00:00:03,183 --> 00:00:11,909
+It fills a huge part of the sky, it moves so fast you can watch it climb, and you can see cracks running across its face.
+
+3
+00:00:12,359 --> 00:00:15,687
+Two years ago, it was the small, quiet Moon you know.
+
+4
+00:00:16,137 --> 00:00:20,233
+Then it started falling toward Earth, and it could not stop.
+
+5
+00:00:20,683 --> 00:00:22,731
+Today you will see three things.
+
+6
+00:00:23,181 --> 00:00:24,909
+The day the tides freeze.
+
+7
+00:00:25,359 --> 00:00:28,004
+The day the Moon starts rising in the west.
+
+8
+00:00:28,454 --> 00:00:30,630
+And the day the Moon breaks apart.
+
+9
+00:00:31,080 --> 00:00:32,872
+Let's start at the beginning.
+
+10
+00:00:35,322 --> 00:00:36,645
+First, the rules.
+
+11
+00:00:37,095 --> 00:00:40,615
+Imagine something keeps stealing a little of the Moon's speed.
+
+12
+00:00:41,065 --> 00:00:46,035
+Slower means it sinks into a lower orbit, closer to us, year after year.
+
+13
+00:00:46,485 --> 00:00:49,643
+Earth still spins once every twenty four hours.
+
+14
+00:00:50,093 --> 00:00:52,567
+Everything else follows real physics.
+
+15
+00:00:53,017 --> 00:00:54,511
+Two numbers matter.
+
+16
+00:00:54,961 --> 00:00:58,907
+When the Moon is twice as close, it looks twice as wide.
+
+17
+00:00:59,357 --> 00:01:04,179
+But its tidal pull, the stretch it puts on our oceans, grows eight times.
+
+18
+00:01:04,629 --> 00:01:06,741
+Closeness wins in a big way.
+
+19
+00:01:07,191 --> 00:01:09,388
+And keep one question in mind.
+
+20
+00:01:09,838 --> 00:01:16,835
+At the end, there is a part scientists still argue about: how long would a broken Moon last in our sky?
+
+21
+00:01:19,285 --> 00:01:24,298
+Today, the Moon is three hundred and eighty four thousand kilometres away.
+
+22
+00:01:24,748 --> 00:01:26,882
+Thirty Earths could fit in the gap.
+
+23
+00:01:27,332 --> 00:01:32,942
+In the open ocean, it raises a bulge of water only about half a metre high.
+
+24
+00:01:33,392 --> 00:01:37,062
+Coasts with funnel-shaped bays turn that into bigger tides.
+
+25
+00:01:37,512 --> 00:01:43,698
+The real Moon is actually moving away from us, by about three point eight centimetres a year.
+
+26
+00:01:44,148 --> 00:01:51,338
+We know this because Apollo astronauts left mirrors on its surface, and we still bounce lasers off them.
+
+27
+00:01:51,788 --> 00:01:55,777
+But in our story, the Moon turns around and starts coming in.
+
+28
+00:01:58,227 --> 00:02:00,360
+Two hundred thousand kilometres.
+
+29
+00:02:00,810 --> 00:02:03,328
+The Moon is about half as far away.
+
+30
+00:02:03,778 --> 00:02:09,218
+It looks almost twice as wide, and a full moon is almost four times brighter.
+
+31
+00:02:09,668 --> 00:02:14,788
+A month is now only ten days long, because a closer moon orbits faster.
+
+32
+00:02:15,238 --> 00:02:18,267
+And the tides are about seven times stronger.
+
+33
+00:02:18,717 --> 00:02:25,096
+Places that see a three metre tide today now see something like twenty metres, twice a day.
+
+34
+00:02:25,546 --> 00:02:29,791
+Harbours, beach towns and river deltas start moving inland.
+
+35
+00:02:30,241 --> 00:02:31,734
+And it keeps coming.
+
+36
+00:02:34,185 --> 00:02:36,489
+One hundred thousand kilometres.
+
+37
+00:02:36,939 --> 00:02:40,566
+The Moon now looks almost four times wider than today.
+
+38
+00:02:41,016 --> 00:02:47,181
+A full moon is about fifteen times brighter, bright enough to read a book outside at midnight.
+
+39
+00:02:47,631 --> 00:02:55,759
+It circles Earth in about three and a half days, so the phases flash by: new moon to full moon in under two days.
+
+40
+00:02:56,209 --> 00:03:00,092
+And the tidal pull is about fifty seven times stronger.
+
+41
+00:03:00,542 --> 00:03:05,256
+The ocean's bulge is now tens of metres high in the open ocean.
+
+42
+00:03:05,706 --> 00:03:07,818
+The ground itself flexes too.
+
+43
+00:03:08,268 --> 00:03:12,834
+Earth's rock rises and falls a little twice a day even now.
+
+44
+00:03:13,284 --> 00:03:19,001
+Now it heaves much more, and scientists would expect more earthquakes along stressed faults.
+
+45
+00:03:19,451 --> 00:03:21,392
+But that's not the worst part.
+
+46
+00:03:23,842 --> 00:03:25,975
+Forty two thousand kilometres.
+
+47
+00:03:26,425 --> 00:03:28,089
+This is a special height.
+
+48
+00:03:28,539 --> 00:03:33,446
+It is where our weather satellites sit, the ones that hover over one spot.
+
+49
+00:03:33,896 --> 00:03:38,739
+Here, an orbit takes one day, exactly as long as Earth takes to spin.
+
+50
+00:03:39,189 --> 00:03:42,154
+So the Moon stops moving across the sky.
+
+51
+00:03:42,604 --> 00:03:47,255
+It hangs over one half of the planet, nine times wider than today.
+
+52
+00:03:47,705 --> 00:03:49,390
+And the tides freeze.
+
+53
+00:03:49,840 --> 00:03:57,371
+The water piles up into a permanent bulge, hundreds of metres high, under the Moon and on the far side of Earth.
+
+54
+00:03:57,821 --> 00:04:01,191
+The oceans drain away from the regions in between.
+
+55
+00:04:01,641 --> 00:04:05,844
+On one half of the world, nobody ever sees the Moon again.
+
+56
+00:04:06,294 --> 00:04:08,406
+On the other half, it never sets.
+
+57
+00:04:10,856 --> 00:04:15,741
+Then the Moon drops below that special height, and something strange happens.
+
+58
+00:04:16,191 --> 00:04:18,794
+Now it orbits faster than Earth spins.
+
+59
+00:04:19,244 --> 00:04:24,577
+In twenty five thousand kilometres, one lap takes only about eleven hours.
+
+60
+00:04:25,027 --> 00:04:27,843
+From the ground, it overtakes the sky.
+
+61
+00:04:28,293 --> 00:04:33,392
+It rises in the west and sets in the east, about once every twenty hours.
+
+62
+00:04:33,842 --> 00:04:36,381
+Mars already has a moon that does this.
+
+63
+00:04:36,831 --> 00:04:41,609
+It's called Phobos, and it is also slowly falling toward its planet.
+
+64
+00:04:42,059 --> 00:04:47,307
+The frozen water bulges come loose and start to chase the Moon around the world.
+
+65
+00:04:47,757 --> 00:04:51,725
+Every coast gets a giant wave train, again and again.
+
+66
+00:04:54,175 --> 00:04:58,570
+Now Earth starts doing to the Moon what the Moon did to our oceans.
+
+67
+00:04:59,020 --> 00:05:04,076
+Earth's pull on the near side of the Moon is much stronger than on the far side.
+
+68
+00:05:04,526 --> 00:05:06,979
+The Moon is stretched like a rugby ball.
+
+69
+00:05:07,429 --> 00:05:08,922
+Its rock groans.
+
+70
+00:05:09,372 --> 00:05:13,831
+Moonquakes, which are rare and weak today, become strong and constant.
+
+71
+00:05:14,281 --> 00:05:18,825
+Long cracks open across its face, and old lava channels split.
+
+72
+00:05:19,275 --> 00:05:22,944
+The Moon is about to reach a line it cannot survive.
+
+73
+00:05:23,394 --> 00:05:25,186
+It's called the Roche limit.
+
+74
+00:05:27,637 --> 00:05:37,066
+About eighteen thousand kilometres up, the difference in Earth's pull across the Moon becomes stronger than the gravity holding the Moon together.
+
+75
+00:05:37,516 --> 00:05:43,148
+In eighteen forty eight, the French astronomer Edouard Roche worked out this limit.
+
+76
+00:05:43,598 --> 00:05:46,286
+A big moon that crosses it is torn apart.
+
+77
+00:05:46,736 --> 00:05:49,147
+Our Moon starts breaking into pieces.
+
+78
+00:05:49,597 --> 00:05:52,285
+First the loose surface lifts off as dust.
+
+79
+00:05:52,735 --> 00:05:53,972
+Then mountains.
+
+80
+00:05:54,422 --> 00:05:59,649
+Then giant blocks the size of countries, each one moving on its own orbit.
+
+81
+00:06:00,099 --> 00:06:06,094
+In the sky, the Moon looks more than twenty times wider than today, and it is coming apart.
+
+82
+00:06:08,543 --> 00:06:11,231
+The pieces don't fall down all at once.
+
+83
+00:06:11,681 --> 00:06:16,118
+They keep orbiting, and they spread out along the old path of the Moon.
+
+84
+00:06:16,568 --> 00:06:24,547
+Within a short time, Earth has a ring, and over time, the bulge around Earth's middle pulls it in line with the equator.
+
+85
+00:06:24,997 --> 00:06:29,946
+Seen from the equator, it is a thin bright line straight up across the sky.
+
+86
+00:06:30,396 --> 00:06:37,948
+Seen from far north or south, it is a giant glowing arch, with Earth's shadow cutting across it at night.
+
+87
+00:06:38,398 --> 00:06:41,662
+Saturn has the most famous rings in the Solar System.
+
+88
+00:06:42,112 --> 00:06:43,734
+Now we have one too.
+
+89
+00:06:44,184 --> 00:06:47,448
+And the big question is, how long would it last?
+
+90
+00:06:49,898 --> 00:06:53,439
+Version one: a ring could last a very long time.
+
+91
+00:06:53,889 --> 00:07:02,508
+Saturn's rings are mostly ice, and for years they looked young, maybe a few hundred million years old, because they are so clean.
+
+92
+00:07:02,958 --> 00:07:09,593
+But in twenty twenty four, a team led by Ryuki Hyodo published a study in Nature Geoscience.
+
+93
+00:07:10,043 --> 00:07:21,435
+Their simulations suggested the dust that falls onto the rings is mostly vaporised and swept away, so rings can stay clean, and could be billions of years old.
+
+94
+00:07:21,885 --> 00:07:24,359
+Version two: a ring rains away.
+
+95
+00:07:24,809 --> 00:07:32,191
+In twenty eighteen, a NASA-led team measured ring rain: ice from Saturn's rings falling into the planet.
+
+96
+00:07:32,641 --> 00:07:37,547
+They estimated the rings could be gone in about three hundred million years.
+
+97
+00:07:37,997 --> 00:07:43,181
+Our ring is rock, not ice, and it is much closer to a planet with air.
+
+98
+00:07:43,631 --> 00:07:45,402
+So which way would it go?
+
+99
+00:07:45,852 --> 00:07:48,860
+Scientists don't agree on the rings of Saturn yet.
+
+100
+00:07:49,310 --> 00:07:52,105
+And for a broken Moon, nobody knows.
+
+101
+00:07:54,555 --> 00:07:56,283
+What we can say is this.
+
+102
+00:07:56,733 --> 00:08:01,341
+Some pieces would drift low, touch the top of our atmosphere and fall.
+
+103
+00:08:01,791 --> 00:08:05,823
+For a long time, the night sky would be full of shooting stars.
+
+104
+00:08:06,273 --> 00:08:07,745
+Most would burn up.
+
+105
+00:08:08,195 --> 00:08:09,966
+The biggest blocks would not.
+
+106
+00:08:10,416 --> 00:08:18,800
+Each big impact would be a disaster on its own, like the one that ended the dinosaurs, sixty six million years ago.
+
+107
+00:08:19,250 --> 00:08:23,730
+Life on Earth would face a long, dangerous rain from the sky.
+
+108
+00:08:24,180 --> 00:08:27,465
+Now let's answer the three questions from the start.
+
+109
+00:08:29,915 --> 00:08:35,696
+The tides freeze at forty two thousand kilometres, when the Moon matches Earth's spin.
+
+110
+00:08:36,146 --> 00:08:40,157
+The Moon rises in the west once it drops below that line.
+
+111
+00:08:40,607 --> 00:08:45,898
+And the Moon breaks apart at about eighteen thousand kilometres, the Roche limit.
+
+112
+00:08:46,348 --> 00:08:47,478
+The good news?
+
+113
+00:08:47,928 --> 00:08:49,635
+None of this is happening.
+
+114
+00:08:50,085 --> 00:08:54,693
+The real Moon is moving away from us, a few centimetres every year.
+
+115
+00:08:55,143 --> 00:08:56,914
+So here's my question.
+
+116
+00:08:57,364 --> 00:09:05,406
+Which sky would you rather see for one night: a giant Moon nine times wider, or a bright ring across the sky?
+
+117
+00:09:05,856 --> 00:09:07,734
+Write A or B in the comments.
+
+118
+00:09:08,184 --> 00:09:13,218
+And if you want to see what happens when the whole planet shrinks, watch this one next.

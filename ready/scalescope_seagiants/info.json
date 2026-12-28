@@ -2,9 +2,26 @@
   "channel": "scalescope",
   "title": "School Bus vs Sea Giants: Which Is 3 Buses Long?",
   "description": "A great white shark is only half a school bus. So which sea animal is 3 buses long?\nReal lengths, side by side: school bus ~40 ft, great white shark ~20 ft, orca ~32 ft, giant squid ~43 ft (with tentacles), blue whale ~98 ft, lion's mane jellyfish ~120 ft (with tentacles).\n\nThese are the biggest or record sizes, not the average animal. The jellyfish number is an old report from Massachusetts in 1865.\n\nSources (checked December 2026): great white shark up to ~20 ft, NOAA figure; largest orca 32 ft, Guinness World Records (2019) and SeaWorld; giant squid almost 43 ft, Smithsonian Ocean and Guinness World Records; blue whale 98 ft, longest properly measured (some sources say up to 110 ft); lion's mane jellyfish, 1865 specimen, Guinness World Records; full-size school bus 35 to 45 ft, about 40 ft used here.\n\n👇 Which one would you swim next to? What should we compare next?\n\n#sizecomparison #ocean #animals",
-  "tags": ["size comparison", "sea animals size comparison", "blue whale size", "giant squid size", "great white shark size", "lion's mane jellyfish", "orca size", "biggest sea animals", "school bus comparison", "ocean animals", "scale comparison"],
+  "tags": [
+    "size comparison",
+    "sea animals size comparison",
+    "blue whale size",
+    "giant squid size",
+    "great white shark size",
+    "lion's mane jellyfish",
+    "orca size",
+    "biggest sea animals",
+    "school bus comparison",
+    "ocean animals",
+    "scale comparison"
+  ],
   "ai_disclosure": true,
   "skip_base_tags": true,
   "cta": "button only",
-  "publish_at": "2026-12-29T22:00:00+05:00"
+  "publish_at": "2026-12-29T22:00:00+05:00",
+  "variety": {
+    "structure": "ladder",
+    "ending": "question",
+    "look": "underwater, school buses standing on end as a ruler, sea animals swim up beside them, camera zooms out"
+  }
 }

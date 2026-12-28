@@ -1,2 +1,13 @@
 # Your own topic ideas for @ScaleScope-l3g, one per line. The agent uses these FIRST.
 # Lines starting with # are ignored; used topics get marked "# done".
+# "X vs Y: who wins?" series (2026-12-18). Check every number before scripting.
+Blue whale vs megalodon: which was really bigger?
+Cheetah vs pronghorn: who wins a long race?
+Mount Everest vs the deepest ocean trench
+Jupiter vs the Sun: how many Jupiters fit inside?
+Burj Khalifa vs the tallest tree ever measured
+Saltwater crocodile vs great white shark: who's heavier?
+Elon Musk's wealth vs a country's whole economy
+A day on Venus vs a year on Venus: which is longer?
+Hummingbird vs human heart: beats per minute
+Titanic vs today's biggest cruise ship

@@ -72,6 +72,11 @@ class YouTube:
         ok_id = not expected_id or ch['id'] == expected_id
         h = (ch['handle'] or '').lstrip('@').lower()
         ok_handle = not expected_handle or h == expected_handle.lstrip('@').lower()
+        if expected_id and ok_id and not ok_handle:
+            # The channel ID never changes; a handle can be renamed. Trust the ID.
+            self.log(f"note: handle is now {ch['handle']} (config says {expected_handle}); "
+                     'channel ID matches, continuing. Update "handle" in channels.json.')
+            ok_handle = True
         if not (ok_id and ok_handle):
             raise YouTubeError(f"WRONG CHANNEL: token belongs to {ch['title']} ({ch['handle']}, {ch['id']}), "
                                f"expected {expected_handle or ''} {expected_id or ''}. Nothing was uploaded.")
@@ -169,6 +174,17 @@ class YouTube:
                 if code >= 500 and tries < 5:
                     tries += 1; time.sleep(2 ** tries); continue
                 raise YouTubeError(f'upload failed (HTTP {code}): {raw[:400]!r}')
+
+    def set_watermark(self, channel_id, png_path):
+        """Channel-wide video watermark (150x150 PNG), shown for the whole video. Long videos only: Shorts do not show it."""
+        meta = {'timing': {'type': 'offsetFromStart', 'offsetMs': '0'}, 'position': {'type': 'corner', 'cornerPosition': 'topRight'}}
+        b = 'neon-watermark-boundary'
+        data = (f'--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n'
+                f'--{b}\r\nContent-Type: image/png\r\n\r\n').encode() + open(png_path, 'rb').read() + f'\r\n--{b}--\r\n'.encode()
+        code, _, raw = _req('POST', f'{UPLOAD}/watermarks/set?channelId={channel_id}&uploadType=multipart', data,
+                            self._auth({'Content-Type': f'multipart/related; boundary={b}'}))
+        if code not in (200, 204):
+            raise YouTubeError(f'watermark not set (HTTP {code}): {raw[:400]!r}')
 
     def set_thumbnail(self, video_id, jpg_path):
         data = open(jpg_path, 'rb').read()

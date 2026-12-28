@@ -1,0 +1,146 @@
+[
+ {
+  "key": "hook",
+  "title": "DAY 1",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Your planet shrinks one percent every single day.",
+    "start": 0.15,
+    "end": 3.435
+   }
+  ],
+  "dur": 4.085
+ },
+ {
+  "key": "day10",
+  "title": "DAY 10",
+  "start": 4.085333333333333,
+  "sents": [
+   {
+    "text": "Day ten.",
+    "start": 0.15,
+    "end": 1.153
+   },
+   {
+    "text": "You weigh ten percent less, and jump higher.",
+    "start": 1.453,
+    "end": 4.439
+   }
+  ],
+  "dur": 5.089
+ },
+ {
+  "key": "moon",
+  "title": "DAY 16",
+  "start": 9.174666666666667,
+  "sents": [
+   {
+    "text": "Day sixteen.",
+    "start": 0.15,
+    "end": 1.473
+   },
+   {
+    "text": "Earth's grip fails, and the Moon drifts away.",
+    "start": 1.773,
+    "end": 4.717
+   }
+  ],
+  "dur": 5.367
+ },
+ {
+  "key": "day31",
+  "title": "DAY 31",
+  "start": 14.541333333333336,
+  "sents": [
+   {
+    "text": "Day thirty one.",
+    "start": 0.15,
+    "end": 1.558
+   },
+   {
+    "text": "Every beach has mountain air, five kilometres up.",
+    "start": 1.858,
+    "end": 5.463
+   }
+  ],
+  "dur": 6.113
+ },
+ {
+  "key": "everest",
+  "title": "DAY 55",
+  "start": 20.654666666666675,
+  "sents": [
+   {
+    "text": "Day fifty five.",
+    "start": 0.15,
+    "end": 1.579
+   },
+   {
+    "text": "The air everywhere is as thin as Everest's summit.",
+    "start": 1.879,
+    "end": 4.994
+   }
+  ],
+  "dur": 5.644
+ },
+ {
+  "key": "armstrong",
+  "title": "DAY 139",
+  "start": 26.298666666666673,
+  "sents": [
+   {
+    "text": "Day one thirty nine.",
+    "start": 0.15,
+    "end": 1.729
+   },
+   {
+    "text": "Without a suit, the water in your mouth boils.",
+    "start": 2.029,
+    "end": 4.994
+   }
+  ],
+  "dur": 5.644
+ },
+ {
+  "key": "twist",
+  "title": "DAY 815",
+  "start": 31.942666666666675,
+  "sents": [
+   {
+    "text": "Day eight fifteen.",
+    "start": 0.15,
+    "end": 1.643
+   },
+   {
+    "text": "Earth is three and a half kilometres wide.",
+    "start": 1.943,
+    "end": 4.567
+   },
+   {
+    "text": "You jump, and never come down.",
+    "start": 4.867,
+    "end": 6.937
+   }
+  ],
+  "dur": 7.587
+ },
+ {
+  "key": "end",
+  "title": "YOUR PICK",
+  "start": 39.529333333333334,
+  "sents": [
+   {
+    "text": "Would you leave with the Moon, or stay for the last jump?",
+    "start": 0.15,
+    "end": 3.542
+   },
+   {
+    "text": "Comment A or B.",
+    "start": 3.842,
+    "end": 5.399
+   }
+  ],
+  "dur": 6.049
+ }
+]

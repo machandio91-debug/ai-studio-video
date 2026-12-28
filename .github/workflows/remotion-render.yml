@@ -1,0 +1,42 @@
+name: Remotion Render
+
+# Render a Remotion composition from remotion/ on GitHub (free runner) and download it as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: 'Composition id (e.g. CyberDemo)'
+        type: string
+        default: CyberDemo
+      props:
+        description: 'Optional props JSON file inside remotion/ (e.g. public/myvideo/props.json)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install
+        working-directory: remotion
+        run: npm ci || npm install
+      - name: Render
+        working-directory: remotion
+        env:
+          COMP: ${{ inputs.composition }}
+          PROPS: ${{ inputs.props }}
+        run: |
+          EXTRA=""; if [ -n "$PROPS" ]; then EXTRA="--props=$PROPS"; fi
+          npx remotion render "$COMP" "out/$COMP.mp4" --license-key=free-license $EXTRA
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remotion-${{ inputs.composition }}
+          path: remotion/out/*.mp4

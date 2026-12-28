@@ -1,0 +1,69 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "An octopus can change its color in about a fifth of a second.",
+    "start": 0.3,
+    "end": 3.585
+   }
+  ],
+  "dur": 4.435
+ },
+ {
+  "key": "sacs",
+  "title": "Color sacs",
+  "start": 4.435333333333333,
+  "sents": [
+   {
+    "text": "Its skin is packed with tiny sacs of color called chromatophores.",
+    "start": 0.3,
+    "end": 3.713
+   },
+   {
+    "text": "Muscles pull each sac open, and the color spreads out.",
+    "start": 4.063,
+    "end": 7.007
+   }
+  ],
+  "dur": 7.857
+ },
+ {
+  "key": "nerves",
+  "title": "Nerves",
+  "start": 12.292666666666667,
+  "sents": [
+   {
+    "text": "Nerves run from its brain straight to those sacs, so it can switch patterns almost instantly.",
+    "start": 0.3,
+    "end": 5.207
+   }
+  ],
+  "dur": 6.057
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 18.349333333333334,
+  "sents": [
+   {
+    "text": "The strange part?",
+    "start": 0.3,
+    "end": 1.58
+   },
+   {
+    "text": "Its eyes have only one kind of light sensor.",
+    "start": 1.93,
+    "end": 4.383
+   },
+   {
+    "text": "Scientists think it cannot even see color.",
+    "start": 4.733,
+    "end": 7.037
+   }
+  ],
+  "dur": 7.887
+ }
+]

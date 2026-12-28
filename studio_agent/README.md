@@ -1,9 +1,9 @@
 # Studio Agent: do YouTube channels, bilkul free, khud-ba-khud
 
-Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** ko sambhalta hai. (**@ScaleScope-l3g** 3 Dec 2026 se is agent mein band hai: woh comparison Shorts ka channel hai, finance nahi. Us ke Shorts `ready/` + Upload Ready Video workflow se jaate hain.)
+Yeh agent roz GitHub ke free computer par chalta hai aur **@explainerwithmr** aur **@ScaleScopeShort** dono ko sambhalta hai.
 
 ```
-roz 5:23 PM (PK)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
+roz subha ~9 AM (PK) banti hai, private upload, raat 8 PM khud Public (schedule)  ->  kaunsa channel due hai?  ->  naya topic (aapki queue ya AI ideas)
    -> original script (free Google Gemini AI)  ->  quality + safety check
    -> aawaz (Kokoro) + 2D animation + music + captions  ->  thumbnail, title, description, chapters, tags
    -> sahi channel check  ->  YouTube par PRIVATE upload  ->  yaad rakhta hai (state/)
@@ -45,7 +45,7 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 ### Step 3: OAuth consent screen
 1. **APIs & Services → OAuth consent screen** (ya "Google Auth Platform") → **External** → Create.
 2. App name: `Studio Agent`, support email: apna email, developer email: apna email → Save.
-3. **Audience / Test users** mein dono Gmail add karein: @explainerwithmr wala aur @ScaleScope-l3g wala.
+3. **Audience / Test users** mein dono Gmail add karein: @explainerwithmr wala aur @ScaleScopeShort wala.
 4. Phir **Publish app → In production** dabayein. Verification ki zaroorat nahi, kyunke yeh sirf aap khud use karenge.
 
 ### Step 4: OAuth client + refresh tokens
@@ -60,11 +60,12 @@ Aap ka kaam sirf yeh hai: YouTube Studio mein video ek baar dekhein, phir **Publ
 1. https://developers.google.com/oauthplayground kholein.
 2. Upar daayein **⚙ (gear)** → **Use your own OAuth credentials** ✓ → Client ID aur Secret paste karein.
 3. Baayein neeche "Input your own scopes" mein yeh paste karein:
-   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl` (force-ssl = edit titles of uploaded videos)
 4. **Authorize APIs** → **@explainerwithmr wala Gmail** chunein → channel list aaye to **explainerwithmr** chunein.
    "Google hasn't verified this app" aaye to **Advanced → Go to Studio Agent (unsafe)** → Allow (yeh aap ki apni app hai).
 5. **Exchange authorization code for tokens** → **Refresh token** copy karein. Yeh explainerwithmr ka token hai.
-6. Ab **incognito/private window** mein yahi steps dobara, is baar **@ScaleScope-l3g wala Gmail** aur channel. Yeh ScaleScope ka token hai.
+6. Ab **incognito/private window** mein yahi steps dobara, is baar **@ScaleScopeShort wala Gmail** aur channel. Yeh ScaleScope ka token hai.
+7. Phir yahi steps **@NeonPulse2D wale Gmail** aur channel ke saath. Is token ko secret `YT_REFRESH_TOKEN_NEONPULSE2D` mein daalein.
 
 (PC hai to: `python studio_agent/get_refresh_token.py --client-id ... --client-secret ...` bhi chalta hai.)
 
@@ -117,7 +118,7 @@ muse2api ko ek computer par chalna hota hai jahan Muse ka login ho. GitHub ka co
    - `MUSE2API_BASE_URL` = tunnel ka https link
    - `MUSE2API_KEY` = .env wala key
 5. `channels.json` mein jis channel ke liye chahiye, `"engine": "muse"` kar dein.
-6. Jab agent chalta hai (5:23 PM), us waqt PC aur tunnel on hone chahiye. PC band ho to agent khud 2D animation (`fallback_engine`) par chala jata hai, video phir bhi banti hai.
+6. Jab agent chalta hai (subha ~9 AM), us waqt PC aur tunnel on hone chahiye. PC band ho to agent khud 2D animation (`fallback_engine`) par chala jata hai, video phir bhi banti hai.
 
 Settings: `muse_max_clips` (ek video mein kitne naye Muse clips), `muse_style` (clips ka look).
 Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse ke realistic clips ke liye yeh zaroori hai.
@@ -131,6 +132,7 @@ Har upload par YouTube ka "AI / synthetic content" label pehle se on hai. Muse k
   - ScaleScope: band (agent upload nahi karta)
   - har channel max 2 videos/hafta, 2 din ka gap
 - **Apne topics:** `queue/explainerwithmr.txt` ya `queue/scalescope.txt` mein ek line ek topic. Agent pehle inhein use karta hai, warna khud naye topic dhoondta hai.
+- **Shorts (@explainerwithmr):** `explainerwithmr_shorts` roz ek vertical Short (~45 sec, `#Shorts`) banata hai, usi channel token se. Topics `queue/explainerwithmr_shorts.txt` mein. Har run mein jo bhi due ho sab banta hai: pehle Short, phir long video (Tue/Fri). Short band karna ho to `channels.json` mein `explainerwithmr_shorts.enabled: false`.
 - **Kisi din apna topic:** Actions → Run workflow → topic box mein likh dein.
 - **Har video ke baad:** YouTube Studio mein dekhein → facts check karein → Public karein.
 - **Status:** har run ke page par "Status" table dikhta hai: kaunsa channel due hai aur last video kya thi.
