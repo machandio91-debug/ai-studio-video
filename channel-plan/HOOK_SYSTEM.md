@@ -137,3 +137,10 @@ The hook gets the most time of any part of the video. No hook, no video.
 3. Write in the plan entry: `Hook: H<n> <name>, score <x>/10`.
 4. After 48 h, `channel_stats` / vidIQ: if a video's views per hour are under our median, note which template it used.
    Every Sunday (weekly stats task) rank templates by results, and use the winners more.
+
+## Study 28 Dec (our own numbers)
+- Short "The Sound That Can Burst Your Eardrums": 34% stayed to watch, 66% swiped away (good Shorts keep 60–70%+). The loss is in the first 1–2 s.
+- From now on: frame 0 shows the biggest number AND what it does to YOUR body; first word by 0.1 s; first spoken line 6–8 words (not 10–12).
+- Long "What If Earth Suddenly Turned Flat? The First 2 Hours": avg view 2:59 (1:43 above usual) but CTR 1.4% after 13 h. Content works, packaging did not.
+  Fixed 28 Dec: title "What If Earth Turned Flat Overnight?" + new cover (small round globe → arrow → big cracking flat disc, "FLAT NOW / 2 HOURS LEFT").
+  Lesson for covers: show the change itself (before → after) in one picture; text = 2–3 plain words, never a number that needs the video to make sense ("862 KM / THE EDGE" did not).
