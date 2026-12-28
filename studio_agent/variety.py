@@ -22,6 +22,7 @@ STRUCTURES = {'ladder': 'steps, levels or a countdown: one, two, three',
               'journey': 'one trip or one life, moment by moment',
               'viewer test': 'the viewer tries or guesses something, then the result',
               'one growing picture': 'a single picture that keeps growing or zooming',
+              'pattern trap': 'the same step again and again until the pattern breaks',
               'story': 'one real event told from start to end'}
 ENDINGS = {'a or b': 'asks the viewer to pick a side', 'question': 'an open question', 'fact': 'the last fact or twist',
            'loop': 'runs back into the first line', 'action': 'something the viewer can do', 'subscribe line': 'only our spoken line'}
