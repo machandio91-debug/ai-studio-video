@@ -9,6 +9,7 @@
 - **Country of residence** setting mein owner ka asal mulk hi rehna chahiye. Audience USA hone ka matlab country USA likhna nahi hai.
 
 > 🧪 **PHONE UPLOAD TEST (owner "Han", 28 Dec 2026):** 29 Dec subah wale run ki video **GitHub se upload NAHI karni**. Video, thumbnail, title, description aur comment ka sawal owner ko bhejo; owner **31 Dec 10 PM PKT** ko YouTube app se khud upload karega (Public, Not made for kids, Altered content ON). 31 Dec is test ke liye reserved hai: koi aur video us din schedule na ho. Upload workflow na chalao, video `ready/` mein na daalo. 30 Dec ke run se normal upload (1 Jan, phir 3 Jan...). 
+> **Bhejne se pehle look-alike check haath se:** video.mp4 + thumbnail.jpg + info.json ("variety", "publish_at": "2026-12-31T22:00:00+05:00") scratch folder mein (ready/ mein NAHI, commit NAHI), phir `python3 -c "import sys,json;sys.path.insert(0,'studio_agent');import variety;f=sys.argv[1];print(variety.problems(f,json.load(open(f+'/info.json'))))" <folder>` = `[]` aur `content_rules.py "<title>" scalescope` = OK. Dono saaf hon tabhi owner ko bhejo. Naya cover layout, length 24–26 s NAHI (jaise 18–22 s).
 > Faisla **2 Jan 10 PM PKT** (48 h): views ka muqabla GitHub wali videos se. Saaf zyada = upload ka tareeqa badlo; wahan bhi ~0 = masla ghaliban channel ka. Ek video pakka saboot nahi.
 > Wajah: Pluto HC_Py4syPAk (2m hook) 14 h par 0 views, koi traffic source nahi, Notices khaali, Public; Grow 38 h par 0; Reach 62 h par 3 (1 engaged). Is liye hook ka faisla Pluto se nahi ho sakta.
 
