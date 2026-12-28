@@ -40,3 +40,4 @@ Take the structure only. Never its lines, clips, characters, logo or look.
 5. Score the worst section. Two videos or under a tenth: low. More: medium. Over half: high. Drop one level when the newest ten are clearly better.
    Say it is our own judgement. YouTube decides, and termination risk cannot be scored with our data.
 6. Save to `research/risk/<YYYY-MM-DD>.md`: score, proof with links, top 3 fixes. Read the latest file there before planning a new video.
+7. Look-alike videos: list their ids in a care JSON and run `studio_agent/channel_care.py` (private, never delete) after the owner says yes.

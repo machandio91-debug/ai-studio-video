@@ -64,6 +64,16 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 - **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
   "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
 
+## No look-alike videos (owner, 28 Dec 2026): every YouTube channel, every chat
+YouTube judges the whole channel; one template repeated can cost the monetization. Checked by `studio_agent/variety.py` (upload stops, preflight says NOT READY).
+- **Before planning:** `python studio_agent/variety.py <channel>` + the newest `research/risk/*.md`. Pick a story, look and length the last videos did not use.
+- **`info.json` needs** `"variety": {"structure", "ending", "look"}`: write what the video really does. Not twice in a row the same structure,
+  "A or B?" ending at most 1 of 3, a new look each time, not the same length again and again, no cover on the same template. Never fill in a false value to pass.
+- **@ScaleScopeShort:** the old news-bar cover and layout (`ss_news.news_wrap`) is retired. One growing picture per video, new setting each time. Money sums at most
+  1 a week (owner, 25 Dec); the channel is size and speed comparisons: animals, space, sea, nature. 3 to 4 good videos a week: no good idea today = no video today.
+- **@explainerwithmr:** the numbered ladder is one format of many; mix one question, story, before / after. **@NeonPulse2D:** not always red myth → study → green fix; never a doctor-like character.
+- **Make videos private / change an About text:** `studio_agent/channel_care.py` with a JSON file, workflow "YouTube - stop or re-time" → `care_file` (dry run first). `care_file=list` shows every upload.
+
 ## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
