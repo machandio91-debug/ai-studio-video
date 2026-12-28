@@ -54,6 +54,9 @@ import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShor
 import { FatBreath, FatBreathCover } from './videos/neon/FatBreath';
 import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { withFollow } from './videos/fb/NeonFollow';
+import { Mercury } from './videos/fb/Mercury';
+import { Meerkat } from './videos/fb/Meerkat';
+import { MeerkatPost, MeerkatStory, MercuryPost, MercuryStory, NeonFatPost, NeonFatStory } from './videos/fb/SocialStills3';
 import { NeonNeckPost, NeonNeckStory } from './videos/fb/NeonSocial';
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
 import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
@@ -206,6 +209,16 @@ export const RemotionRoot: React.FC = () => (
     <Still id="NeonFatBreathCover" component={FatBreathCover} width={1080} height={1920} />
     <Composition id="FbNeonTextNeck" component={FbTextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_textneck_fb', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbMercury" component={Mercury} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_mercury', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbMeerkat" component={Meerkat} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_meerkat', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbMercuryPost" component={MercuryPost} width={1080} height={1350} />
+    <Still id="FbMercuryStory" component={MercuryStory} width={1080} height={1920} />
+    <Still id="FbMeerkatPost" component={MeerkatPost} width={1080} height={1350} />
+    <Still id="FbMeerkatStory" component={MeerkatStory} width={1080} height={1920} />
+    <Still id="FbNeonFatPost" component={NeonFatPost} width={1080} height={1350} />
+    <Still id="FbNeonFatStory" component={NeonFatStory} width={1080} height={1920} />
     <Still id="FbNeonNeckPost" component={NeonNeckPost} width={1080} height={1350} />
     <Still id="FbNeonNeckStory" component={NeonNeckStory} width={1080} height={1920} />
     <Composition id="NeonTextNeck" component={TextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}

@@ -6,6 +6,7 @@ import datetime as dt, json, re, subprocess, sys
 
 YT = [('explainerwithmr', '@explainerwithmr'), ('scalescope', 'ScaleScope'), ('neonpulse2d', 'NeonPulse2D'), ('desertcropsworld', 'Desert (YouTube)')]
 FB = [('1', 'Science Wonders'), ('2', 'Nature & Wildlife'), ('3', 'Desert (Facebook)')]
+NEW = [('4', 'Neon Pulse (Facebook)')]  # Pages added after 25 Dec 2026: views + followers go in the last columns (P, Q), so older columns never move
 
 
 def load(fb_file):
@@ -18,20 +19,25 @@ def load(fb_file):
             if r[4] == 'public':
                 videos.append((name, r[0], r[1], int(r[5]), r[2]))
     rows = [json.loads(l) for l in open(fb_file, encoding='utf-8') if l.strip()]
-    for key, name in FB:
+    extra = []
+    for key, name in FB + NEW:
         mine = [r for r in rows if r['page'] == key]
-        subs.append(next((r['followers'] or 0 for r in mine if 'followers' in r), 0))
+        fol = next((r['followers'] or 0 for r in mine if 'followers' in r), 0)
         reels = [r for r in mine if 'id' in r and r['public']]
-        totals.append(sum(r['views'] or 0 for r in reels))
+        seen = sum(r['views'] or 0 for r in reels)
+        if (key, name) in NEW:
+            extra += [seen, fol]
+        else:
+            totals.append(seen); subs.append(fol)
         videos += [(name, r['date'], r['text'], r['views'] or 0, f"https://www.facebook.com/reel/{r['id']}/") for r in reels]
-    return totals, subs, sorted(videos, key=lambda v: -v[3])
+    return totals, subs, extra, sorted(videos, key=lambda v: -v[3])
 
 
 def main():
-    totals, subs, videos = load(sys.argv[2])
+    totals, subs, extra, videos = load(sys.argv[2])
     today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)).date()
     if sys.argv[1] == 'row':
-        print(json.dumps([today.isoformat()] + totals + subs)); return
+        print(json.dumps([today.isoformat()] + totals + subs + extra)); return
     if sys.argv[1] == 'videos':
         print(json.dumps([[v[0], v[1], "'" + v[2], v[3], v[4]] for v in videos], ensure_ascii=False)); return
     from openpyxl import Workbook
