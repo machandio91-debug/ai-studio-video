@@ -27,6 +27,8 @@ We do not use their paid data: every step runs on vidIQ, our stats files and our
 6. **Thumbnail pattern:** one pattern for what is new in the video + one for the problem viewers already know. Do not repeat the title's words.
 7. **Log one line** in `research/<channel>.md`: winner link, breakout, beat order, title formula, proven or untested, what we changed.
 
+**Ready structures:** `references/proof-structure.md` (pattern trap, same test bigger, ladder of proof). Read it when a topic is about how we know something, or when the last videos all used one shape.
+
 Take the structure only. Never its lines, clips, characters, logo or look.
 
 ## B. Risk check (per channel, about once a month or when a format is repeated)
