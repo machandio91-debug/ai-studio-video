@@ -1,0 +1,24 @@
+[
+ {
+  "channel": "explainerwithmr",
+  "why": "owner, 28 Dec: fix the look-alike SCIENCE ALERT covers (10-17 Dec) and remove Long videos that repeat a Short's topic (rule: no Short + Long on the same topic). Private = reversible, nothing deleted.",
+  "private": [
+   "g-HyjHFT6og",
+   "5PNyV3fn7zY",
+   "_g_aML_7MWk",
+   "9Rea0gbnQG8",
+   "IrqdDY01kTc",
+   "HADKz3WyhSE",
+   "tYL_4jOkIH8"
+  ],
+  "covers": {
+   "pX0lJPDuDKE": "research/risk/covers_explainer_2026-12-28/jupiter_long.jpg",
+   "6mX9C5UpAGk": "research/risk/covers_explainer_2026-12-28/spin_long.jpg",
+   "0jpH6kbt6sM": "research/risk/covers_explainer_2026-12-28/jump_short.jpg",
+   "slpGzr4azD4": "research/risk/covers_explainer_2026-12-28/sunfall_short.jpg",
+   "npZd1-kXJvk": "research/risk/covers_explainer_2026-12-28/sink_short.jpg",
+   "YhpsV1MV9wA": "research/risk/covers_explainer_2026-12-28/blackhole_short.jpg",
+   "JqPG5IuUVh4": "research/risk/covers_explainer_2026-12-28/shrink_short.jpg"
+  }
+ }
+]
