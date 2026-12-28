@@ -29,7 +29,7 @@ on:
         type: boolean
         default: true
       care_file:
-        description: 'Channel care (studio_agent/channel_care.py): "list" = show every upload, or a JSON file (private / About text)'
+        description: 'Channel care (studio_agent/channel_care.py): "list" = show every upload, or a JSON file (private / About text / covers)'
         required: false
         default: ''
 jobs:
