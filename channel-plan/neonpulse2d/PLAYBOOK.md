@@ -67,3 +67,7 @@ after 13 h (123 views, 39 engaged). 96% of views come from the Shorts feed, 80% 
 - The first line says ONE simple thing about the viewer's own body (a number or something they are doing now), about 2 s, no "isn't / won't" riddle to work out; one big moving picture at frame 0.
 - Many viewers are teenagers: prefer posture, phone, sleep, sitting, heart and muscles. Keep fat and weight-loss topics rare and neutral.
 - Ask the owner for "Stayed to watch" of each Short (Studio > Content > the Short > Engagement) and log it in `research/neonpulse2d.md`.
+- "How Heavy Is Your Head" (989 views): stayed to watch **52.7%**, average 0:12 (63.3%) after 37 h. Retention falls first at ~4 s (plain fact line, "about ten to twelve pounds")
+  and hardest at ~11-14 s, right after the payoff "Sixty pounds" ("That's load, not proven damage. But the fix is easy."). About 25% reach the end.
+  So: no plain fact line at 3-5 s (escalate at once), keep the biggest reveal for ~10-12 s, go from it straight into the fix with no bridge line, and try 15-18 s in total.
+  A needed caution goes inside the reveal line ("a computer model says...") or in the description, never dropped.
