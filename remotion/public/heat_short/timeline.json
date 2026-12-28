@@ -1,0 +1,138 @@
+[
+ {
+  "key": "hook",
+  "title": "120\u00b0C",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You think a hundred and twenty degree air would kill you.",
+    "start": 0.05,
+    "end": 2.97
+   },
+   {
+    "text": "You'd walk out fine.",
+    "start": 3.09,
+    "end": 4.41
+   },
+   {
+    "text": "But a humid thirty-five?",
+    "start": 4.53,
+    "end": 6.21
+   },
+   {
+    "text": "That can kill you.",
+    "start": 6.33,
+    "end": 7.49
+   }
+  ],
+  "dur": 7.81
+ },
+ {
+  "key": "humid",
+  "title": "35\u00b0C WET",
+  "start": 7.81,
+  "sents": [
+   {
+    "text": "In wet air, your sweat can't dry.",
+    "start": 0.043,
+    "end": 1.852
+   },
+   {
+    "text": "So it can't cool you.",
+    "start": 1.957,
+    "end": 3.243
+   }
+  ],
+  "dur": 3.522
+ },
+ {
+  "key": "dry",
+  "title": "54\u00b0C DRY",
+  "start": 11.332,
+  "sents": [
+   {
+    "text": "Dry air at fifty-four, like Death Valley?",
+    "start": 0.043,
+    "end": 2.2
+   },
+   {
+    "text": "Your sweat dries fast and cools you.",
+    "start": 2.304,
+    "end": 4.043
+   }
+  ],
+  "dur": 4.322
+ },
+ {
+  "key": "oven",
+  "title": "120\u00b0C",
+  "start": 15.653,
+  "sents": [
+   {
+    "text": "In 1775, a doctor sat in a room hotter than boiling water.",
+    "start": 0.043,
+    "end": 4.863
+   },
+   {
+    "text": "Eggs in there cooked.",
+    "start": 4.967,
+    "end": 6.08
+   },
+   {
+    "text": "He walked out fine.",
+    "start": 6.184,
+    "end": 7.367
+   }
+  ],
+  "dur": 7.645
+ },
+ {
+  "key": "venus",
+  "title": "465\u00b0C",
+  "start": 23.299,
+  "sents": [
+   {
+    "text": "Venus, four hundred sixty-five degrees?",
+    "start": 0.043,
+    "end": 2.339
+   },
+   {
+    "text": "Nothing saves you.",
+    "start": 2.443,
+    "end": 3.487
+   }
+  ],
+  "dur": 3.765
+ },
+ {
+  "key": "end",
+  "title": "YOU?",
+  "start": 27.064,
+  "sents": [
+   {
+    "text": "Wet air at thirty-five, or dry air at one-twenty?",
+    "start": 0.043,
+    "end": 2.722
+   },
+   {
+    "text": "Pick your room.",
+    "start": 2.826,
+    "end": 3.835
+   }
+  ],
+  "dur": 4.113
+ },
+ {
+  "key": "cta",
+  "title": "SUBSCRIBE",
+  "start": 31.177,
+  "sents": [
+   {
+    "text": "Subscribe, your body has more limits to test.",
+    "start": 0.043,
+    "end": 2.409
+   }
+  ],
+  "dur": 2.687
+ }
+]
