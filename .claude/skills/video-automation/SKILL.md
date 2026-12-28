@@ -8,6 +8,8 @@ description: One video pipeline for all our outlets, @explainerwithmr (science S
 Automate the making, keep the judgement. Every run makes **one** video with care, then stops and reports.
 Reply to the owner in short Roman Urdu with exact steps (they use a phone). The rules in `CLAUDE.md` always win over this file.
 
+> **YouTube folders:** run `python studio_agent/variety.py <channel>` before the script, and put `"variety": {"structure", "ending", "look"}` in `info.json` (rules: CLAUDE.md, "No look-alike videos").
+
 ## 0. Pick the target, read its playbook
 
 | Target | Format | Voice (`narrator.speak(CHANNEL, ...)`) | Playbook (read it, it overrides this file) | Template | Upload |

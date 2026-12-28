@@ -326,6 +326,32 @@ def rules_tests():
     check('agent strips emoji and hashtags from titles', agent.clean_title('Why Do We Yawn? 🥱 #shorts') == 'Why Do We Yawn?')
 
 
+def variety_tests(tmp):
+    import content_rules as cr
+    import variety as va
+    import channel_care as cc
+    from PIL import Image
+    V = lambda s, e='fact', l='a kitchen table seen from above': {'variety': {'structure': s, 'ending': e, 'look': l}}
+    old = [('d', V('ladder', 'a or b')), ('d', V('versus')), ('d', V('ladder'))]
+    check('variety: missing block caught', len(va.story_problems({}, [])) == 1)
+    check('variety: same structure as the last video caught', va.story_problems(V('ladder', l='deep sea, slow fall'), old) != [])
+    check('variety: second "A or B?" in 3 videos caught', any('A or B' in p for p in va.story_problems(V('journey', 'a or b', 'deep sea, slow fall'), old)))
+    check('variety: a different story passes', va.story_problems(V('journey', 'fact', 'deep sea, slow fall'), old) == [])
+    check('variety: fourth Short of the same length caught', va.length_problems(26.2, [26, 26, 25, 26]) and not va.length_problems(31, [26, 26, 26]))
+    check('variety: thumbnail-only folder is skipped', va.problems('x', {'channel': 'scalescope', 'title': 't', 'video_id': 'a'}) == [])
+    a, b = os.path.join(tmp, 'a.png'), os.path.join(tmp, 'b.png')
+    im = Image.linear_gradient('L').convert('RGB'); im.save(a); im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).save(b)
+    check('variety: same cover found, other cover not', va.cover_likeness(a, a)[0] > .99 and va.cover_likeness(a, b)[0] < .1)
+    money = [('2026-12-20', 'A Penny Doubled Daily vs $1 Million: Which Wins?'), ('2026-12-21', 'How Long to Count $1 Trillion?')]
+    check('ScaleScope: third money sum in a row blocked', cr.shape_problems('How Tall Is $1 Billion?', 'scalescope', money) != [])
+    check('ScaleScope: another subject passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', money) == [])
+    v = {'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'containsSyntheticMedia': True}}
+    check('channel care: private stops the schedule, keeps the AI label', cc.private_body(v)['status'] == {'privacyStatus': 'private', 'containsSyntheticMedia': True})
+    ch = {'id': 'c', 'brandingSettings': {'channel': {'title': 'T', 'keywords': 'k', 'description': 'old'}, 'image': {'bannerExternalUrl': 'u'}}}
+    new = cc.about_body(ch, 'new')['brandingSettings']
+    check('channel care: About changes, name + banner stay', new == {'channel': {'title': 'T', 'keywords': 'k', 'description': 'new'}, 'image': {'bannerExternalUrl': 'u'}})
+
+
 def facebook_tests():
     import facebook as fb
     env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
@@ -373,6 +399,7 @@ if __name__ == '__main__':
     start_mock()
     unit_tests(tmp)
     rules_tests()
+    variety_tests(tmp)
     facebook_tests()
     upload_tests(tmp)
     muse_tests(tmp)

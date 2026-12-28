@@ -1,4 +1,4 @@
-# Facebook Pages stats (2026-12-27 UTC)
+# Facebook Pages stats (2026-12-28 UTC)
 
 Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).
 Use it when picking the next topics: more of what is watched longest, less of what is skipped.
@@ -11,6 +11,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [The coldest places we know, one step at a time: Vostok station in Anta](https://www.facebook.com/reel/1202352462131689/) | - | - | - / 29.5 | 0 | 0 |
 | 2026-12-26 | [Most people say the northern lights are the Sun's particles hitting ou](https://www.facebook.com/reel/29979157418434901/) | - | - | - / 29.2 | 0 | 0 |
 | 2026-12-25 | [Earth's strongest measured gust outside a tornado hit 408 km/h in 1996](https://www.facebook.com/reel/1634464471783460/) | - | - | - / 27.7 | 0 | 0 |
 | 2026-12-24 | [The Moon drifts about 3.8 cm farther from Earth every year, and the oc](https://www.facebook.com/reel/1188492843563567/) | - | - | - / 26.3 | 0 | 0 |
@@ -28,6 +29,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [Who sleeps the least? Koalas can sleep up to 22 hours a day and lions ](https://www.facebook.com/reel/1162057603403833/) | - | - | - / 31.4 | 1 | 0 |
 | 2026-12-25 | [The female hornbill nests inside a hollow tree with the entrance seale](https://www.facebook.com/reel/1732506278587763/) | - | - | - / 29.8 | 2 | 0 |
 | 2026-12-25 | [A butterfly, a wading bird, a whale and a small seabird, and how far e](https://www.facebook.com/reel/1187995533985560/) | - | - | - / 30.5 | 0 | 0 |
 | 2026-12-24 | [They all breathe air, and they all dive incredibly deep. Here is the d](https://www.facebook.com/reel/2470697220338191/) | - | - | - / 26.5 | 0 | 0 |
@@ -50,6 +52,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [In the old oasis gardens of Tunisia, farmers stack their crops like fl](https://www.facebook.com/reel/1244198738166620/) | - | - | - / 68.8 | 0 | 0 |
 | 2026-12-26 | [In parts of Chile's Atacama Desert it almost never rains, but fog blow](https://www.facebook.com/reel/1491341049114158/) | - | - | - / 65.9 | 0 | 0 |
 | 2026-12-25 | [On Lanzarote, eruptions in the 1730s buried farmland under volcanic as](https://www.facebook.com/reel/4469093486644718/) | - | - | - / 65.7 | 0 | 0 |
 | 2026-12-24 | [Around 1,500 years ago, farmers in the Negev desert grew food where on](https://www.facebook.com/reel/2873762896412359/) | - | - | - / 56.6 | 0 | 0 |
@@ -74,5 +77,4 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 | 2026-11-10 | [From a tiny seed to a beautiful chili plant 🌱🌶️ Nature always finds a ](https://www.facebook.com/reel/867601403108013/) | - | - | - / 10.0 | 0 | 0 |
 | 2026-11-10 | [From a tiny seed to a beautiful chili plant 🌱🌶️ Nature always finds a ](https://www.facebook.com/reel/2942445476116786/) | - | - | - / 10.0 | 0 | 0 |
 | 2026-11-09 | [🌳 Who knew old wood and tree branches could turn into something this b](https://www.facebook.com/reel/2375277993246420/) | - | - | - / 20.0 | 0 | 0 |
-| 2026-11-09 | [🌱 Turning Barren Desert Land Into Green Farms! 🌾](https://www.facebook.com/reel/1167112619180393/) | - | - | - / 10.0 | 0 | 0 |
 

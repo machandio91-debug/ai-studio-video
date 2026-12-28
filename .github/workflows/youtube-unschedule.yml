@@ -33,16 +33,20 @@ on:
         required: false
         default: ''
       dry_run:
-        description: 'fixes_file / ai_on_ids / comment_text: show the changes, change nothing'
+        description: 'fixes_file / care_file / ai_on_ids / comment_text: show the changes, change nothing'
         type: boolean
         default: true
+      care_file:
+        description: 'Channel care (studio_agent/channel_care.py): "list" = show every upload, or a JSON file (private / About text)'
+        required: false
+        default: ''
 jobs:
   unschedule:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Stop or re-time one video
-        if: inputs.fixes_file == '' && inputs.ai_on_ids == '' && inputs.comment_text == ''
+        if: inputs.fixes_file == '' && inputs.care_file == '' && inputs.ai_on_ids == '' && inputs.comment_text == ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -90,3 +94,14 @@ jobs:
           TEXT: ${{ inputs.comment_text }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python studio_agent/post_comment.py "$TOK" "$VID" "$TEXT" $DRY
+      - name: Channel care
+        if: inputs.care_file != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
+          CARE: ${{ inputs.care_file }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/channel_care.py "$CARE" $DRY

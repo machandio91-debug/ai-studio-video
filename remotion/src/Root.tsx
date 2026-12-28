@@ -34,6 +34,7 @@ import { DatePalm } from './videos/fb/DatePalm';
 import { CtaOverlay } from './components/CtaButton';
 import { SpeedShort, SpeedShortProps, SpeedShortCover } from './videos/SpeedShort';
 import { FatBreath, FatBreathCover } from './videos/neon/FatBreath';
+import { SecondHeart, SecondHeartCover } from './videos/neon/SecondHeart';
 import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
 import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
@@ -147,6 +148,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NeonFatBreath" component={FatBreath} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_fatbreath', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonFatBreathCover" component={FatBreathCover} width={1080} height={1920} />
+    <Composition id="NeonSecondHeart" component={SecondHeart} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'neon_secondheart', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="NeonSecondHeartCover" component={SecondHeartCover} width={1080} height={1920} />
     <Composition id="NeonTextNeck" component={TextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_textneck', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonTextNeckCover" component={TextNeckCover} width={1080} height={1920} />

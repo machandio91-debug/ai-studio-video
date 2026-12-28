@@ -1,0 +1,134 @@
+"""Look after a YouTube channel: list every upload, make look-alike videos private, change the About text.
+Nothing is ever deleted. Every change is written in a JSON file in the repo first.
+
+  python studio_agent/channel_care.py list                       # every upload of every channel (changes nothing)
+  python studio_agent/channel_care.py research/risk/care_X.json [--dry-run]
+
+File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>"}]
+"private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
+"""
+import json, os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import content_rules
+from channel_stats import _get, channels_to_check, dur_text, privacy_text
+from youtube import YouTube, YouTubeError, API, _req
+
+WAITS = (2, 5, 10)
+READ_ONLY = ('uploadStatus', 'failureReason', 'rejectionReason', 'madeForKids')
+
+
+def client(ch):
+    yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'), os.environ.get(ch['token_secret']))
+    yt.verify_channel(ch.get('expected_channel_id', ''), ch['handle'])
+    return yt
+
+
+def put(yt, part, body):
+    kind = part.split(':')[0]
+    code, _, raw = _req('PUT', f'{API}/{kind}?part={part.split(":")[1]}', json.dumps(body).encode(),
+                        yt._auth({'Content-Type': 'application/json'}))
+    if code != 200:
+        raise YouTubeError(f'{kind} update failed (HTTP {code}): {raw[:300]!r}')
+
+
+def uploads(yt):
+    ch = _get(yt, 'channels?part=contentDetails&mine=true')['items'][0]
+    pl, page, ids = ch['contentDetails']['relatedPlaylists']['uploads'], '', []
+    while True:
+        r = _get(yt, f'playlistItems?part=contentDetails&maxResults=50&playlistId={pl}' + (f'&pageToken={page}' if page else ''))
+        ids += [i['contentDetails']['videoId'] for i in r.get('items', [])]
+        page = r.get('nextPageToken')
+        if not page:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        out += _get(yt, 'videos?part=snippet,status,statistics,contentDetails&id=' + ','.join(ids[i:i + 50]))['items']
+    return out
+
+
+def private_body(video):
+    st = {k: v for k, v in video['status'].items() if k not in READ_ONLY}
+    st.pop('publishAt', None)
+    st['privacyStatus'] = 'private'
+    return {'id': video['id'], 'status': st}
+
+
+def about_body(ch, text):
+    b = json.loads(json.dumps(ch['brandingSettings']))
+    b.setdefault('channel', {})['description'] = text
+    return {'id': ch['id'], 'brandingSettings': b}
+
+
+def make_private(yt, ids, own_id, dry):
+    bad = 0
+    for vid in ids:
+        items = _get(yt, f'videos?part=snippet,status,statistics&id={vid}')['items']
+        if not items or items[0]['snippet']['channelId'] != own_id:
+            print(f'SKIP {vid}: not on this channel'); bad += 1; continue
+        v = items[0]
+        now = privacy_text(v['status'])
+        print(f"{'would make' if dry else 'make'} private: {vid} ({now}, {v['statistics'].get('viewCount', 0)} views) {v['snippet']['title']}")
+        if dry or now == 'private':
+            continue
+        put(yt, 'videos:status', private_body(v))
+        for wait in WAITS:      # YouTube shows the old state for a moment after a change
+            time.sleep(wait)
+            after = _get(yt, f'videos?part=status&id={vid}')['items'][0]['status']
+            ok = after['privacyStatus'] == 'private' and not after.get('publishAt')
+            if ok:
+                break
+        print('   now:', privacy_text(after)); bad += not ok
+    return bad
+
+
+def set_about(yt, text, dry):
+    if len(text) > 1000:
+        print('SKIP about: longer than 1000 characters'); return 1
+    read = lambda: _get(yt, 'channels?part=brandingSettings&mine=true')['items'][0]
+    ch = read()
+    old = ch['brandingSettings'].get('channel', {})
+    print(f"ABOUT old:\n{old.get('description', '')}\nABOUT new:\n{text}")
+    if dry or old.get('description') == text:
+        return 0
+    put(yt, 'channels:brandingSettings', about_body(ch, text))
+    for wait in WAITS:
+        time.sleep(wait)
+        new = read()['brandingSettings']
+        if new['channel'].get('description', '').strip() == text.strip():
+            break
+    changed = [k for k in set(old) | set(new.get('channel', {})) if k != 'description' and old.get(k) != new['channel'].get(k)]
+    if ch['brandingSettings'].get('image') != new.get('image'):
+        changed.append('image')
+    print('   saved:', new['channel'].get('description', '').strip() == text.strip(), '| anything else changed:', changed or 'no')
+    return int(bool(changed) or new['channel'].get('description', '').strip() != text.strip())
+
+
+def main(argv):
+    if argv[0] == 'list':
+        for name, ch in channels_to_check():
+            if not os.environ.get(ch['token_secret']):
+                continue
+            try:
+                vids = uploads(client(ch))
+            except YouTubeError as e:
+                print(f'== {name}: FAILED {e}'); continue
+            print(f'== {name}: {len(vids)} uploads')
+            for v in vids:
+                print(f"LIST {v['id']} | {privacy_text(v['status'])} | {v['statistics'].get('viewCount', 0)} | "
+                      f"{dur_text(v['contentDetails'].get('duration'))} | {v['snippet']['title']}")
+        return 0
+    dry, bad = '--dry-run' in argv, 0
+    for job in json.load(open(argv[0], encoding='utf-8')):
+        ch = content_rules.channels()[job['channel']]
+        print(f"== {job['channel']}: {job.get('why', '')}")
+        yt = client(ch)
+        bad += make_private(yt, job.get('private', []), ch['expected_channel_id'], dry)
+        if job.get('about'):
+            bad += set_about(yt, job['about'], dry)
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    if not sys.argv[1:]:
+        raise SystemExit(__doc__)
+    sys.exit(main(sys.argv[1:]))

@@ -23,6 +23,7 @@ STOP = set('a an the of to in on at for and or is are was be it its this that th
 # Health channel (Neon Pulse 2D): YouTube's medical-misinformation policy. Never promise a cure or a fast result.
 HEALTH_PROMISES = ['cure', 'cures', 'detox', 'melt fat', 'melts fat', 'overnight', 'instantly', 'guaranteed',
                    'doctors hate', 'miracle', 'reverse diabetes', 'no diet', 'without exercise', 'flat belly in']
+MONEY = re.compile(r'\$|\b(dollars?|penn(y|ies)|money|billion(aire)?s?|trillion)\b', re.I)
 MAX_TITLE = 70
 MAX_PER_DAY = 2           # uploads (public or scheduled) per channel per day
 SAME_TOPIC_DAYS = 14      # no second video on the same topic inside this window
@@ -146,6 +147,13 @@ def shape_problems(title, channel, rows=None):
                        + '): health titles must be safe and evidence-based')
     if channel.split('_')[0] == 'scalescope' and '?' not in title and not re.search(r'\bvs\.?\b', title, re.I):
         out.append('ScaleScope title must be a question or "X vs Y" (the scale-battle series), not a flat statement')
+    if channel.split('_')[0] == 'scalescope':
+        recent = [t for _, t in (stats_rows(channel) if rows is None else rows)[:5]]
+        if MONEY.search(title) and sum(bool(MONEY.search(t)) for t in recent) >= 1:
+            out.append('one of the last 5 ScaleScope videos is already a money sum (max 1 a week): take animals, space, buildings or the sea')
+        how = re.compile(r'how (long|much|many|far|big|tall)\b', re.I)
+        if how.match(title) and sum(bool(how.match(t)) for t in recent) >= 2:
+            out.append('2+ of the last 5 ScaleScope titles already start with "How long / much / far": use another title shape')
     return out
 
 

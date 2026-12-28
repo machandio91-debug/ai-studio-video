@@ -8,6 +8,7 @@ Folder layout (ready/<name>/):
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
   Optional subtitles.srt: added as an English caption track.
+  "variety": {"structure", "ending", "look"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
   Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg (and subtitles.srt) are set on it.
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
   {"channel": "...", "comments": {"<video id>": "<question>"}}: posts our question once on each PUBLIC video (never twice).
@@ -67,6 +68,11 @@ def main(argv=None):
     if not os.path.exists(need):
         raise SystemExit(f'missing {need}')
     print(f"channel: {ch['handle']}\ntitle: {info.get('title', '(channel watermark)')}\nsize: {os.path.getsize(need) / 1e6:.2f} MB")
+    if not mark:
+        import variety
+        look = variety.problems(a.folder, info)
+        if look:
+            raise SystemExit('NOT UPLOADED, looks too much like earlier videos:\n - ' + '\n - '.join(look))
     if a.dry_run:
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
