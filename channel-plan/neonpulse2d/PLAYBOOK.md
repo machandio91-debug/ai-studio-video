@@ -75,3 +75,9 @@ after 13 h (123 views, 39 engaged). 96% of views come from the Shorts feed, 80% 
 **Not one template (owner, 28 Dec 2026, `research/risk/2026-12-28.md`):** this goes above the fixed 3-beat order. Run `python studio_agent/variety.py neonpulse2d`
 before the script and fill `"variety"` in info.json truthfully. The five Shorts of 24-28 Dec were all "myth fix", so start with a "viewer test", "fix first",
 "one question" or "before after". Never a doctor-like character or voice claim. Black + neon line art, voice, sources and safety rules stay.
+
+**Look-alike check of our own videos (owner, 28 Dec 2026: if they look alike, make the others private once the new one is out):** first check 30 Dec morning, after the first
+Short with a new story order is public; then whenever two look alike. Run `risk_check.py neonpulse2d` (viral-research skill) and look at covers and scripts side by side.
+Only a real look-alike goes private (never deleted) with `studio_agent/channel_care.py`, dry run first; keep the one with more views and tell the owner which and why.
+Checked 28 Dec: five different topics and drawings, nothing made private. Closest pair: 10,000 Steps and 100 Crunches (same crossed-out red number on the cover).
+New covers: no more red word on top + white word + figure below every time; move the text, crop closer, change the camera.
