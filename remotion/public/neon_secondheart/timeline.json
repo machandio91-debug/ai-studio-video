@@ -1,0 +1,80 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "If you're sitting, your second heart is barely working.",
+    "start": 0.0,
+    "end": 2.931
+   }
+  ],
+  "dur": 3.231
+ },
+ {
+  "key": "where",
+  "title": "red",
+  "start": 3.231,
+  "sents": [
+   {
+    "text": "It's in your calves.",
+    "start": 0.0,
+    "end": 0.91
+   }
+  ],
+  "dur": 1.21
+ },
+ {
+  "key": "pump",
+  "title": "white",
+  "start": 4.441,
+  "sents": [
+   {
+    "text": "Each step squeezes your leg veins, and one-way valves keep blood moving up.",
+    "start": 0.0,
+    "end": 4.26
+   }
+  ],
+  "dur": 4.56
+ },
+ {
+  "key": "sit",
+  "title": "white",
+  "start": 9.001,
+  "sents": [
+   {
+    "text": "In one small study, after three hours of sitting, blood flow in a still leg fell by more than half.",
+    "start": 0.0,
+    "end": 5.976
+   }
+  ],
+  "dur": 6.276
+ },
+ {
+  "key": "fix",
+  "title": "green",
+  "start": 15.277,
+  "sents": [
+   {
+    "text": "So stand up and walk, or lift your heels.",
+    "start": 0.0,
+    "end": 2.344
+   }
+  ],
+  "dur": 2.644
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 17.921,
+  "sents": [
+   {
+    "text": "Subscribe, then take your calves for a walk.",
+    "start": 0.0,
+    "end": 2.54
+   }
+  ],
+  "dur": 2.84
+ }
+]

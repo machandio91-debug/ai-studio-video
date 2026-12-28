@@ -79,7 +79,7 @@ const digits = (x: string) => ([[/ten thousand/gi, '10,000'], [/nineteen sixty-f
   [/two thousand/gi, '2,000'], [/a thousand/gi, '1,000'], [/forty-seven percent/gi, '47%'], [/ten minute/gi, '10 minute'],
   [/a hundred/gi, '100'], [/eleven hundred/gi, '1,100'], [/thirteen/gi, '13'], [/thirty minutes/gi, '30 minutes'], [/five days/gi, '5 days'],
   [/sixty/gi, '60'], [/thirty degrees/gi, '30 degrees'], [/ten to twelve/gi, '10 to 12'], [/says forty/gi, 'says 40'], [/fifteen minutes/gi, '15 minutes'],
-  [/eighty-four percent/gi, '84%']] as [RegExp, string][])
+  [/eighty-four percent/gi, '84%'], [/three hours/gi, '3 hours']] as [RegExp, string][])
   .reduce((r, [a, b]) => r.replace(a, b), x);
 
 // Two-to-three word captions, key words in the beat's colour.
