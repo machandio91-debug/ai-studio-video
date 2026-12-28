@@ -72,6 +72,8 @@ Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story
   `film-styles` skill (Lemo-Opuscar, 99 looks); not one used on that Page in the last 7 days; log `look: lemo <slug>`.
 - Facts checked, sources in the description; "Narration: the creator's own voice, AI-cloned." + `ai_disclosure: true`.
 - Stills checked before upload. Scheduled 7 PM PKT. Never delete anything on Facebook.
+  Only exception so far: 9 November Reels (8 Desert, 1 Nature) on the owner's yes of 28 Dec 2026, list `research/risk/fb_delete_2026-12-28.json`
+  (untrue pictures or second copies; `action=delete`). Low views alone are no reason to delete. A new list needs a new yes from the owner.
 
 ## Real film look for Pages 2 and 3 (owner, 25 Dec 2026)
 Checked with `studio_agent/facebook_look.py` (Facebook workflow, action `look`; views as shown by Facebook on 25 Dec 2026):
