@@ -61,3 +61,9 @@ branch `neon-videos`, so the Facebook chat can post it on the Page "Neon Pulse 2
 
 ## Growth check
 After 7 Shorts, read `research/stats/neonpulse2d.md`: keep the hook type with the best views/hour, drop the worst pillar.
+
+**Studio numbers, 28 Dec 2026 (owner's screenshots):** channel "stayed to watch" 47.6% (28 days, data to 26 Dec); "You Breathe Out Most of the Fat You Lose" only 22%
+after 13 h (123 views, 39 engaged). 96% of views come from the Shorts feed, 80% from the US, 55% of viewers are 13-17. So, until 7 Shorts are compared:
+- The first line says ONE simple thing about the viewer's own body (a number or something they are doing now), about 2 s, no "isn't / won't" riddle to work out; one big moving picture at frame 0.
+- Many viewers are teenagers: prefer posture, phone, sleep, sitting, heart and muscles. Keep fat and weight-loss topics rare and neutral.
+- Ask the owner for "Stayed to watch" of each Short (Studio > Content > the Short > Engagement) and log it in `research/neonpulse2d.md`.
