@@ -73,13 +73,13 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
   "Earth vs The Biggest Star Ever Found" 1.2K. Flat statement titles ("A Tree 75 Ft Taller Than...") got 1-5 views, and mixed
   topics left it with 0 subscribers. One series lets the algorithm learn the audience.
 - **Format:** ~30 s vertical. Two things side by side → the obvious guess → the scale reveal shows the guess is wrong (twist)
-  → one last even bigger comparison. Clean flat-vector, Remotion, same look every time.
-- **Topics:** animals, space, buildings, nature, and money battles ("$1 trillion vs ...") as part of the same series.
+  → one last even bigger comparison. Clean flat-vector, Remotion. **A new look for every video** (setting, background, camera; owner, 28 Dec 2026): one growing picture, not the old news-bar template.
+- **Topics:** animals, space, buildings, nature, and money battles ("$1 trillion vs ...") as part of the same series, at most 2 money videos in any 5.
 - **Title:** a question or "X vs Y" with a hint of the twist, ≤50 characters ("Blue Whale vs Megalodon: Who's Bigger?").
   Never a flat statement. Queue `studio_agent/queue/scalescope.txt`.
 - **Rules:** real numbers with source and year in the description, "about" when estimated. Money ones: no financial advice,
   add the finance disclaimer line.
-- **Publish:** 10:00 PM PKT, one a day.
+- **Publish:** 10:00 PM PKT, 3 to 4 good videos a week, never two on one day. No good new idea = no video that day.
 
 ### @NeonPulse2D: health & fitness myth-vs-fact Shorts (since 2026-12-23)
 - **Playbook:** `channel-plan/neonpulse2d/PLAYBOOK.md` (owner's proposal: black background, white neon line art, red = mistake,
@@ -142,3 +142,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-20: @explainerwithmr narration = the owner's own cloned voice (Chatterbox, MIT; recording kept private in Drive), owner's request.
 - 2026-12-21: Owner: every chat works on its own (vidIQ idea → video → private scheduled upload, no topic OK needed) and follows the viral formula of million-view outliers fully.
 - 2026-12-23: added @NeonPulse2D (health & fitness Shorts, owner's proposal), own voice af_bella, 11 PM PKT daily.
+- 2026-12-28: Owner, after the risk check (`research/risk/2026-12-28.md`): every YouTube upload passes `studio_agent/variety.py` (story, ending, look, length, cover); ScaleScope drops the news-bar template and goes from daily to 3-4 a week; 7 look-alike ScaleScope videos made private; About texts say who makes the videos.
