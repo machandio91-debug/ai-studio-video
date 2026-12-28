@@ -21,7 +21,7 @@
 > 5. Hafte mein 3–4 achhi videos; achha naya idea na ho to us din video nahi, owner ko batao.
 > 6. Optional structure (28 Dec, PR 61, `.claude/skills/viral-research/references/proof-structure.md`): "same test, bigger" = ek hi tasveer, ek cheez barhti hui, counter, aur sab se aakhir mein sachcha sourced surprise (variety: "one growing picture"). Sirf jab topic par fit ho; hamare liye untested, natija log karo.
 > 7. **13 covers badal gaye (owner, 28 Dec)**, YouTube par lag chuke hain (Moon race aur Sea giants bhi); ready/ ke thumbnail.jpg ab wahi hain. Purane kabhi dobara na lagao. Nayi video ka cover in mein se kisi ka template nahi: har dafa apna naya scene. `thumbnail()` (ss_news) istemal na karo.
-> **Private kar di gayi (dobara public NA karo, delete na karo):** Backpack zOYaDDKDlCA, Football GSm_g9katpE, Reach NE14rT_pS3g, Spend bdoq_VsbBnQ, Wage HaYoKeWl0mA, Weigh anAPByZkzlk, Grow mEFCNKpXjHg. Is liye 30 Dec aur 2 Jan bhi khaali hain. 31 Dec phone test ka hai.
+> **Private kar di gayi (dobara public NA karo, delete na karo):** Backpack zOYaDDKDlCA, Football GSm_g9katpE, Reach NE14rT_pS3g, Spend bdoq_VsbBnQ, Wage HaYoKeWl0mA, Weigh anAPByZkzlk, Grow mEFCNKpXjHg; aur 28 Dec shaam ko (owner) Penny cqezhq7FGvo, Gold PhIG_3yjL00, Stack UwdRWdVPEKA, Seconds vK17xBMeAPs. Ab koi money video public nahi; in par comment bhi nahi. Is liye 30 Dec aur 2 Jan bhi khaali hain. 31 Dec phone test ka hai.
 
 ## 1. Niche
 
