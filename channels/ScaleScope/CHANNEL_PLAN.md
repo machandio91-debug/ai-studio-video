@@ -31,6 +31,10 @@
 > 5. Research ka "Brand X vs Brand Y" idea ScaleScope par NAHI: hamara brand/logo wala rule sakht hai.
 > #48 (29 Dec, pehle ban chuki): Strategy 5/5 (YOU, extreme, one picture, science, demand 2.7M doubling Short).
 
+> 🚦 **SHIP / FIX / KILL GATE (main ka CLAUDE.md, 29 Dec 2026, PR 68):** har NAYI video (30 Dec ke run se). Pehle `git fetch origin main && git merge --no-edit origin/main`. Bani hui mp4 aur cover KHUD dekh kar info.json mein `"gate"`: `click`, `cover`, `opening`, `promise`, `only us`, har ek `"PASS: <kya dekha>"` ya `"FAIL: <kya badalna hai>"` (sach, 4+ lafz, har wajah alag). Check: `python studio_agent/ship_gate.py ready/<folder>` = SHIP. 1 FAIL = theek karo, 2+ = video nahi, owner ko batao.
+> Reviewer View (`research/review/2026-12-29.md`): agle topics EK extreme cheez par (jaise biggest star, fastest animal), look har dafa naya; sirf 2 winners hain, is liye ishara hai, saboot nahi. Nayi description mein "daily" lafz nahi (hafte mein 3–4 videos).
+> Owner ke OK ka intezar: 14 purani descriptions se "daily" hatana, aur About text money ki jagah animals/space se shuru karna. OK ke baghair na badlo.
+
 ## 1. Niche
 
 **25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:
