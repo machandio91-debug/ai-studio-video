@@ -55,6 +55,9 @@ def check(folder):
     import strategy
     problems += strategy.problems(info.get('strategy'))
 
+    import ship_gate
+    problems += ship_gate.problems(info, dur)
+
     when = info.get('publish_at')
     if when:
         try:
