@@ -33,7 +33,8 @@
 
 > 🚦 **SHIP / FIX / KILL GATE (main ka CLAUDE.md, 29 Dec 2026, PR 68):** har NAYI video (30 Dec ke run se). Pehle `git fetch origin main && git merge --no-edit origin/main`. Bani hui mp4 aur cover KHUD dekh kar info.json mein `"gate"`: `click`, `cover`, `opening`, `promise`, `only us`, har ek `"PASS: <kya dekha>"` ya `"FAIL: <kya badalna hai>"` (sach, 4+ lafz, har wajah alag). Check: `python studio_agent/ship_gate.py ready/<folder>` = SHIP. 1 FAIL = theek karo, 2+ = video nahi, owner ko batao.
 > Reviewer View (`research/review/2026-12-29.md`): agle topics EK extreme cheez par (jaise biggest star, fastest animal), look har dafa naya; sirf 2 winners hain, is liye ishara hai, saboot nahi. Nayi description mein "daily" lafz nahi (hafte mein 3–4 videos).
-> Owner ke OK ka intezar: 14 purani descriptions se "daily" hatana, aur About text money ki jagah animals/space se shuru karna. OK ke baghair na badlo.
+> ✅ 29 Dec (FB chat, owner ke kehne par; main par PR 69): descriptions se "daily" hata, max 3 hashtags, About text animals/space se shuru. **5 look-alike videos private (public page par check kiya): dobara public ya upload NA karo, delete na karo:** QvgXXW7LPq4 (planets), 158JvqI7DcU (Olympus Mons), onq1AvB8kjs (trees), 2MBERhyrOFE (ball drop), eGcMvBPhoD0 (cat race). Titanoboa public hai. Ab 12 public Shorts.
+> Nayi video mein upar wali shared bar (`_bar`) bhi NAHI, chahe daily prompt ke step 4 mein likhi ho (ss_double.py mein nahi hai). info.json mein `"strategy": {"passes": [3+ of you, extreme, picture, science, demand], "proof": "<1M+ video link>"}` bhi laazmi (`studio_agent/strategy.py`).
 
 ## 1. Niche
 
