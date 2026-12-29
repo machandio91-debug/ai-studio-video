@@ -46,6 +46,10 @@ Kaggle/Colab notebooks mein "🖼️ Animate my photos" ka hissa jud gaya hai (`
 ## Viral research ka tareeqa
 [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) (MIT, (c) 2026 TubeLab): sirf tareeqa liya, apne lafzon mein `.claude/skills/viral-research/`. Un ka paid data nahi, kaam hamare vidIQ se.
 
+[ravsau/youtuber-skills](https://github.com/ravsau/youtuber-skills) (MIT, (c) 2026 CloudYeti): SHIP / FIX / KILL gate aur retention check ka tareeqa, apne code aur lafzon mein (`studio_agent/ship_gate.py`, `viral-research` part C).
+
+[enricpedro/factum-skills](https://github.com/enricpedro/factum-skills) (MIT + credit: Enric, x.com/enricpedro, aur Factum Club, factumclub.com): "Reviewer View" ka khayal, apna code (`studio_agent/reviewer_facts.py`, `viral-research` part D). "AdsPower Check" nahi liya: browser ki pehchan badalne wali cheez hamare kaam ki nahi.
+
 ## ❌ Jaan boojh kar nahi lagaye
 
 | Repo | Wajah |
