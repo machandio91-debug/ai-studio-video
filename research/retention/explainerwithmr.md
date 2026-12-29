@@ -1,26 +1,28 @@
 # Where viewers leave: explainerwithmr (@explainerwithmr)
 
-Updated 2026-12-29 12:48 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-29 13:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
 Best to worst (only videos with 100+ views):
 
-| Watched | Still there at 3 s | Views | Length | Video |
-|---|---|---|---|---|
-| 106% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
-| 73% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
-| 67% | 119% | 1231 | 0:32 | Why Do We Get Goosebumps? |
-| 61% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
-| 61% | 109% | 504 | 0:48 | What If You Sank 11 km Into the Ocean? |
-| 57% | 110% | 773 | 0:36 | Your Brain Paralyzes You Every Night |
-| 56% | 106% | 1152 | 0:53 | What If Gravity Doubled for 5 Seconds? |
-| 55% | 103% | 455 | 0:37 | How Many G Can Your Body Survive? |
-| 55% | 112% | 645 | 0:51 | What If Earth's Magnetic Shield Switched Off? |
-| 53% | 110% | 1026 | 0:54 | You Fell 12,742 km Through Earth |
-| 49% | 106% | 383 | 0:53 | Mercury: Where One Day Lasts Two Years |
-| 46% | 106% | 841 | 0:41 | Why Do We Yawn? |
-| 44% | 111% | 244 | 0:47 | What If the Moon Came 20x Closer? |
+| Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
+|---|---|---|---|---|---|
+| 106% | 60% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
+| 73% | 63% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
+| 67% | 50% | 119% | 1231 | 0:32 | Why Do We Get Goosebumps? |
+| 61% | 37% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
+| 61% | 42% | 109% | 504 | 0:48 | What If You Sank 11 km Into the Ocean? |
+| 57% | 34% | 110% | 773 | 0:36 | Your Brain Paralyzes You Every Night |
+| 56% | 59% | 106% | 1152 | 0:53 | What If Gravity Doubled for 5 Seconds? |
+| 55% | 46% | 103% | 455 | 0:37 | How Many G Can Your Body Survive? |
+| 55% | 44% | 112% | 645 | 0:51 | What If Earth's Magnetic Shield Switched Off? |
+| 53% | 38% | 110% | 1026 | 0:54 | You Fell 12,742 km Through Earth |
+| 49% | 48% | 106% | 383 | 0:53 | Mercury: Where One Day Lasts Two Years |
+| 46% | 49% | 106% | 841 | 0:41 | Why Do We Yawn? |
+| 44% | 50% | 111% | 244 | 0:47 | What If the Moon Came 20x Closer? |
+
+"Stayed (about)" = engaged views / all views. Near to Studio's "Stayed to watch", not the same number: compare our own videos with it. Low = the first picture and the first words did not stop the thumb. Low "Watched" = the middle is slow.
 
 ## Video by video (newest first)
 
@@ -52,6 +54,8 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 0:35 | 70 views | watched on average 13 s (37%)
 
+Stayed (about): 41%, the others swiped on early or it was a replay
+
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
 Still watching: 3 s = 100%, 18 s = 33%, 33 s = 8%
@@ -63,6 +67,8 @@ Still watching: 3 s = 100%, 18 s = 33%, 33 s = 8%
 
 0:34 | 91 views | watched on average 13 s (41%)
 
+Stayed (about): 36%, the others swiped on early or it was a replay
+
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
 Still watching: 3 s = 103%, 17 s = 34%, 32 s = 16%
@@ -73,6 +79,8 @@ Still watching: 3 s = 103%, 17 s = 34%, 32 s = 16%
 ### [How Many G Can Your Body Survive?](https://youtu.be/wcJh_4aNbS4)
 
 0:37 | 455 views | watched on average 20 s (55%)
+
+Stayed (about): 46%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 103%, 18 s = 50%, 35 s = 25%
 - **Leaves 5-7 s:** 13 points lost. Said there: "but you live. 1G, touch you right now, sitting still. 3G, like a rocket"
@@ -89,6 +97,8 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 0:55 | 700 views | watched on average 58 s (106%)
 
+Stayed (about): 60%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 159%, 28 s = 102%, 52 s = 84%
 - **Leaves 1-3 s:** 14 points lost. Said there: "You were born on the moon. At 18, you fly to Earth and you can't"
 - **Leaves 4-7 s:** 15 points lost. Said there: "you fly to Earth and you can't stand up. Age one, your first steps."
@@ -97,6 +107,8 @@ Still watching: 3 s = 159%, 28 s = 102%, 52 s = 84%
 ### [You Fell 12,742 km Through Earth](https://youtu.be/v467MacuT_I)
 
 0:54 | 1026 views | watched on average 28 s (53%)
+
+Stayed (about): 38%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 110%, 27 s = 47%, 51 s = 32%
 - **Leaves 1-3 s:** 10 points lost. Said there: "You jump into a hole through the whole earth. 38 minutes to the other side, but"
@@ -107,6 +119,8 @@ Still watching: 3 s = 110%, 27 s = 47%, 51 s = 32%
 
 0:53 | 1152 views | watched on average 29 s (56%)
 
+Stayed (about): 59%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 106%, 26 s = 52%, 50 s = 25%
 - **Leaves 1-3 s:** 14 points lost. Said there: "Gravity just doubled. You have 5 seconds. One, you weigh double. 70 kilos"
 - **Leaves 5-7 s:** 15 points lost. Said there: "seconds. One, you weigh double. 70 kilos"
@@ -116,23 +130,29 @@ Still watching: 3 s = 106%, 26 s = 52%, 50 s = 25%
 
 0:47 | 244 views | watched on average 20 s (44%)
 
+Stayed (about): 50%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 111%, 24 s = 31%, 45 s = 24%
-- **Leaves 5-8 s:** 24 points lost. Said there: (words come with one of the next runs)
-- **Leaves 8-10 s:** 12 points lost. Said there: (words come with one of the next runs)
-- **Leaves 11-13 s:** 14 points lost. Said there: (words come with one of the next runs)
+- **Leaves 5-8 s:** 24 points lost. Said there: "200,000 kilome, twice as close, twice as wide, and tide"
+- **Leaves 8-10 s:** 12 points lost. Said there: "twice as close, twice as wide, and tide"
+- **Leaves 11-13 s:** 14 points lost. Said there: "seven times stronger. 100,000."
 
 ### [What If You Sank 11 km Into the Ocean?](https://youtu.be/npZd1-kXJvk)
 
 0:48 | 504 views | watched on average 29 s (61%)
 
+Stayed (about): 42%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 109%, 24 s = 58%, 46 s = 33%
-- **Leaves 0-3 s:** 10 points lost. Said there: (words come with one of the next runs)
-- **Leaves 4-7 s:** 22 points lost. Said there: (words come with one of the next runs)
-- **Leaves 43-45 s:** 11 points lost. Said there: (words come with one of the next runs)
+- **Leaves 0-3 s:** 10 points lost. Said there: "You just dropped into the deepest ocean on Earth. 1,000 m. The last sunlight"
+- **Leaves 4-7 s:** 22 points lost. Said there: "on Earth. 1,000 m. The last sunlight is gone forever."
+- **Leaves 43-45 s:** 11 points lost. Said there: "bottom comment or B now dropped again."
 
 ### [How High Can You Jump on Every World?](https://youtu.be/0jpH6kbt6sM)
 
 0:42 | 1283 views | watched on average 30 s (73%)
+
+Stayed (about): 63%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 107%, 21 s = 75%, 40 s = 28%
 - **Leaves 0-3 s:** 7 points lost. Said there: (words come with one of the next runs)
@@ -143,6 +163,8 @@ Still watching: 3 s = 107%, 21 s = 75%, 40 s = 28%
 
 0:53 | 383 views | watched on average 25 s (49%)
 
+Stayed (about): 48%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 106%, 26 s = 39%, 50 s = 23%
 - **Leaves 1-3 s:** 8 points lost. Said there: (words come with one of the next runs)
 - **Leaves 4-7 s:** 18 points lost. Said there: (words come with one of the next runs)
@@ -151,6 +173,8 @@ Still watching: 3 s = 106%, 26 s = 39%, 50 s = 23%
 ### [What If Earth's Magnetic Shield Switched Off?](https://youtu.be/FGaS9ExHCn4)
 
 0:51 | 645 views | watched on average 27 s (55%)
+
+Stayed (about): 44%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 112%, 26 s = 49%, 48 s = 34%
 - **Leaves 4-6 s:** 12 points lost. Said there: (words come with one of the next runs)
@@ -161,6 +185,8 @@ Still watching: 3 s = 112%, 26 s = 49%, 48 s = 34%
 
 0:36 | 773 views | watched on average 20 s (57%)
 
+Stayed (about): 34%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 110%, 18 s = 49%, 34 s = 29%
 - **Leaves 0-2 s:** 15 points lost. Said there: (words come with one of the next runs)
 - **Leaves 4-6 s:** 17 points lost. Said there: (words come with one of the next runs)
@@ -169,6 +195,8 @@ Still watching: 3 s = 110%, 18 s = 49%, 34 s = 29%
 ### [1 Hour Near a Black Hole = Years on Earth?](https://youtu.be/Ncg8lrLf4-c)
 
 0:33 | 816 views | watched on average 20 s (61%)
+
+Stayed (about): 37%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 112%, 16 s = 49%, 31 s = 31%
 - **Leaves 0-2 s:** 12 points lost. Said there: (words come with one of the next runs)
@@ -179,6 +207,8 @@ Still watching: 3 s = 112%, 16 s = 49%, 31 s = 31%
 
 0:32 | 1231 views | watched on average 21 s (67%)
 
+Stayed (about): 50%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 119%, 16 s = 60%, 30 s = 33%
 - **Leaves 5-7 s:** 15 points lost. Said there: (words come with one of the next runs)
 - **Leaves 10-12 s:** 14 points lost. Said there: (words come with one of the next runs)
@@ -186,6 +216,8 @@ Still watching: 3 s = 119%, 16 s = 60%, 30 s = 33%
 ### [Why Do We Yawn?](https://youtu.be/2KjW5MeE_iQ)
 
 0:41 | 841 views | watched on average 18 s (46%)
+
+Stayed (about): 49%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 106%, 20 s = 37%, 39 s = 20%
 - **Leaves 5-7 s:** 25 points lost. Said there: (words come with one of the next runs)

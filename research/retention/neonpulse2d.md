@@ -1,15 +1,17 @@
 # Where viewers leave: neonpulse2d (@neonpulse2d)
 
-Updated 2026-12-29 12:48 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-29 13:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
 Best to worst (only videos with 100+ views):
 
-| Watched | Still there at 3 s | Views | Length | Video |
-|---|---|---|---|---|
-| 92% | 131% | 378 | 0:22 | Why 100 Crunches Won't Burn Belly Fat |
-| 63% | 109% | 1015 | 0:20 | How Heavy Is Your Head When You Text? |
+| Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
+|---|---|---|---|---|---|
+| 92% | 39% | 131% | 378 | 0:22 | Why 100 Crunches Won't Burn Belly Fat |
+| 63% | 56% | 109% | 1015 | 0:20 | How Heavy Is Your Head When You Text? |
+
+"Stayed (about)" = engaged views / all views. Near to Studio's "Stayed to watch", not the same number: compare our own videos with it. Low = the first picture and the first words did not stop the thumb. Low "Watched" = the middle is slow.
 
 ## Video by video (newest first)
 
@@ -29,6 +31,8 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 0:20 | 1015 views | watched on average 12 s (63%)
 
+Stayed (about): 56%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 109%, 10 s = 66%, 19 s = 26%
 - **Leaves 4-6 s:** 23 points lost. Said there: "adult head weighs about 10 to 12 lb. Tilt it 30° and a computer model says"
 - **Leaves 12-14 s:** 21 points lost. Said there: "40. 60° 60 lb. That's load, not proven damage. But the fix is easy. Lift the"
@@ -37,6 +41,8 @@ Still watching: 3 s = 109%, 10 s = 66%, 19 s = 26%
 
 0:22 | 378 views | watched on average 20 s (92%)
 
+Stayed (about): 39%, the others swiped on early or it was a replay
+
 Still watching: 3 s = 131%, 11 s = 88%, 21 s = 64%
 - **Leaves 0-2 s:** 30 points lost. Said there: "100 crunches won't burn belly fat. That works the muscle, not the fat"
 - **Leaves 7-9 s:** 23 points lost. Said there: "on top. 13 studies, over,00 people. Training one spot didn't shrink"
@@ -44,6 +50,8 @@ Still watching: 3 s = 131%, 11 s = 88%, 21 s = 64%
 ### [Do You Really Need 10,000 Steps a Day?](https://youtu.be/YsV7sHYwqqo)
 
 0:24 | 43 views | watched on average 8 s (36%)
+
+Stayed (about): 47%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
