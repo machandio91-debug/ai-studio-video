@@ -19,6 +19,7 @@ import { ClimbShort, ClimbShortProps, ClimbShortCover } from './videos/ClimbShor
 import { OrbitShort, OrbitShortProps, OrbitShortCover } from './videos/OrbitShort';
 import { LoudShort, LoudShortProps, LoudShortCover } from './videos/LoudShort';
 import { PbhShort, PbhShortProps, PbhShortCover } from './videos/PbhShort';
+import { SlipShort, SlipShortProps, SlipShortCover } from './videos/SlipShort';
 import { HeatShort, HeatShortProps, HeatShortCover } from './videos/HeatShort';
 import { MoonBornShort, MoonBornShortProps, MoonBornShortCover } from './videos/MoonBornShort';
 import { FlatEarth, FlatEarthProps, FlatThumbArt, FlatThumbArt2 } from './videos/FlatEarth';
@@ -104,6 +105,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PbhShort" component={PbhShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'pbh_short', timeline: [] } as PbhShortProps} calculateMetadata={fromTimeline} />
     <Still id="PbhShortCover" component={PbhShortCover} width={1080} height={1920} />
+    <Composition id="SlipShort" component={SlipShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'slip_short', timeline: [] } as SlipShortProps} calculateMetadata={fromTimeline} />
+    <Still id="SlipShortCover" component={SlipShortCover} width={1080} height={1920} />
     <Composition id="HeatShort" component={HeatShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'heat_short', timeline: [] } as HeatShortProps} calculateMetadata={fromTimeline} />
     <Still id="HeatShortCover" component={HeatShortCover} width={1080} height={1920} />
