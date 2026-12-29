@@ -11,3 +11,6 @@
 | 2026-12-28 | 1 | fb_mercury | Small planet, giant metal heart: Earth and Mercury cut open, to scale (122115284319566603) | Which planet is mostly metal inside? (3672038539626214) |
 | 2026-12-28 | 2 | fb_meerkat | Meerkat school menu: three lessons on a photo (122116921917558392) | Which animal teaches its babies to eat this? UV scorpion (1157084736932957) |
 | 2026-12-28 | 4 | fb_neon_fatbreath | Burn 10 kg of fat: 8.4 kg CO2, 1.6 kg water (122103535515595311) | Where does burned fat mostly go? A/B/C (2090146208367619) |
+| 2026-12-29 | 1 | fb_sunsets | One Sun, four sunsets: 2x2 picture grid (122115530745566603) | Which planet has a BLUE sunset? Mars scene (1488115423299838) |
+| 2026-12-29 | 2 | fb_woodpecker | A tongue that wraps around the skull: labelled drawing (122117197623558392) | Where does it hide its extra-long tongue? real close-up (1750676276650190) |
+| 2026-12-29 | 4 | fb_neon_secondheart | 3 hours of sitting: two blood-flow tubes, 72 and 27 ml/min (122104474257595311) | Your "second heart" is not in your chest (1181954058095135) |
