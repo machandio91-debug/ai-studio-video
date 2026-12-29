@@ -37,7 +37,7 @@ on:
         type: boolean
         default: true
       care_file:
-        description: 'Channel care (studio_agent/channel_care.py): "list" = show every upload, or a JSON file (private / About text / covers)'
+        description: 'Channel care (studio_agent/channel_care.py): "list" = show every upload, or a JSON file (private / About text / covers / descriptions)'
         required: false
         default: ''
 jobs:
