@@ -144,6 +144,9 @@ The hook gets the most time of any part of the video. No hook, no video.
 - Retention graph, "The Sound That Can Burst Your Eardrums" (owner screenshot, 43 h, 29 Dec): 33.9% stayed, average view 0:30 of 0:34 (88.5%), ~53% at the last second. So the story holds; the swipe at the start is the loss.
   Steepest fall is ~4 to ~8 s (~138% → 100%): "So how loud is too loud? Sixty decibels. Two people talking." After a burst eardrum we went back to something ordinary. (Values over 100% are replays, and part of the early fall is replays ending; small sample.)
 - **Rule from it: no reset after the hook.** Seconds 4 to 9 must be stronger or stranger than the hook, never the calm lowest step (no "60 dB, two people talking", no definition, no "so how much is too much?"). A ladder starts at a step that already hurts.
+  Same pattern in `research/retention/explainerwithmr.md` (29 Dec): all 13 Shorts with 100+ views drop between second 4 and 6 ("Rewind", "Day one", "Minute 1", "1G"). So before every script:
+  read that report; put a SECOND surprise on screen and in the voice at 4 to 8 s; skip the step viewers already know; no "Rewind" / "Day 1" restart. Best watched: "Born on the Moon" (106%, one person's whole life, outcome at the end).
+  Two different numbers: "stayed to watch" (Studio) = the first frame and first second; this curve = people who already stayed. Work on both.
 - From now on: frame 0 shows the biggest number AND what it does to YOUR body; first word by 0.1 s; first spoken line 6–8 words (not 10–12).
 - Long "What If Earth Suddenly Turned Flat? The First 2 Hours": avg view 2:59 (1:43 above usual) but CTR 1.4% after 13 h. Content works, packaging did not.
   Fixed 28 Dec: title "What If Earth Turned Flat Overnight?" + new cover (small round globe → arrow → big cracking flat disc, "FLAT NOW / 2 HOURS LEFT").
