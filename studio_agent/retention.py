@@ -44,6 +44,11 @@ def report(yt, **q):
     return [dict(zip(names, r)) for r in d.get('rows') or []]
 
 
+def stayed(a, dur):
+    """Shorts only: engaged views / all views. Our stand-in for Studio's "Stayed to watch", which YouTube does not give to tools."""
+    return a['engagedViews'] / a['views'] if a and dur <= 180 and a.get('views') else None
+
+
 def seconds(iso):
     m = re.match(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', iso or '')
     h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0)
@@ -126,6 +131,9 @@ def video_block(v, dur, views, avg, curve, lines):
     head = [f"### [{v['title'].replace('|', '/')}](https://youtu.be/{v['id']})", '',
             f"{v['dur']} | {views} views | watched on average {avg['averageViewDuration']:.0f} s "
             f"({avg['averageViewPercentage']:.0f}%)" if avg else f"{v['dur']} | {views} views", '']
+    st = stayed(avg, dur)
+    if st is not None:
+        head += [f'Stayed (about): {st * 100:.0f}%, the others swiped on early or it was a replay', '']
     if not curve:
         return head + ['No curve yet: YouTube is 2 to 3 days behind, or there are too few views.', '']
     if views < MIN_VIEWS:
@@ -151,7 +159,7 @@ def check(yt, name, now):
     rows = [r for i, r in enumerate(rows) if i < NEWEST or r['views'] >= MIN_VIEWS]
     if not rows:
         return None
-    avg = {r['video']: r for r in report(yt, dimensions='video', metrics='views,averageViewDuration,averageViewPercentage',
+    avg = {r['video']: r for r in report(yt, dimensions='video', metrics='views,engagedViews,averageViewDuration,averageViewPercentage',
                                          filters='video==' + ','.join(r['id'] for r in rows))}
     out, table = [], []
     for r in rows:
@@ -161,7 +169,7 @@ def check(yt, name, now):
         curve = curve if len(curve) >= 20 else []
         a = avg.get(r['id'])
         out += video_block(r, dur, r['views'], a, curve, words(yt, r['id'], budget) if curve else [])
-        table.append((a['averageViewPercentage'] if a else -1, r, at(curve, 3) if curve else None))
+        table.append((a['averageViewPercentage'] if a else -1, r, at(curve, 3) if curve else None, stayed(a, dur)))
     good = sorted((t for t in table if t[1]['views'] >= MIN_VIEWS and t[0] >= 0), key=lambda t: -t[0])
     top = [f"# Where viewers leave: {name} ({ch['snippet'].get('customUrl', '')})", '',
            f'Updated {now:%Y-%m-%d %H:%M} UTC by `studio_agent/retention.py` (free, YouTube Analytics API). '
@@ -169,8 +177,10 @@ def check(yt, name, now):
            '**Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). '
            'How to read it: skill `viral-research` part C.', '']
     if good:
-        top += [f'Best to worst (only videos with {MIN_VIEWS}+ views):', '', '| Watched | Still there at 3 s | Views | Length | Video |', '|---|---|---|---|---|']
-        top += [f"| {p:.0f}% | {f'{h * 100:.0f}%' if h is not None else '-'} | {r['views']} | {r['dur']} | {r['title'].replace('|', '/')} |" for p, r, h in good] + ['']
+        top += [f'Best to worst (only videos with {MIN_VIEWS}+ views):', '', '| Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |', '|---|---|---|---|---|---|']
+        top += [f"| {p:.0f}% | {f'{s * 100:.0f}%' if s is not None else '-'} | {f'{h * 100:.0f}%' if h is not None else '-'} | {r['views']} | {r['dur']} | {r['title'].replace('|', '/')} |" for p, r, h, s in good] + ['',
+                '"Stayed (about)" = engaged views / all views. Near to Studio\'s "Stayed to watch", not the same number: compare our own videos with it. '
+                'Low = the first picture and the first words did not stop the thumb. Low "Watched" = the middle is slow.', '']
     return '\n'.join(top + ['## Video by video (newest first)', ''] + out).rstrip() + '\n'
 
 

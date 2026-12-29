@@ -73,7 +73,7 @@ jobs:
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
           YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
           CHANNEL: ${{ inputs.channel }}
-        run: python studio_agent/_probe.py
+        run: python studio_agent/retention.py ${CHANNEL:+--channel "$CHANNEL"}
       - name: Keep profile pictures + banners (download from the run page)
         uses: actions/upload-artifact@v4
         with:
