@@ -19,6 +19,8 @@ from youtube import API, YouTube, YouTubeError, _req  # noqa: E402
 ANALYTICS = os.environ.get('YT_ANALYTICS_BASE', 'https://youtubeanalytics.googleapis.com/v2/reports')
 OUT = os.path.join(os.path.dirname(HERE), 'research', 'retention')
 MIN_VIEWS = 100      # under this the curve jumps by chance
+NEWEST = 10          # always in the report; older videos only with MIN_VIEWS or more
+NEW_WORDS = 2        # captions read per channel per run: one costs 250 of the 10,000 daily YouTube units that uploads need too
 
 
 class NoAccess(YouTubeError):
@@ -59,7 +61,7 @@ def drops(curve, dur, n=3):
     usual = max(0.0, curve[0][1] - curve[-1][1]) * win / max(dur, 1)
     found = []
     for t, r in curve:
-        if t + win <= curve[-1][0] + 0.01:
+        if t + win <= dur * 0.95:      # everybody leaves at the very end, that is no lesson
             found.append((r - at(curve, t + win), t, t + win))
     out = []
     for loss, a, b in sorted(found, reverse=True):
@@ -86,33 +88,38 @@ def parse_srt(text):
     return out
 
 
-def words(yt, vid):
+def words(yt, vid, budget):
     """The caption lines of our own video, saved once so the daily job does not ask again."""
     path = os.path.join(OUT, 'captions', f'{vid}.json')
     if os.path.exists(path):
         return json.load(open(path, encoding='utf-8'))
+    if budget[0] <= 0:
+        return None
+    budget[0] -= 1
     try:
         tracks = _get(yt, f'captions?part=snippet&videoId={vid}').get('items', [])
     except YouTubeError as e:
         print(f'  no captions {vid}: {e}'); return []
     tracks = [t for t in tracks if t['snippet'].get('language', '').startswith('en')]
     tracks.sort(key=lambda t: t['snippet'].get('trackKind') == 'asr')      # a hand-made track first
-    if not tracks:
-        return []
-    code, _, raw = _req('GET', f"{API}/captions/{tracks[0]['id']}?tfmt=srt", headers=yt._auth())
-    if code != 200:
-        print(f'  captions {vid} not readable (HTTP {code})'); return []
-    lines = parse_srt(raw.decode('utf-8', 'replace').replace('\r', ''))
-    if lines:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        json.dump(lines, open(path, 'w', encoding='utf-8'), ensure_ascii=False)
+    lines = []
+    if tracks:
+        code, _, raw = _req('GET', f"{API}/captions/{tracks[0]['id']}?tfmt=srt", headers=yt._auth())
+        if code != 200:
+            print(f'  captions {vid} not readable (HTTP {code})'); return []
+        lines = parse_srt(raw.decode('utf-8', 'replace').replace('\r', ''))
+    os.makedirs(os.path.dirname(path), exist_ok=True)       # also saved when there are no words (ScaleScope has no voice)
+    json.dump(lines, open(path, 'w', encoding='utf-8'), ensure_ascii=False)
     return lines
 
 
 def said(lines, a, b):
-    t = ' '.join(w for s, e, w in lines if e > a and s < b)
-    t = re.sub(r'[|<>\[\]`]', ' ', t)
-    return f'"{t[:140]}"' if t.strip() else 'no words found: look at our mp4 there'
+    if lines is None:
+        return '(words come with one of the next runs)'
+    ends = [n[0] for n in lines[1:]] + [1e9]         # YouTube's own captions overlap: a line is said until the next one starts
+    t = ' '.join(w for (s, e, w), n in zip(lines, ends) if min(e, n) > a and s < b)
+    t = ' '.join(re.sub(r'\[\s*music\s*\]|[|<>\[\]`]', ' ', t).split())
+    return f'"{t[:140]}"' if t else 'no words found: look at our mp4 there'
 
 
 def video_block(v, dur, views, avg, curve, lines):
@@ -120,7 +127,7 @@ def video_block(v, dur, views, avg, curve, lines):
             f"{v['dur']} | {views} views | watched on average {avg['averageViewDuration']:.0f} s "
             f"({avg['averageViewPercentage']:.0f}%)" if avg else f"{v['dur']} | {views} views", '']
     if not curve:
-        return head + ['No curve from YouTube yet (too few views).', '']
+        return head + ['No curve yet: YouTube is 2 to 3 days behind, or there are too few views.', '']
     if views < MIN_VIEWS:
         head += [f'Under {MIN_VIEWS} views: the line can jump by chance. Do not change the format because of it.', '']
     marks = [3, dur / 2, dur * 0.95]
@@ -137,9 +144,11 @@ def video_block(v, dur, views, avg, curve, lines):
 
 
 def check(yt, name, now):
-    ch, vids = fetch(yt)
+    ch, vids = fetch(yt, 50)
+    budget = [NEW_WORDS]
     durs = {v['id']: seconds(v.get('contentDetails', {}).get('duration')) for v in vids}
     rows = [r for r in build_rows(vids, now)[0] if r['privacy'] == 'public']
+    rows = [r for i, r in enumerate(rows) if i < NEWEST or r['views'] >= MIN_VIEWS]
     if not rows:
         return None
     avg = {r['video']: r for r in report(yt, dimensions='video', metrics='views,averageViewDuration,averageViewPercentage',
@@ -151,7 +160,7 @@ def check(yt, name, now):
         curve = sorted((p['elapsedVideoTimeRatio'] * dur, p['audienceWatchRatio']) for p in pts)
         curve = curve if len(curve) >= 20 else []
         a = avg.get(r['id'])
-        out += video_block(r, dur, r['views'], a, curve, words(yt, r['id']) if curve else [])
+        out += video_block(r, dur, r['views'], a, curve, words(yt, r['id'], budget) if curve else [])
         table.append((a['averageViewPercentage'] if a else -1, r, at(curve, 3) if curve else None))
     good = sorted((t for t in table if t[1]['views'] >= MIN_VIEWS and t[0] >= 0), key=lambda t: -t[0])
     top = [f"# Where viewers leave: {name} ({ch['snippet'].get('customUrl', '')})", '',

@@ -21,15 +21,16 @@ class Fake:
     def _auth(self, extra=None): return {}
 vid = lambda i, n: {'id': i, 'snippet': {'title': 'T ' + i, 'publishedAt': '2026-12-20T00:00:00Z'}, 'statistics': {'viewCount': str(n)},
                     'status': {'privacyStatus': 'public'}, 'contentDetails': {'duration': 'PT30S'}}
-r.fetch = lambda yt: ({'snippet': {'customUrl': '@x'}}, [vid('big', 500), vid('tiny', 4)])
-r.words = lambda yt, v: L
+r.fetch = lambda yt, n=15: ({'snippet': {'customUrl': '@x'}}, [vid('big', 500), vid('tiny', 4)])
+r.words = lambda yt, v, budget: L
 def fake(yt, **q):
     if q['dimensions'] == 'video':
         return [{'video': 'big', 'views': 500, 'averageViewDuration': 20, 'averageViewPercentage': 66.6}]
     return [{'elapsedVideoTimeRatio': t / 30, 'audienceWatchRatio': v} for t, v in cliff] if 'big' in q['filters'] else []
 r.report = fake
 md = r.check(Fake(), 'x', datetime(2026, 12, 29, tzinfo=timezone.utc))
-assert '| 67% |' in md and 'The boring part' in md and 'too few views' in md, md
+assert '| 67% |' in md and 'The boring part' in md and 'No curve yet' in md, md
+assert r.said(None, 1, 2).startswith('(words come') and r.said([[0, 3, 'a [music]'], [1, 4, 'b']], 1.5, 3) == '"b"'
 import importlib; importlib.reload(r)
 for body, want in ((b'{"error":{"message":"Request had insufficient authentication scopes."}}', 'new token'),
                    (b'YouTube Analytics API has not been used in project 1 before or it is disabled', 'switched on')):
