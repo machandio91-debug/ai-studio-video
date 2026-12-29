@@ -39,6 +39,7 @@
 > 📉 **RETENTION (29 Dec 2026, main PR 72, `research/retention/scalescope.md`, har shaam update):** har naye video se pehle parho (skill viral-research part C). Biggest Star 62% avg, 4–8 s mein bari giravat; Fastest Animal 52%, 4–11 s mein giravat. Sirf 2 videos 100+ views wali hain = ishara, saboot nahi. Nayi video mein (30 Dec ke run se) aazmao, natija log karo:
 > 1. **Doosra surprise 4–8 s par** (scale ki bari chhalang; sab se chhoti/jaani cheez se shuru na karo). 2. Jo step viewer ko pehle se pata hai wo chhota. 3. Sab se bari cheez aakhir mein, lekin shuru mein hi ishara do ke wo aa rahi hai.
 > 4. **Second 0 sab se pehle (PR 73):** "Stayed (about)" Biggest Star 38%, Fastest Animal 27% = 3 channels mein sab se kam (Studio wale number jaisa, bilkul wahi nahi; sirf apni Shorts ka aapas mein muqabla). Frame 0 par hi SAB SE BARA size farq screen par aur harkat mein; khaali background ya akela title nahi; pehle lafz chhote, fit ho to viewer tasveer mein ("YOU next to ..."). "3 s par baaqi" wala number foran swipe karne walon ko nahi dikhata.
+> 5. **Ending chhoti** (@explainerwithmr ki ek video ka sabaq, saboot nahi): sab se bari cheez sab se aakhir mein, us ke baad sirf ~2–3 s jin mein sawal + Subscribe button saath, alag end card nahi, tasveer chalti rahe. docs/CTA.md wahi.
 > #48 (ban chuki, waisi hi): sound barrier 4.9 s, Earth chhorna 7.9 s.
 
 ## 1. Niche
