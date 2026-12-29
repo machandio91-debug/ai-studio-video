@@ -88,6 +88,8 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 5. **Trust:** sources in every description, hedge, mysteries marked as mysteries.
 6. **Never:** their clips / characters / logo / music / script, "Kurzgesagt" or another channel's name in titles or tags, look-alike template videos,
    more than 2 uploads a day, a title or thumbnail the video does not deliver, bought views / sub4sub.
+- **Checked before every upload:** `info.json` needs `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`;
+  `preflight.py` says NOT READY without it (`studio_agent/strategy.py`). List only what is true. Applies to YouTube and Facebook.
 - **Log it:** the research line of every video gets `Strategy: <score>/5 (<which 3+>)`, and `series: <name>` when it is an episode.
 - Millions of views are the aim, not a promise: this raises the odds; the stats decide what to repeat.
 
