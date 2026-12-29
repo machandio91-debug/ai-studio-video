@@ -48,6 +48,8 @@ Take the structure only. Never its lines, clips, characters, logo or look.
 Method adapted from [ravsau/youtuber-skills](https://github.com/ravsau/youtuber-skills) (MIT, (c) 2026 CloudYeti).
 1. **Get the curve.** First `research/retention/<channel>.md` (made every evening by itself, with the drops and the words said there). Not there, or the video is missing: owner's screenshot: YouTube Studio app → the video → Analytics → Engagement (Shorts: also "Viewed vs swiped away").
    For a channel connected in vidIQ try the `vidiq:vidiq-retention-analysis` skill first (check the credits). Never guess a curve.
+   The report's "Stayed (about)" = engaged views / all views, near to Studio's "Stayed to watch" (YouTube does not give that one to tools).
+   Low stayed = first frame and first words are weak; low watched = the middle is slow. Compare only our own Shorts with each other.
 2. **Too small?** Under about 100 views the graph jumps by chance: say so and do not change the format because of it.
 3. **Name the shape:** cliff (most leave at the start), slow slide, a bump (people rewatch) or flat.
 4. **Find the drops** steeper than the parts around them. Open our own mp4 / script at that second and write what is on screen and said there.
