@@ -148,6 +148,7 @@ The hook gets the most time of any part of the video. No hook, no video.
   read that report; put a SECOND surprise on screen and in the voice at 4 to 8 s; skip the step viewers already know; no "Rewind" / "Day 1" restart. Best watched: "Born on the Moon" (106%, one person's whole life, outcome at the end).
   Two different numbers: "stayed to watch" (Studio) = the first frame and first second; this curve = people who already stayed. Work on both.
   The report now also has "Stayed (about)" (engaged / all views; compare only our own Shorts): most = How High Can You Jump 63%, Born on the Moon 60%, Gravity Doubled 59% (a person's own body); least = Your Brain Paralyzes You 34%, 1 Hour Near a Black Hole 37%, You Fell 12,742 km 38%. Our reading, not proof: frame 0 = a body in trouble, already moving, short first words.
+- **Endings** (one graph, "How High Can You Jump", 29 Dec; our reading, not proof): ~25 points lost at 36-38 s, after the best fact was over at 32 s and an 8 s closing part ran. So: biggest fact LAST; closing question + Subscribe line together max 2-3 s; the picture keeps moving under them.
 - From now on: frame 0 shows the biggest number AND what it does to YOUR body; first word by 0.1 s; first spoken line 6–8 words (not 10–12).
 - Long "What If Earth Suddenly Turned Flat? The First 2 Hours": avg view 2:59 (1:43 above usual) but CTR 1.4% after 13 h. Content works, packaging did not.
   Fixed 28 Dec: title "What If Earth Turned Flat Overnight?" + new cover (small round globe → arrow → big cracking flat disc, "FLAT NOW / 2 HOURS LEFT").
