@@ -2,9 +2,25 @@
  "channel": "explainerwithmr",
  "title": "What If You Slipped Off the Space Station?",
  "description": "Slip off the Space Station and you would not drop straight down. You would keep flying sideways at about 28,000 km/h, falling around the Earth and missing it, until the thin air up there slowly pulled you lower.\n\nIt has almost happened, without a person inside. On 3 February 2006 the station crew pushed an old, empty Russian spacesuit called SuitSat-1 out of the station. It circled the Earth until 7 September 2006, 216 days later, and burned up in the atmosphere. A real fall could be shorter or longer: it depends on height, drag and how active the Sun is. A NASA spacewalk suit carries roughly 8 hours of life support, about five laps of the Earth. Real spacewalkers are tied to the station, and NASA suits carry a small emergency jetpack.\n\nWould you go on a spacewalk?\n\nSources:\n- NASA: International Space Station facts and figures (speed, 90-minute orbit, 16 sunrises a day)\n- NASA: What is microgravity? (gravity at station height is about 90 percent)\n- NASA APOD: SuitSat-1, a spacesuit floats free\n- ARRL bulletin 2006: SuitSat-1 re-enters the atmosphere\n- NASA: Extravehicular Mobility Unit (suit life support)\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#space #astronaut #physics",
- "tags": ["what if you fell off the space station", "international space station", "falling in space", "spacewalk", "SuitSat-1", "orbit explained", "why astronauts float", "microgravity", "space facts", "physics explained"],
+ "tags": [
+  "what if you fell off the space station",
+  "international space station",
+  "falling in space",
+  "spacewalk",
+  "SuitSat-1",
+  "orbit explained",
+  "why astronauts float",
+  "microgravity",
+  "space facts",
+  "physics explained"
+ ],
  "ai_disclosure": true,
  "publish_at": "2026-12-30T10:00:00Z",
  "cta": "Subscribe, and hold on tight.",
- "variety": {"structure": "one question", "ending": "fact", "look": "embroidered mission patch: felt shapes with stitched edges on navy canvas, round patch opening between scenes"}
+ "variety": {
+  "structure": "one question",
+  "ending": "fact",
+  "look": "embroidered mission patch: felt shapes with stitched edges on navy canvas, round patch opening between scenes"
+ },
+ "video_id": "Hme1pw3tye4"
 }
