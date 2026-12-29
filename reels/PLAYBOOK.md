@@ -100,6 +100,11 @@ Small numbers, and the November Reels had a month longer to collect views, so th
 - **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
 - Log `look: real footage`.
 
+## Seconds 4 to 8 (from our YouTube retention curves, 29 Dec 2026)
+16 of our 17 YouTube Shorts with 100+ views have a big drop that starts between second 4 and 6, right after the hook, when the story restarts with a slow or
+well-known first step (`research/retention/*.md`). Facebook gives us no curve, so for Reels this is a careful guess: put a second surprise on screen at 4-8 s,
+and shorten the step people already know.
+
 ## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
 - `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
 - `"gate": {"click","cover","opening","promise","only us"}`, each `"PASS: <what you saw>"` or `"FAIL: <exact change>"`, after watching the finished mp4. All PASS = SHIP, else repair or drop the Reel.
