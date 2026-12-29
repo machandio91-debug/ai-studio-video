@@ -15,6 +15,10 @@ on:
         description: 'Only write the Reviewer View facts (research/review/), no stats, no title fixes'
         type: boolean
         default: false
+      retention:
+        description: 'Only write the retention report (research/retention/), no stats, no title fixes'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,6 +37,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Read stats
+        if: ${{ !inputs.retention }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -46,7 +51,7 @@ jobs:
           SCRIPT: ${{ inputs.review && 'reviewer_facts.py' || 'channel_stats.py' }}
         run: python "studio_agent/$SCRIPT" ${CHANNEL:+--channel "$CHANNEL"}
       - name: Title check (auto-fix emoji / #hashtags, list the rest in research/stats/title_audit.md)
-        if: always() && !inputs.review
+        if: always() && !inputs.review && !inputs.retention
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -58,6 +63,17 @@ jobs:
         run: |
           python studio_agent/title_audit.py
           python studio_agent/retitle.py research/stats/title_fixes_auto.json
+      - name: Where viewers leave (research/retention, needs the yt-analytics.readonly token)
+        if: always() && !inputs.review
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
+          YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
+          YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
+          CHANNEL: ${{ inputs.channel }}
+        run: python studio_agent/retention.py ${CHANNEL:+--channel "$CHANNEL"}
       - name: Keep profile pictures + banners (download from the run page)
         uses: actions/upload-artifact@v4
         with:
@@ -69,8 +85,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p research/review
-          git add research/stats research/review
+          mkdir -p research/review research/retention
+          git add research/stats research/review research/retention
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "${{ inputs.review && 'Reviewer facts' || 'Channel stats' }} $(date -u +%F)"
+          git commit -m "${{ inputs.review && 'Reviewer facts' || inputs.retention && 'Retention report' || 'Channel stats' }} $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
