@@ -93,3 +93,4 @@ nickname in the first line; a body part everyone knows + a number, or an order t
 
 **Retention report (from 29 Dec 2026, every evening): read `research/retention/neonpulse2d.md` before each script.** First hint (2 videos): Crunches kept 92% on average, Head 63%; both lose most
 where a plain number or caution is read out ("13 studies", "10 to 12 pounds"). So: a second surprise on screen at 4-8 s; say study size and safety short, over a moving picture. Under 100 views do not judge.
+Endings (hint from one @explainerwithmr Short, 29 Dec 2026): the best point comes last; closing question + Subscribe line together 2-3 s, picture still moving; any caution is said before the last big point.
