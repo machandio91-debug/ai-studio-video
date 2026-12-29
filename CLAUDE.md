@@ -109,7 +109,7 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 | Every upload | **Upload Ready Video** / Studio Agent | `content_rules.check` blocks a title or upload that breaks the rules |
 - **Start of every YouTube chat:** read `research/stats/title_audit.md`; if it lists titles, write new ones (for the viewer), add them to
   `research/title_fixes.json` and run the "YouTube - stop or re-time" workflow with `fixes_file` (dry run first).
-- **YouTube tokens** need the scopes `youtube.upload youtube.readonly youtube.force-ssl` (force-ssl = edit titles). New tokens on
+- **YouTube tokens** need the scopes `youtube.upload youtube.readonly youtube.force-ssl yt-analytics.readonly` (force-ssl = edit titles, yt-analytics = retention report). New tokens on
   19 Dec 2026 for all 3 channels. If a job says `invalid_grant`, the user makes a new token (`studio_agent/README.md` step 4B).
 
 ## Map of the repo
@@ -128,6 +128,7 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 | `pipelines/` | Hand-made animated videos (canvas + Playwright renderers) from earlier chats, reusable as references |
 | `pipelines/venus_video/` | "Journey Down" format (fall through a world layer by layer, descent HUD, two-theories ending). Recipe in its README |
 | `studio_agent/channel_stats.py` + `.github/workflows/channel-stats.yml` | Free daily stats for every channel (YouTube Data API, existing tokens): views/hour and "vs usual" per video → `research/stats/<channel>.md` |
+| `studio_agent/retention.py` → `research/retention/<channel>.md` | Every evening (Channel Stats job): where viewers leave, second by second, with the words said there. **Read it before a new script** (skill `viral-research` part C). Needs a token with `yt-analytics.readonly` |
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
 | `.claude/skills/film-styles/` | **99 film looks made in code** (Lemo-Opuscar library, added 25 Dec 2026 on the owner's ask). `scripts/setup.sh` downloads it to `~/lemo-opuscar`; use a style's look, never commit their guides here (CC BY-NC, public repo). For FB Reels and new projects; the YouTube channels keep their locked house styles unless the owner asks |
