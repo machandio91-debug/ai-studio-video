@@ -1,0 +1,35 @@
+[
+ {
+  "channel": "scalescope",
+  "why": "Reviewer View 29 Dec 2026: no 'daily' promise any more, max 3 hashtags, About starts with what the channel shows now",
+  "descriptions": {
+   "replace": [
+    [
+     "Subscribe for daily comparisons!",
+     "Subscribe for more size comparisons!"
+    ],
+    [
+     "Subscribe for a new comparison every day!",
+     "Subscribe for more size comparisons!"
+    ]
+   ],
+   "hashtags": 3
+  },
+  "about": "Which animal would win on size? How small is Earth next to the biggest star? Who is really the fastest?\n\nScaleScope puts big things side by side so you can see the difference: animals, planets, oceans and buildings, measured against things you already know.\n\nWho makes it: one independent creator. Every video starts with a question, the numbers are looked up, and the sources are in the description. The drawings are made for each video.\n\nNow and then a video is about money. Those are just maths for perspective, never financial advice.\n\nFound a number that looks wrong? Tell me in the comments and I will check it."
+ },
+ {
+  "channel": "explainerwithmr",
+  "why": "Reviewer View 29 Dec 2026: the older videos use a computer voice, so the About says both; max 3 hashtags",
+  "descriptions": {
+   "hashtags": 3
+  },
+  "about": "One science question at a time. What happens if you fall through the Earth? How many G can your body take? Why do we yawn?\n\nWho makes it: I am MR, one independent creator. I pick the question, check the science and build the animation for each video. In the newer videos the voice is my own, cloned with AI. The older ones use a computer voice. The sources are in the video descriptions.\n\nWhat is known and what is still a guess are kept apart, and if I get something wrong, tell me in the comments and I will correct it.\n\nShort videos through the week, and a longer journey now and then. Subscribe and stay curious."
+ },
+ {
+  "channel": "neonpulse2d",
+  "why": "check only: max 3 hashtags",
+  "descriptions": {
+   "hashtags": 3
+  }
+ }
+]
