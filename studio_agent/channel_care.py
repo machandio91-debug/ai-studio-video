@@ -5,10 +5,13 @@ Nothing is ever deleted. Every change is written in a JSON file in the repo firs
   python studio_agent/channel_care.py research/risk/care_X.json [--dry-run]
 
 File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>",
-        "covers": {"<video id>": "<jpg in the repo>"}}]
+        "covers": {"<video id>": "<jpg in the repo>"},
+        "descriptions": {"replace": [["<old words>", "<new words>"], ...], "hashtags": 3}}]
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
+"descriptions" goes over every public or scheduled video: swaps the words, keeps at most N hashtags and drops #shorts.
+Title, tags, category, privacy and schedule stay.
 """
-import json, os, sys, time
+import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_rules
 from channel_stats import _get, channels_to_check, dur_text, privacy_text
@@ -101,6 +104,54 @@ def set_covers(yt, covers, own_id, dry):
     return bad
 
 
+def fixed_description(text, rule):
+    for old, new in rule.get('replace', []):
+        text = text.replace(old, new)
+    n = rule.get('hashtags')
+    if n:
+        lines = text.split('\n')
+        for i, line in enumerate(lines):
+            words = line.split()
+            if words and all(re.fullmatch(r'#\w+', w) for w in words):     # only a line that is nothing but hashtags
+                lines[i] = ' '.join([w for w in words if w.lower() not in ('#shorts', '#short')][:n])
+        text = '\n'.join(lines).rstrip()
+    return text
+
+
+def fix_descriptions(yt, rule, own_id, dry):
+    jobs, bad = [], 0
+    for v in uploads(yt):
+        sn, st = v['snippet'], v['status']
+        if sn['channelId'] != own_id or (st['privacyStatus'] != 'public' and not st.get('publishAt')):
+            continue
+        old, new = sn.get('description', ''), fixed_description(sn.get('description', ''), rule)
+        if new.strip() == old.strip():
+            continue
+        a, b = old.split('\n'), new.split('\n')
+        print(f"{'would change' if dry else 'change'} description: {v['id']} ({privacy_text(st)}) {sn['title']}")
+        for x in [f'   - {x}' for x in a if x not in b] + [f'   + {x}' for x in b if x not in a]:
+            print(x)
+        if len(new.strip()) < 0.7 * len(old.strip()):
+            print('   SKIP: too much would go'); bad += 1; continue
+        jobs.append((v, new))
+    for v, new in [] if dry or bad else jobs:
+        sn = v['snippet']
+        keep = {k: sn[k] for k in ('title', 'tags', 'categoryId', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}
+        put(yt, 'videos:snippet', {'id': v['id'], 'snippet': dict(keep, description=new)})
+        ok = False
+        for wait in WAITS:
+            time.sleep(wait)
+            now = _get(yt, f"videos?part=snippet,status&id={v['id']}")['items'][0]
+            ok = now['snippet']['description'].strip() == new.strip()
+            if ok:
+                break
+        other = [k for k in keep if now['snippet'].get(k) != keep[k]] + \
+                [k for k in ('privacyStatus', 'publishAt') if now['status'].get(k) != v['status'].get(k)]
+        print(f"   {'SAVED' if ok else 'FAILED'} {v['id']} | anything else changed: {other or 'no'}"); bad += (not ok) or bool(other)
+    print(f'descriptions: {len(jobs)} to change')
+    return bad
+
+
 def set_about(yt, text, dry):
     if len(text) > 1000:
         print('SKIP about: longer than 1000 characters'); return 1
@@ -145,6 +196,8 @@ def main(argv):
         bad += make_private(yt, job.get('private', []), ch['expected_channel_id'], dry)
         if job.get('covers'):
             bad += set_covers(yt, job['covers'], ch['expected_channel_id'], dry)
+        if job.get('descriptions'):
+            bad += fix_descriptions(yt, job['descriptions'], ch['expected_channel_id'], dry)
         if job.get('about'):
             bad += set_about(yt, job['about'], dry)
     return 1 if bad else 0
