@@ -144,3 +144,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-23: added @NeonPulse2D (health & fitness Shorts, owner's proposal), own voice af_bella, 11 PM PKT daily.
 - 2026-12-28: Owner, after the risk check (`research/risk/2026-12-28.md`): every YouTube upload passes `studio_agent/variety.py` (story, ending, look, length, cover); ScaleScope drops the news-bar template and goes from daily to 3-4 a week; 7 look-alike ScaleScope videos made private; About texts say who makes the videos.
 - 2026-12-29: Owner: every new video follows the million-view strategy (`research/BIG_CHANNEL_STRATEGY_2026-12-29.md`): 3-of-5 topic test at step 5, series from our own winners, mixed title shapes. Log `Strategy: x/5`.
+- 2026-12-29: Owner asked for the useful parts of two GitHub YouTube skills: SHIP / FIX / KILL `"gate"` in `info.json` before every upload, retention check and monthly Reviewer View (`viral-research` parts C and D).

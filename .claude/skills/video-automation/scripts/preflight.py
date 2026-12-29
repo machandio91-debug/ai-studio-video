@@ -53,6 +53,12 @@ def check(folder):
     if str(info.get('facebook_page')) != '4':   # Page 4 = the YouTube Short as it is (owner, 27 Dec 2026)
         problems += cta.problems(info.get('cta'), earlier_cta(folder, info))
 
+    import strategy
+    problems += strategy.problems(info.get('strategy'))
+
+    import ship_gate
+    problems += ship_gate.problems(info, dur)
+
     when = info.get('publish_at')
     if when:
         try:

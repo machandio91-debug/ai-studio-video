@@ -144,6 +144,8 @@ def idea_topics(ch, used, backend, model):
               f"Audience: {ch['audience']}.\n"
               "Each topic must be one clear question or surprising angle, evergreen, based on well-known checkable facts, "
               "not a copy of any famous video, not clickbait, not medical or legal advice.\n"
+              "Each topic must pass at least 3 of these: the viewer (YOU) is in the story; something extreme (biggest, deadliest, "
+              "fastest, a world without X); one picture explains it; real science or data with sources; proven wide interest.\n"
               f"Do NOT repeat or closely resemble these already-used topics:\n{recent}\n"
               'Return JSON: {"ideas": [{"topic": "...", "why_it_works": "..."}]}')
     raw = sw.llm(prompt, model, backend)

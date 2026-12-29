@@ -11,6 +11,10 @@ on:
         description: 'Only this channel (empty = all)'
         type: string
         default: ''
+      review:
+        description: 'Only write the Reviewer View facts (research/review/), no stats, no title fixes'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,9 +43,10 @@ jobs:
           YT_REFRESH_TOKEN_CYBERSAFE: ${{ secrets.YT_REFRESH_TOKEN_CYBERSAFE }}
           CHANNEL: ${{ inputs.channel }}
           BRANDING_DIR: branding
-        run: python studio_agent/channel_stats.py ${CHANNEL:+--channel "$CHANNEL"}
+          SCRIPT: ${{ inputs.review && 'reviewer_facts.py' || 'channel_stats.py' }}
+        run: python "studio_agent/$SCRIPT" ${CHANNEL:+--channel "$CHANNEL"}
       - name: Title check (auto-fix emoji / #hashtags, list the rest in research/stats/title_audit.md)
-        if: always()
+        if: always() && !inputs.review
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -64,7 +69,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/stats
+          mkdir -p research/review
+          git add research/stats research/review
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "Channel stats $(date -u +%F)"
+          git commit -m "${{ inputs.review && 'Reviewer facts' || 'Channel stats' }} $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
