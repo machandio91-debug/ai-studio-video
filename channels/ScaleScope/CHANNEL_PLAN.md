@@ -447,7 +447,9 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 | M16 | 🌌 $1 bills end to end, $1M → $1T: kahan tak? | ✅ Video bani (23 Dec subah), `tools/ss_reach.py` (25.5 s), upload **28 Dec** 10 PM PKT: https://studio.youtube.com/video/NE14rT_pS3g/edit |
 | M13 | 📈 1% more every day vs 1% less, 1 saal | ✅ Video bani (24 Dec subah), `tools/ss_grow.py` (25.5 s), upload **29 Dec** 10 PM PKT: https://studio.youtube.com/video/mEFCNKpXjHg/edit |
 
-### 4b. SIZE / SPEED COMPARISON ideas (25 Dec se MAIN, isi order mein: S1, #47, S2, #48, S3, #43, #49, #41, #44, #45, #46)
+### 4b. SIZE / SPEED COMPARISON ideas (29 Dec se order: #41, S8, S5, S3, S6, #49, S9, #43, #44, #45, #46)
+
+> **29 Dec, YouTube AI ka doosra jawab (owner ne bheja):** 28 din, 28 Shorts, 2,663 views, 0 net subs, stayed-to-watch 32.76% (25 Dec ko 32.78%, yani koi badlaav nahi), 89.82% Shorts feed; "koi technical masla nahi". Stars 1,204 + Fastest 1,199 = ~90% views. Series rule: **#41 (stars) agla**, phir animals (S8); lagatar do episode nahi. Purana data yaad rahe: 3 Dec ke baad animals/space topics bhi ~0 rahe aur #42 (race part 2) sirf 8, is liye topic akela hal nahi; phone test ka natija 2 Jan ko.
 
 | # | Idea | Status |
 |---|---|---|
