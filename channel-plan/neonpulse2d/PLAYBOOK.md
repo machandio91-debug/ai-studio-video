@@ -8,6 +8,11 @@ Health and fitness **myth vs fact** for beginners (US / global, English). One co
 habit the viewer can do today. Pillars: fat-loss myths (deficit, walking, protein, spot reduction), desk posture / back and
 neck, sleep, hydration and energy, beginner workout form mistakes.
 
+## Topic test (owner, 29 Dec 2026: "yahi strategy per bane")
+Every new Short passes 3 of 5 (CLAUDE.md "Million-view strategy"): YOU (the viewer's own habit or body) · extreme (a surprising limit or number) ·
+one picture explains it · real sources · a 1M+ Short in our niche. Under 3 = another topic. Put `"strategy"` in `info.json`.
+A Short at 3x+ our usual views can become a series, never two in a row. The health safety rules below always win.
+
 ## Look (our own, every video)
 - 1080x1920, 30 fps, 18-25 s. Pure black `#000000`, glowing white line art `#FFFFFF` (stick figure, simple anatomy lines,
   energy bars, clocks, plates).
