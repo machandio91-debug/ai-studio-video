@@ -115,6 +115,8 @@ Avoid big existential essays (our weak spot) and medical or drug claims.
 The full YPP needs (check the current numbers on YouTube's help page before you rely on them):
 - **1,000 subscribers + 4,000 public watch hours in the last 12 months**, or
 - **1,000 subscribers + 10M public Shorts views in the last 90 days**.
+- **From 1 Feb 2027, new applicants for ads:** 1,000 subscribers + **8,000 qualified watch hours in 365 days** or **20M qualified Shorts views in 90 days**; the 500-subscriber tier
+  (fan funding, Shopping) stays at 3,000 hours or 3M Shorts views ([YouTube, checked through search 29 Dec 2026](https://support.google.com/youtube/thread/451804019)).
 
 There is also a lower tier with fan funding only (about 500 subscribers plus recent uploads and watch hours). Exact numbers vary by country.
 
