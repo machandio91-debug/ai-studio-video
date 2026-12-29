@@ -13,7 +13,8 @@ import argparse, http.server, json, threading, urllib.parse, urllib.request
 
 # youtube.force-ssl lets retitle.py / unschedule.py edit titles and schedules of videos already uploaded (added 19 Dec 2026)
 SCOPES = ('https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly '
-          'https://www.googleapis.com/auth/youtube.force-ssl')
+          'https://www.googleapis.com/auth/youtube.force-ssl '
+          'https://www.googleapis.com/auth/yt-analytics.readonly')      # retention.py: where viewers leave (29 Dec 2026)
 REDIRECT = 'http://localhost:8765'
 
 
