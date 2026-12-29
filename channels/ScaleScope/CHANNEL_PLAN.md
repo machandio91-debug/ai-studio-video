@@ -23,6 +23,14 @@
 > 7. **13 covers badal gaye (owner, 28 Dec)**, YouTube par lag chuke hain (Moon race aur Sea giants bhi); ready/ ke thumbnail.jpg ab wahi hain. Purane kabhi dobara na lagao. Nayi video ka cover in mein se kisi ka template nahi: har dafa apna naya scene. `thumbnail()` (ss_news) istemal na karo.
 > **Private kar di gayi (dobara public NA karo, delete na karo):** Backpack zOYaDDKDlCA, Football GSm_g9katpE, Reach NE14rT_pS3g, Spend bdoq_VsbBnQ, Wage HaYoKeWl0mA, Weigh anAPByZkzlk, Grow mEFCNKpXjHg; aur 28 Dec shaam ko (owner) Penny cqezhq7FGvo, Gold PhIG_3yjL00, Stack UwdRWdVPEKA, Seconds vK17xBMeAPs. Ab koi money video public nahi; in par comment bhi nahi. Is liye 30 Dec aur 2 Jan bhi khaali hain. 31 Dec phone test ka hai.
 
+> 🎯 **MILLION-VIEW STRATEGY (main ka CLAUDE.md, 29 Dec 2026, PR 64; research: `research/BIG_CHANNEL_STRATEGY_2026-12-29.md`):** jo video ban chuki/scheduled hai wo waisi hi. Har NAYI video (30 Dec ke run se):
+> 1. Topic test, 5 mein se kam az kam 3: YOU kahani mein · extreme (biggest/fastest/deadliest) · ek tasveer samjha de · asli science + sources · 1M+ vidIQ outlier. 3 se kam = topic badlo.
+> 2. Apni 3x+ views wali video = series (naya subject har dafa, playlist), lekin variety.py ke andar: lagatar do nahi, 3 mein max 1.
+> 3. Daily check log aur progress row mein likho: `Strategy: x/5 (kaun se)`, series ho to `series: <naam>`.
+> 4. ScaleScope Shorts-only, title sawal ya "X vs Y", 50 characters; purane sakht rules (2m hook, look-alike, money max 1/hafta) upar rehte hain.
+> 5. Research ka "Brand X vs Brand Y" idea ScaleScope par NAHI: hamara brand/logo wala rule sakht hai.
+> #48 (29 Dec, pehle ban chuki): Strategy 5/5 (YOU, extreme, one picture, science, demand 2.7M doubling Short).
+
 ## 1. Niche
 
 **25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:
