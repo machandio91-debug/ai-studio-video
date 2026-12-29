@@ -52,6 +52,12 @@ def check(folder):
     import cta
     problems += cta.problems(info.get('cta'), earlier_cta(folder, info))
 
+    import strategy
+    problems += strategy.problems(info.get('strategy'))
+
+    import ship_gate
+    problems += ship_gate.problems(info, dur)
+
     when = info.get('publish_at')
     if when:
         try:

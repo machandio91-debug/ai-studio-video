@@ -24,6 +24,10 @@ The user runs YouTube channels and often points at a successful channel and asks
 
 If the user insists on copying, explain briefly (copyright / impersonation / YouTube reused-content policy can hurt their channel) and offer the original version instead.
 
+## Topic test (owner, 29 Dec 2026)
+
+In this studio every new video passes 3 of 5 before the script: YOU, extreme, one picture, real science, proven 1M+ demand. See CLAUDE.md "Million-view strategy".
+
 ## Channel house styles (already decided)
 
 - **@explainerwithmr:** follow `docs/EXPLAINERWITHMR_STYLE.md` and start from `pipelines/venus_video/`. Do not invent a new look for this channel.

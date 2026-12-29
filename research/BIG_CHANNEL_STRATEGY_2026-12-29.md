@@ -13,8 +13,8 @@ We copy the **mechanism** (topic type, title shape, story structure, pacing), ne
 
 ## 1. Kurzgesagt in numbers
 - 25.9M subscribers, 4.09 billion views, 407 videos since 2013. That is about **10M views per video**.
-- Pace: about 4 long videos a month (4 in the last 30 days). Those 4 added about 58M views and 100K subscribers in 30 days.
-- Few videos, each one big. They spend months on one video. They never post filler.
+- Pace: about 4 videos a month. The whole channel (old videos included) gained about 58M views and 100K subscribers in the last 30 days.
+- Few videos, each one big.
 
 ## 2. What their top videos have in common (from the 50 most viewed videos and the 50 newest)
 | Pattern | Their examples (views) | Why it works |
@@ -119,7 +119,7 @@ The full YPP needs (check the current numbers on YouTube's help page before you 
 There is also a lower tier with fan funding only (about 500 subscribers plus recent uploads and watch hours). Exact numbers vary by country.
 
 How we get there faster without risk:
-1. **Long videos make the watch hours.** One 10-minute video with 20K views is about 1,600 hours, which is 40% of the goal.
+1. **Long videos make the watch hours.** Example: a 10-minute video with 20K views, watched about half on average, is about 1,600 hours (40% of the goal). Our real average may be lower.
    So one strong long video a week matters more than 10 weak Shorts.
 2. **Shorts bring subscribers.** They should point to the long series (end screen, pinned comment), never repeat it.
 3. **Series and playlists keep people watching.** Put every series in a playlist and link the next episode on the end screen.

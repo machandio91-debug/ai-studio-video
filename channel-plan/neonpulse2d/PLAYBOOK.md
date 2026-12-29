@@ -8,6 +8,11 @@ Health and fitness **myth vs fact** for beginners (US / global, English). One co
 habit the viewer can do today. Pillars: fat-loss myths (deficit, walking, protein, spot reduction), desk posture / back and
 neck, sleep, hydration and energy, beginner workout form mistakes.
 
+## Topic test (owner, 29 Dec 2026: "yahi strategy per bane")
+Every new Short passes 3 of 5 (CLAUDE.md "Million-view strategy"): YOU (the viewer's own habit or body) · extreme (a surprising limit or number) ·
+one picture explains it · real sources · a 1M+ Short in our niche. Under 3 = another topic. Put `"strategy"` in `info.json`.
+A Short at 3x+ our usual views can become a series, never two in a row. The health safety rules below always win.
+
 ## Look (our own, every video)
 - 1080x1920, 30 fps, 18-25 s. Pure black `#000000`, glowing white line art `#FFFFFF` (stick figure, simple anatomy lines,
   energy bars, clocks, plates).
@@ -61,3 +66,23 @@ branch `neon-videos`, so the Facebook chat can post it on the Page "Neon Pulse 2
 
 ## Growth check
 After 7 Shorts, read `research/stats/neonpulse2d.md`: keep the hook type with the best views/hour, drop the worst pillar.
+
+**Studio numbers, 28 Dec 2026 (owner's screenshots):** channel "stayed to watch" 47.6% (28 days, data to 26 Dec); "You Breathe Out Most of the Fat You Lose" only 22%
+after 13 h (123 views, 39 engaged). 96% of views come from the Shorts feed, 80% from the US, 55% of viewers are 13-17. So, until 7 Shorts are compared:
+- The first line says ONE simple thing about the viewer's own body (a number or something they are doing now), about 2 s, no "isn't / won't" riddle to work out; one big moving picture at frame 0.
+- Many viewers are teenagers: prefer posture, phone, sleep, sitting, heart and muscles. Keep fat and weight-loss topics rare and neutral.
+- Ask the owner for "Stayed to watch" of each Short (Studio > Content > the Short > Engagement) and log it in `research/neonpulse2d.md`.
+- "How Heavy Is Your Head" (989 views): stayed to watch **52.7%**, average 0:12 (63.3%) after 37 h. Retention falls first at ~4 s (plain fact line, "about ten to twelve pounds")
+  and hardest at ~11-14 s, right after the payoff "Sixty pounds" ("That's load, not proven damage. But the fix is easy."). About 25% reach the end.
+  So: no plain fact line at 3-5 s (escalate at once), keep the biggest reveal for ~10-12 s, go from it straight into the fix with no bridge line, and try 15-18 s in total.
+  A needed caution goes inside the reveal line ("a computer model says...") or in the description, never dropped.
+
+**Not one template (owner, 28 Dec 2026, `research/risk/2026-12-28.md`):** this goes above the fixed 3-beat order. Run `python studio_agent/variety.py neonpulse2d`
+before the script and fill `"variety"` in info.json truthfully. The five Shorts of 24-28 Dec were all "myth fix", so start with a "viewer test", "fix first",
+"one question" or "before after". Never a doctor-like character or voice claim. Black + neon line art, voice, sources and safety rules stay.
+
+**Look-alike check of our own videos (owner, 28 Dec 2026: if they look alike, make the others private once the new one is out):** first check 30 Dec morning, after the first
+Short with a new story order is public; then whenever two look alike. Run `risk_check.py neonpulse2d` (viral-research skill) and look at covers and scripts side by side.
+Only a real look-alike goes private (never deleted) with `studio_agent/channel_care.py`, dry run first; keep the one with more views and tell the owner which and why.
+Checked 28 Dec: five different topics and drawings, nothing made private. Closest pair: 10,000 Steps and 100 Crunches (same crossed-out red number on the cover).
+New covers: no more red word on top + white word + figure below every time; move the text, crop closer, change the camera.

@@ -35,6 +35,10 @@ copying any creator's script, art, characters, thumbnail image or title word-for
    Build for the first day after the last scheduled one of that type.
 4. `studio_agent/channels.json`: explainerwithmr / explainerwithmr_shorts must stay `enabled: false` (tell owner if not).
 
+## Topic test before the script (owner, 29 Dec 2026: "yahi strategy per bane")
+The topic passes 3 of 5 (CLAUDE.md "Million-view strategy"): YOU · extreme · one picture · real science · 1M+ proof in our niche.
+Put `"strategy": {"passes": [...], "proof": "<link>"}` in `info.json` (preflight checks it). Everything else in this SOP stays.
+
 ## Step 1 – vidIQ (≈10 credits per video, already approved by the owner)
 - **vidIQ GATE (owner 21 Dec: "vidIQ se laazmi kaam lo, jo instructions diye the")**: no script, voice or render before ALL of these are done and written in the research log line: (1) `vidiq_balance`; (2) Short task: `vidiq_channel_videos` daily check row in DAILY_CHECK.md; (3) the viral reference from `vidiq_trending_videos` / `vidiq_outliers` (link + views + channel size). **Reference rule (owner 21 Dec: "mere channel ke niche se milta julta channel, millions views"):** ONLY a channel in OUR niche (space / physics / "What if YOU…" science animation) and the reference video has **1,000,000+ views** (Shorts and Longs). Search `vidiq_outliers` minViews 1000000, publishedWithin thisMonth → threeMonths → oneYear until one fits; never a smaller or off-niche video. From it we take only pace, hook mechanism and structure; everything else (topic, script, look, mascot, music, voice, schedule) stays OUR own setup; (4) its transcript (`vidiq_video_transcript`) saved and run through `ref_pace.py` → style + wpm; (5) 2 more winners' hooks for the HOOK WORKSHOP. If vidIQ errors or credits < 50: STOP, upload nothing, PushNotification + tell the owner. The report lists every vidIQ tool used.
 - **BENCHMARK CHANNELS (owner 21 Dec: "viral, monetized channel ka setup, content hamara")**: our automation copies the SETUP of these
@@ -138,6 +142,7 @@ copying any creator's script, art, characters, thumbnail image or title word-for
   pinned A/B comment, Long: .srt, Test & Compare B, end screen, playlists), one text Community poll (3 options).
 
 ## Change log
+- 29 Dec: owner: 3-of-5 topic test added before Step 1 (`studio_agent/strategy.py`). Reason: every new video follows the million-view strategy.
 - 15 Dec: SOP created from the working run (Short #16, Long #13). Remotion for both formats; BIG HERO covers;
   long 10–12 min; mix standard; no SVG filters; concurrency 4; caption-safe zones; check_only status workflow.
 - 18 Dec: owner asked for much stronger hooks → HOOK_SYSTEM.md (5 templates from 1M+ videos, 10-point score, `tools/hook_check.py`)
