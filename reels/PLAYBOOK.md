@@ -104,6 +104,8 @@ Small numbers, and the November Reels had a month longer to collect views, so th
 16 of our 17 YouTube Shorts with 100+ views have a big drop that starts between second 4 and 6, right after the hook, when the story restarts with a slow or
 well-known first step (`research/retention/*.md`). Facebook gives us no curve, so for Reels this is a careful guess: put a second surprise on screen at 4-8 s,
 and shorten the step people already know.
+Second 0 matters even more: on most of our YouTube Shorts about half of the views or more end right at the start ("Stayed (about)" in the same reports). The most surprising picture
+is on screen and moving from the first frame, never an empty background or a title alone; the first words are short and about YOU when the topic allows it.
 
 ## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
 - `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
