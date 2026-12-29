@@ -100,6 +100,11 @@ Small numbers, and the November Reels had a month longer to collect views, so th
 - **AI clips** (vidIQ credits) only for a shot stock does not have, and only after the owner OKs the cost.
 - Log `look: real footage`.
 
+## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
+- `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
+- `"gate": {"click","cover","opening","promise","only us"}`, each `"PASS: <what you saw>"` or `"FAIL: <exact change>"`, after watching the finished mp4. All PASS = SHIP, else repair or drop the Reel.
+  On Facebook "click" = the big question in second 1 and the first description line, "cover" = the first frame.
+
 ## Daily photo post + story for every Page (owner, 26 Dec 2026: "in teeno pages per post aur story bhi laga do", daily: "Han")
 Part of the "Daily Facebook Reels" task: do it for each Page AFTER its Reel says "uploaded and SCHEDULED", before the health check. 1 post + 1 story per Page per day, never more.
 0. `reels/SOCIAL_LOG.md` already has today's row for the Page = done, skip it (a story goes LIVE at once, so a second run would post it twice).
