@@ -74,6 +74,23 @@ YouTube judges the whole channel; one template repeated can cost the monetizatio
 - **@explainerwithmr:** the numbered ladder is one format of many; mix one question, story, before / after. **@NeonPulse2D:** not always red myth → study → green fix; never a doctor-like character.
 - **Make videos private / change an About text:** `studio_agent/channel_care.py` with a JSON file, workflow "YouTube - stop or re-time" → `care_file` (dry run first). `care_file=list` shows every upload.
 
+## Million-view strategy (owner, 29 Dec 2026): every NEW video, every channel, every chat (new and old)
+Owner: "abhi se jo ban gai hai to theak, ager nahi bani to is strategy per video bane". Full research + reasons: `research/BIG_CHANNEL_STRATEGY_2026-12-29.md`.
+Videos already made, uploaded or scheduled stay as they are. Everything not yet made follows this, ON TOP of the locked SOPs and rules above (they still win where they are stricter).
+1. **Topic test 3 of 5** (at roadmap step 5 / skill step 1): YOU in the story · extreme (biggest / deadliest / fastest / world without X) ·
+   one picture explains it (size comparison, countdown, descent) · real science with sources · proven demand (a 1M+ vidIQ outlier in our niche).
+   Under 3 = pick another topic. No existential essays, no medical / drug claims.
+2. **Series from our own winners:** a video at 3x+ our usual views (`research/stats/<channel>.md`) becomes a series with a new subject each time,
+   in a playlist, next episode on the end screen. `variety.py` still applies: never two episodes back to back, max 1 in 3 videos.
+3. **Titles:** mix superlative ("The Deadliest Place in Our Solar System"), feeling ("Something Strange Is Happening Inside Uranus"),
+   YOU question, "X vs Y". Must match the video; `content_rules.py` must say OK.
+4. **Watch time:** on channels that make long videos (now only @explainerwithmr; Shorts-only channels stay Shorts-only), one strong long video a week (8–12 min) beats many weak ones; Shorts bring subscribers and point to the long series, never repeat it.
+5. **Trust:** sources in every description, hedge, mysteries marked as mysteries.
+6. **Never:** their clips / characters / logo / music / script, "Kurzgesagt" or another channel's name in titles or tags, look-alike template videos,
+   more than 2 uploads a day, a title or thumbnail the video does not deliver, bought views / sub4sub.
+- **Log it:** the research line of every video gets `Strategy: <score>/5 (<which 3+>)`, and `series: <name>` when it is an episode.
+- Millions of views are the aim, not a promise: this raises the odds; the stats decide what to repeat.
+
 ## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
@@ -109,7 +126,7 @@ YouTube judges the whole channel; one template repeated can cost the monetizatio
 | `.claude/skills/viral-research/` | **Winner study + risk check** (owner, 28 Dec 2026): how a viral video is built (beats, title formula, thumbnail pattern) on our own vidIQ plan, max 25 credits a study, only when needed. `scripts/risk_check.py <channel>` = free repetition check. **Before planning a new YouTube video read the newest `research/risk/*.md`** and apply its fixes for that channel |
 | `.claude/skills/studio-tools/` | **Extra tools, set up and tested** (owner, 25 Dec 2026): Manim, Blender (`bpy`), Librosa beat sync, PixelFX, Rapier physics in Remotion (`bakedPhysics.tsx`), Video Shotcraft, Earshot (sound effects from words), Soundbox / Mirli (AI sounds + music, slow without GPU); Blender MCP on the laptop only. Optional, for a scene that needs it; house styles, voices and schedules stay. `scripts/setup.sh <tool>` installs to `~/studio-tools` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
-| `research/BIG_CHANNEL_STRATEGY_2026-12-29.md` | Why Kurzgesagt and new 2026 breakout channels get millions of views (vidIQ data), and our safe version: 3-of-5 topic test, series from our own winners, title shapes, fastest safe road to YPP, risk list. Research only: the locked SOPs win |
+| `research/BIG_CHANNEL_STRATEGY_2026-12-29.md` | Why Kurzgesagt and new 2026 breakout channels get millions of views (vidIQ data), and our safe version: 3-of-5 topic test, series from our own winners, title shapes, fastest safe road to YPP, risk list. Its summary is the "Million-view strategy" rule above |
 | `channel-plan/HOOK_SYSTEM.md` + `channel-plan/tools/hook_check.py` | LOCKED hook rules for every @explainerwithmr video (5 templates, 10-point score, checker run before TTS) |
 | `remotion/` + `.claude/skills/remotion-*` | **Remotion** (React video framework, Free License: individual / up to 3 people, commercial OK). Template project with Kokoro-timeline captions, mascots, `CyberDemo` example. Official Remotion agent skills auto-load in every chat. GitHub workflow **Remotion Render** |
 

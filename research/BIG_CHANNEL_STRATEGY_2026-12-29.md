@@ -5,7 +5,7 @@ per khatra na aae aur jaldi monetize ho. Wohi strategy apne studio me rakho."
 
 Data: vidIQ, 29 Dec 2026 (about 45 credits): Kurzgesagt stats plus its most popular and newest long videos, plus young breakout
 channels (started in 2026) in "what if" science and money explainers.
-**This file is research, not a new rule.** The locked SOPs still win: `channel-plan/DAILY_SOP.md`, `GROWTH_STRATEGY.md`,
+**Since 29 Dec 2026 this is a rule for every new video in every chat** (owner: "ager nahi bani to is strategy per video bane"); summary in `CLAUDE.md` "Million-view strategy". Where a locked SOP is stricter, the SOP wins: `channel-plan/DAILY_SOP.md`, `GROWTH_STRATEGY.md`,
 `VIRAL_PLAYBOOK.md`, `HOOK_SYSTEM.md`, and the hard rules in `CLAUDE.md` (original only, no look-alike videos, max 2 uploads a day).
 We copy the **mechanism** (topic type, title shape, story structure, pacing), never their script, characters (no birds), logo, music or look.
 

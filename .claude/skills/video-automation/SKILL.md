@@ -28,7 +28,7 @@ Who makes what (no doubles): the chat that owns a daily scheduled task makes tha
 
 | # | Step | Automated by Claude | Human check |
 |---|---|---|---|
-| 1 | **Idea** | `vidiq_balance` → `vidiq_outliers` / `vidiq_trending_videos` in OUR niche, 1M+ views (Pages: their reference channel in PLAYBOOK). Topic must be new for this outlet (last 14 days of the log + `research/stats/<channel>.md`). | Owner's standing yes (21 Dec 2026): no topic OK needed. Ask only if it can't be undone or breaks a hard rule. |
+| 1 | **Idea** | `vidiq_balance` → `vidiq_outliers` / `vidiq_trending_videos` in OUR niche, 1M+ views (Pages: their reference channel in PLAYBOOK). Topic must be new for this outlet (last 14 days of the log + `research/stats/<channel>.md`). Must pass the **3-of-5 million-view test** (CLAUDE.md "Million-view strategy"); log `Strategy: x/5`. | Owner's standing yes (21 Dec 2026): no topic OK needed. Ask only if it can't be undone or breaks a hard rule. |
 | 2 | **Script** | Fresh words in the winner's structure, length and pacing. Search every number; hedge ("about"); list sources. Explainer: hook workshop, `hook_check.py` ≥ 9/10. | Never copy the reference's lines, title, characters or look. |
 | 3 | **Voice** | `narrator.speak` (never hard-code a voice). Read every `WARNING: best take only`, then transcribe with faster-whisper and fix wrong words (years/numbers as words, no 1-2 word lines). | Clone can't be set up → STOP and tell the owner. Never plain Kokoro on a clone outlet. |
 | 4 | **Visuals** | Remotion only, original flat vector, new scenes for this topic (vary layout, colors, motion so videos don't look templated). `npx tsc --noEmit -p .` | No AI presenters / faces. No reference clips or mascots. |
