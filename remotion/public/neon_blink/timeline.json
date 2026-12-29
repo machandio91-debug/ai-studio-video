@@ -1,0 +1,93 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Count your blinks until I say stop.",
+    "start": 0.0,
+    "end": 1.931
+   }
+  ],
+  "dur": 2.231
+ },
+ {
+  "key": "talk",
+  "title": "white",
+  "start": 2.231,
+  "sents": [
+   {
+    "text": "Kids in one study blinked twenty-one times a minute while talking.",
+    "start": 0.0,
+    "end": 3.893
+   }
+  ],
+  "dur": 4.193
+ },
+ {
+  "key": "game",
+  "title": "red",
+  "start": 6.424,
+  "sents": [
+   {
+    "text": "One minute into a phone game? Nine.",
+    "start": 0.0,
+    "end": 2.212
+   }
+  ],
+  "dur": 2.512
+ },
+ {
+  "key": "dry",
+  "title": "red",
+  "start": 8.936,
+  "sents": [
+   {
+    "text": "Fewer blinks can leave your eyes feeling dry.",
+    "start": 0.0,
+    "end": 2.396
+   }
+  ],
+  "dur": 2.696
+ },
+ {
+  "key": "fix",
+  "title": "green",
+  "start": 11.632,
+  "sents": [
+   {
+    "text": "So every twenty minutes, look far away for twenty seconds.",
+    "start": 0.0,
+    "end": 3.178
+   }
+  ],
+  "dur": 3.478
+ },
+ {
+  "key": "stop",
+  "title": "red",
+  "start": 15.111,
+  "sents": [
+   {
+    "text": "Stop! Five is talking pace. Two is phone pace.",
+    "start": 0.0,
+    "end": 3.063
+   }
+  ],
+  "dur": 3.363
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 18.474,
+  "sents": [
+   {
+    "text": "Subscribe before your next blink.",
+    "start": 0.0,
+    "end": 1.812
+   }
+  ],
+  "dur": 2.112
+ }
+]

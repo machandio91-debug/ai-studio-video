@@ -1,0 +1,25 @@
+{
+  "channel": "neonpulse2d",
+  "title": "Count Your Blinks Until I Say Stop",
+  "description": "A 15 second game: count your own blinks, then see how your number compares with talking to a friend and staring at a phone game.\n\nIn one study of 36 children aged 6 to 15, blinking went from about 21 times a minute in conversation to about 9 within the first minute of a phone game. That works out to roughly 5 and 2 blinks in 15 seconds. Blink rates differ a lot from person to person, and counting can change them, so this is for fun and not an eye test.\n\nSources:\n- Chidi-Egboka, Jalbert and Golebiowski, Smartphone gaming induces dry eye symptoms and reduces blinking in school-aged children, Eye, 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC9169596\n- American Academy of Ophthalmology, tips for easing eye strain and the 20-20-20 rule (look about 20 feet away; a rule of thumb): https://aao.org/newsroom/news-releases/detail/protect-your-eyes-in-home-office\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. Talk to a doctor before big changes, and see an eye doctor if your eyes hurt or your vision changes.\n\n#health #eyes #screentime",
+  "tags": [
+    "count your blinks",
+    "blink rate phone",
+    "20 20 20 rule"
+  ],
+  "ai_disclosure": false,
+  "cta": "Subscribe before your next blink.",
+  "variety": {
+    "structure": "viewer test",
+    "ending": "subscribe line",
+    "look": "giant close-up eye as a stopwatch, eyes over a phone, far hills"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science"
+    ]
+  },
+  "publish_at": "2026-12-29T18:00:00Z"
+}

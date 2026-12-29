@@ -30,6 +30,7 @@ import { SecondHeart, SecondHeartCover } from './videos/neon/SecondHeart';
 import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
 import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
+import { Blink, BlinkCover } from './videos/neon/Blink';
 import { NeonBanner, NeonLogo, NeonWatermark } from './videos/neon/NeonBrand';
 import { PhysicsDemo } from './videos/PhysicsDemo';
 import { Timeline, totalSeconds } from './timeline';
@@ -118,6 +119,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NeonSecondHeart" component={SecondHeart} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_secondheart', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonSecondHeartCover" component={SecondHeartCover} width={1080} height={1920} />
+    <Composition id="NeonBlink" component={Blink} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'neon_blink', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="NeonBlinkCover" component={BlinkCover} width={1080} height={1920} />
     <Composition id="NeonTextNeck" component={TextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_textneck', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonTextNeckCover" component={TextNeckCover} width={1080} height={1920} />
