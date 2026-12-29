@@ -36,6 +36,10 @@
 > ✅ 29 Dec (FB chat, owner ke kehne par; main par PR 69): descriptions se "daily" hata, max 3 hashtags, About text animals/space se shuru. **5 look-alike videos private (public page par check kiya): dobara public ya upload NA karo, delete na karo:** QvgXXW7LPq4 (planets), 158JvqI7DcU (Olympus Mons), onq1AvB8kjs (trees), 2MBERhyrOFE (ball drop), eGcMvBPhoD0 (cat race). Titanoboa public hai. Ab 12 public Shorts.
 > Nayi video mein upar wali shared bar (`_bar`) bhi NAHI, chahe daily prompt ke step 4 mein likhi ho (ss_double.py mein nahi hai). info.json mein `"strategy": {"passes": [3+ of you, extreme, picture, science, demand], "proof": "<1M+ video link>"}` bhi laazmi (`studio_agent/strategy.py`).
 
+> 📉 **RETENTION (29 Dec 2026, main PR 72, `research/retention/scalescope.md`, har shaam update):** har naye video se pehle parho (skill viral-research part C). Biggest Star 62% avg, 4–8 s mein bari giravat; Fastest Animal 52%, 4–11 s mein giravat. Sirf 2 videos 100+ views wali hain = ishara, saboot nahi. Nayi video mein (30 Dec ke run se) aazmao, natija log karo:
+> 1. **Doosra surprise 4–8 s par** (scale ki bari chhalang; sab se chhoti/jaani cheez se shuru na karo). 2. Jo step viewer ko pehle se pata hai wo chhota. 3. Sab se bari cheez aakhir mein, lekin shuru mein hi ishara do ke wo aa rahi hai.
+> #48 (ban chuki, waisi hi): sound barrier 4.9 s, Earth chhorna 7.9 s.
+
 ## 1. Niche
 
 **25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:
