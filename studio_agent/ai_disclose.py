@@ -1,4 +1,6 @@
 """Turn ON YouTube's "Altered or synthetic content" (status.containsSyntheticMedia) for videos already uploaded.
+NOTE (29 Dec 2026): "ON" here is YouTube's answer to our update only. Reading the same videos later (videos.list) returned no flag at all
+for 11 of 11 videos, so the API cannot prove it is saved. Only YouTube Studio (Edit > Altered content) shows the real state.
 Keeps privacy and the scheduled publish time as they are; changes nothing else.
 Usage: python studio_agent/ai_disclose.py <refresh-token env var name> <id1,id2,...> [--dry-run]"""
 import json, os, sys
