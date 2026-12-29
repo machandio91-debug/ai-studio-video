@@ -1,0 +1,87 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "A woodpecker's tongue is too long for its mouth.",
+    "start": 0.3,
+    "end": 2.82
+   },
+   {
+    "text": "So where does it keep the rest?",
+    "start": 3.07,
+    "end": 4.75
+   }
+  ],
+  "dur": 5.28
+ },
+ {
+  "key": "wrap",
+  "title": "Around the skull",
+  "start": 5.28,
+  "sents": [
+   {
+    "text": "Around its skull.",
+    "start": 0.3,
+    "end": 1.54
+   },
+   {
+    "text": "Thin, bendy tongue bones run under the jaw, up the back of the head, and over the top, almost to the nostrils.",
+    "start": 1.79,
+    "end": 8.91
+   }
+  ],
+  "dur": 9.44
+ },
+ {
+  "key": "shoot",
+  "title": "Out it goes",
+  "start": 14.72,
+  "sents": [
+   {
+    "text": "When the muscles squeeze, everything slides forward, and the tongue shoots out.",
+    "start": 0.3,
+    "end": 4.54
+   }
+  ],
+  "dur": 5.07
+ },
+ {
+  "key": "reach",
+  "title": "How far",
+  "start": 19.790000000000003,
+  "sents": [
+   {
+    "text": "In the northern flicker, it can reach two inches past the beak.",
+    "start": 0.3,
+    "end": 3.78
+   },
+   {
+    "text": "It is sticky, too.",
+    "start": 4.03,
+    "end": 5.39
+   },
+   {
+    "text": "Bad news for ants.",
+    "start": 5.64,
+    "end": 7.04
+   }
+  ],
+  "dur": 7.57
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 27.360000000000003,
+  "sents": [
+   {
+    "text": "Follow to meet more birds with secrets.",
+    "start": 0.3,
+    "end": 2.62
+   }
+  ],
+  "dur": 3.15
+ }
+]

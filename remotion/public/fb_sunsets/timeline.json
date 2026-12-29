@@ -1,0 +1,100 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "On Earth, a sunset turns red.",
+    "start": 0.3,
+    "end": 2.34
+   },
+   {
+    "text": "On Mars, it turns blue.",
+    "start": 2.59,
+    "end": 4.23
+   }
+  ],
+  "dur": 4.76
+ },
+ {
+  "key": "mars",
+  "title": "Mars",
+  "start": 4.76,
+  "sents": [
+   {
+    "text": "Mars dust is so fine that blue light slips through it best.",
+    "start": 0.3,
+    "end": 3.66
+   }
+  ],
+  "dur": 4.19
+ },
+ {
+  "key": "titan",
+  "title": "Titan",
+  "start": 8.95,
+  "sents": [
+   {
+    "text": "On Titan, Saturn's biggest moon, the haze is thick.",
+    "start": 0.3,
+    "end": 3.46
+   },
+   {
+    "text": "The orange sky fades to deep brown.",
+    "start": 3.71,
+    "end": 5.99
+   }
+  ],
+  "dur": 6.52
+ },
+ {
+  "key": "uranus",
+  "title": "Uranus",
+  "start": 15.469999999999999,
+  "sents": [
+   {
+    "text": "And on Uranus?",
+    "start": 0.3,
+    "end": 1.54
+   },
+   {
+    "text": "In a NASA simulation, bright blue sinks into royal blue.",
+    "start": 1.79,
+    "end": 5.59
+   }
+  ],
+  "dur": 6.12
+ },
+ {
+  "key": "four",
+  "title": "Four skies",
+  "start": 21.59,
+  "sents": [
+   {
+    "text": "Same Sun.",
+    "start": 0.3,
+    "end": 1.26
+   },
+   {
+    "text": "Four very different goodnights.",
+    "start": 1.51,
+    "end": 3.31
+   }
+  ],
+  "dur": 3.84
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 25.430000000000003,
+  "sents": [
+   {
+    "text": "Follow for more skies from other worlds.",
+    "start": 0.3,
+    "end": 2.58
+   }
+  ],
+  "dur": 3.11
+ }
+]

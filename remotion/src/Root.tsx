@@ -57,6 +57,9 @@ import { TextNeck, TextNeckCover } from './videos/neon/TextNeck';
 import { withFollow } from './videos/fb/NeonFollow';
 import { Mercury } from './videos/fb/Mercury';
 import { Meerkat } from './videos/fb/Meerkat';
+import { Sunsets } from './videos/fb/Sunsets';
+import { Woodpecker } from './videos/fb/Woodpecker';
+import { NeonCalfPost, NeonCalfStory, SunsetsPost, SunsetsStory, WoodpeckerPost, WoodpeckerStory } from './videos/fb/SocialStills4';
 import { MeerkatPost, MeerkatStory, MercuryPost, MercuryStory, NeonFatPost, NeonFatStory } from './videos/fb/SocialStills3';
 import { NeonNeckPost, NeonNeckStory } from './videos/fb/NeonSocial';
 import { Crunches, CrunchesCover } from './videos/neon/Crunches';
@@ -210,6 +213,16 @@ export const RemotionRoot: React.FC = () => (
     <Still id="NeonFatBreathCover" component={FatBreathCover} width={1080} height={1920} />
     <Composition id="FbNeonTextNeck" component={FbTextNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_textneck_fb', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbSunsets" component={Sunsets} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_sunsets', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbWoodpecker" component={Woodpecker} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_woodpecker', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbSunsetsPost" component={SunsetsPost} width={1080} height={1350} />
+    <Still id="FbSunsetsStory" component={SunsetsStory} width={1080} height={1920} />
+    <Still id="FbWoodpeckerPost" component={WoodpeckerPost} width={1080} height={1350} />
+    <Still id="FbWoodpeckerStory" component={WoodpeckerStory} width={1080} height={1920} />
+    <Still id="FbNeonCalfPost" component={NeonCalfPost} width={1080} height={1350} />
+    <Still id="FbNeonCalfStory" component={NeonCalfStory} width={1080} height={1920} />
     <Composition id="FbMercury" component={Mercury} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_mercury', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbMeerkat" component={Meerkat} width={1080} height={1920} fps={FPS} durationInFrames={300}
