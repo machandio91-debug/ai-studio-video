@@ -17,7 +17,7 @@ package it for the YouTube algorithm.** Take the idea and format; never take a s
 | 2 | **What's working now** | `vidiq_outliers` (keyword = channel seed, `publishedWithin: thisMonth`, right `contentType`). Pick videos with a high breakout score from small/medium channels | 5 |
 | 3 | **Search demand** | `vidiq_keyword_research` on the chosen topic (`research` mode; `questions` mode for hook ideas). Prefer high volume + low competition | 5 |
 | 4 | **Study the winner's structure** | `vidiq_video_transcript` of the best outlier. Note ONLY the structure (hook length, chapters, payoff). Never reuse its lines | 5 |
-| 5 | **Pick the topic** | Must fit the channel niche, have demand, and be new for us (check `studio_agent/state/` + the queue so we don't repeat) | 0 |
+| 5 | **Pick the topic** | Must fit the channel niche, have demand, and be new for us (check `studio_agent/state/` + the queue so we don't repeat), and pass the **3-of-5 million-view test** (CLAUDE.md "Million-view strategy") | 0 |
 | 6 | **Script + facts** | Our own script in the channel's format. Verify every number, hedge when unsure, list sources | 0 |
 | 7 | **Packaging (algorithm)** | 3 title options → `vidiq_score_title` on the best 1-2 → pick. Thumbnail 2-3 words, NOT repeating the title. Description: hook line, chapters from 0:00, sources. 8-15 honest tags, ≤3 hashtags. Check with `python skills/youtube-video-packager/scripts/check_package.py package.json` (format in that skill's SKILL.md) | 5-10 |
 | 8 | **Make the video** | **Remotion** (`remotion/`, see README) + Kokoro voice + the channel's style. Show stills first, then the full render | 0 |
@@ -143,3 +143,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-21: Owner: every chat works on its own (vidIQ idea → video → private scheduled upload, no topic OK needed) and follows the viral formula of million-view outliers fully.
 - 2026-12-23: added @NeonPulse2D (health & fitness Shorts, owner's proposal), own voice af_bella, 11 PM PKT daily.
 - 2026-12-28: Owner, after the risk check (`research/risk/2026-12-28.md`): every YouTube upload passes `studio_agent/variety.py` (story, ending, look, length, cover); ScaleScope drops the news-bar template and goes from daily to 3-4 a week; 7 look-alike ScaleScope videos made private; About texts say who makes the videos.
+- 2026-12-29: Owner: every new video follows the million-view strategy (`research/BIG_CHANNEL_STRATEGY_2026-12-29.md`): 3-of-5 topic test at step 5, series from our own winners, mixed title shapes. Log `Strategy: x/5`.
