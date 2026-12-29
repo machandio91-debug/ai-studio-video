@@ -106,6 +106,8 @@ well-known first step (`research/retention/*.md`). Facebook gives us no curve, s
 and shorten the step people already know.
 Second 0 matters even more: on most of our YouTube Shorts about half of the views or more end right at the start ("Stayed (about)" in the same reports). The most surprising picture
 is on screen and moving from the first frame, never an empty background or a title alone; the first words are short and about YOU when the topic allows it.
+The end: "How High Can You Jump on Every World?" lost 25 points in 2 seconds, right when the best fact was over and the closing question began. Keep the best thing for the
+last seconds and keep the question + Follow short, over the running picture.
 
 ## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
 - `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
