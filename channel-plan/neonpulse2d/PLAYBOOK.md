@@ -86,3 +86,7 @@ Short with a new story order is public; then whenever two look alike. Run `risk_
 Only a real look-alike goes private (never deleted) with `studio_agent/channel_care.py`, dry run first; keep the one with more views and tell the owner which and why.
 Checked 28 Dec: five different topics and drawings, nothing made private. Closest pair: 10,000 Steps and 100 Crunches (same crossed-out red number on the cover).
 New covers: no more red word on top + white word + figure below every time; move the text, crop closer, change the camera.
+
+**"Second Heart", 29 Dec 2026:** stayed to watch 26.8% after 11 h (38 engaged views, small sample). Its hook "If you're sitting, your second heart is barely working" took 3 s,
+opened with a condition and used a term nobody knows yet. Compare: head 52.7% ("Your neck could be holding sixty pounds"), fat 22%. Working rule: no "If...", no unexplained
+nickname in the first line; a body part everyone knows + a number, or an order the viewer can do at once ("Count your blinks..." on 29 Dec is the first test of that).
