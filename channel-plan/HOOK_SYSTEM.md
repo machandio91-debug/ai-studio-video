@@ -140,6 +140,7 @@ The hook gets the most time of any part of the video. No hook, no video.
 
 ## Study 28 Dec (our own numbers)
 - Short "The Sound That Can Burst Your Eardrums": 34% stayed to watch, 66% swiped away (good Shorts keep 60–70%+). The loss is in the first 1–2 s.
+- Short "Can an Atom-Sized Black Hole Kill You?" (owner screenshot, 19 h, 29 Dec): 48% stayed, 52% swiped, 166 engaged views, flat after the first ~5 h. Better than 34%, still under 60–70%. Small sample. Likely cause (guess, not proven): pale notebook page with small drawings on frame 0. Next Shorts: one big hero + one big number, strong contrast, movement inside the first 0.5 s.
 - From now on: frame 0 shows the biggest number AND what it does to YOUR body; first word by 0.1 s; first spoken line 6–8 words (not 10–12).
 - Long "What If Earth Suddenly Turned Flat? The First 2 Hours": avg view 2:59 (1:43 above usual) but CTR 1.4% after 13 h. Content works, packaging did not.
   Fixed 28 Dec: title "What If Earth Turned Flat Overnight?" + new cover (small round globe → arrow → big cracking flat disc, "FLAT NOW / 2 HOURS LEFT").
