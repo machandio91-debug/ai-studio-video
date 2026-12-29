@@ -93,6 +93,12 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 - **Log it:** the research line of every video gets `Strategy: <score>/5 (<which 3+>)`, and `series: <name>` when it is an episode.
 - Millions of views are the aim, not a promise: this raises the odds; the stats decide what to repeat.
 
+## SHIP / FIX / KILL before every upload (owner, 29 Dec 2026: "jo zaroorat k mutabiq hain wo laga do"): every NEW video, every chat
+- Watch the finished mp4 and the cover once, then write `"gate"` in `info.json`: `click`, `cover`, `opening`, `promise`, `only us` (Long also `payoff`), each
+  `"PASS: <what you saw>"` or `"FAIL: <exact change>"`. `preflight.py` says NOT READY until all pass (`studio_agent/ship_gate.py`). Be honest: a false PASS helps nobody.
+  FIX = repair and look again. KILL = no small repair helps: new idea, or no video today. Page 4 (the finished YouTube Short) is exempt; videos already made stay.
+- **Retention graph from the owner, or "log kahan chhor rahe hain":** skill `viral-research` part C. **Reviewer View** (monthly, and before a monetization request): part D.
+
 ## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
@@ -125,7 +131,7 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 | `ready/<name>/` + `.github/workflows/upload-ready.yml` | Upload a hand-made video (video.mp4 + info.json + thumbnail.jpg) to its channel, private. Keep the mp4 on its own branch |
 | `studio_agent/facebook.py` + `.github/workflows/facebook.yml` | Facebook Pages (3). Secrets `FB_PAGE_ID_1..3` + `FB_PAGE_TOKEN_1..3` (never-expiring Page tokens). **stats** = daily Page + Reel plays/reach/likes → `research/stats/facebook.md` (needs `read_insights` for plays); **check** = find + test every Page (names saved in `studio_agent/facebook_pages.json`); **upload** = `ready/<folder>` with `info.json` `{"facebook_page": "1", "description": ...}` → Reel as DRAFT (or scheduled with `"publish_at": "...Z"`), the user reviews and sets "AI info". Reels source: `reels/` |
 | `.claude/skills/film-styles/` | **99 film looks made in code** (Lemo-Opuscar library, added 25 Dec 2026 on the owner's ask). `scripts/setup.sh` downloads it to `~/lemo-opuscar`; use a style's look, never commit their guides here (CC BY-NC, public repo). For FB Reels and new projects; the YouTube channels keep their locked house styles unless the owner asks |
-| `.claude/skills/viral-research/` | **Winner study + risk check** (owner, 28 Dec 2026): how a viral video is built (beats, title formula, thumbnail pattern) on our own vidIQ plan, max 25 credits a study, only when needed. `scripts/risk_check.py <channel>` = free repetition check. **Before planning a new YouTube video read the newest `research/risk/*.md`** and apply its fixes for that channel |
+| `.claude/skills/viral-research/` | **Winner study + risk check** (owner, 28 Dec 2026): how a viral video is built (beats, title formula, thumbnail pattern) on our own vidIQ plan, max 25 credits a study, only when needed. `scripts/risk_check.py <channel>` = free repetition check. Also: retention check (part C) and Reviewer View (part D). **Before planning a new YouTube video read the newest `research/risk/*.md`** and apply its fixes for that channel |
 | `.claude/skills/studio-tools/` | **Extra tools, set up and tested** (owner, 25 Dec 2026): Manim, Blender (`bpy`), Librosa beat sync, PixelFX, Rapier physics in Remotion (`bakedPhysics.tsx`), Video Shotcraft, Earshot (sound effects from words), Soundbox / Mirli (AI sounds + music, slow without GPU); Blender MCP on the laptop only. Optional, for a scene that needs it; house styles, voices and schedules stay. `scripts/setup.sh <tool>` installs to `~/studio-tools` |
 | `skills/channel-inspired-video/` | Claude skill: original video inspired by a reference channel |
 | `research/BIG_CHANNEL_STRATEGY_2026-12-29.md` | Why Kurzgesagt and new 2026 breakout channels get millions of views (vidIQ data), and our safe version: 3-of-5 topic test, series from our own winners, title shapes, fastest safe road to YPP, risk list. Its summary is the "Million-view strategy" rule above |

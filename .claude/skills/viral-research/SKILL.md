@@ -1,6 +1,6 @@
 ---
 name: viral-research
-description: Study what is going viral in our niche with vidIQ and turn it into a reusable formula (hook, beats, title shape, thumbnail pattern), or check one of our own YouTube channels for monetization risk (template-made, repetitive, reused content). Use when a daily topic or script needs a proven structure, when a channel gets few views, when the owner asks "viral kaise", "winner study", "risk check" or "monetize hoga ya nahi".
+description: Study what is going viral in our niche with vidIQ and turn it into a reusable formula (hook, beats, title shape, thumbnail pattern), check one of our own YouTube channels for monetization risk (template-made, repetitive, reused content), read a retention graph (where viewers leave and what to change), or see our channel the way a YouTube reviewer would. Use when a daily topic or script needs a proven structure, when a channel gets few views, when the owner asks "viral kaise", "winner study", "risk check", "retention", "log kahan chhor rahe hain", "reviewer view" or "monetize hoga ya nahi".
 ---
 
 # Viral research and risk check (runs on our own vidIQ plan)
@@ -43,3 +43,29 @@ Take the structure only. Never its lines, clips, characters, logo or look.
    Say it is our own judgement. YouTube decides, and termination risk cannot be scored with our data.
 6. Save to `research/risk/<YYYY-MM-DD>.md`: score, proof with links, top 3 fixes. Read the latest file there before planning a new video.
 7. Look-alike videos: list their ids in a care JSON and run `studio_agent/channel_care.py` (private, never delete) after the owner says yes.
+
+## C. Retention check (when the owner sends a Studio graph, or a video did much worse than usual)
+Method adapted from [ravsau/youtuber-skills](https://github.com/ravsau/youtuber-skills) (MIT, (c) 2026 CloudYeti).
+1. **Get the curve.** Owner's screenshot: YouTube Studio app → the video → Analytics → Engagement (Shorts: also "Viewed vs swiped away").
+   For a channel connected in vidIQ try the `vidiq:vidiq-retention-analysis` skill first (check the credits). Never guess a curve.
+2. **Too small?** Under about 100 views the graph jumps by chance: say so and do not change the format because of it.
+3. **Name the shape:** cliff (most leave at the start), slow slide, a bump (people rewatch) or flat.
+4. **Find the drops** steeper than the parts around them. Open our own mp4 / script at that second and write what is on screen and said there.
+5. **Compare with our own videos first** (last 5 of the same channel and length). As a rough guide only, from that repo and not from YouTube:
+   Shorts under 50% average viewed is a problem, 70%+ is good; 5-15 min videos under 30% is a problem, 40%+ is good.
+6. **Give at most 3 fixes,** each with a second and one change on screen ("0:04 the title card: cut it, start on the falling rock").
+   A published video cannot be re-cut: the fixes go into the NEXT video. Never delete and re-upload.
+7. A bump worth a Short of its own? Only on a new topic by the 14-day rule. Log one line in `research/<channel>.md`.
+
+## D. Reviewer View (once a month per channel, and always before applying for monetization)
+Idea from [enricpedro/factum-skills](https://github.com/enricpedro/factum-skills) "Reviewer View" by Enric (x.com/enricpedro), Factum Club (factumclub.com), MIT.
+It follows a Google patent (US 12432420 B2) that describes a reviewer's screen. A patent shows what was filed, not what YouTube really runs.
+1. **Facts (free):** workflow "Channel Stats" with `review` = true → `research/review/<channel>_facts.md` (newest 20 + 10 most viewed public videos).
+2. **Read** the About text, all titles and descriptions, and the full words of the newest 5 videos (our script files; ScaleScope: the on-screen text). Look at the covers.
+3. **Answer like a stranger,** short, each answer with the videos it rests on:
+   what is this channel about · the last five titles · likes and comments per 1,000 views (plain numbers; no official "interaction score" is known) ·
+   the most common subjects, counted ("7 of 20") · is it for kids · ads / sponsor mentions · any swear words.
+4. **What a reviewer would notice:** at most six lines with proof, the good ones too ("4 of the last 5 titles open with the same words").
+   No score, no percentage, no "you will be monetized". What we cannot see (strikes, reports, account data): say so.
+5. **Is a person visible?** Write which steps the owner really does (own voice, picks, checks, answers). Only true things. Never hide a problem from a reviewer: fix it.
+6. Save `research/review/<channel>_<YYYY-MM-DD>.md`: answers, noticed, top 3 fixes. Part B gives the risk level, part D shows the first impression.
