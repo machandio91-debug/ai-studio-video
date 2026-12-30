@@ -1,6 +1,6 @@
 # Where viewers leave: explainerwithmr (@explainerwithmr)
 
-Updated 2026-12-29 13:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-29 21:52 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -9,8 +9,9 @@ Best to worst (only videos with 100+ views):
 | Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
 |---|---|---|---|---|---|
 | 106% | 60% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
+| 88% | 38% | 138% | 304 | 0:35 | The Sound That Can Burst Your Eardrums |
 | 73% | 63% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
-| 67% | 50% | 119% | 1231 | 0:32 | Why Do We Get Goosebumps? |
+| 67% | 50% | 119% | 1233 | 0:32 | Why Do We Get Goosebumps? |
 | 61% | 37% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
 | 61% | 42% | 109% | 504 | 0:48 | What If You Sank 11 km Into the Ocean? |
 | 57% | 34% | 110% | 773 | 0:36 | Your Brain Paralyzes You Every Night |
@@ -28,53 +29,58 @@ Best to worst (only videos with 100+ views):
 
 ### [How Hot Can Air Get Before It Kills You?](https://youtu.be/2sVMnQL_D8o)
 
-0:34 | 50 views
+0:34 | 56 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Can an Atom-Sized Black Hole Kill You?](https://youtu.be/5I2kRPiuJqs)
 
-0:29 | 326 views
+0:29 | 330 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [What If Earth Turned Flat Overnight?](https://youtu.be/5qNMDLPeabA)
 
-10:26 | 8 views
+10:26 | 8 views | watched on average 179 s (29%)
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [The Sound That Can Burst Your Eardrums](https://youtu.be/EMYMzxiO3Tg)
 
-0:35 | 304 views
+0:35 | 304 views | watched on average 30 s (88%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 38%, the others swiped on early or it was a replay
+
+Still watching: 3 s = 138%, 18 s = 87%, 33 s = 60%
+- **Leaves 0-2 s:** 16 points lost. Said there: "You're 64 km from a volcano. Your"
+- **Leaves 5-7 s:** 23 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
+- **Leaves 7-9 s:** 13 points lost. Said there: "too loud? 60 dB. Two people talking."
 
 ### [What 6 Months in Space Does to Your Body](https://youtu.be/bxxJhjdQzwQ)
 
-0:35 | 70 views | watched on average 13 s (37%)
+0:35 | 70 views | watched on average 18 s (53%)
 
-Stayed (about): 41%, the others swiped on early or it was a replay
+Stayed (about): 40%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
-Still watching: 3 s = 100%, 18 s = 33%, 33 s = 8%
-- **Leaves 6-8 s:** 42 points lost. Said there: "6 months later, you can barely walk. Day one, fluid rushes up. Your face puffs"
-- **Leaves 9-11 s:** 12 points lost. Said there: "out. Your legs go thin. By week two,"
-- **Leaves 23-25 s:** 12 points lost. Said there: "the room spins. Your new height is gone in weeks. The bone. In one study,"
+Still watching: 3 s = 114%, 18 s = 50%, 33 s = 25%
+- **Leaves 4-6 s:** 11 points lost. Said there: "6 months later, you can barely walk. Day"
+- **Leaves 6-8 s:** 36 points lost. Said there: "6 months later, you can barely walk. Day one, fluid rushes up. Your face puffs"
+- **Leaves 9-11 s:** 11 points lost. Said there: "out. Your legs go thin. By week two,"
 
 ### [How High Can You Climb Without Oxygen?](https://youtu.be/M5_fe5WXwSk)
 
-0:34 | 91 views | watched on average 13 s (41%)
+0:34 | 93 views | watched on average 13 s (40%)
 
-Stayed (about): 36%, the others swiped on early or it was a replay
+Stayed (about): 37%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
-Still watching: 3 s = 103%, 17 s = 34%, 32 s = 16%
-- **Leaves 0-2 s:** 9 points lost. Said there: "You're dying with every step. 8 km up,"
-- **Leaves 4-6 s:** 34 points lost. Said there: "but you keep climbing. Rewind."
-- **Leaves 7-9 s:** 22 points lost. Said there: "No oxygen tank, just your lungs. 2 and"
+Still watching: 3 s = 100%, 17 s = 33%, 32 s = 15%
+- **Leaves 0-2 s:** 12 points lost. Said there: "You're dying with every step. 8 km up,"
+- **Leaves 4-6 s:** 33 points lost. Said there: "but you keep climbing. Rewind."
+- **Leaves 7-9 s:** 21 points lost. Said there: "No oxygen tank, just your lungs. 2 and"
 
 ### [How Many G Can Your Body Survive?](https://youtu.be/wcJh_4aNbS4)
 
@@ -155,9 +161,9 @@ Still watching: 3 s = 109%, 24 s = 58%, 46 s = 33%
 Stayed (about): 63%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 107%, 21 s = 75%, 40 s = 28%
-- **Leaves 0-3 s:** 7 points lost. Said there: (words come with one of the next runs)
-- **Leaves 5-8 s:** 9 points lost. Said there: (words come with one of the next runs)
-- **Leaves 36-38 s:** 25 points lost. Said there: (words come with one of the next runs)
+- **Leaves 0-3 s:** 7 points lost. Said there: "Jump on Earth and you are back down in"
+- **Leaves 5-8 s:** 9 points lost. Said there: "everywhere else. On Mars, the same jump"
+- **Leaves 36-38 s:** 25 points lost. Said there: "jump first? Because back on Earth, you are already down."
 
 ### [Mercury: Where One Day Lasts Two Years](https://youtu.be/eDRRtZrA2R0)
 
@@ -205,7 +211,7 @@ Still watching: 3 s = 112%, 16 s = 49%, 31 s = 31%
 
 ### [Why Do We Get Goosebumps?](https://youtu.be/8_qyQd-OXbk)
 
-0:32 | 1231 views | watched on average 21 s (67%)
+0:32 | 1233 views | watched on average 21 s (67%)
 
 Stayed (about): 50%, the others swiped on early or it was a replay
 
