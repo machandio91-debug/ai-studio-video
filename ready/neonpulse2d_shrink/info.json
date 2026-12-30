@@ -1,0 +1,34 @@
+{
+  "channel": "neonpulse2d",
+  "video_id": "4gRAPN7Zu30",
+  "title": "Taller in the Morning, Shorter by Night",
+  "description": "Your height is not one fixed number: you lose a little during the day and get it back in bed. The gap is drawn much larger than real life so you can see it.\n\nIn a 1985 study of 8 young adults, height changed by about 19 mm over a day, close to the width of a US penny (19.05 mm). More than half of the loss came in the first hour after getting up, and most of it returned in the first half of the night. Other small studies measured less, so your own number may differ. In spaceflight, NASA reports height gains of up to about 3 percent, roughly 2 inches for a tall adult. It goes away again after landing.\n\nSources:\n- Circadian Variation in Stature and the Effects of Spinal Loading, Spine, 1985: https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6\n- Lumbar disc volume measured by MRI, 2003 (discs took up fluid during a night in bed): https://pubmed.ncbi.nlm.nih.gov/12546302/\n- NASA Technical Reports Server, height in spaceflight: https://ntrs.nasa.gov/citations/20110023150\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. This daily change is normal; see a doctor for back pain or lasting height loss.\n\n#health #spine #sleep",
+  "tags": [
+    "taller in the morning",
+    "why you shrink during the day",
+    "spine discs",
+    "astronauts taller in space"
+  ],
+  "ai_disclosure": false,
+  "cta": "Now go grow back. Subscribe first.",
+  "variety": {
+    "structure": "before after",
+    "ending": "action",
+    "look": "head at a door frame height mark, a rolling penny, alarm clock, spine close-up, astronaut"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science"
+    ]
+  },
+  "publish_at": "2026-12-30T18:00:00Z",
+  "gate": {
+    "click": "PASS: the title says your height changes within one day, which is true and makes you ask how much",
+    "cover": "PASS: a head sinking from a 7 AM line to an 11 PM line shows the drop itself, the title has no numbers",
+    "opening": "PASS: at frame 0 the big head stands at the red mark and starts sinking while the sun turns into a moon",
+    "promise": "PASS: the penny shows how much you lose by night and the bed scene shows how it comes back by morning",
+    "only us": "PASS: our own drawing of the 19 mm gap as a rolling penny, then over half of that penny eaten in one clock lap"
+  }
+}

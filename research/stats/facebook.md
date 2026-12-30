@@ -1,4 +1,4 @@
-# Facebook Pages stats (2026-12-29 UTC)
+# Facebook Pages stats (2026-12-30 UTC)
 
 Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).
 Use it when picking the next topics: more of what is watched longest, less of what is skipped.
@@ -11,6 +11,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | [A sunset looks different on every world, because each sky is made of d](https://www.facebook.com/reel/1757790042433837/) | - | - | - / 28.6 | 2 | 0 |
 | 2026-12-28 | [Mercury is the smallest planet, yet its metal core fills about 85 perc](https://www.facebook.com/reel/2417674472327370/) | - | - | - / 32.7 | 0 | 0 |
 | 2026-12-27 | [The coldest places we know, one step at a time: Vostok station in Anta](https://www.facebook.com/reel/1202352462131689/) | - | - | - / 29.5 | 0 | 0 |
 | 2026-12-26 | [Most people say the northern lights are the Sun's particles hitting ou](https://www.facebook.com/reel/29979157418434901/) | - | - | - / 29.2 | 0 | 0 |
@@ -24,12 +25,13 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 ## Nature & Wildlife World (Page 2)
 
-Followers: 0 | Page likes: 0 | [Page](https://www.facebook.com/1398802116655644)
+Followers: 1 | Page likes: 1 | [Page](https://www.facebook.com/1398802116655644)
 
 Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/r); the token may need the read_insights permission
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | [A woodpecker's tongue is too long to fit in its mouth. It rides on thi](https://www.facebook.com/reel/872442005964130/) | - | - | - / 30.5 | 1 | 0 |
 | 2026-12-28 | [Meerkat pups learn to eat scorpions step by step. In the Kalahari, res](https://www.facebook.com/reel/1747011537080034/) | - | - | - / 29.5 | 2 | 0 |
 | 2026-12-27 | [Who sleeps the least? Koalas can sleep up to 22 hours a day and lions ](https://www.facebook.com/reel/1162057603403833/) | - | - | - / 31.4 | 1 | 0 |
 | 2026-12-25 | [The female hornbill nests inside a hollow tree with the entrance seale](https://www.facebook.com/reel/1732506278587763/) | - | - | - / 29.8 | 2 | 0 |

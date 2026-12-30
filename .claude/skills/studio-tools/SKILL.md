@@ -1,6 +1,6 @@
 ---
 name: studio-tools
-description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes), Earshot (sound effects from words, made in code), Soundbox / Mirli (local AI sound effects and music). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect, a sound effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
+description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes), Earshot (sound effects from words, made in code), Soundbox / Mirli (local AI sound effects and music), Cinetic (motion design guide: words that turn into the picture, cuts, rhythm), Upscale (makes a small photo bigger and sharper). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect, a sound effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
 ---
 
 # Studio tools
@@ -10,7 +10,7 @@ AI label stay as they are. Remotion stays the place where the final video is put
 
 ## Setup (once per container; install only what this video needs)
 ```bash
-sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | all
+sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | cinetic | upscale | all
 ```
 `soundbox` is separate (about 11 GB with two models), never part of `all`. Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
 
@@ -25,6 +25,8 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 | Camera move, transition, text reveal ideas | **Video Shotcraft** | Read one card in `~/studio-tools/video-shotcraft/references/shots/<group>/`, then the demo code it names. Cards are in Chinese and made for product promos: take the motion, not the look |
 | Sound effect: whoosh, pop, hit, water, wind, footsteps, animals | **Earshot** (first choice) | `~/studio-tools/venv-earshot/bin/earshot make "a deep whoosh" -o remotion/public/<folder>/sfx/whoosh.wav` (seconds, no model). See "Sound effects" below |
 | A sound Earshot does not have, or AI music | **Soundbox** (now called Mirli) | `cd ~/studio-tools/soundbox && npx mirli pull <model>`, then `npx mirli run <model> "<prompt>" --duration 4 --out x.wav`. Slow here (no GPU): one 10 s sound took about 2.5 minutes, 15 s of music about the same; run it in the background, nothing else heavy beside it |
+| A line or word that changes into the next picture, a stronger opening or cut | **Cinetic** | Read `~/studio-tools/cinetic/skills/cinetic-studio/references/motion-design.md` (then `effects.md`, `type-and-vfx.md`), take ONE idea and build it in Remotion. See "Cinetic" below |
+| A photo too small for 1080x1920 (post, story, still) | **Upscale** (Real-ESRGAN) | `cd ~/studio-tools/upscale && ./realesrgan-ncnn-vulkan -i in.png -o out.png -n realesrgan-x4plus -s 4`. CPU only: a 200x200 crop took 45 s, so one still at a time, never video. Faster for drawings: `-n realesr-animevideov3` (270x338 in 9 s) |
 
 (`examples/` and `scripts/` are in this skill's folder.)
 
@@ -51,6 +53,13 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 - Music stays `make_music.py` by default (our own code, no claims). AI music is an extra, only when the owner asks.
 - Its server has no password: keep it on 127.0.0.1 and stop it after use.
 
+## Cinetic and Upscale (30 Dec 2026)
+- **Cinetic is a guide for product launch films.** Take the motion idea, not the look, the default 60 fps / 1920x1080 / sans-only rules, its sample
+  films or music. Our formats, fonts, captions, voice and `make_music.py` stay. Its own scripts run with `~/studio-tools/venv-cinetic/bin/python`.
+- One Cinetic idea per video and a different one next time: the same trick in every video is a template (`variety.py`).
+- **Upscale invents detail.** Fine for a mood picture. Never for a photo shown as evidence (NASA, microscope, study picture): show that one at its real
+  size. Look at the result at full size for odd textures. The picture's own licence stays the same.
+
 ## Blender MCP (only on the owner's laptop)
 MCP for Blender (https://github.com/ahujasid/mcp-for-blender) lets Claude control the Blender **app** while it is open on a computer. It cannot
 run in our cloud chats, which have no Blender window; use `bpy` above there. On the laptop, when the owner wants it:
@@ -65,6 +74,7 @@ Models it downloads from asset sites or AI generators have their own licences: c
 - Videos we make with all of these are ours, commercial use included.
 - Manim MIT, Librosa ISC, PixelFX MIT (its gallery font is not: do not copy it), react-three-rapier MIT, Rapier Apache-2.0, Shotcraft Apache-2.0,
   Earshot MIT (what it renders is free for commercial use, no credit; built from public-domain recordings), Soundbox / Mirli app MIT (each model has its own licence, see above).
+- Cinetic MIT (its sample music and brand art are not ours: do not use them); Real-ESRGAN program and models BSD-3-Clause.
 - Blender / `bpy` is GPL and the MCP addon is GPL: that covers the program, not our renders. Never copy their code into this repo.
 - Do not use Shotcraft's bundled music (one track has no known source) or its sample videos, screenshots and brand; our music comes from `make_music.py`.
 
