@@ -1,0 +1,93 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You shrink a little every single day.",
+    "start": 0.0,
+    "end": 1.846
+   }
+  ],
+  "dur": 2.146
+ },
+ {
+  "key": "penny",
+  "title": "white",
+  "start": 2.146,
+  "sents": [
+   {
+    "text": "About the width of a penny, in one small study.",
+    "start": 0.0,
+    "end": 2.536
+   }
+  ],
+  "dur": 2.836
+ },
+ {
+  "key": "hour",
+  "title": "red",
+  "start": 4.982,
+  "sents": [
+   {
+    "text": "Over half of it goes in your first hour awake.",
+    "start": 0.0,
+    "end": 2.42
+   }
+  ],
+  "dur": 2.72
+ },
+ {
+  "key": "disc",
+  "title": "red",
+  "start": 7.702,
+  "sents": [
+   {
+    "text": "The soft discs in your spine get squeezed and lose water.",
+    "start": 0.0,
+    "end": 3.155
+   }
+  ],
+  "dur": 3.454
+ },
+ {
+  "key": "bed",
+  "title": "green",
+  "start": 11.156,
+  "sents": [
+   {
+    "text": "In bed, they fill back up.",
+    "start": 0.0,
+    "end": 1.53
+   }
+  ],
+  "dur": 1.83
+ },
+ {
+  "key": "space",
+  "title": "white",
+  "start": 12.987,
+  "sents": [
+   {
+    "text": "In space, astronauts can stretch about two inches.",
+    "start": 0.0,
+    "end": 3.006
+   }
+  ],
+  "dur": 3.306
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 16.293,
+  "sents": [
+   {
+    "text": "Now go grow back. Subscribe first.",
+    "start": 0.0,
+    "end": 2.352
+   }
+  ],
+  "dur": 2.652
+ }
+]
