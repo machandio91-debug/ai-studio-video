@@ -1,0 +1,42 @@
+{
+ "channel": "explainerwithmr",
+ "title": "Can One Jump Save You in a Falling Elevator?",
+ "description": "You are in a falling elevator and you have one jump. Take it too early and you hit the ceiling, because in free fall you press on nothing. Take it perfectly and it still only removes about 9 of the 87 km/h.\n\nHow we got the numbers: a free fall of ten floors (about 30 metres) takes about 2.5 seconds and ends at about 87 km/h, without friction. A normal jump leaves the floor at roughly 9 km/h. Lying flat on the floor is what experts usually suggest, but nobody can promise it would work. Real elevators hang on several cables and have safety brakes that grip the rails, so a free fall is extremely rare.\n\nOn 28 July 1945 a B-25 bomber hit the Empire State Building in fog. Elevator operator Betty Lou Oliver, 20, fell 75 storeys and survived with serious injuries. Guinness World Records lists it as the longest fall survived in a lift: the cut cables piled up under the car like a spring, and air trapped in the shaft helped slow it.\n\nSources:\n- Guinness World Records: Longest fall survived in a lift (elevator)\n- Elevator World: 75 Years, 75 Floors\n- MythBusters, episode 17: Elevator of Death (last-second jump: busted)\n- NBC News: How to survive an elevator free fall\n- Free-fall speed and jump speed: own calculation\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#physics #science #elevator",
+ "tags": [
+  "falling elevator",
+  "can you jump in a falling elevator",
+  "elevator free fall",
+  "how to survive a falling elevator",
+  "Betty Lou Oliver",
+  "Empire State Building 1945",
+  "free fall physics",
+  "weightlessness",
+  "physics explained",
+  "science facts"
+ ],
+ "ai_disclosure": true,
+ "publish_at": "2026-12-31T10:00:00Z",
+ "cta": "Subscribe, and take the stairs.",
+ "variety": {
+  "structure": "myth fix",
+  "ending": "fact",
+  "look": "art deco 1945 elevator shaft: teal and gold line fans, cutaway falling car, gold elevator doors opening between scenes"
+ },
+ "strategy": {
+  "passes": [
+   "you",
+   "extreme",
+   "picture",
+   "science",
+   "demand"
+  ],
+  "proof": "https://www.youtube.com/watch?v=LZ_xnxkzxBw"
+ },
+ "gate": {
+  "click": "PASS: everybody has wondered about the last-second jump; title asks it plainly in 43 characters",
+  "cover": "PASS: one screaming figure fills a snapped falling elevator, one word JUMP? readable at phone size",
+  "opening": "PASS: frame 0 has the falling car, feet off the floor, spilled coffee and 2.5 s; voice starts at 0.08 s, 0 KG at 4 s, ceiling smash at about 7 s",
+  "promise": "PASS: the title question is answered with numbers, 87 minus 9 is 78, and the crash is shown at 15 s",
+  "only us": "PASS: own Art Deco drawing, own cloned voice, own fall and jump calculation plus the 1945 Betty Lou Oliver record, which the reference video does not have"
+ }
+}

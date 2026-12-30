@@ -1,0 +1,146 @@
+[
+ {
+  "key": "hook",
+  "title": "2.5 SECONDS",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Your elevator is falling.",
+    "start": 0.05,
+    "end": 1.85
+   },
+   {
+    "text": "Impact in two and a half seconds.",
+    "start": 1.97,
+    "end": 4.09
+   },
+   {
+    "text": "And you weigh nothing.",
+    "start": 4.21,
+    "end": 5.53
+   }
+  ],
+  "dur": 5.85
+ },
+ {
+  "key": "ceil",
+  "title": "JUMP?",
+  "start": 5.85,
+  "sents": [
+   {
+    "text": "So you jump?",
+    "start": 0.042,
+    "end": 0.908
+   },
+   {
+    "text": "You fly straight into the ceiling.",
+    "start": 1.008,
+    "end": 2.508
+   }
+  ],
+  "dur": 2.775
+ },
+ {
+  "key": "speed",
+  "title": "87 KM/H",
+  "start": 8.625,
+  "sents": [
+   {
+    "text": "Time it perfectly, then.",
+    "start": 0.042,
+    "end": 1.342
+   },
+   {
+    "text": "After ten floors, you're falling at eighty-seven kilometers an hour.",
+    "start": 1.442,
+    "end": 4.908
+   },
+   {
+    "text": "Your best jump cancels nine.",
+    "start": 5.008,
+    "end": 6.508
+   }
+  ],
+  "dur": 6.775
+ },
+ {
+  "key": "hit",
+  "title": "78 KM/H",
+  "start": 15.4,
+  "sents": [
+   {
+    "text": "You still hit at seventy-eight.",
+    "start": 0.042,
+    "end": 1.475
+   }
+  ],
+  "dur": 1.742
+ },
+ {
+  "key": "flat",
+  "title": "LIE FLAT",
+  "start": 17.142,
+  "sents": [
+   {
+    "text": "Your best bet?",
+    "start": 0.042,
+    "end": 1.008
+   },
+   {
+    "text": "Lie flat, and spread the impact.",
+    "start": 1.108,
+    "end": 2.808
+   }
+  ],
+  "dur": 3.075
+ },
+ {
+  "key": "real",
+  "title": "75 FLOORS",
+  "start": 20.217,
+  "sents": [
+   {
+    "text": "But in 1945, a bomber hit the Empire State Building.",
+    "start": 0.042,
+    "end": 3.742
+   },
+   {
+    "text": "Betty Lou Oliver fell seventy-five floors.",
+    "start": 3.842,
+    "end": 6.242
+   }
+  ],
+  "dur": 6.508
+ },
+ {
+  "key": "lived",
+  "title": "SHE LIVED",
+  "start": 26.725,
+  "sents": [
+   {
+    "text": "She lived.",
+    "start": 0.042,
+    "end": 0.808
+   },
+   {
+    "text": "The broken cables piled up under her, like a spring.",
+    "start": 0.908,
+    "end": 3.475
+   }
+  ],
+  "dur": 3.742
+ },
+ {
+  "key": "cta",
+  "title": "SUBSCRIBE",
+  "start": 30.467,
+  "sents": [
+   {
+    "text": "Subscribe, and take the stairs.",
+    "start": 0.042,
+    "end": 1.575
+   }
+  ],
+  "dur": 1.842
+ }
+]
