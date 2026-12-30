@@ -76,3 +76,14 @@ Hum **genre** banate hain: flat vector, gehre rang aur glow, space/science, simp
 | Freefall (`walidboulanouar/freefall`) | MIT | No: a Mac app that clicks on your screen; no use for the videos |
 | n8n (`n8n-io/n8n`) | own "fair-code" licence | No: GitHub Actions and the scheduled tasks already do this, without a server |
 | Open WebUI, Penpot, Immich | own / MPL-2.0 / AGPL-3.0 | No: chat window, design app and photo backup; each needs an own server |
+
+## "7 GitHub Repos for AI Agents", checked 30 Dec 2026 (owner's list)
+| Repo | Licence | For us |
+|---|---|---|
+| `cathrynlavery/diagram-design` | MIT | **Added** to `studio-tools` as `diagrams`: layouts for photo posts and explainer scenes |
+| `K-Dense-AI/scientific-agent-skills` | MIT | **2 of 177 added** as `papers`: study search and evidence checklist. The rest is lab, medicine and chemistry software |
+| `browser-use/browser-use` | MIT | No: Playwright is already here; automatic clicking on YouTube / Facebook is a risk for the accounts, we use their official APIs |
+| `rohitg00/agentmemory` | Apache-2.0 | No: `CLAUDE.md`, the playbooks and the logs are the memory, and every chat already reads them |
+| `volcengine/OpenViking` | AGPL-3.0 | No: another memory system, needs its own server |
+| `mukul975/Anthropic-Cybersecurity-Skills` | Apache-2.0 | No: security work, nothing for videos (not made by Anthropic, despite the name) |
+| `walkinglabs/awesome-harness-engineering` | CC0-1.0 | No: a reading list for programmers |
