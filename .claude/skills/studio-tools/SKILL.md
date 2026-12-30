@@ -1,6 +1,6 @@
 ---
 name: studio-tools
-description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes), Earshot (sound effects from words, made in code), Soundbox / Mirli (local AI sound effects and music), Cinetic (motion design guide: words that turn into the picture, cuts, rhythm), Upscale (makes a small photo bigger and sharper). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect, a sound effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
+description: Extra free tools for our own videos, set up and tested for this repo - Manim (graphs, math and diagram animation), Blender in Python (real 3D renders), Librosa (cuts on the music beat), PixelFX (244 pixel-art effects), Rapier physics in Remotion (falling, stacking, crashing objects), Video Shotcraft (camera-move and transition recipes), Earshot (sound effects from words, made in code), Soundbox / Mirli (local AI sound effects and music), Cinetic (motion design guide: words that turn into the picture, cuts, rhythm), Upscale (makes a small photo bigger and sharper), Diagram Design (54 kinds of diagram: layers pulled apart, timelines, size and rank charts), Paper Lookup (find the real study behind a fact). Use when a scene needs real 3D, real physics, a graph or equation, beat-synced cuts, a pixel-art effect, a sound effect or a cinematic camera move, or when the owner names one of these tools or "Blender MCP".
 ---
 
 # Studio tools
@@ -10,7 +10,7 @@ AI label stay as they are. Remotion stays the place where the final video is put
 
 ## Setup (once per container; install only what this video needs)
 ```bash
-sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | cinetic | upscale | all
+sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | all
 ```
 `soundbox` is separate (about 11 GB with two models), never part of `all`. Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
 
@@ -27,6 +27,8 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 | A sound Earshot does not have, or AI music | **Soundbox** (now called Mirli) | `cd ~/studio-tools/soundbox && npx mirli pull <model>`, then `npx mirli run <model> "<prompt>" --duration 4 --out x.wav`. Slow here (no GPU): one 10 s sound took about 2.5 minutes, 15 s of music about the same; run it in the background, nothing else heavy beside it |
 | A line or word that changes into the next picture, a stronger opening or cut | **Cinetic** | Read `~/studio-tools/cinetic/skills/cinetic-studio/references/motion-design.md` (then `effects.md`, `type-and-vfx.md`), take ONE idea and build it in Remotion. See "Cinetic" below |
 | A photo too small for 1080x1920 (post, story, still) | **Upscale** (Real-ESRGAN) | `cd ~/studio-tools/upscale && ./realesrgan-ncnn-vulkan -i in.png -o out.png -n realesrgan-x4plus -s 4`. CPU only: a 200x200 crop took 45 s, so one still at a time, never video. Faster for drawings: `-n realesr-animevideov3` (270x338 in 9 s) |
+| A photo post or scene that explains with a diagram | **Diagram Design** | Pick a type in `~/studio-tools/diagram-design/skills/diagram-design/references/type-*.md` (`exploded`, `layers`, `timeline`, `unit-grid`, `nested`, `bar` with its dumbbell form), look at `assets/example-*.html`, then draw it in Remotion in our colours and fonts |
+| The real study behind a health, animal or space fact | **Paper Lookup** | Read `~/studio-tools/science-skills/skills/paper-lookup/SKILL.md` and the one `references/<database>.md` you use. See "Paper Lookup" below |
 
 (`examples/` and `scripts/` are in this skill's folder.)
 
@@ -60,6 +62,14 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 - **Upscale invents detail.** Fine for a mood picture. Never for a photo shown as evidence (NASA, microscope, study picture): show that one at its real
   size. Look at the result at full size for odd textures. The picture's own licence stays the same.
 
+## Diagram Design and Paper Lookup (30 Dec 2026)
+- **Diagrams:** take the layout, not the grey-and-orange skin or the small labels. Our posts are read on a phone: at most 4 to 6 parts, big words,
+  every number checked. Skip its question about a style guide: our Page and channel looks are the guide. A different type each time (`variety.py`).
+- **Paper Lookup:** use it when a script leans on a study: title, year, how many people or animals, what was measured. Read the abstract before you quote a
+  number, and give the DOI or PMC link in the description. No result = not proven: hedge or leave the claim out. Start with Europe PMC and PubMed (`europepmc.md`, `pubmed.md`): both
+  worked here on 30 Dec without a key; OpenAlex too. Semantic Scholar answered "too many requests". A refused host in another environment: use web search. Send only the topic: never the owner's name or e-mail (some of these sites ask for one, leave it out).
+- `skills/scientific-critical-thinking` beside it: a checklist for "is this study strong enough", useful for NeonPulse2D.
+
 ## Blender MCP (only on the owner's laptop)
 MCP for Blender (https://github.com/ahujasid/mcp-for-blender) lets Claude control the Blender **app** while it is open on a computer. It cannot
 run in our cloud chats, which have no Blender window; use `bpy` above there. On the laptop, when the owner wants it:
@@ -75,6 +85,7 @@ Models it downloads from asset sites or AI generators have their own licences: c
 - Manim MIT, Librosa ISC, PixelFX MIT (its gallery font is not: do not copy it), react-three-rapier MIT, Rapier Apache-2.0, Shotcraft Apache-2.0,
   Earshot MIT (what it renders is free for commercial use, no credit; built from public-domain recordings), Soundbox / Mirli app MIT (each model has its own licence, see above).
 - Cinetic MIT (its sample music and brand art are not ours: do not use them); Real-ESRGAN program and models BSD-3-Clause.
+- Diagram Design MIT, scientific-agent-skills MIT (papers keep their own copyright: quote facts, do not copy figures).
 - Blender / `bpy` is GPL and the MCP addon is GPL: that covers the program, not our renders. Never copy their code into this repo.
 - Do not use Shotcraft's bundled music (one track has no known source) or its sample videos, screenshots and brand; our music comes from `make_music.py`.
 

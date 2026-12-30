@@ -1,6 +1,6 @@
 #!/bin/sh
 # Installs the extra video tools OUTSIDE this repo, in ~/studio-tools. Only what you ask for:
-#   sh setup.sh manim | blender | librosa | pixelfx | shotcraft | earshot | cinetic | upscale | soundbox | all   (all = everything but soundbox: 11 GB)
+#   sh setup.sh manim | blender | librosa | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | soundbox | all   (all = everything but soundbox: 11 GB)
 # (react-three-rapier is an npm package: `npm ci` in remotion/ brings it.)
 set -e
 T="$HOME/studio-tools"; mkdir -p "$T"
@@ -58,6 +58,16 @@ for t in "$@"; do case "$t" in
     fi
     ls /usr/share/vulkan/icd.d/*.json >/dev/null 2>&1 || apt_get libvulkan1 mesa-vulkan-drivers
     echo "ok: $d" ;;
-  all) sh "$0" librosa earshot pixelfx shotcraft cinetic upscale manim blender ;;
+  diagrams) repo diagram-design https://github.com/cathrynlavery/diagram-design.git 53c31583f133f4688563c1801725712152f3729f ;;
+  papers) d="$T/science-skills"; c=cf1d86a151032053f89089b79f24642240b754cb   # only 2 of its 177 skills
+    if [ "$(git -C "$d" rev-parse HEAD 2>/dev/null)" != "$c" ]; then
+      mkdir -p "$d"; git -C "$d" init -q
+      git -C "$d" sparse-checkout set skills/paper-lookup skills/scientific-critical-thinking
+      git -C "$d" remote get-url origin >/dev/null 2>&1 || git -C "$d" remote add origin https://github.com/K-Dense-AI/scientific-agent-skills.git
+      git -C "$d" fetch -q --depth 1 --filter=blob:none origin "$c"
+      git -C "$d" checkout -q --detach "$c"
+    fi
+    echo "ok: $d" ;;
+  all) sh "$0" diagrams papers librosa earshot pixelfx shotcraft cinetic upscale manim blender ;;
   *) echo "unknown tool: $t"; exit 1 ;;
 esac; done
