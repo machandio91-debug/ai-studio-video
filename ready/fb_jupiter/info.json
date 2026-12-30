@@ -1,0 +1,25 @@
+{
+  "facebook_page": "1",
+  "description": "On 7 December 1995, NASA's Galileo probe hit the air of Jupiter at about 106,000 miles an hour. It opened a parachute and sent back data for 58 minutes, until the heat and the pressure were too much.\n\nIts last signals came from about 112 miles below where it started, around 0.3 percent of the way to the center. The apple is our own comparison. Drawings are simplified and not to scale.\n\nSources: NASA Science, Galileo Jupiter Atmospheric Probe (science.nasa.gov/mission/galileo-jupiter-atmospheric-probe); NASA/JPL, Galileo Probe Suggests Planetary Science Reappraisal (jpl.nasa.gov); Galileo Probe Mission Quick-look Science Summary.\n\nOriginal animation. Script and edit by Science Wonders. Narration: the creator's own voice, AI-cloned.\n\n#jupiter #space #science",
+  "ai_disclosure": true,
+  "cta": "Follow for more one-way trips.",
+  "publish_at": "2026-12-30T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "post": {
+    "text": "The Galileo probe had one job: fall into Jupiter and keep talking for as long as it could.\n\nIt slowed from 106,000 mph, opened a parachute and reported back for 58 minutes. By then the air around it was hotter than 300 °F and pressed 23 times harder than ours.\n\nWhich planet should get the next one-way probe?\n\nSource: NASA Science, Galileo Jupiter Atmospheric Probe. Drawing, not to scale.\n\n#jupiter #space #science",
+    "publish_at": "2026-12-30T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: \"It fell INTO Jupiter\" in second 1, answer (58 minutes) follows",
+    "cover": "PASS: first frame shows the burning probe above banded Jupiter",
+    "opening": "PASS: probe and flame already moving at second 0, speed at second 5",
+    "promise": "PASS: the fall, heat, pressure and silence are all shown",
+    "only us": "PASS: own drawings and the apple skin comparison at the end"
+  }
+}

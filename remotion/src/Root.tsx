@@ -59,6 +59,9 @@ import { Mercury } from './videos/fb/Mercury';
 import { Meerkat } from './videos/fb/Meerkat';
 import { Sunsets } from './videos/fb/Sunsets';
 import { Woodpecker } from './videos/fb/Woodpecker';
+import { JupiterFall } from './videos/fb/JupiterFall';
+import { Chameleon } from './videos/fb/Chameleon';
+import { ChameleonPost, ChameleonStory, JupiterPost, JupiterStory, NeonBlinkPost, NeonBlinkStory } from './videos/fb/SocialStills5';
 import { NeonCalfPost, NeonCalfStory, SunsetsPost, SunsetsStory, WoodpeckerPost, WoodpeckerStory } from './videos/fb/SocialStills4';
 import { MeerkatPost, MeerkatStory, MercuryPost, MercuryStory, NeonFatPost, NeonFatStory } from './videos/fb/SocialStills3';
 import { NeonNeckPost, NeonNeckStory } from './videos/fb/NeonSocial';
@@ -222,6 +225,16 @@ export const RemotionRoot: React.FC = () => (
     <Still id="FbSunsetsStory" component={SunsetsStory} width={1080} height={1920} />
     <Still id="FbWoodpeckerPost" component={WoodpeckerPost} width={1080} height={1350} />
     <Still id="FbWoodpeckerStory" component={WoodpeckerStory} width={1080} height={1920} />
+    <Composition id="FbJupiter" component={JupiterFall} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_jupiter', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbChameleon" component={Chameleon} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_chameleon', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbJupiterPost" component={JupiterPost} width={1080} height={1350} />
+    <Still id="FbJupiterStory" component={JupiterStory} width={1080} height={1920} />
+    <Still id="FbChameleonPost" component={ChameleonPost} width={1080} height={1350} />
+    <Still id="FbChameleonStory" component={ChameleonStory} width={1080} height={1920} />
+    <Still id="FbNeonBlinkPost" component={NeonBlinkPost} width={1080} height={1350} />
+    <Still id="FbNeonBlinkStory" component={NeonBlinkStory} width={1080} height={1920} />
     <Still id="FbNeonCalfPost" component={NeonCalfPost} width={1080} height={1350} />
     <Still id="FbNeonCalfStory" component={NeonCalfStory} width={1080} height={1920} />
     <Composition id="FbMercury" component={Mercury} width={1080} height={1920} fps={FPS} durationInFrames={300}
