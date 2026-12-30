@@ -1,0 +1,44 @@
+{
+  "channel": "scalescope",
+  "title": "Betelgeuse vs Our Sun: Would It Swallow Earth?",
+  "description": "What would you see from a dock by the sea if another star sat where our Sun is? Same distance, true size in the sky.\nPollux is ~9x wider than the Sun, Arcturus ~25x, Rigel ~79x. Betelgeuse is ~764x wider, so its edge would pass the orbits of Earth and Mars. Stephenson 2-18 could reach Saturn, but its size (~2,150x) is only a rough, disputed estimate.\n\nThis compares size only. In real life the heat of these stars would end life on Earth long before.\n\nSources (checked December 2026): Betelgeuse 764 (+116/-62) solar radii, Joyce et al. 2020, The Astrophysical Journal; Arcturus ~25x, StarDate (McDonald Observatory) and Ramirez & Allende Prieto 2011; Pollux ~9x and Rigel ~79x (some studies say ~74x), Wikipedia and Star Facts; Stephenson 2-18, Wikipedia, listed there as unreliable. Sky sizes are our own math from the Earth-Sun distance.\n\n👇 Which star would you want to see in the sky for one day? What should we compare next?\n\n#space #stars #sizecomparison",
+  "tags": [
+    "betelgeuse vs sun",
+    "star size comparison",
+    "size comparison",
+    "betelgeuse size",
+    "rigel",
+    "arcturus",
+    "stephenson 2-18",
+    "biggest star",
+    "what if the sun was replaced",
+    "space comparison",
+    "solar system scale"
+  ],
+  "ai_disclosure": true,
+  "skip_base_tags": true,
+  "cta": "button only",
+  "publish_at": "2026-12-30T22:00:00+05:00",
+  "variety": {
+    "structure": "one growing picture",
+    "ending": "loop",
+    "look": "a person and a dog on a sea dock from behind, one star over the horizon at true sky size keeps growing, sky and sea change colour, then a top-down orbit map"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=ZEMQpxqa8FE"
+  },
+  "gate": {
+    "click": "PASS: a giant blue star over a small person with NOT YOUR SUN makes me ask which star it is",
+    "cover": "PASS: two big lines, one huge star, tiny our Sun dot beside it, readable at phone size and unlike the old bar covers",
+    "opening": "PASS: frame 0 already shows Rigel filling the sky, surface boiling and camera pushing in, only four words",
+    "promise": "PASS: the map at 11.6 seconds shows Betelgeuse covering the orbits of Earth and Mars, which answers the title",
+    "only us": "PASS: own code-drawn dock scene with stars at calculated angular size, then the same star on a true-scale orbit map"
+  }
+}
