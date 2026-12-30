@@ -14,3 +14,6 @@
 | 2026-12-29 | 1 | fb_sunsets | One Sun, four sunsets: 2x2 picture grid (122115530745566603) | Which planet has a BLUE sunset? Mars scene (1488115423299838) |
 | 2026-12-29 | 2 | fb_woodpecker | A tongue that wraps around the skull: labelled drawing (122117197623558392) | Where does it hide its extra-long tongue? real close-up (1750676276650190) |
 | 2026-12-29 | 4 | fb_neon_secondheart | 3 hours of sitting: two blood-flow tubes, 72 and 27 ml/min (122104474257595311) | Your "second heart" is not in your chest (1181954058095135) |
+| 2026-12-30 | 1 | fb_jupiter | Log of a one-way trip: four steps beside Jupiter (122115797133566603) | How long can a machine survive inside Jupiter? (30288635137487875) |
+| 2026-12-30 | 2 | fb_chameleon | Same skin, different spacing: two crystal grids (122117484489558392) | Why does it really change color? (1042537601626419) |
+| 2026-12-30 | 4 | fb_neon_blink | Blinks in 1 minute: rows of 21 and 9 eyes (122105688003595311) | How often do YOU blink? (1526142295866256) |
