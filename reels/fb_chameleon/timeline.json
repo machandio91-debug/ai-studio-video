@@ -1,0 +1,100 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Put a chameleon on your chessboard, and it will not turn checkered.",
+    "start": 0.3,
+    "end": 3.82
+   }
+  ],
+  "dur": 4.35
+ },
+ {
+  "key": "myth",
+  "title": "Not for hiding",
+  "start": 4.3500000000000005,
+  "sents": [
+   {
+    "text": "Hiding is not the main reason it changes color.",
+    "start": 0.3,
+    "end": 3.26
+   },
+   {
+    "text": "It is talking.",
+    "start": 3.51,
+    "end": 4.59
+   }
+  ],
+  "dur": 5.12
+ },
+ {
+  "key": "rival",
+  "title": "The rival",
+  "start": 9.47,
+  "sents": [
+   {
+    "text": "When a male panther chameleon meets a rival, his green skin turns yellow and orange.",
+    "start": 0.3,
+    "end": 5.7
+   }
+  ],
+  "dur": 6.23
+ },
+ {
+  "key": "crystal",
+  "title": "Crystals",
+  "start": 15.700000000000001,
+  "sents": [
+   {
+    "text": "The secret is tiny crystals.",
+    "start": 0.3,
+    "end": 2.34
+   },
+   {
+    "text": "Packed close, they reflect blue light.",
+    "start": 2.59,
+    "end": 4.59
+   },
+   {
+    "text": "When he gets excited, they spread out, and the light turns yellow, then red.",
+    "start": 4.84,
+    "end": 8.92
+   }
+  ],
+  "dur": 9.45
+ },
+ {
+  "key": "mood",
+  "title": "Mood",
+  "start": 25.15,
+  "sents": [
+   {
+    "text": "It is not a costume, it is a mood.",
+    "start": 0.3,
+    "end": 2.62
+   },
+   {
+    "text": "Now imagine if your own skin did that.",
+    "start": 2.87,
+    "end": 5.19
+   }
+  ],
+  "dur": 5.72
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 30.87,
+  "sents": [
+   {
+    "text": "Follow to learn what other animals are saying.",
+    "start": 0.3,
+    "end": 3.14
+   }
+  ],
+  "dur": 3.67
+ }
+]

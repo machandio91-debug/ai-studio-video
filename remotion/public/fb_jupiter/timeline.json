@@ -1,0 +1,105 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "NASA dropped this machine into Jupiter.",
+    "start": 0.3,
+    "end": 2.78
+   },
+   {
+    "text": "It lasted just fifty-eight minutes.",
+    "start": 3.03,
+    "end": 5.03
+   }
+  ],
+  "dur": 5.56
+ },
+ {
+  "key": "entry",
+  "title": "Entry",
+  "start": 5.56,
+  "sents": [
+   {
+    "text": "It slammed into the air at one hundred and six thousand miles an hour.",
+    "start": 0.3,
+    "end": 4.5
+   }
+  ],
+  "dur": 5.03
+ },
+ {
+  "key": "fall",
+  "title": "The fall",
+  "start": 10.589999999999998,
+  "sents": [
+   {
+    "text": "A parachute opened.",
+    "start": 0.3,
+    "end": 1.78
+   },
+   {
+    "text": "But no ground below, just more sky.",
+    "start": 2.03,
+    "end": 4.39
+   }
+  ],
+  "dur": 4.92
+ },
+ {
+  "key": "crush",
+  "title": "Crushed",
+  "start": 15.509999999999998,
+  "sents": [
+   {
+    "text": "It got hotter than three hundred degrees.",
+    "start": 0.3,
+    "end": 2.62
+   },
+   {
+    "text": "The air pressed twenty-three times harder than on Earth.",
+    "start": 2.87,
+    "end": 5.63
+   },
+   {
+    "text": "And then, silence.",
+    "start": 5.88,
+    "end": 7.24
+   }
+  ],
+  "dur": 7.77
+ },
+ {
+  "key": "apple",
+  "title": "The apple",
+  "start": 23.28,
+  "sents": [
+   {
+    "text": "And if Jupiter were an apple?",
+    "start": 0.3,
+    "end": 2.22
+   },
+   {
+    "text": "It never even got through the skin.",
+    "start": 2.47,
+    "end": 4.43
+   }
+  ],
+  "dur": 4.96
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 28.240000000000002,
+  "sents": [
+   {
+    "text": "Follow for more one-way trips.",
+    "start": 0.3,
+    "end": 2.18
+   }
+  ],
+  "dur": 2.71
+ }
+]

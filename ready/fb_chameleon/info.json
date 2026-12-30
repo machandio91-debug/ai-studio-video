@@ -1,0 +1,25 @@
+{
+  "facebook_page": "2",
+  "description": "A chameleon does not copy whatever it stands on. It can blend in a little, but scientists think the big color changes are mostly signals to other chameleons.\n\nIn male panther chameleons, tiny crystals in the skin sit close together when the animal is calm and spread apart when it meets a rival. Wider spacing reflects yellow, orange and red instead of blue. Blue light plus yellow pigment is what makes the calm skin look green.\n\nSources: Teyssier and others, Nature Communications, 2015 (doi.org/10.1038/ncomms7368); National Geographic, chameleon color change and camouflage myth.\n\nFootage: isuruzampa, xBriantcx, Tolmachev_Alexander, RoyBuri, Simonus18 and anncapictures on Pixabay (different animals and species, their mood is not known). Drawings, script and edit by Nature & Wildlife World. Narration: the creator's own voice, AI-cloned.\n\n#chameleon #reptiles #wildlife",
+  "ai_disclosure": true,
+  "cta": "Follow to learn what other animals are saying.",
+  "publish_at": "2026-12-30T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science"
+    ]
+  },
+  "post": {
+    "text": "A chameleon's skin holds millions of tiny crystals. The color depends on the space between them.\n\nPacked close, they reflect blue. Spread apart, they reflect yellow and then red.\n\nIf your skin showed your mood, what color would it be today?\n\nSource: Teyssier and others, Nature Communications, 2015. Drawing, simplified.\n\n#chameleon #reptiles #wildlife",
+    "publish_at": "2026-12-30T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: \"Chameleon + chessboard?\" and the answer \"It will NOT match\" 2 seconds later",
+    "cover": "PASS: first frame is a close chameleon face behind a drawn chessboard",
+    "opening": "PASS: moving real chameleon at second 0, surprise about hiding at second 4",
+    "promise": "PASS: shows why the color changes with the crystal drawing",
+    "only us": "PASS: own crystal drawing and the chessboard idea, own words"
+  }
+}
