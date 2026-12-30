@@ -40,7 +40,8 @@ The YouTube channel Desert Crops World is shut down too (its chat, 27 Dec; workf
 Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story. First one: `ready/fb_neon_textneck` (the only one with its own Follow ending).
 - **Content:** our own @NeonPulse2D Short from YouTube, one day after it went public there (11 PM PKT the evening before), newest not yet in `reels/LOG.md`.
   Its chat makes the Short; never change its videos, files, branch or tasks. Take the files from `origin/main`, else from its branch (`ccr-53685db4-hllimb`), read-only.
-  No new Short to use = no Reel for Page 4 that day; say so. Older ones not yet used (crunches, steps7000) may fill such a day.
+  No new Short to use = no Reel for Page 4 that day; say so. The older one not yet used (crunches) may fill such a day.
+- **Page 4, skip:** `neonpulse2d_steps7000` (10,000 steps): made private on YouTube 30 Dec 2026 because it looks like the crunches Short. Next one: "Taller in the Morning, Shorter by Night" (4gRAPN7Zu30).
 - **Video = the YouTube Short exactly as it is** (owner, 27 Dec 2026: "jaise hai youtube wala short banta hai us ko he upload kar diya karo, clip alag na karwao, follow ki jagah subscribe bhi chale ga").
   No new voice, no Follow version, no edit; a Subscribe button / line in it is fine. Copy the finished file from branch `neon-videos`,
   `ready/neonpulse2d_<topic>/video.mp4` (its chat pushes it there), to `ready/fb_neon_<topic>/video.mp4`.
@@ -110,7 +111,6 @@ The end: "How High Can You Jump on Every World?" lost 25 points at 36-38 s: the 
 last seconds and keep the question + Follow short, over the running picture.
 
 ## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
-- **Page 4, skip:** `neonpulse2d_steps7000` (10,000 steps): made private on YouTube 30 Dec 2026 because it looks like the crunches Short. Next one: "Taller in the Morning, Shorter by Night" (4gRAPN7Zu30).
 - `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
 - `"gate": {"click","cover","opening","promise","only us"}`, each `"PASS: <what you saw>"` or `"FAIL: <exact change>"`, after watching the finished mp4. All PASS = SHIP, else repair or drop the Reel.
   On Facebook "click" = the big question in second 1 and the first description line, "cover" = the first frame.
