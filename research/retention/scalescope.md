@@ -1,6 +1,6 @@
 # Where viewers leave: scalescope (@scalescopeshort)
 
-Updated 2026-12-29 13:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-29 21:52 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -15,6 +15,12 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [School Bus vs Sea Giants: Which Is 3 Buses Long?](https://youtu.be/jgMdjfoHveE)
+
+0:25 | 7 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [How Long Would It Take to Reach the Moon?](https://youtu.be/dr8C71_PISM)
 
 0:25 | 1 views
@@ -23,7 +29,7 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Which Worlds Are Smaller Than the USA?](https://youtu.be/HC_Py4syPAk)
 
-0:25 | 0 views
+0:25 | 0 views | watched on average 0 s (0%)
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
@@ -93,14 +99,6 @@ Still watching: 3 s = 93%, 14 s = 57%, 28 s = 43%
 - **Leaves 5-7 s:** 21 points lost. Said there: no words found: look at our mp4 there
 - **Leaves 17-19 s:** 14 points lost. Said there: no words found: look at our mp4 there
 - **Watched again 23-25 s:** 7 points up. Said there: no words found: look at our mp4 there
-
-### [How Deep Is The Ocean Really? Mount Everest Would Disappear](https://youtu.be/awo_Pad2u-0)
-
-0:29 | 46 views | watched on average 10 s (37%)
-
-Stayed (about): 11%, the others swiped on early or it was a replay
-
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Who's The Fastest Animal? The Answer Isn't The Cheetah](https://youtu.be/AC-S5UklmBM)
 
