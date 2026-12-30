@@ -62,3 +62,17 @@ Kaggle/Colab notebooks mein "🖼️ Animate my photos" ka hissa jud gaya hai (`
 
 ## Kurzgesagt jaisa look
 Hum **genre** banate hain: flat vector, gehre rang aur glow, space/science, simple shapes. Kisi channel ke characters (jaise unke birds), logo ya exact style copy nahi karte. Pichhle channels spam/copy ki wajah se band hue the, isliye yeh hadd zaroori hai.
+
+## The "12 free GitHub AI repos" Reel, checked 30 Dec 2026 (owner asked)
+| Repo | Licence | For us |
+|---|---|---|
+| Cinetic (`Leonxlnx/cinetic`) | MIT | **Added** to `studio-tools`: motion design guide and tools |
+| Upscayl (`upscayl/upscayl`) | AGPL-3.0, desktop app | **Its kind of engine added** (Real-ESRGAN, BSD-3) as `upscale` in `studio-tools`; the app itself is fine on the laptop |
+| whisper.cpp (`ggml-org/whisper.cpp`) | MIT | Already covered: `faster-whisper` checks our narration |
+| Ollama (`ollama/ollama`) | MIT | Already an option in `night_studio/script_writer.py`; needs an own computer that stays on |
+| ComfyUI (`Comfy-Org/ComfyUI`) | GPL-3.0 | Not now: needs a GPU; the Kaggle notebooks do this job. Every model has its own licence |
+| VoiceStudio (`debpalash/VoiceStudio`) | AGPL-3.0 | No: the owner's voice is already cloned, and the recording never goes into another tool |
+| MoneyPrinterTurbo (`harry0703/MoneyPrinterTurbo`) | MIT | **No:** one-click videos from stock clips on one template is the mass-produced content YouTube stops paying for |
+| Freefall (`walidboulanouar/freefall`) | MIT | No: a Mac app that clicks on your screen; no use for the videos |
+| n8n (`n8n-io/n8n`) | own "fair-code" licence | No: GitHub Actions and the scheduled tasks already do this, without a server |
+| Open WebUI, Penpot, Immich | own / MPL-2.0 / AGPL-3.0 | No: chat window, design app and photo backup; each needs an own server |
