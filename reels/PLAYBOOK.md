@@ -110,6 +110,7 @@ The end: "How High Can You Jump on Every World?" lost 25 points at 36-38 s: the 
 last seconds and keep the question + Follow short, over the running picture.
 
 ## New in info.json since 29 Dec 2026 (Pages 1 and 2; preflight checks both, Page 4 is exempt)
+- **Page 4, skip:** `neonpulse2d_steps7000` (10,000 steps): made private on YouTube 30 Dec 2026 because it looks like the crunches Short. Next one: "Taller in the Morning, Shorter by Night" (4gRAPN7Zu30).
 - `"strategy": {"passes": [3+ of "you","extreme","picture","science","demand"], "proof": "<link of the 1M+ video>"}`: decide at the topic step; `proof` only with "demand". Log `Strategy: x/5` in `reels/LOG.md`.
 - `"gate": {"click","cover","opening","promise","only us"}`, each `"PASS: <what you saw>"` or `"FAIL: <exact change>"`, after watching the finished mp4. All PASS = SHIP, else repair or drop the Reel.
   On Facebook "click" = the big question in second 1 and the first description line, "cover" = the first frame.
