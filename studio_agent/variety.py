@@ -82,9 +82,9 @@ def story_problems(info, before):
 
 
 def length_problems(seconds, recent):
-    """recent: lengths (s) of the last Shorts. ScaleScope had 12 of 15 Shorts at 25-26 s."""
-    same = sum(round(seconds) == round(r) for r in recent[:5])
-    return [f'{same} of the last 5 Shorts are exactly {round(seconds)} s too: let the story set the length'] if same >= 3 else []
+    """recent: lengths (s) of the last Shorts. Within 1 s counts as the same: 25, 25, 26, 26 looks like a template too (31 Dec 2026)."""
+    same = sum(abs(round(seconds) - round(r)) <= 1 for r in recent[:5])
+    return [f'{same} of the last 5 Shorts are {round(seconds)} s long too (within 1 s): make the story longer or shorter, never pad it'] if same >= 3 else []
 
 
 def recent_lengths(channel):
@@ -149,3 +149,4 @@ if __name__ == '__main__':
     for d, i in earlier('', {'channel': sys.argv[1]}):
         print(str(when(i))[:10], '|', i.get('title'), '|', i.get('variety', 'not written down'))
     print('last Short lengths (s):', recent_lengths(sys.argv[1])[:5])
+    print('lengths blocked for the next Short (s):', [n for n in range(15, 61) if length_problems(n, recent_lengths(sys.argv[1]))])

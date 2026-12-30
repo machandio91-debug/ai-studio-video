@@ -339,6 +339,7 @@ def variety_tests(tmp):
     check('variety: second "A or B?" in 3 videos caught', any('A or B' in p for p in va.story_problems(V('journey', 'a or b', 'deep sea, slow fall'), old)))
     check('variety: a different story passes', va.story_problems(V('journey', 'fact', 'deep sea, slow fall'), old) == [])
     check('variety: fourth Short of the same length caught', va.length_problems(26.2, [26, 26, 25, 26]) and not va.length_problems(31, [26, 26, 26]))
+    check('variety: 1 second apart is still the same length', va.length_problems(26, [25, 25, 25, 26, 34]) and not va.length_problems(28, [26, 26, 25, 26]))
     check('variety: thumbnail-only folder is skipped', va.problems('x', {'channel': 'scalescope', 'title': 't', 'video_id': 'a'}) == [])
     a, b = os.path.join(tmp, 'a.png'), os.path.join(tmp, 'b.png')
     im = Image.linear_gradient('L').convert('RGB'); im.save(a); im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).save(b)
