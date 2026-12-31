@@ -1,0 +1,981 @@
+[
+ {
+  "channel": "explainerwithmr",
+  "why": "search words in the first lines and tags (owner, 31 Dec 2026)",
+  "meta": [
+   {
+    "id": "RE-_3PnPWxM",
+    "title": "Can One Jump Save You in a Falling Elevator?",
+    "first": "Can you jump in a falling elevator and survive?",
+    "tags": [
+     "falling elevator",
+     "can you jump in a falling elevator",
+     "how to survive a falling elevator",
+     "elevator free fall",
+     "elevator physics",
+     "free fall physics",
+     "Betty Lou Oliver",
+     "Empire State Building elevator",
+     "physics explained",
+     "what if"
+    ]
+   },
+   {
+    "id": "-5mvPl4WDWY",
+    "title": "Earth Stops for One Second. You Don't.",
+    "first": "What if Earth stopped spinning for one second?",
+    "tags": [
+     "what if earth stopped spinning",
+     "earth stops for one second",
+     "earth stops rotating",
+     "how fast does earth spin",
+     "earth rotation",
+     "what if earth",
+     "inertia",
+     "length of a day",
+     "physics explained",
+     "what if"
+    ]
+   },
+   {
+    "id": "Hme1pw3tye4",
+    "title": "What If You Slipped Off the Space Station?",
+    "first": "What happens if you fall off the International Space Station?",
+    "tags": [
+     "what if you fell off the space station",
+     "falling from space station",
+     "international space station",
+     "spacewalk",
+     "astronaut",
+     "SuitSat-1",
+     "orbit explained",
+     "why astronauts float",
+     "microgravity",
+     "space facts",
+     "what if"
+    ]
+   },
+   {
+    "id": "2sVMnQL_D8o",
+    "title": "How Hot Can Air Get Before It Kills You?",
+    "first": "How hot can humans survive?",
+    "tags": [
+     "how hot can humans survive",
+     "wet bulb temperature",
+     "humid heat vs dry heat",
+     "human body limits",
+     "heat stroke",
+     "Death Valley",
+     "Charles Blagden",
+     "Venus temperature",
+     "human body facts",
+     "science explained"
+    ]
+   },
+   {
+    "id": "5I2kRPiuJqs",
+    "title": "Can an Atom-Sized Black Hole Kill You?",
+    "tags": [
+     "tiny black hole",
+     "what if a black hole hit you",
+     "primordial black hole",
+     "atom sized black hole",
+     "black hole",
+     "black hole explained",
+     "black hole through your body",
+     "physics explained",
+     "space facts",
+     "what if"
+    ]
+   },
+   {
+    "id": "5qNMDLPeabA",
+    "title": "What If Earth Turned Flat Overnight?",
+    "tags": [
+     "what if earth was flat",
+     "flat earth",
+     "flat earth gravity",
+     "flat earth physics",
+     "edge of the world",
+     "what if earth",
+     "why is earth round",
+     "gravity explained",
+     "planet earth",
+     "space documentary",
+     "what if"
+    ]
+   },
+   {
+    "id": "EMYMzxiO3Tg",
+    "title": "The Sound That Can Burst Your Eardrums",
+    "first": "What is the loudest sound ever, and how loud can your ears take?",
+    "tags": [
+     "loudest sound ever",
+     "how loud is too loud",
+     "eardrum burst",
+     "krakatoa sound",
+     "krakatoa eruption",
+     "decibels explained",
+     "194 decibels",
+     "shock wave",
+     "human body limits",
+     "human body facts",
+     "sound science"
+    ]
+   },
+   {
+    "id": "bxxJhjdQzwQ",
+    "title": "What 6 Months in Space Does to Your Body",
+    "first": "What happens to your body in space?",
+    "tags": [
+     "what happens to your body in space",
+     "6 months in space",
+     "astronaut body",
+     "zero gravity effects",
+     "bone loss in space",
+     "astronauts grow taller",
+     "life on the space station",
+     "human body",
+     "human body facts",
+     "space facts"
+    ]
+   },
+   {
+    "id": "M5_fe5WXwSk",
+    "title": "How High Can You Climb Without Oxygen?",
+    "first": "Can you climb Everest without oxygen?",
+    "tags": [
+     "everest without oxygen",
+     "death zone",
+     "mount everest",
+     "altitude sickness",
+     "how high can you climb without oxygen",
+     "high altitude",
+     "Reinhold Messner",
+     "human body limits",
+     "human body facts",
+     "science explained"
+    ]
+   },
+   {
+    "id": "uQPXJspwtYU",
+    "title": "Standing on 9 Moons of the Solar System",
+    "tags": [
+     "moons of the solar system",
+     "standing on every moon",
+     "what if you stood on titan",
+     "titan moon",
+     "europa ocean",
+     "io volcanoes",
+     "enceladus geysers",
+     "ganymede",
+     "phobos",
+     "triton",
+     "solar system",
+     "space documentary"
+    ],
+    "link": "Strange Space"
+   },
+   {
+    "id": "wcJh_4aNbS4",
+    "title": "How Many G Can Your Body Survive?",
+    "lead": "How many G can a human survive? Climb from 1 G (you, sitting still) to 3 G (a rocket launch), 5 G (your vision turns gray), 9 G (fighter pilots) and 46 G, and see what G-force does to your body.\nTypical values: real limits depend on direction, time and training, so the numbers are rounded.",
+    "tags": [
+     "g force",
+     "how many g can a human survive",
+     "g force human body",
+     "fighter pilot 9g",
+     "rocket launch g force",
+     "john paul stapp",
+     "rocket sled",
+     "human body limits",
+     "human body facts",
+     "physics explained"
+    ]
+   },
+   {
+    "id": "pwQZsFUmxY4",
+    "title": "The Sky You'd See From 9 Other Worlds",
+    "tags": [
+     "sky on other planets",
+     "what the sky looks like on other planets",
+     "sun from every planet",
+     "blue sunset on mars",
+     "jupiter from io",
+     "titan sky",
+     "neptune true color",
+     "pluto time",
+     "solar system",
+     "space documentary",
+     "planets explained"
+    ],
+    "link": "Strange Space"
+   },
+   {
+    "id": "XpMF5TytUng",
+    "title": "We Remove Earth's Air in 8 Steps",
+    "tags": [
+     "what if earth lost its atmosphere",
+     "what if earth had no air",
+     "earth without air",
+     "layers of the atmosphere",
+     "atmosphere",
+     "armstrong limit",
+     "ozone layer",
+     "air pressure explained",
+     "what if earth",
+     "science documentary"
+    ],
+    "link": "What If Earth Changed?"
+   },
+   {
+    "id": "a67Qs9h5-PE",
+    "title": "Born on the Moon: Your First 18 Years",
+    "tags": [
+     "born on the moon",
+     "what if you were born on the moon",
+     "growing up on the moon",
+     "life on the moon",
+     "moon gravity",
+     "low gravity",
+     "moon base",
+     "moon",
+     "space facts",
+     "what if"
+    ]
+   },
+   {
+    "id": "v467MacuT_I",
+    "title": "You Fell 12,742 km Through Earth",
+    "tags": [
+     "hole through the earth",
+     "what if you fell through the earth",
+     "gravity tunnel",
+     "center of the earth",
+     "earth core",
+     "fall through earth",
+     "gravity explained",
+     "what if earth",
+     "physics explained",
+     "what if"
+    ]
+   },
+   {
+    "id": "fzcX-XI_tug",
+    "title": "What If Gravity Doubled for 5 Seconds?",
+    "lead": "What if gravity doubled for just 5 seconds? Second by second: what double gravity does to your body, your blood, your jump, planes in the sky and the space station.",
+    "tags": [
+     "what if gravity doubled",
+     "double gravity",
+     "gravity",
+     "gravity explained",
+     "what if gravity",
+     "g force",
+     "human body gravity",
+     "what if earth",
+     "physics explained",
+     "what if"
+    ]
+   },
+   {
+    "id": "TssYRBFT7Sk",
+    "title": "What If the Moon Came 20x Closer?",
+    "lead": "What if the Moon came closer to Earth? It grows bigger and brighter, the tides freeze in place, the Moon rises in the west, and then it breaks apart into a ring.",
+    "tags": [
+     "what if the moon came closer",
+     "moon closer to earth",
+     "moon falling to earth",
+     "roche limit",
+     "moon ring",
+     "tides",
+     "moon",
+     "moon facts",
+     "what if earth",
+     "what if"
+    ]
+   },
+   {
+    "id": "qzp614GnOeU",
+    "title": "What If All 8 Planets Merged Into One?",
+    "tags": [
+     "what if all planets merged",
+     "all planets combined",
+     "planets merged into one",
+     "can jupiter become a star",
+     "super earth",
+     "gas giant",
+     "jupiter",
+     "solar system",
+     "planet size comparison",
+     "space documentary",
+     "what if earth"
+    ],
+    "link": "What If Earth Changed?"
+   },
+   {
+    "id": "npZd1-kXJvk",
+    "title": "What If You Sank 11 km Into the Ocean?",
+    "lead": "How deep is the ocean? Sink into the Mariana Trench, the deepest ocean on Earth: past the last sunlight, a whale's deepest dive, the Titanic and the deepest fish, down to the Challenger Deep at 10,935 m.",
+    "tags": [
+     "mariana trench",
+     "how deep is the ocean",
+     "challenger deep",
+     "deepest place on earth",
+     "bottom of the ocean",
+     "ocean pressure",
+     "deep sea",
+     "titanic depth",
+     "deepest fish",
+     "what if"
+    ]
+   },
+   {
+    "id": "0jpH6kbt6sM",
+    "title": "How High Can You Jump on Every World?",
+    "first": "How high can you jump on the Moon, Mars and Pluto?",
+    "tags": [
+     "how high can you jump on the moon",
+     "jump on other planets",
+     "gravity on other planets",
+     "jump on mars",
+     "moon gravity",
+     "pluto",
+     "comet",
+     "solar system",
+     "space facts",
+     "what if"
+    ],
+    "cut": [
+     "Full video on our channel: What If You Jumped on Every Planet?"
+    ]
+   },
+   {
+    "id": "6mX9C5UpAGk",
+    "title": "Earth's Day Shrinks From 24 Hours to 2",
+    "first": "What if Earth spun faster?",
+    "tags": [
+     "what if earth spun faster",
+     "earth spinning faster",
+     "earth rotation",
+     "what if earth",
+     "length of a day",
+     "day length",
+     "moon moving away",
+     "planet earth",
+     "gravity explained",
+     "science documentary"
+    ],
+    "link": "What If Earth Changed?"
+   },
+   {
+    "id": "kjPojtMonvM",
+    "title": "What If You Swam in Europa's Hidden Ocean?",
+    "lead": "What if you dug through Europa's ice and swam in the hidden ocean below? Jupiter's moon Europa may hold about twice as much water as all of Earth's oceans, and it's one of the best places to look for life beyond Earth.",
+    "tags": [
+     "europa ocean",
+     "europa",
+     "jupiter moon europa",
+     "life on europa",
+     "europa clipper",
+     "subsurface ocean",
+     "ice moon",
+     "hydrothermal vents",
+     "astrobiology",
+     "space exploration",
+     "space documentary",
+     "what if"
+    ],
+    "link": "Your Body in Extreme Places"
+   },
+   {
+    "id": "eDRRtZrA2R0",
+    "title": "Mercury: Where One Day Lasts Two Years",
+    "lead": "How long is a day on Mercury? One sunrise to the next takes 176 Earth days, while a year there takes just 88, so one day lasts two of its years. Meet the planet with burning days of about 430 °C, hidden ice at its poles and a shrinking iron heart.\nAll numbers are rounded.",
+    "tags": [
+     "mercury planet",
+     "day on mercury",
+     "how long is a day on mercury",
+     "mercury facts",
+     "ice on mercury",
+     "bepicolombo",
+     "planets",
+     "solar system",
+     "space facts",
+     "planet facts"
+    ],
+    "cut": [
+     "All numbers are rounded."
+    ]
+   },
+   {
+    "id": "FGaS9ExHCn4",
+    "title": "What If Earth's Magnetic Shield Switched Off?",
+    "lead": "What if Earth lost its magnetic field for a day? The shield that pushes away the solar wind switches off: compasses point nowhere, sea turtles can lose their way, and satellites and astronauts take extra radiation, while our thick atmosphere still protects us on the ground.",
+    "tags": [
+     "earth magnetic field",
+     "what if earth lost its magnetic field",
+     "solar wind",
+     "pole reversal",
+     "geomagnetic reversal",
+     "magnetic field explained",
+     "compass",
+     "earth core",
+     "atmosphere",
+     "what if earth",
+     "what if"
+    ]
+   },
+   {
+    "id": "I4Y_Xu7F208",
+    "title": "Your Brain Paralyzes You Every Night",
+    "lead": "Why does your brain paralyze you when you sleep? It happens during REM sleep, the stage with most vivid dreams: your brain is almost as active as when you are awake, but your muscles are switched off so you do not act out your dreams.\n\nYou dream several times every night and forget most dreams within minutes of waking up. Scientists think dreams may help the brain sort memories and process emotions, but this is still being studied.\n\n#science #sleep",
+    "tags": [
+     "rem sleep",
+     "why do we dream",
+     "sleep paralysis",
+     "brain paralyzes you when you sleep",
+     "dreams explained",
+     "brain facts",
+     "sleep facts",
+     "human body facts",
+     "weird body facts",
+     "science explained"
+    ],
+    "cut": [
+     "New science question every day 👉 @explainerwithmr"
+    ]
+   },
+   {
+    "id": "Ncg8lrLf4-c",
+    "title": "1 Hour Near a Black Hole = Years on Earth?",
+    "lead": "Does time slow down near a black hole? Yes: a black hole's gravity is so strong that one hour close to it could be years for your family on Earth. You would not feel a thing, and your watch would look normal.\n\nHow big the difference is depends on how close you get and how the black hole spins. The effect itself is real and called gravitational time dilation: even GPS satellites have to correct their clocks for it.",
+    "tags": [
+     "black hole time dilation",
+     "time near a black hole",
+     "does time slow down near a black hole",
+     "black hole",
+     "black hole explained",
+     "time dilation explained",
+     "gravity and time",
+     "gravity",
+     "space facts",
+     "physics explained"
+    ],
+    "cut": [
+     "New science question every day 👉 @explainerwithmr"
+    ]
+   },
+   {
+    "id": "8_qyQd-OXbk",
+    "title": "Why Do We Get Goosebumps?",
+    "lead": "Why do we get goosebumps? When you are cold or scared, a tiny muscle pulls each hair on your skin straight up. Our ancestors had thick fur, and standing hair trapped warm air and made them look bigger to predators, like an angry cat.\n\nThe fur is gone, but the reflex is still there, which is why a great song can give you chills.",
+    "tags": [
+     "why do we get goosebumps",
+     "goosebumps",
+     "goosebumps explained",
+     "goosebumps from music",
+     "human body facts",
+     "weird body facts",
+     "evolution",
+     "body facts",
+     "human body",
+     "science explained"
+    ],
+    "cut": [
+     "New science question every day 👉 @explainerwithmr"
+    ]
+   },
+   {
+    "id": "zAj-ge4LWS8",
+    "title": "We Nuked a Volcano (On Paper). The Result Is Weird",
+    "tags": [
+     "what if you nuked a volcano",
+     "nuclear bomb vs volcano",
+     "tsar bomba",
+     "volcano",
+     "supervolcano",
+     "volcanic eruption",
+     "krakatoa",
+     "mount st helens",
+     "nuclear explosion",
+     "science documentary",
+     "what if"
+    ],
+    "link": "What If Earth Changed?"
+   },
+   {
+    "id": "IkSHz3pIy6s",
+    "title": "1 Bacterium Could Become 1 Billion in 10 Hours. Here's Why It Doesn't.",
+    "lead": "How does your immune system fight an infection? A rusty nail, a tiny cut, and suddenly a war breaks out inside your finger. In this animated explainer we follow one ordinary bacterial infection, from the moment your skin is breached to the moment the last invader is destroyed.",
+    "tags": [
+     "immune system",
+     "how the immune system works",
+     "immune system explained",
+     "white blood cells",
+     "macrophages",
+     "neutrophils",
+     "t cells and b cells",
+     "antibodies",
+     "bacterial infection",
+     "how the human body works",
+     "human body",
+     "biology"
+    ]
+   },
+   {
+    "id": "8jhA4yg0OUw",
+    "title": "What If Earth Was a Cube?",
+    "lead": "What if Earth was a cube? In this science documentary we keep everything about Earth the same: the same mass, water, air and distance from the Sun. Only the shape changes. Gravity pulls you sideways, all the oceans collapse into six round seas, the edges poke out into space, and life is split into six separate worlds.",
+    "tags": [
+     "what if earth was a cube",
+     "cube earth",
+     "what if earth",
+     "gravity explained",
+     "why are planets round",
+     "planet shape",
+     "planet earth",
+     "space documentary",
+     "science documentary",
+     "what if"
+    ],
+    "cut": [
+     "In this science documentary, we keep everything about Earth the same: the same mass, water, air and distance from the Sun. Only the shape changes. What follows is one of the strangest worlds you could imagine. Gravity pulls you sideways, all the oceans collapse into six round seas, the edges poke out into the vacuum of space, and life is split into six separate worlds.\n\n"
+    ],
+    "link": "What If Earth Changed?"
+   },
+   {
+    "id": "2KjW5MeE_iQ",
+    "title": "Why Do We Yawn?",
+    "lead": "Why do we yawn? Scientists have a surprising idea about it, and yes, yawning is contagious. Did you yawn while watching?\n\n#science #humanbody",
+    "tags": [
+     "why do we yawn",
+     "yawning",
+     "why is yawning contagious",
+     "contagious yawn",
+     "why do we yawn when tired",
+     "brain cooling",
+     "human body facts",
+     "weird body facts",
+     "body facts",
+     "science explained"
+    ]
+   }
+  ]
+ },
+ {
+  "channel": "scalescope",
+  "why": "search words in the first lines and tags (owner, 31 Dec 2026)",
+  "meta": [
+   {
+    "id": "kyz3Vvm1F3g",
+    "title": "Can Anything Out-Dive a Sperm Whale?",
+    "first": "What is the deepest diving animal, and can anything out-dive a sperm whale?",
+    "tags": [
+     "deepest diving animal",
+     "how deep can animals dive",
+     "sperm whale",
+     "cuvier's beaked whale",
+     "elephant seal",
+     "emperor penguin",
+     "leatherback turtle",
+     "ocean depth comparison",
+     "animal comparison",
+     "deep sea"
+    ]
+   },
+   {
+    "id": "b7xjdw8pkEM",
+    "title": "Betelgeuse vs Our Sun: Would It Swallow Earth?",
+    "first": "How big is Betelgeuse compared to the Sun?",
+    "tags": [
+     "betelgeuse vs sun",
+     "betelgeuse size",
+     "how big is betelgeuse",
+     "star size comparison",
+     "what if the sun was replaced",
+     "stephenson 2-18",
+     "rigel",
+     "arcturus",
+     "space size comparison",
+     "universe size comparison",
+     "size comparison"
+    ]
+   },
+   {
+    "id": "jgMdjfoHveE",
+    "title": "School Bus vs Sea Giants: Which Is 3 Buses Long?",
+    "first": "How big is a blue whale next to a school bus?",
+    "tags": [
+     "blue whale size",
+     "sea animals size comparison",
+     "biggest sea animals",
+     "giant squid size",
+     "great white shark size",
+     "lion's mane jellyfish",
+     "orca size",
+     "animals size comparison",
+     "size comparison",
+     "ocean animals"
+    ]
+   },
+   {
+    "id": "dr8C71_PISM",
+    "title": "How Long Would It Take to Reach the Moon?",
+    "first": "How long does it take to get to the Moon?",
+    "tags": [
+     "how long does it take to get to the moon",
+     "how far is the moon",
+     "moon distance",
+     "speed of light",
+     "speed comparison",
+     "apollo 11",
+     "new horizons",
+     "moon",
+     "space facts",
+     "space comparison"
+    ]
+   },
+   {
+    "id": "HC_Py4syPAk",
+    "title": "Which Worlds Are Smaller Than the USA?",
+    "first": "How big are Pluto and the Moon compared to the USA?",
+    "tags": [
+     "pluto vs usa",
+     "moon vs usa",
+     "how big is pluto",
+     "how big is the moon",
+     "planet size comparison",
+     "moon size comparison",
+     "space size comparison",
+     "size comparison",
+     "solar system",
+     "mars"
+    ]
+   },
+   {
+    "id": "Vs6Fg6oN97k",
+    "title": "Titanoboa vs You: How Big Was the Biggest Snake?",
+    "lead": "How big was Titanoboa, the biggest snake ever? You vs a king cobra, a green anaconda, a reticulated python and Titanoboa: the record python is 25 feet, but Titanoboa was about 42 feet, as long as 7 people lying head to toe.",
+    "tags": [
+     "titanoboa",
+     "biggest snake ever",
+     "titanoboa size comparison",
+     "largest snake in the world",
+     "reticulated python",
+     "green anaconda",
+     "king cobra",
+     "snake size comparison",
+     "animals size comparison",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "2QVTkZhfH2Y",
+    "title": "Giraffe vs School Bus: Which Is Taller?",
+    "lead": "How tall is a giraffe? You vs an ostrich (up to 9 ft), a school bus (about 10.5 ft), an African elephant and the tallest animal on Earth, the giraffe, at up to 18 ft. Its neck alone is about 6 ft.",
+    "tags": [
+     "how tall is a giraffe",
+     "giraffe",
+     "tallest animal in the world",
+     "giraffe neck length",
+     "giraffe vs school bus",
+     "elephant height",
+     "ostrich height",
+     "animals size comparison",
+     "size comparison",
+     "animal comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "s1Coj-Tt88k",
+    "title": "How Many People Weigh As Much As an Elephant?",
+    "lead": "How much does an elephant weigh in people? See how many people (about 175 lb each) it takes to balance a hippo, a white rhino and an African elephant on a giant scale. Then a dinosaur steps on and breaks it.",
+    "tags": [
+     "how much does an elephant weigh",
+     "elephant weight",
+     "heaviest land animal",
+     "animal weight comparison",
+     "hippo vs rhino",
+     "patagotitan",
+     "biggest dinosaur",
+     "dinosaur size comparison",
+     "animals size comparison",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "S4jqNVQJQZQ",
+    "title": "Which Animal Had the Biggest Wings Ever?",
+    "lead": "Which animal has the biggest wingspan ever? Your arm span vs a bald eagle, an Andean condor and the wandering albatross, the longest wings alive today. Millions of years ago, Quetzalcoatlus flew with wings as wide as a small plane.",
+    "tags": [
+     "biggest wingspan",
+     "quetzalcoatlus",
+     "quetzalcoatlus size",
+     "largest flying animal ever",
+     "wandering albatross",
+     "andean condor",
+     "bald eagle wingspan",
+     "wingspan comparison",
+     "animals size comparison",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "sC_MlK8ZGW0",
+    "title": "Which Animal Lives the Longest?",
+    "lead": "Which animal lives the longest? A hamster, a dog, a human, a giant tortoise, a bowhead whale, a Greenland shark and more all start on the same day. Who is still alive at the end?",
+    "tags": [
+     "longest living animal",
+     "animal lifespan comparison",
+     "greenland shark",
+     "how long do animals live",
+     "bowhead whale",
+     "giant tortoise",
+     "ming the clam",
+     "oldest animal ever",
+     "animal comparison",
+     "animal facts"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "r2k2PKAJzDU",
+    "title": "Blue Whale vs Dinosaurs: Who Is the Biggest Ever?",
+    "lead": "Is the blue whale the biggest animal ever, or was a dinosaur bigger? From a great white shark to a T. rex to the blue whale. One dinosaur may have been even longer, but the answer is in the weight.",
+    "tags": [
+     "blue whale vs dinosaur",
+     "biggest animal ever",
+     "blue whale",
+     "blue whale size comparison",
+     "argentinosaurus",
+     "biggest dinosaur",
+     "dinosaur size comparison",
+     "t rex size",
+     "animals size comparison",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "QNd8ro9wWoI",
+    "title": "The World's Tallest Building Every Era",
+    "lead": "What is the tallest building in the world, and what was it before? From a 548 ft city hall in 1901 to the 2,717 ft Burj Khalifa, watch the world's tallest buildings rise over 100+ years. The next one, Jeddah Tower, is planned to be over 1 kilometer tall.",
+    "tags": [
+     "tallest building in the world",
+     "burj khalifa",
+     "burj khalifa height",
+     "jeddah tower",
+     "empire state building",
+     "tallest buildings comparison",
+     "skyscraper",
+     "building size comparison",
+     "size comparison",
+     "tallest buildings in history"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "awo_Pad2u-0",
+    "title": "How Deep Is The Ocean Really? Mount Everest Would Disappear",
+    "lead": "How deep is the ocean? Dive from the surface to the deepest point on Earth: past the scuba limit, the end of sunlight and the Titanic wreck, down to the Challenger Deep in the Mariana Trench at about 35,876 ft (10,935 m). Mount Everest would fit inside with more than a mile to spare.",
+    "tags": [
+     "how deep is the ocean",
+     "mariana trench",
+     "challenger deep",
+     "ocean depth comparison",
+     "everest vs mariana trench",
+     "titanic depth",
+     "deepest place on earth",
+     "deep sea",
+     "ocean zones",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "AC-S5UklmBM",
+    "title": "Who's The Fastest Animal? The Answer Isn't The Cheetah",
+    "lead": "What is the fastest animal in the world? Human vs horse vs greyhound vs pronghorn vs cheetah in a 100 m race, but the real winner isn't even running: the peregrine falcon reaches about 389 km/h (242 mph) in a dive.",
+    "tags": [
+     "fastest animal in the world",
+     "fastest animal",
+     "peregrine falcon speed",
+     "peregrine falcon",
+     "cheetah speed",
+     "animal speed comparison",
+     "cheetah vs horse",
+     "pronghorn",
+     "speed comparison",
+     "animal facts"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   },
+   {
+    "id": "1uV7pFZ2zRU",
+    "title": "Earth vs The Biggest Star Ever Found",
+    "lead": "What is the biggest star in the universe? Watch Earth shrink to nothing as we zoom out past Jupiter, the Sun, Rigel, Betelgeuse and UY Scuti, all the way to Stephenson 2-18, a star that by some estimates could reach past the orbit of Saturn.",
+    "tags": [
+     "biggest star in the universe",
+     "star size comparison",
+     "universe size comparison",
+     "earth vs sun",
+     "uy scuti",
+     "stephenson 2-18",
+     "betelgeuse",
+     "space size comparison",
+     "planet size comparison",
+     "size comparison"
+    ],
+    "cut": [
+     "🔔 Subscribe for more size comparisons!"
+    ]
+   }
+  ]
+ },
+ {
+  "channel": "neonpulse2d",
+  "why": "search words in the first lines and tags (owner, 31 Dec 2026)",
+  "meta": [
+   {
+    "id": "hrLCXOnAtaE",
+    "title": "Your Heart Fills an Olympic Pool Every Year",
+    "tags": [
+     "how much blood does the heart pump",
+     "heart facts",
+     "human heart",
+     "how the heart works",
+     "human body facts",
+     "body facts",
+     "amazing body facts",
+     "olympic pool",
+     "human body",
+     "health"
+    ]
+   },
+   {
+    "id": "4gRAPN7Zu30",
+    "title": "Taller in the Morning, Shorter by Night",
+    "first": "Why are you taller in the morning?",
+    "tags": [
+     "why are you taller in the morning",
+     "taller in the morning",
+     "why you shrink during the day",
+     "spine discs",
+     "height",
+     "astronauts taller in space",
+     "human body facts",
+     "weird body facts",
+     "body facts",
+     "health"
+    ]
+   },
+   {
+    "id": "BLsrdJLHSaQ",
+    "title": "Count Your Blinks Until I Say Stop",
+    "first": "How many times do you blink in a minute?",
+    "tags": [
+     "how many times do you blink",
+     "count your blinks",
+     "blink rate",
+     "screen time eyes",
+     "dry eyes from phone",
+     "eye strain",
+     "20 20 20 rule",
+     "human body facts",
+     "eye facts",
+     "health"
+    ]
+   },
+   {
+    "id": "vJTEe0h_TeU",
+    "title": "Your Calves Work Like a Second Heart",
+    "first": "Why are your calves called the second heart?",
+    "tags": [
+     "second heart",
+     "calf muscle pump",
+     "calves second heart",
+     "sitting too long",
+     "blood flow in legs",
+     "how the human body works",
+     "human body facts",
+     "body facts",
+     "calf muscles",
+     "health"
+    ]
+   },
+   {
+    "id": "hWLwymmqFgY",
+    "title": "You Breathe Out Most of the Fat You Lose",
+    "first": "Where does fat go when you lose weight?",
+    "tags": [
+     "where does fat go when you lose weight",
+     "fat loss science",
+     "how fat leaves the body",
+     "does sweating burn fat",
+     "sweat vs fat loss",
+     "weight loss facts",
+     "human body facts",
+     "body facts",
+     "fitness myths",
+     "health"
+    ]
+   },
+   {
+    "id": "a4n-NrayDO8",
+    "title": "How Heavy Is Your Head When You Text?",
+    "first": "What is text neck?",
+    "tags": [
+     "text neck",
+     "how heavy is your head",
+     "phone posture",
+     "neck posture",
+     "neck pain from phone",
+     "forward head posture",
+     "posture",
+     "human body facts",
+     "body facts",
+     "health"
+    ]
+   },
+   {
+    "id": "LaZZBLy28W0",
+    "title": "Why 100 Crunches Won't Burn Belly Fat",
+    "first": "Do crunches burn belly fat?",
+    "tags": [
+     "do crunches burn belly fat",
+     "belly fat",
+     "crunches belly fat",
+     "spot reduction myth",
+     "how to lose belly fat",
+     "ab workout",
+     "crunches",
+     "fitness myths",
+     "workout tips",
+     "fitness"
+    ]
+   }
+  ]
+ }
+]
