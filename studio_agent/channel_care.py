@@ -2,6 +2,7 @@
 Nothing is ever deleted. Every change is written in a JSON file in the repo first.
 
   python studio_agent/channel_care.py list                       # every upload of every channel (changes nothing)
+  python studio_agent/channel_care.py dump                       # title, description and tags of public + scheduled videos (changes nothing)
   python studio_agent/channel_care.py research/risk/care_X.json [--dry-run]
 
 File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>",
@@ -221,7 +222,7 @@ def set_about(yt, text, dry):
 
 
 def main(argv):
-    if argv[0] == 'list':
+    if argv[0] in ('list', 'dump'):
         for name, ch in channels_to_check():
             if not os.environ.get(ch['token_secret']):
                 continue
@@ -231,6 +232,12 @@ def main(argv):
                 print(f'== {name}: FAILED {e}'); continue
             print(f'== {name}: {len(vids)} uploads')
             for v in vids:
+                if argv[0] == 'dump':
+                    if v['status']['privacyStatus'] == 'public' or v['status'].get('publishAt'):
+                        sn = v['snippet']
+                        print('DUMP ' + json.dumps({'channel': name, 'id': v['id'], 'title': sn['title'], 'views': v['statistics'].get('viewCount'),
+                                                    'tags': sn.get('tags', []), 'description': sn.get('description', '')}))
+                    continue
                 print(f"LIST {v['id']} | {privacy_text(v['status'])} | {v['statistics'].get('viewCount', 0)} | "
                       f"{dur_text(v['contentDetails'].get('duration'))} | {v['snippet']['title']}")
         return 0
