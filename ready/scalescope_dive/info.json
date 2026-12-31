@@ -1,0 +1,43 @@
+{
+  "channel": "scalescope",
+  "title": "Can Anything Out-Dive a Sperm Whale?",
+  "description": "Six divers drop side by side, and each one turns back at its deepest recorded dive. Two of them go deeper than the sperm whale.\nScuba diver 1,090 ft (332 m), emperor penguin 1,850 ft (564 m), leatherback turtle 4,409 ft (1,344 m), sperm whale 7,380 ft (2,250 m), southern elephant seal 7,835 ft (2,388 m), Cuvier's beaked whale 9,816 ft (2,992 m).\n\nThese are the deepest dives people have measured, not everyday dives, and animals may go deeper unseen. Animal sizes are not to scale. The depth map at the end is.\n\nSources (checked December 2026): Schorr et al. 2014, PLOS ONE, https://doi.org/10.1371/journal.pone.0092633 (Cuvier's beaked whale); CSIRO 2023 (sperm whale, elephant seal); Guinness World Records (scuba 2014, emperor penguin 2006); The Nature Conservancy 2024 (leatherback, tracked by satellite tag, newer than the 4,199 ft Guinness entry). Empire State Building: 1,454 ft to the tip.\n\n👇 How deep would you dare to go? What should we compare next?\n\n#ocean #whales #sizecomparison",
+  "tags": [
+    "deepest diving animal",
+    "how deep can animals dive",
+    "sperm whale",
+    "cuvier's beaked whale",
+    "elephant seal",
+    "emperor penguin",
+    "leatherback turtle",
+    "ocean depth comparison",
+    "deep sea",
+    "animal comparison"
+  ],
+  "ai_disclosure": true,
+  "skip_base_tags": true,
+  "cta": "button only",
+  "publish_at": "2027-01-01T22:00:00+05:00",
+  "variety": {
+    "structure": "versus",
+    "ending": "question",
+    "look": "paper-cut sea with torn wave layers, six paper sticker divers fall together nose down and turn back one by one, then a cross-section depth map with stacked towers"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=JQMCs4sppEU"
+  },
+  "gate": {
+    "click": "PASS: a huge whale, a smaller whale and a tiny diver head down with WHO GOES DEEPER makes me pick one",
+    "cover": "PASS: four large words and three clear paper animals, readable at phone size, nothing like the dock or bus covers",
+    "opening": "PASS: at frame 0 six divers already plunge past moving waves, YOU is tagged beside the giant whale, four words only",
+    "promise": "PASS: sperm whale turns back at 8.6 seconds and the seal and beaked whale carry on past it, answering the title",
+    "only us": "PASS: own code-drawn paper animals with a running depth counter, then a true vertical scale map in Empire State Buildings"
+  }
+}
