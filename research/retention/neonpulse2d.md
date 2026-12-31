@@ -1,6 +1,6 @@
 # Where viewers leave: neonpulse2d (@neonpulse2d)
 
-Updated 2026-12-30 21:28 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -9,7 +9,8 @@ Best to worst (only videos with 100+ views):
 | Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
 |---|---|---|---|---|---|
 | 90% | 41% | 127% | 380 | 0:22 | Why 100 Crunches Won't Burn Belly Fat |
-| 73% | 34% | 123% | 174 | 0:21 | Your Calves Work Like a Second Heart |
+| 77% | 60% | 111% | 1203 | 0:21 | Count Your Blinks Until I Say Stop |
+| 67% | 39% | 115% | 174 | 0:21 | Your Calves Work Like a Second Heart |
 | 63% | 55% | 109% | 1017 | 0:20 | How Heavy Is Your Head When You Text? |
 | 54% | 31% | 102% | 131 | 0:21 | You Breathe Out Most of the Fat You Lose |
 
@@ -17,28 +18,38 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [Your Heart Fills an Olympic Pool Every Year](https://youtu.be/hrLCXOnAtaE)
+
+0:16 | 633 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [Taller in the Morning, Shorter by Night](https://youtu.be/4gRAPN7Zu30)
 
-0:20 | 264 views
+0:20 | 470 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Count Your Blinks Until I Say Stop](https://youtu.be/BLsrdJLHSaQ)
 
-0:21 | 1173 views
+0:21 | 1203 views | watched on average 16 s (77%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 60%, the others swiped on early or it was a replay
+
+Still watching: 3 s = 111%, 10 s = 79%, 20 s = 36%
+- **Leaves 4-6 s:** 13 points lost. Said there: "in one study blinked 21 times a minute while talking. 1 minute into a"
+- **Leaves 18-20 s:** 16 points lost. Said there: "is phone pace. Subscribe before your next blink."
 
 ### [Your Calves Work Like a Second Heart](https://youtu.be/vJTEe0h_TeU)
 
-0:21 | 174 views | watched on average 15 s (73%)
+0:21 | 174 views | watched on average 13 s (67%)
 
-Stayed (about): 34%, the others swiped on early or it was a replay
+Stayed (about): 39%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 123%, 10 s = 72%, 20 s = 31%
-- **Leaves 4-6 s:** 15 points lost. Said there: "calves. Each step squeezes your leg veins, and one-way valves keep blood"
-- **Leaves 8-10 s:** 26 points lost. Said there: "veins, and one-way valves keep blood moving up. In one small study, after 3"
-- **Leaves 18-20 s:** 15 points lost. Said there: "stand up and walk or lift your heels. Subscribe, then take your calves for a"
+Still watching: 3 s = 115%, 10 s = 63%, 20 s = 23%
+- **Leaves 4-6 s:** 16 points lost. Said there: "calves. Each step squeezes your leg veins, and one-way valves keep blood"
+- **Leaves 7-9 s:** 21 points lost. Said there: "veins, and one-way valves keep blood moving up. In one small study, after 3"
+- **Leaves 9-11 s:** 16 points lost. Said there: "moving up. In one small study, after 3"
 
 ### [You Breathe Out Most of the Fat You Lose](https://youtu.be/hWLwymmqFgY)
 
@@ -57,9 +68,9 @@ Still watching: 3 s = 102%, 10 s = 54%, 20 s = 22%
 
 Stayed (about): 55%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 109%, 10 s = 66%, 19 s = 25%
+Still watching: 3 s = 109%, 10 s = 66%, 19 s = 26%
 - **Leaves 4-6 s:** 23 points lost. Said there: "adult head weighs about 10 to 12 lb. Tilt it 30° and a computer model says"
-- **Leaves 12-14 s:** 22 points lost. Said there: "40. 60° 60 lb. That's load, not proven damage. But the fix is easy. Lift the"
+- **Leaves 12-14 s:** 21 points lost. Said there: "40. 60° 60 lb. That's load, not proven damage. But the fix is easy. Lift the"
 
 ### [Why 100 Crunches Won't Burn Belly Fat](https://youtu.be/LaZZBLy28W0)
 

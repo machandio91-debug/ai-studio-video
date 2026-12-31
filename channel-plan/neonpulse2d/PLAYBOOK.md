@@ -25,7 +25,7 @@ A Short at 3x+ our usual views can become a series, never two in a row. The heal
 ## Script shape (45-60 words)
 | Time | Beat | Colour |
 |---|---|---|
-| 0-3 s | Hook: the mistake or myth, first word at frame 0 ("100 crunches won't burn belly fat.") | red |
+| 0-3 s | Hook (`docs/HOOKS.md`: a plain question or something to do, one big body part moving; no riddle): the mistake or myth, first word at frame 0 ("100 crunches won't burn belly fat.") | red |
 | 3-14 s | Why: 1-2 simple facts with a number from a trusted source | white |
 | 14-22 s | Fix: one habit, concrete and safe ("Walk 20-30 minutes after dinner.") | green |
 | last 1 s | Loop line back into the hook, or a comment question | white |

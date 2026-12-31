@@ -103,6 +103,12 @@ how?" Scores on check 1, 2, 4 and 6 by design; add a number in sentence 2 for ch
 Use H6 in rotation with H1–H5 (never the same template twice in a row). Every Long also gets one "Oh. Oh no." deflate
 re-hook around the middle, and chapter cards written as claims.
 
+### New template H7 – PLAIN QUESTION (31 Dec 2026, owner asked for more work on hooks; `docs/HOOKS.md`)
+Shape: the title's question in ≤ 10 words, over one big picture that already shows it happening → the first real fact by second 4 to 6 with a new picture → answer by two thirds → back to the first picture.
+Six of the six explained 1M+ Shorts read that day name the topic in the first sentence, four as a plain question. So a short, complete question MAY open a Short now, also "What if".
+Checks 4 and 6 can be weak here: then make the first fact the surprise. **In Shorts no "Rewind", "Day one", "Minute one" after the hook** (H1 too): that is where our viewers left (30 to 36 points).
+Frame 0: one big subject, not a small figure in a wide view with dials.
+
 ## HOOK WORKSHOP (owner 21 Dec: "hook per be inteha mehnat, koi shikayat na ho") – replaces the old 3-hook step
 The hook gets the most time of any part of the video. No hook, no video.
 1. **Study first (vidIQ, ~10 credits):** first 3–5 s of today's vidIQ winner + 2 more 1M+ space/physics Shorts from the last

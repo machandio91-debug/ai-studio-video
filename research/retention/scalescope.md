@@ -1,6 +1,6 @@
 # Where viewers leave: scalescope (@scalescopeshort)
 
-Updated 2026-12-30 21:28 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -15,21 +15,31 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [What If Your Speed Doubled Every Second?](https://youtu.be/YjNTLYu9RW0)
+
+0:23 | 295 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [Betelgeuse vs Our Sun: Would It Swallow Earth?](https://youtu.be/b7xjdw8pkEM)
 
-0:21 | 0 views
+0:21 | 15 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [School Bus vs Sea Giants: Which Is 3 Buses Long?](https://youtu.be/jgMdjfoHveE)
 
-0:25 | 22 views
+0:25 | 23 views | watched on average 13 s (53%)
+
+Stayed (about): 47%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [How Long Would It Take to Reach the Moon?](https://youtu.be/dr8C71_PISM)
 
-0:25 | 1 views
+0:25 | 1 views | watched on average 0 s (0%)
+
+Stayed (about): 0%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
@@ -41,7 +51,7 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Titanoboa vs You: How Big Was the Biggest Snake?](https://youtu.be/Vs6Fg6oN97k)
 
-0:21 | 66 views | watched on average 21 s (101%)
+0:21 | 67 views | watched on average 21 s (101%)
 
 Stayed (about): 35%, the others swiped on early or it was a replay
 
@@ -81,14 +91,6 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 0:29 | 4 views | watched on average 79 s (273%)
 
 Stayed (about): 25%, the others swiped on early or it was a replay
-
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
-
-### [Blue Whale vs Dinosaurs: Who Is the Biggest Ever?](https://youtu.be/r2k2PKAJzDU)
-
-0:29 | 15 views | watched on average 16 s (57%)
-
-Stayed (about): 33%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 

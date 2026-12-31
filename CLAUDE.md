@@ -97,6 +97,8 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 - Watch the finished mp4 and the cover once, then write `"gate"` in `info.json`: `click`, `cover`, `opening`, `promise`, `only us` (Long also `payoff`), each
   `"PASS: <what you saw>"` or `"FAIL: <exact change>"`. `preflight.py` says NOT READY until all pass (`studio_agent/ship_gate.py`). Be honest: a false PASS helps nobody.
   FIX = repair and look again. KILL = no small repair helps: new idea, or no video today. Page 4 (the finished YouTube Short) is exempt; videos already made stay.
+- **Hook score, every channel and Page (owner, 31 Dec 2026):** write 10 first lines, choose by the first picture, follow `docs/HOOKS.md`. `info.json` needs `"hook"`
+  (`studio_agent/hook_score.py`, 9 of 10; preflight also measures the movement of the first 2 seconds). One big moving thing at second 0, a plain first line, a new picture with the first fact by second 6.
 - **Retention graph from the owner, or "log kahan chhor rahe hain":** skill `viral-research` part C. **Reviewer View** (monthly, and before a monetization request): part D.
 
 ## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat
