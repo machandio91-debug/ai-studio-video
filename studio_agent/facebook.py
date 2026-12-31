@@ -175,6 +175,9 @@ def description_problems(text):
     return out
 
 
+BROAD_TAGS = {'space', 'science', 'nature', 'wildlife', 'animals', 'birds', 'planets', 'health', 'fitness', 'facts', 'reels', 'viral'}
+
+
 def search_problems(info):
     """New Reels (owner, 31 Dec 2026): the first line says what people type in Facebook search."""
     want = re.findall(r"[a-z0-9']+", str(info.get('search') or '').lower())
@@ -184,7 +187,7 @@ def search_problems(info):
     missing = [w for w in want if w not in start]
     out = [f'description: the first 125 characters must say what people search for, missing: {", ".join(missing)}'] if missing else []
     tags = re.findall(r'#(\w+)', info.get('description', '').lower())
-    if not any(t in w or w in t for t in tags for w in want if len(w) > 3):
+    if not set(tags) - BROAD_TAGS:
         out.append('hashtags: at least one must name the subject (like #crows), not only #science or #nature')
     return out
 
