@@ -17,3 +17,6 @@
 | 2026-12-30 | 1 | fb_jupiter | Log of a one-way trip: four steps beside Jupiter (122115797133566603) | How long can a machine survive inside Jupiter? (30288635137487875) |
 | 2026-12-30 | 2 | fb_chameleon | Same skin, different spacing: two crystal grids (122117484489558392) | Why does it really change color? (1042537601626419) |
 | 2026-12-30 | 4 | fb_neon_blink | Blinks in 1 minute: rows of 21 and 9 eyes (122105688003595311) | How often do YOU blink? (1526142295866256) |
+| 2026-12-31 | 1 | fb_orbit | Closest to the Sun in northern winter: 91.4 vs 94.5 million miles (122116136517566603) | How far did YOU travel this year? (1507715364650661) |
+| 2026-12-31 | 2 | fb_crow | Two masks: one scolded, one mostly ignored (122117819529558392) | Does this bird know your face? (1516244374043154) |
+| 2026-12-31 | 4 | fb_neon_shrink | Spine discs, morning and evening, about 19 mm in one 1985 study (122106128907595311) | Are you shorter than this morning? (1707547184357687) |
