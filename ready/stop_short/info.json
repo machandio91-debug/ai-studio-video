@@ -1,0 +1,42 @@
+{
+ "channel": "explainerwithmr",
+ "title": "Earth Stops for One Second. You Don't.",
+ "description": "Earth's surface stops for exactly one second. You, the air and the ocean keep going east at more than 1,600 km/h. Here is that one second, moment by moment, for somebody in bed near the equator.\n\nThis is a thought experiment: nothing we know of could stop a planet in an instant. The numbers are for the equator, where the ground moves about 465 metres every second. Farther north or south it is slower, about 1,180 km/h at 45 degrees, and at the poles the ground only turns on the spot. The 400 metres for the ocean is our own estimate, and real coasts would slow the water.\n\nThe slowing at the end is real. Tides raised by the Moon make our days longer by roughly 1.8 milliseconds per century, and about 1.4 billion years ago a day lasted around 18.7 hours.\n\nSources:\n- Smithsonian, How Things Fly: If Earth stopped rotating\n- Astronomy magazine: What happens if Earth stops rotating?\n- Live Science / Space.com: What would happen if Earth suddenly stopped spinning?\n- Meyers and Malinverno, PNAS 2018 (University of Wisconsin-Madison news): length of the ancient day\n- National Geographic: Days are getting longer\n- Distance in one second: own calculation\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#space #physics #earth",
+ "tags": [
+  "earth stopped spinning",
+  "what if earth stopped spinning",
+  "earth stops for one second",
+  "earth rotation",
+  "how fast does earth spin",
+  "inertia",
+  "north pole",
+  "length of a day",
+  "space facts",
+  "physics explained"
+ ],
+ "ai_disclosure": true,
+ "publish_at": "2027-01-01T10:00:00Z",
+ "cta": "Subscribe, before it stops.",
+ "variety": {
+  "structure": "journey",
+  "ending": "loop",
+  "look": "1970s speed stripes: cream, burnt orange, mustard and teal bands streaming behind everything that still moves, striped pajamas, one-second timer"
+ },
+ "strategy": {
+  "passes": [
+   "you",
+   "extreme",
+   "picture",
+   "science",
+   "demand"
+  ],
+  "proof": "https://www.youtube.com/watch?v=W5Tls1gvqgY"
+ },
+ "gate": {
+  "click": "PASS: 38 characters, a strange claim about you, readable without space knowledge",
+  "cover": "PASS: one screaming sleeper flies out of a broken house in front of a big striped sun, words YOU DIDN'T STOP clear at phone size, unlike the last covers",
+  "opening": "PASS: frame 0 already has the body in the air, the bed left behind and 1,600 KM/H; voice starts at once, wall crash at about 7.7 s",
+  "promise": "PASS: the whole video is that one second with a running timer, then Earth starts again and you are 465 m from your bed",
+  "only us": "PASS: own 70s stripe drawing, own cloned voice, own second-by-second numbers, the safe pole and the 18.7 hour ancient day, none of which the reference has"
+ }
+}

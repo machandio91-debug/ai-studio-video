@@ -1,0 +1,146 @@
+[
+ {
+  "key": "hook",
+  "title": "1,600 KM/H",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Earth just stopped, and you didn't.",
+    "start": 0.05,
+    "end": 2.05
+   },
+   {
+    "text": "You're flying at sixteen hundred kilometers an hour.",
+    "start": 2.17,
+    "end": 5.29
+   },
+   {
+    "text": "Your house stays behind.",
+    "start": 5.41,
+    "end": 7.13
+   }
+  ],
+  "dur": 7.45
+ },
+ {
+  "key": "wall",
+  "title": "THE WALL",
+  "start": 7.45,
+  "sents": [
+   {
+    "text": "So does that wall.",
+    "start": 0.042,
+    "end": 1.142
+   }
+  ],
+  "dur": 1.408
+ },
+ {
+  "key": "air",
+  "title": "THE AIR",
+  "start": 8.858,
+  "sents": [
+   {
+    "text": "The air never stopped either.",
+    "start": 0.042,
+    "end": 1.475
+   },
+   {
+    "text": "Now it's a wind faster than sound.",
+    "start": 1.575,
+    "end": 3.408
+   }
+  ],
+  "dur": 3.675
+ },
+ {
+  "key": "sea",
+  "title": "THE OCEAN",
+  "start": 12.533,
+  "sents": [
+   {
+    "text": "Neither did the ocean.",
+    "start": 0.042,
+    "end": 1.308
+   },
+   {
+    "text": "In one second, it could rush four hundred meters inland.",
+    "start": 1.408,
+    "end": 4.175
+   }
+  ],
+  "dur": 4.442
+ },
+ {
+  "key": "back",
+  "title": "EARTH IS BACK",
+  "start": 16.975,
+  "sents": [
+   {
+    "text": "Then Earth starts again.",
+    "start": 0.042,
+    "end": 1.408
+   },
+   {
+    "text": "You're almost half a kilometer from your bed.",
+    "start": 1.508,
+    "end": 3.408
+   }
+  ],
+  "dur": 3.675
+ },
+ {
+  "key": "pole",
+  "title": "THE POLE",
+  "start": 20.65,
+  "sents": [
+   {
+    "text": "The safest spot?",
+    "start": 0.042,
+    "end": 1.175
+   },
+   {
+    "text": "The pole.",
+    "start": 1.275,
+    "end": 2.008
+   },
+   {
+    "text": "There, you barely move at all.",
+    "start": 2.108,
+    "end": 3.508
+   }
+  ],
+  "dur": 3.775
+ },
+ {
+  "key": "real",
+  "title": "IT IS SLOWING",
+  "start": 24.425,
+  "sents": [
+   {
+    "text": "And Earth really is slowing down.",
+    "start": 0.042,
+    "end": 1.675
+   },
+   {
+    "text": "Long ago, a day lasted under nineteen hours.",
+    "start": 1.775,
+    "end": 4.242
+   }
+  ],
+  "dur": 4.508
+ },
+ {
+  "key": "cta",
+  "title": "SUBSCRIBE",
+  "start": 28.933,
+  "sents": [
+   {
+    "text": "Subscribe, before it stops.",
+    "start": 0.042,
+    "end": 1.608
+   }
+  ],
+  "dur": 1.875
+ }
+]
