@@ -1,6 +1,6 @@
 # Where viewers leave: explainerwithmr (@explainerwithmr)
 
-Updated 2026-12-30 21:28 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -8,11 +8,11 @@ Best to worst (only videos with 100+ views):
 
 | Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
 |---|---|---|---|---|---|
-| 139% | 51% | 193% | 331 | 0:29 | Can an Atom-Sized Black Hole Kill You? |
+| 138% | 51% | 192% | 331 | 0:29 | Can an Atom-Sized Black Hole Kill You? |
 | 106% | 60% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
-| 87% | 38% | 134% | 305 | 0:35 | The Sound That Can Burst Your Eardrums |
+| 86% | 38% | 134% | 305 | 0:35 | The Sound That Can Burst Your Eardrums |
 | 73% | 63% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
-| 67% | 50% | 119% | 1233 | 0:32 | Why Do We Get Goosebumps? |
+| 67% | 50% | 119% | 1234 | 0:32 | Why Do We Get Goosebumps? |
 | 61% | 37% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
 | 61% | 42% | 109% | 504 | 0:48 | What If You Sank 11 km Into the Ocean? |
 | 57% | 34% | 110% | 773 | 0:36 | Your Brain Paralyzes You Every Night |
@@ -28,28 +28,41 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [Can One Jump Save You in a Falling Elevator?](https://youtu.be/RE-_3PnPWxM)
+
+0:33 | 772 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [What If You Slipped Off the Space Station?](https://youtu.be/Hme1pw3tye4)
 
-0:34 | 82 views
+0:34 | 86 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [How Hot Can Air Get Before It Kills You?](https://youtu.be/2sVMnQL_D8o)
 
-0:34 | 70 views
+0:34 | 80 views | watched on average 20 s (61%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 30%, the others swiped on early or it was a replay
+
+Under 100 views: the line can jump by chance. Do not change the format because of it.
+
+Still watching: 3 s = 106%, 17 s = 50%, 32 s = 28%
+- **Leaves 7-9 s:** 17 points lost. Said there: "that can kill you. In wet air, your sweat can't dry, so it can't cool you."
+- **Leaves 10-12 s:** 22 points lost. Said there: "sweat can't dry, so it can't cool you. Dry air at 54, like Death"
+- **Leaves 30-32 s:** 17 points lost. Said there: "or dry air at 120. Pick your room. Subscribe. Your body has more limits to"
 
 ### [Can an Atom-Sized Black Hole Kill You?](https://youtu.be/5I2kRPiuJqs)
 
-0:29 | 331 views | watched on average 40 s (139%)
+0:29 | 331 views | watched on average 40 s (138%)
 
 Stayed (about): 51%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 193%, 14 s = 133%, 28 s = 112%
+Still watching: 3 s = 192%, 14 s = 132%, 28 s = 111%
 - **Leaves 1-3 s:** 14 points lost. Said there: "You just got hit by 100 trillion kilos,"
 - **Leaves 4-6 s:** 25 points lost. Said there: "but nothing touched your skin. It was a black hole smaller than an atom. A"
-- **Leaves 6-8 s:** 19 points lost. Said there: "black hole smaller than an atom. A lighter one. It passes right through"
+- **Leaves 6-8 s:** 17 points lost. Said there: "black hole smaller than an atom. A lighter one. It passes right through"
 
 ### [What If Earth Turned Flat Overnight?](https://youtu.be/5qNMDLPeabA)
 
@@ -59,18 +72,18 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [The Sound That Can Burst Your Eardrums](https://youtu.be/EMYMzxiO3Tg)
 
-0:35 | 305 views | watched on average 30 s (87%)
+0:35 | 305 views | watched on average 30 s (86%)
 
 Stayed (about): 38%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 134%, 18 s = 84%, 33 s = 59%
 - **Leaves 0-2 s:** 18 points lost. Said there: "You're 64 km from a volcano. Your"
-- **Leaves 5-7 s:** 22 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
-- **Leaves 7-9 s:** 13 points lost. Said there: "too loud? 60 dB. Two people talking."
+- **Leaves 5-7 s:** 21 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
+- **Leaves 7-9 s:** 14 points lost. Said there: "too loud? 60 dB. Two people talking."
 
 ### [What 6 Months in Space Does to Your Body](https://youtu.be/bxxJhjdQzwQ)
 
-0:35 | 70 views | watched on average 18 s (53%)
+0:35 | 71 views | watched on average 18 s (53%)
 
 Stayed (about): 40%, the others swiped on early or it was a replay
 
@@ -195,9 +208,9 @@ Still watching: 3 s = 106%, 26 s = 39%, 50 s = 23%
 Stayed (about): 44%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 112%, 26 s = 49%, 48 s = 34%
-- **Leaves 4-6 s:** 12 points lost. Said there: (words come with one of the next runs)
-- **Leaves 7-9 s:** 21 points lost. Said there: (words come with one of the next runs)
-- **Leaves 9-12 s:** 10 points lost. Said there: (words come with one of the next runs)
+- **Leaves 4-6 s:** 12 points lost. Said there: "today, it just switched off. Deep below"
+- **Leaves 7-9 s:** 21 points lost. Said there: "your feet, swirling liquid iron in Earth's outer"
+- **Leaves 9-12 s:** 10 points lost. Said there: "swirling liquid iron in Earth's outer core creates a giant magnetic field."
 
 ### [Your Brain Paralyzes You Every Night](https://youtu.be/I4Y_Xu7F208)
 
@@ -223,7 +236,7 @@ Still watching: 3 s = 112%, 16 s = 49%, 31 s = 31%
 
 ### [Why Do We Get Goosebumps?](https://youtu.be/8_qyQd-OXbk)
 
-0:32 | 1233 views | watched on average 21 s (67%)
+0:32 | 1234 views | watched on average 21 s (67%)
 
 Stayed (about): 50%, the others swiped on early or it was a replay
 
