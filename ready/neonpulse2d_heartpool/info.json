@@ -2,11 +2,27 @@
   "channel": "neonpulse2d",
   "title": "Your Heart Fills an Olympic Pool Every Year",
   "description": "How much blood does a heart move in a year? About one Olympic pool, and it does it with only about five quarts, sent round and round.\n\nOur sum: an adult heart at rest pumps roughly 5 to 5.7 liters a minute. At about 7,200 liters (1,900 gallons) a day, that is around 2.6 million liters a year. A 50 x 25 meter pool that is 2 meters deep holds 2.5 million liters. The body holds nearly 5 liters of blood, so one full trip takes about a minute at rest. These are averages for adults: size, age and exercise change them. The heart, jug and truck are not drawn to the same scale.\n\nSources:\n- Harvard Health, about 2,000 gallons a day: https://www.health.harvard.edu/newsletter_article/A_number_worth_watching\n- Cleveland Clinic, facts about the heart: https://health.clevelandclinic.org/facts-about-the-heart\n- StatPearls, Physiology, Blood Volume, 2026: https://pubmed.ncbi.nlm.nih.gov/30252333/\n- Olympic-size pool, 50 x 25 x 2 m: https://en.wikipedia.org/wiki/Olympic-size_swimming_pool\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. Talk to a doctor about any heart symptoms.\n\n#health #heart #humanbody",
-  "tags": ["how much blood does the heart pump", "heart facts", "olympic pool comparison", "human body"],
+  "tags": [
+    "how much blood does the heart pump",
+    "heart facts",
+    "olympic pool comparison",
+    "human body"
+  ],
   "ai_disclosure": false,
   "cta": "New year, empty pool. Subscribe before it fills.",
-  "variety": {"structure": "one growing picture", "ending": "subscribe line", "look": "cut-open swimming pool filling from a giant heart, jug and tanker truck, blood racing through a body outline"},
-  "strategy": {"passes": ["you", "extreme", "picture", "science"]},
+  "variety": {
+    "structure": "one growing picture",
+    "ending": "subscribe line",
+    "look": "cut-open swimming pool filling from a giant heart, jug and tanker truck, blood racing through a body outline"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
   "gate": {
     "click": "PASS: an Olympic pool from one heart sounds impossible, and our sum shows it is true on average",
     "cover": "PASS: a heart in goggles swims the middle lane of a red pool seen from above, only 1 YEAR as text",
@@ -14,5 +30,6 @@
     "promise": "PASS: the pool fills to the top within three seconds, then jug, truck and five quarts explain how",
     "only us": "PASS: our own minute to day to year sum, plus the twist that the same five quarts do all of it"
   },
-  "publish_at": "2026-12-31T18:00:00Z"
+  "publish_at": "2026-12-31T18:00:00Z",
+  "video_id": "hrLCXOnAtaE"
 }
