@@ -7,9 +7,11 @@ Folder layout (ready/<name>/):
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
-  Optional subtitles.srt: added as an English caption track.
   "variety": {"structure", "ending", "look"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
-  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg (and subtitles.srt) are set on it.
+  Optional subtitles.srt with "video_id" (older videos without "timeline") is still added as captions.
+  "search", "playlist", "timeline": subtitles, playlist and search words, see seo.py. Added right after the upload.
+  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it,
+  and its subtitles / playlist when info.json has "timeline" / "playlist" (use it when one of them failed).
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
   {"channel": "...", "comments": {"<video id>": "<question>"}}: posts our question once on each PUBLIC video (never twice).
   YouTube's API cannot pin: the owner pins it in the app.
@@ -19,6 +21,7 @@ Run by .github/workflows/upload-ready.yml, or locally:
 """
 import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
+import seo
 from youtube import YouTube, YouTubeError
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -74,6 +77,9 @@ def main(argv=None):
         if look:
             raise SystemExit('NOT UPLOADED, looks too much like earlier videos:\n - ' + '\n - '.join(look))
     if a.dry_run:
+        if not mark:
+            for p in seo.problems(info, ch, a.folder):
+                print('SEO to fix:', p)
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
                  os.environ.get(ch['token_secret']))
@@ -85,11 +91,13 @@ def main(argv=None):
     def extras(v):
         if os.path.exists(thumb):
             print('thumbnail: ' + ('SET' if yt.set_thumbnail(v, thumb) else 'NOT set'))
-        if os.path.exists(srt):
+        if info.get('timeline') or info.get('playlist'):
+            seo.after_upload(yt, v, info, ch, a.folder)   # subtitles_en.srt + playlist
+        elif os.path.exists(srt):   # older videos: hand-made subtitles.srt
             print('subtitles (English): ' + ('ADDED' if yt.set_captions(v, srt) else 'NOT added'))
-    if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail + subtitles
+    if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set thumbnail, subtitles, playlist
         extras(info['video_id'])
-        print(f"already uploaded, thumbnail step only: https://studio.youtube.com/video/{info['video_id']}/edit"); return
+        print(f"already uploaded, no new upload: https://studio.youtube.com/video/{info['video_id']}/edit"); return
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',

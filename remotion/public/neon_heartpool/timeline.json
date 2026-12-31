@@ -1,0 +1,72 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Your heart pumps an Olympic pool of blood every year.",
+    "start": 0.0,
+    "end": 2.804
+   }
+  ],
+  "dur": 3.104
+ },
+ {
+  "key": "grow",
+  "title": "white",
+  "start": 3.104,
+  "sents": [
+   {
+    "text": "One minute fills a jug.",
+    "start": 0.0,
+    "end": 1.238
+   },
+   {
+    "text": "One day fills a small tanker truck.",
+    "start": 1.358,
+    "end": 3.268
+   }
+  ],
+  "dur": 3.568
+ },
+ {
+  "key": "quarts",
+  "title": "red",
+  "start": 6.672,
+  "sents": [
+   {
+    "text": "But you only own about five quarts.",
+    "start": 0.0,
+    "end": 1.831
+   }
+  ],
+  "dur": 2.131
+ },
+ {
+  "key": "laps",
+  "title": "white",
+  "start": 8.803,
+  "sents": [
+   {
+    "text": "So the same blood laps your body about once a minute.",
+    "start": 0.0,
+    "end": 2.919
+   }
+  ],
+  "dur": 3.219
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 12.022,
+  "sents": [
+   {
+    "text": "New year, empty pool. Subscribe before it fills.",
+    "start": 0.0,
+    "end": 3.233
+   }
+  ],
+  "dur": 3.533
+ }
+]
