@@ -1,0 +1,25 @@
+{
+  "facebook_page": "2",
+  "description": "Researchers near Seattle wore one special mask while they trapped, banded and released wild American crows at five sites. Later, crows scolded anyone who wore that mask. Crows that had never been caught joined in, and young crows learned it from their parents.\n\nAt one site, the scolding doubled in frequency over five years and spread at least 1.2 km. It did not last forever: years later the scolding had mostly faded.\n\nSources: Cornell, Marzluff and Pecoraro, Proceedings of the Royal Society B, 2012 (doi.org/10.1098/rspb.2011.0957); University of Washington Urban Ecology.\n\nFootage: Orioto, Alexas_Fotos, Eaktas06, RavendraSingh and adege on Pixabay. These are not the birds from the study, and some are other crow species. The mask is our own drawing. Drawings, script and edit by Nature & Wildlife World. Narration: the creator's own voice, AI-cloned.\n\n#crows #birds #wildlife",
+  "ai_disclosure": true,
+  "cta": "Follow for more animals that are watching us.",
+  "publish_at": "2026-12-31T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science"
+    ]
+  },
+  "post": {
+    "text": "Same birds, two masks. Wild crows scolded the mask that was worn while they were trapped. A second mask, never used for trapping, got little reaction.\n\nThe researchers think the crows were looking at the face, not at the person's clothes or size.\n\nHave you ever had a bird that seemed to know you?\n\nSource: National Wildlife Federation, on John Marzluff's crow studies at the University of Washington. Our own drawings, not the real masks.\n\n#crows #birds #wildlife",
+    "publish_at": "2026-12-31T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: \"Be nice to crows. They remember YOUR face\" makes it personal",
+    "cover": "PASS: first frame is a clear real crow with a thought bubble of a face",
+    "opening": "PASS: real crow moving at second 0, the strange mask appears by second 5",
+    "promise": "PASS: shows the mask test, the other mask, and who else learned it",
+    "only us": "PASS: own drawn mask, own walker and crow counting picture, own words"
+  }
+}
