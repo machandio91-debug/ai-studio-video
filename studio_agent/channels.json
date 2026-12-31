@@ -3,6 +3,11 @@
   "timezone_offset_hours": 5,
   "channels": {
     "explainerwithmr": {
+      "playlists": {
+        "Your Body in Extreme Places": "What would really happen to your body in space, on other worlds and in extreme places. Real science, with sources in every video.",
+        "Strange Space": "Planets, moons, black holes and the strange physics of space, one question at a time.",
+        "What If Earth Changed?": "Thought experiments about our planet, worked out with real numbers."
+      },
       "enabled": false,
       "handle": "@explainerwithmr",
       "expected_channel_id": "UCaX29IYNyTNYiLIyiwRW2Ug",
@@ -39,6 +44,11 @@
       "_note": "Off since 10 Dec 2026 (owner): agent long videos got 0-2 views and repeated topics; hand-made daily long video at 10 PM PKT replaces them."
     },
     "explainerwithmr_shorts": {
+      "playlists": {
+        "Your Body in Extreme Places": "What would really happen to your body in space, on other worlds and in extreme places. Real science, with sources in every video.",
+        "Strange Space": "Planets, moons, black holes and the strange physics of space, one question at a time.",
+        "What If Earth Changed?": "Thought experiments about our planet, worked out with real numbers."
+      },
       "enabled": false,
       "format": "short",
       "queue": "explainerwithmr_shorts",
@@ -81,6 +91,11 @@
       "publish_time": "20:00"
     },
     "scalescope": {
+      "playlists": {
+        "Animal Size and Speed Battles": "Who is bigger, faster or deeper? Animals compared side by side with real measurements.",
+        "Space Size Comparisons": "Planets, moons and stars next to things you know.",
+        "How Big Is It Really?": "Buildings, nature and money, drawn to scale so one picture explains the number."
+      },
       "enabled": false,
       "handle": "@ScaleScopeShort",
       "expected_channel_id": "UCncG-tosd2QkbQSULij7VmA",
@@ -144,6 +159,10 @@
       "muse_style": ""
     },
     "neonpulse2d": {
+      "playlists": {
+        "Body Facts in Neon": "Surprising things your body does every day, checked against real studies. General information, not medical advice.",
+        "Fitness Myths Checked": "Popular fitness claims compared with what studies found. General information, not medical advice."
+      },
       "enabled": false,
       "_note": "Added 23 Dec 2026 (owner: new channel, Health & Fitness proposal). Videos are hand-made by the 'Neon Pulse 2D daily Short' scheduled task (Remotion), uploaded via upload-ready.yml; the Studio Agent does not make them.",
       "handle": "@NeonPulse2D",

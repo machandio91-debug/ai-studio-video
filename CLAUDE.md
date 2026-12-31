@@ -99,6 +99,15 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
   FIX = repair and look again. KILL = no small repair helps: new idea, or no video today. Page 4 (the finished YouTube Short) is exempt; videos already made stay.
 - **Retention graph from the owner, or "log kahan chhor rahe hain":** skill `viral-research` part C. **Reviewer View** (monthly, and before a monetization request): part D.
 
+## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat
+`studio_agent/seo.py`, checked by `preflight.py` (NOT READY without it), done by the upload itself:
+- `info.json` needs `"search"` (2 to 6 words people really type; use them naturally in the first 150 characters of the description and as a tag),
+  `"playlist"` (one name from `playlists` in `studio_agent/channels.json`, the one that truly fits; a new name goes in that file first) and
+  `"timeline"` (path of the video's `timeline.json`; `"no speech"` for a video with music only).
+- preflight writes `ready/<f>/subtitles_en.srt`: **commit it with the video** (`git add -f` if needed). The upload adds the subtitles and the playlist.
+- A `::warning::` in the upload log = that step failed, the video itself is up. Never upload again: put `"video_id"` in `info.json` and run the workflow once more.
+- No keyword stuffing: one search phrase, plain sentences. The hook and the watch time still matter most.
+
 ## What runs by itself (owner, 19 Dec 2026): the rules above are built into every automatic job
 | When (PKT) | Job | What it does + which rules it applies |
 |---|---|---|
