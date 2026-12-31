@@ -55,6 +55,11 @@ posts = [c for c in calls if c[0] == 'POST']; assert len(posts) == 3
 assert seo.after_upload(yt, 'V', ok, ch, d) == 0 and len([c for c in calls if c[0] == 'POST']) == 3      # again = nothing twice
 state['fail'] = 'captions'; assert seo.after_upload(yt, 'V', ok, ch, d) == 1                             # a warning, no crash
 state['fail'] = 'playlist'; assert seo.after_upload(yt, 'V', ok, ch, d) == 1
+
+state.update(fail=None, items=[]); youtube.time.sleep = lambda s: None; plain = fake; once = [409, 409]         # two false 409 answers
+youtube._req = lambda m, u, *a, **k: (once.pop(), {}, b'exists') if m == 'POST' and 'playlistItems' in u and once else plain(m, u, *a, **k)
+assert yt.add_to_playlist('V', 'Space').startswith('ADDED') and len(state['items']) == 1
+youtube._req = fake
 print('seo OK')
 
 import channel_care as care                                               # videos that are already up

@@ -129,19 +129,23 @@ def add_seo(yt, rows, lists, own_id, dry, left):
         print(f"SEO {r['id']} | {', '.join(x for x in say if x)} | {v['snippet']['title']}")
         if dry:
             wait += bool(path and not done); continue
-        try:
-            if name:
+        failed = ''
+        if name:
+            try:
                 print('   playlist:', yt.add_to_playlist(r['id'], name, lists[name]))
-            if path and not done:
-                if left[0] < 1:
-                    wait += 1; print('   subtitles: next run'); continue
+            except YouTubeError as e:
+                print(f'   FAILED {e}'); bad += 1; failed = str(e)
+        if path and not done and 'quota' not in failed.lower():
+            if left[0] < 1:
+                wait += 1; print('   subtitles: next run'); continue
+            try:
                 got = yt.add_captions(r['id'], open(path, 'rb').read())
                 left[0] -= got == 'ADDED'
                 print('   subtitles:', got)
-        except YouTubeError as e:
-            print(f'   FAILED {e}'); bad += 1
-            if 'quota' in str(e).lower():
-                break
+            except YouTubeError as e:
+                print(f'   FAILED {e}'); bad += 1; failed = str(e)
+        if 'quota' in failed.lower():
+            print('STOP: the daily points are used up, run it again tomorrow'); break
     print(f'SEO: {wait} subtitle files still to send')
     return bad
 
@@ -230,7 +234,7 @@ def main(argv):
                 print(f"LIST {v['id']} | {privacy_text(v['status'])} | {v['statistics'].get('viewCount', 0)} | "
                       f"{dur_text(v['contentDetails'].get('duration'))} | {v['snippet']['title']}")
         return 0
-    dry, bad, left = '--dry-run' in argv, 0, [MAX_CAPTIONS]
+    dry, bad, left = '--dry-run' in argv, 0, [int(os.environ.get('MAX_CAPTIONS') or MAX_CAPTIONS)]
     for job in json.load(open(argv[0], encoding='utf-8')):
         ch = content_rules.channels()[job['channel']]
         print(f"== {job['channel']}: {job.get('why', '')}")
