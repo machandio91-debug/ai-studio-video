@@ -161,3 +161,9 @@ Private Google Sheet "Channels ke views" in the owner's Drive (find it by title 
 - Page 4: same text as the YouTube Short, plus `"search"`.
 - `preflight.py` says NOT READY without it (`facebook.search_problems`). Older Reels: `studio_agent/facebook_text.py`, action `text`
   (folder = `dump` or `research/seo/fb_texts.json`).
+
+## Hook on every new Reel, Pages 1 and 2 (owner, 31 Dec 2026)
+Follow `docs/HOOKS.md` before the script is fixed: 10 first lines in 3 shapes, choose by the picture at second 0 and 2, not by the words.
+One big moving thing in the middle at second 0 (Page 2: a real animal that moves in frame 1), the subject named in the first line, a new picture with the first fact at 2 to 6 s,
+the answer by two thirds, the last picture meets the first. `info.json` needs `"hook"` (`studio_agent/hook_score.py`, 9 of 10). The checker is the minimum: look at stills 0, 0.5, 1, 2, 4, 6 s.
+Log the hook shape in `reels/LOG.md`. Page 4 is exempt.

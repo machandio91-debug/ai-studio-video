@@ -60,6 +60,9 @@ def check(folder):
     import ship_gate
     problems += ship_gate.problems(info, dur)
 
+    import hook_score
+    problems += hook_score.problems(folder, info, dur)
+
     when = info.get('publish_at')
     if when:
         try:
