@@ -8,7 +8,9 @@ Folder layout (ready/<name>/):
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
   "variety": {"structure", "ending", "look"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
-  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it.
+  "search", "playlist", "timeline": subtitles, playlist and search words, see seo.py. Added right after the upload.
+  Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it,
+  and its subtitles / playlist when info.json has "timeline" / "playlist" (use it when one of them failed).
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
   {"channel": "...", "comments": {"<video id>": "<question>"}}: posts our question once on each PUBLIC video (never twice).
   YouTube's API cannot pin: the owner pins it in the app.
@@ -18,6 +20,7 @@ Run by .github/workflows/upload-ready.yml, or locally:
 """
 import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
+import seo
 from youtube import YouTube, YouTubeError
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -82,6 +85,9 @@ def main(argv=None):
         if look:
             raise SystemExit('NOT UPLOADED, looks too much like earlier videos:\n - ' + '\n - '.join(look))
     if a.dry_run:
+        if not mark:
+            for p in seo.problems(info, ch, a.folder):
+                print('SEO to fix:', p)
         print('dry run: nothing uploaded'); return
     yt = YouTube(os.environ.get('YT_CLIENT_ID'), os.environ.get('YT_CLIENT_SECRET'),
                  os.environ.get(ch['token_secret']))
@@ -92,7 +98,9 @@ def main(argv=None):
         print(f"WATERMARK SET on {got['title']}"); return
     if info.get('video_id'):   # already on YouTube: never upload twice, only (re)set the thumbnail
         yt.set_thumbnail(info['video_id'], thumb)
-        print(f"already uploaded, thumbnail step only: https://studio.youtube.com/video/{info['video_id']}/edit"); return
+        if info.get('timeline') or info.get('playlist'):
+            seo.after_upload(yt, info['video_id'], info, ch, a.folder)
+        print(f"already uploaded, no new upload: https://studio.youtube.com/video/{info['video_id']}/edit"); return
     tags = info.get('tags', []) + ([] if info.get('skip_base_tags') else ch.get('base_tags', []))
     vid = yt.upload(video, info['title'], info['description'], tags,
                     category_id=ch.get('category_id', '28'), privacy='private',
@@ -100,6 +108,7 @@ def main(argv=None):
                     publish_at=info.get('publish_at') or None)
     if os.path.exists(thumb):
         yt.set_thumbnail(vid, thumb)
+    seo.after_upload(yt, vid, info, ch, a.folder)
     if info.get('ai_disclosure', True):   # check YouTube really saved "altered or synthetic content"
         import json as _j
         from youtube import API, _req

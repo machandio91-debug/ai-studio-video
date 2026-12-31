@@ -2,7 +2,8 @@
 """Last check before any upload: python .claude/skills/video-automation/scripts/preflight.py ready/<folder>
 
 Works for YouTube folders (info.json has "channel") and Facebook folders (info.json has "facebook_page").
-Exit 0 = OK to upload, 1 = fix the listed problems first. Changes nothing and uploads nothing.
+Exit 0 = OK to upload, 1 = fix the listed problems first. Uploads nothing; it only writes the subtitles file
+(subtitles_en.srt, see studio_agent/seo.py) into a YouTube folder.
 """
 import glob, json, os, subprocess, sys
 from datetime import datetime, timezone
@@ -81,6 +82,9 @@ def check(folder):
                            capture_output=True, text=True, cwd=ROOT)
         if r.returncode != 0:
             problems.append('upload_ready.py --dry-run failed:\n' + (r.stdout + r.stderr).strip()[-800:])
+        import seo
+        cfg = json.load(open(os.path.join(ROOT, 'studio_agent', 'channels.json'), encoding='utf-8'))['channels']
+        problems += seo.problems(info, cfg.get(ch, {}), folder, dur)
         if dur:
             import variety
             problems += variety.length_problems(dur, variety.recent_lengths(ch)) if dur < 180 else []

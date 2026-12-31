@@ -175,6 +175,47 @@ class YouTube:
                     tries += 1; time.sleep(2 ** tries); continue
                 raise YouTubeError(f'upload failed (HTTP {code}): {raw[:400]!r}')
 
+    def _json(self, method, path, body=None):
+        code, _, raw = _req(method, f'{API}/{path}', json.dumps(body).encode() if body else None,
+                            self._auth({'Content-Type': 'application/json'} if body else None))
+        if code not in (200, 201):
+            raise YouTubeError(f'{method} {path.split("?")[0]} failed (HTTP {code}): {raw[:300]!r}')
+        return json.loads(raw)
+
+    def add_captions(self, video_id, srt_bytes, language='en'):
+        """Our own subtitles. YouTube's automatic track does not count; our track is never added twice."""
+        for it in self._json('GET', f'captions?part=snippet&videoId={video_id}').get('items') or []:
+            if it['snippet'].get('trackKind') != 'asr' and it['snippet'].get('language') == language:
+                return 'already there'
+        meta = {'snippet': {'videoId': video_id, 'language': language, 'name': '', 'isDraft': False}}
+        b = 'captions-boundary-7f3a'
+        data = (f'--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n'
+                f'--{b}\r\nContent-Type: application/octet-stream\r\n\r\n').encode() + srt_bytes + f'\r\n--{b}--\r\n'.encode()
+        code, _, raw = _req('POST', f'{UPLOAD}/captions?uploadType=multipart&part=snippet', data,
+                            self._auth({'Content-Type': f'multipart/related; boundary={b}'}))
+        if code not in (200, 201):
+            raise YouTubeError(f'captions not added (HTTP {code}): {raw[:300]!r}')
+        return 'ADDED'
+
+    def add_to_playlist(self, video_id, title, description=''):
+        """Adds the video to our playlist with this title; makes the (public) playlist the first time. Never adds twice."""
+        pid, page = None, ''
+        while not pid:
+            r = self._json('GET', 'playlists?part=snippet&mine=true&maxResults=50' + (f'&pageToken={page}' if page else ''))
+            pid = next((i['id'] for i in r.get('items') or [] if i['snippet']['title'].strip().lower() == title.strip().lower()), None)
+            page = r.get('nextPageToken')
+            if not page:
+                break
+        if pid:
+            if self._json('GET', f'playlistItems?part=snippet&playlistId={pid}&videoId={video_id}').get('items'):
+                return 'already in it'
+        else:
+            pid = self._json('POST', 'playlists?part=snippet,status', {
+                'snippet': {'title': title, 'description': description, 'defaultLanguage': 'en'}, 'status': {'privacyStatus': 'public'}})['id']
+        self._json('POST', 'playlistItems?part=snippet', {
+            'snippet': {'playlistId': pid, 'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}})
+        return f'ADDED https://www.youtube.com/playlist?list={pid}'
+
     def set_watermark(self, channel_id, png_path):
         """Channel-wide video watermark (150x150 PNG), shown for the whole video. Long videos only: Shorts do not show it."""
         meta = {'timing': {'type': 'offsetFromStart', 'offsetMs': '0'}, 'position': {'type': 'corner', 'cornerPosition': 'topRight'}}
