@@ -19,6 +19,8 @@ def check(text, short):
     res = []
     res.append((words(first) <= lim and re.search(r"\byou(r)?\b", first, re.I) is not None, f"1. first sentence <= {lim} words with 'you' ({words(first)} words)"))
     low = ' '.join(sents[:2]).lower()
+    plain_q = '?' in first and words(first) <= lim + 1        # H7 PLAIN QUESTION: a short, complete question may open the video (31 Dec 2026)
+    if plain_q: low = low.replace('what if', '', 1)
     res.append((not any(low.startswith(b) or (' ' + b) in ' ' + low for b in BANNED), "2. no set-up/banned opener in the first 2 sentences (today / imagine / what if / let's ...)"))
     res.append((bool(NUM.search(' '.join(sents[:2]))), "3. a number or concrete size in the first 2 sentences"))
     res.append((any(FLIP.search(s) for s in sents[:3]), "4. contradiction / calm-wrong detail in the first 3 sentences (but / you don't / nothing ...)"))
