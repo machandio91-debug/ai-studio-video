@@ -2,11 +2,20 @@
 Nothing is ever deleted. Every change is written in a JSON file in the repo first.
 
   python studio_agent/channel_care.py list                       # every upload of every channel (changes nothing)
+  python studio_agent/channel_care.py dump                       # title, description and tags of public + scheduled videos (changes nothing)
   python studio_agent/channel_care.py research/risk/care_X.json [--dry-run]
 
 File: [{"channel": "scalescope", "why": "...", "private": ["<video id>", ...], "about": "<new About text>",
         "covers": {"<video id>": "<jpg in the repo>"},
+        "seo": [{"id": "<video id>", "playlist": "<name in channels.json>", "srt": "<subtitles file in the repo>"}, ...],
+        "meta": [{"id": "<video id>", "first": "<sentence in front>" or "lead": "<new first paragraph>", "tags": [...],
+                  "cut": ["<words to drop>"], "link": "<our playlist>"}, ...],
         "descriptions": {"replace": [["<old words>", "<new words>"], ...], "hashtags": 3}}]
+"seo" = playlist + subtitles for videos that are already up (public or scheduled). Run it again any time: what is there is skipped.
+YouTube allows 10,000 points a day for all channels together and one subtitles file costs about 450, so one run adds at most
+MAX_CAPTIONS files (all jobs together); run it again the next day for the rest.
+"meta" = search words for videos that are up: only the first paragraph, the "cut" words and the tags change (50 points a video).
+What is done already is skipped, so run it again after a quota stop.
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 "descriptions" goes over every public or scheduled video: swaps the words, keeps at most N hashtags and drops #shorts.
 Title, tags, category, privacy and schedule stay.
@@ -18,6 +27,7 @@ from channel_stats import _get, channels_to_check, dur_text, privacy_text
 from youtube import YouTube, YouTubeError, API, _req
 
 WAITS = (2, 5, 10)
+MAX_CAPTIONS = 8
 READ_ONLY = ('uploadStatus', 'failureReason', 'rejectionReason', 'madeForKids')
 
 
@@ -104,6 +114,47 @@ def set_covers(yt, covers, own_id, dry):
     return bad
 
 
+def add_seo(yt, rows, lists, own_id, dry, left):
+    """Playlist + subtitles for videos that are already up. left = [how many subtitle files this run may still send]."""
+    ids, vids, bad, wait = [r['id'] for r in rows], {}, 0, 0
+    for i in range(0, len(ids), 50):
+        for v in _get(yt, 'videos?part=snippet,status,contentDetails&id=' + ','.join(ids[i:i + 50]))['items']:
+            vids[v['id']] = v
+    for r in rows:
+        v = vids.get(r['id'])
+        if not v or v['snippet']['channelId'] != own_id:
+            print(f"SKIP {r['id']}: not on this channel"); bad += 1; continue
+        if v['status']['privacyStatus'] != 'public' and not v['status'].get('publishAt'):
+            print(f"SKIP {r['id']}: {privacy_text(v['status'])}"); continue
+        name, path = r.get('playlist'), r.get('srt')
+        if name and name not in lists or path and not os.path.exists(path):
+            print(f"SKIP {r['id']}: unknown playlist {name!r} or missing file {path}"); bad += 1; continue
+        done = v['contentDetails'].get('caption') == 'true'      # true = real subtitles, automatic ones do not count
+        say = [f'playlist "{name}"' if name else '', '' if not path else 'subtitles are there' if done else 'subtitles']
+        print(f"SEO {r['id']} | {', '.join(x for x in say if x)} | {v['snippet']['title']}")
+        if dry:
+            wait += bool(path and not done); continue
+        failed = ''
+        if name:
+            try:
+                print('   playlist:', yt.add_to_playlist(r['id'], name, lists[name]))
+            except YouTubeError as e:
+                print(f'   FAILED {e}'); bad += 1; failed = str(e)
+        if path and not done and 'quota' not in failed.lower():
+            if left[0] < 1:
+                wait += 1; print('   subtitles: next run'); continue
+            try:
+                got = yt.add_captions(r['id'], open(path, 'rb').read())
+                left[0] -= got == 'ADDED'
+                print('   subtitles:', got)
+            except YouTubeError as e:
+                print(f'   FAILED {e}'); bad += 1; failed = str(e)
+        if 'quota' in failed.lower():
+            print('STOP: the daily points are used up, run it again tomorrow'); break
+    print(f'SEO: {wait} subtitle files still to send')
+    return bad
+
+
 def fixed_description(text, rule):
     for old, new in rule.get('replace', []):
         text = text.replace(old, new)
@@ -152,6 +203,80 @@ def fix_descriptions(yt, rule, own_id, dry):
     return bad
 
 
+def meta_description(text, r, link=''):
+    """The new first paragraph (or a sentence in front of it); sources, chapters and notes stay word for word."""
+    text = text.strip()
+    if r.get('lead') and not text.startswith(r['lead']):
+        text = (r['lead'] + '\n\n' + text.partition('\n\n')[2]).strip()
+    if r.get('first') and not text.startswith(r['first']):
+        text = f"{r['first']} {text}"
+    head = r.get('lead') or r.get('first') or ''
+    body = text[len(head):]
+    for words in r.get('cut', []):
+        body = body.replace(words, '')
+    text = re.sub(r'\n{3,}', '\n\n', head + body).strip()
+    if link and link not in text:                      # above the hashtags, else at the end
+        lines, line = text.split('\n'), f"More like this: {r['link']} {link}"
+        if lines[-1].startswith('#'):
+            lines[-1:] = [line, '', lines[-1]]
+        else:
+            lines += ['', line]
+        text = '\n'.join(lines)
+    return text
+
+
+def meta_problems(r, new):
+    p = [t for t in ('<', '>') if t in new]
+    if len(new) > 5000: p.append('description over 5000')
+    if sum(len(t) + 2 * (' ' in t) + 1 for t in r['tags']) > 500: p.append('tags over 500 characters')
+    if len(set(r['tags'])) != len(r['tags']): p.append('same tag twice')
+    return p
+
+
+def set_meta(yt, rows, own_id, dry):
+    vids, links, jobs, bad = {}, {}, [], 0
+    for i in range(0, len(rows), 50):
+        for v in _get(yt, 'videos?part=snippet,status&id=' + ','.join(r['id'] for r in rows[i:i + 50]))['items']:
+            vids[v['id']] = v
+    if any(r.get('link') for r in rows):
+        for x in _get(yt, 'playlists?part=snippet&mine=true&maxResults=50')['items']:
+            links[x['snippet']['title']] = 'https://www.youtube.com/playlist?list=' + x['id']
+    for r in rows:
+        v = vids.get(r['id'])
+        if not v or v['snippet']['channelId'] != own_id or r.get('link') and r['link'] not in links:
+            print(f"SKIP {r['id']}: not on this channel, or its playlist is missing"); bad += 1; continue
+        sn, st = v['snippet'], v['status']
+        if st['privacyStatus'] != 'public' and not st.get('publishAt'):
+            print(f"SKIP {r['id']}: {privacy_text(st)}"); continue
+        new = meta_description(sn.get('description', ''), r, links.get(r.get('link'), ''))
+        probs = meta_problems(r, new)
+        if probs:
+            print(f"SKIP {r['id']}: {probs}"); bad += 1; continue
+        if new == sn.get('description', '').strip() and set(r['tags']) == set(sn.get('tags', [])):
+            print(f"ok   {r['id']} is done"); continue
+        jobs.append((v, r, new)); print(f"{'would set' if dry else 'set'} META {r['id']} ({privacy_text(st)}) {sn['title']}\n   | " + new[:150].replace('\n', ' / '))
+    for v, r, new in [] if dry else jobs:
+        sn = v['snippet']
+        keep = {k: sn[k] for k in ('title', 'categoryId', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}
+        try:
+            put(yt, 'videos:snippet', {'id': v['id'], 'snippet': dict(keep, description=new, tags=r['tags'])})
+        except YouTubeError as e:
+            print(f"   FAILED {v['id']} {e}"); bad += 1
+            if 'quota' in str(e).lower():
+                print('STOP: the daily points are used up, run it again tomorrow'); break
+            continue
+        for wait in WAITS:
+            time.sleep(wait)
+            now = _get(yt, f"videos?part=snippet,status&id={v['id']}")['items'][0]
+            ok = now['snippet']['description'].strip() == new and {t.lower() for t in now['snippet'].get('tags', [])} == {t.lower() for t in r['tags']}
+            if ok:
+                break
+        other = [k for k in keep if now['snippet'].get(k) != keep[k]] + [k for k in ('privacyStatus', 'publishAt') if now['status'].get(k) != v['status'].get(k)]
+        print(f"   {'SAVED' if ok else 'FAILED'} {v['id']} | anything else changed: {other or 'no'}"); bad += (not ok) or bool(other)
+    print(f'META: {len(jobs)} videos to change')
+    return bad
+
+
 def set_about(yt, text, dry):
     if len(text) > 1000:
         print('SKIP about: longer than 1000 characters'); return 1
@@ -175,7 +300,7 @@ def set_about(yt, text, dry):
 
 
 def main(argv):
-    if argv[0] == 'list':
+    if argv[0] in ('list', 'dump'):
         for name, ch in channels_to_check():
             if not os.environ.get(ch['token_secret']):
                 continue
@@ -185,10 +310,16 @@ def main(argv):
                 print(f'== {name}: FAILED {e}'); continue
             print(f'== {name}: {len(vids)} uploads')
             for v in vids:
+                if argv[0] == 'dump':
+                    if v['status']['privacyStatus'] == 'public' or v['status'].get('publishAt'):
+                        sn = v['snippet']
+                        print('DUMP ' + json.dumps({'channel': name, 'id': v['id'], 'title': sn['title'], 'views': v['statistics'].get('viewCount'),
+                                                    'tags': sn.get('tags', []), 'description': sn.get('description', '')}))
+                    continue
                 print(f"LIST {v['id']} | {privacy_text(v['status'])} | {v['statistics'].get('viewCount', 0)} | "
                       f"{dur_text(v['contentDetails'].get('duration'))} | {v['snippet']['title']}")
         return 0
-    dry, bad = '--dry-run' in argv, 0
+    dry, bad, left = '--dry-run' in argv, 0, [int(os.environ.get('MAX_CAPTIONS') or MAX_CAPTIONS)]
     for job in json.load(open(argv[0], encoding='utf-8')):
         ch = content_rules.channels()[job['channel']]
         print(f"== {job['channel']}: {job.get('why', '')}")
@@ -198,6 +329,10 @@ def main(argv):
             bad += set_covers(yt, job['covers'], ch['expected_channel_id'], dry)
         if job.get('descriptions'):
             bad += fix_descriptions(yt, job['descriptions'], ch['expected_channel_id'], dry)
+        if job.get('meta'):
+            bad += set_meta(yt, job['meta'], ch['expected_channel_id'], dry)
+        if job.get('seo'):
+            bad += add_seo(yt, job['seo'], ch.get('playlists') or {}, ch['expected_channel_id'], dry, left)
         if job.get('about'):
             bad += set_about(yt, job['about'], dry)
     return 1 if bad else 0
