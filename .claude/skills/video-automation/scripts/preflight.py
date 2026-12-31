@@ -72,6 +72,7 @@ def check(folder):
     if 'facebook_page' in info:
         import facebook
         problems += [f'description: {p}' for p in facebook.description_problems(desc)]
+        problems += facebook.search_problems(info)
         cloned = str(info['facebook_page']) != '4'   # Page 4 (Neon Pulse 2D) keeps its own narrator, af_bella
         if cloned and (not info.get('ai_disclosure') or AI_LINE not in desc):
             problems.append('FB Reels use the cloned voice: need "ai_disclosure": true and the line "Narration: ' + AI_LINE + '."')

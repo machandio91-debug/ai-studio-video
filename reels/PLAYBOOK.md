@@ -153,3 +153,11 @@ Private Google Sheet "Channels ke views" in the owner's Drive (find it by title 
    if today's date is already the last row, overwrite that row (`update_values`), else append it (`append_values`, range `'Roz ke views'!A1`). One row per date; the tab `Khulasa` calculates itself.
 3. Sundays only: `python3 studio_agent/views_sheet.py videos fb.jsonl` and write it to `Videos!A2` (`update_values`).
 4. Read `Khulasa!A1:E12` back and put "Naye views" per outlet in the report in one line, with the sheet's link. If Sheets is not connected, skip and say so.
+
+## Search words on every new Reel (owner, 31 Dec 2026), Pages 1, 2 and 4
+- `info.json` gets `"search"`: the 2 to 6 words people type ("why do crows remember"). The description's FIRST sentence is that question or
+  phrase in plain words (first 125 characters, the part shown before "See more"); the facts follow. Do not say the same question twice.
+- 3 hashtags: the exact subject first (#crows), then its group (#birds), then the Page's niche (#wildlife / #space / #health). Never only broad ones.
+- Page 4: same text as the YouTube Short, plus `"search"`.
+- `preflight.py` says NOT READY without it (`facebook.search_problems`). Older Reels: `studio_agent/facebook_text.py`, action `text`
+  (folder = `dump` or `research/seo/fb_texts.json`).

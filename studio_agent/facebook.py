@@ -175,6 +175,20 @@ def description_problems(text):
     return out
 
 
+def search_problems(info):
+    """New Reels (owner, 31 Dec 2026): the first line says what people type in Facebook search."""
+    want = re.findall(r"[a-z0-9']+", str(info.get('search') or '').lower())
+    start = set(re.findall(r"[a-z0-9']+", info.get('description', '')[:125].lower().replace('\u2019', "'")))
+    if not 2 <= len(want) <= 6:
+        return ['info.json needs "search": the 2 to 6 words people type to find this Reel']
+    missing = [w for w in want if w not in start]
+    out = [f'description: the first 125 characters must say what people search for, missing: {", ".join(missing)}'] if missing else []
+    tags = re.findall(r'#(\w+)', info.get('description', '').lower())
+    if not any(t in w or w in t for t in tags for w in want if len(w) > 3):
+        out.append('hashtags: at least one must name the subject (like #crows), not only #science or #nature')
+    return out
+
+
 def upload_folder(folder, dry_run=False):
     info = json.load(open(os.path.join(folder, 'info.json'), encoding='utf-8'))
     key = str(info.get('facebook_page', '')).upper()
