@@ -14,7 +14,7 @@ on:
       action:
         description: 'check, upload, stats or look (read-only: frames of older Reels)'
         type: choice
-        options: [check, upload, post, story, stats, look, diag, views, delete]
+        options: [check, upload, post, story, stats, look, diag, views, delete, text]
         default: check
       folder:
         description: 'upload only: folder name inside ready/'
@@ -117,6 +117,18 @@ jobs:
           name: fb-reels-backup
           path: fb_backup/
           retention-days: 90
+      - name: Texts of older Reels (folder = dump, or a JSON file)
+        if: inputs.action == 'text'
+        env:
+          FB_PAGE_ID_1: ${{ secrets.FB_PAGE_ID_1 }}
+          FB_PAGE_TOKEN_1: ${{ secrets.FB_PAGE_TOKEN_1 }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          FB_PAGE_ID_4: ${{ secrets.FB_PAGE_ID_4 }}
+          FB_PAGE_TOKEN_4: ${{ secrets.FB_PAGE_TOKEN_4 }}
+          FILE: ${{ inputs.folder }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python studio_agent/facebook_text.py "$FILE" $DRY
       - name: Why no views
         if: inputs.action == 'diag'
         env:
