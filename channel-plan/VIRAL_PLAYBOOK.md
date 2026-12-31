@@ -61,7 +61,7 @@ We copy the **mechanism** (structure, pacing, title shape), never their titles, 
 ## 7. Topic bank built from these formulas (original; facts must be checked before use)
 Shorts:
 - What If the Moon Vanished for 5 Seconds?
-- What If Earth Stopped Spinning for 5 Seconds?
+- ✅ What If Earth Stopped Spinning for 5 Seconds? (done as Short #32, one second)
 - What If a Neutron Star Teaspoon Landed in Your Kitchen?
 - What If Your Blood Stopped Carrying Oxygen for 5 Seconds?
 - What If You Stood on the Sun for 1 Second?
