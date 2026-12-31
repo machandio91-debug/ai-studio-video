@@ -144,6 +144,8 @@ Video ke baad is table mein nayi row zaroor add karo.
 
 | # | Video | Format | Theme / rang | Twist |
 |---|---|---|---|---|
+| 31 Dec | S8 Deepest dive | Papercut samandar, phati kaghaz ki lehrein, 6 sticker divers ek saath neeche, ek ek mur jata hai; akhir mein sahi scale ka depth map (Empire State towers). Model: elimination, 1.6M, 10.5K subs |
+| 30 Dec | #41 Betelgeuse | Dock par insaan + kutta, suraj ki jagah bara hota star, phir orbit map |
 | 1 | Stars | Nested zoom-out (gole ke andar gola) | Gehra space, star glow | Betelgeuse ke saamne Sun ek dot |
 | 2 | Fastest animals | Race track → dive → bar chart | Dark + golden | Falcon ka dive |
 | 3 | Ocean depth | Vertical scroll dive, rang gehra hota jaye | Blue gradient → kaala | Everest pani mein |
@@ -327,6 +329,7 @@ Daily check log:
 | 26 Dec 2026 | Reach NE14rT_pS3g (25 Dec live) 1; Weigh 0; Penny 0; Spend 0; Gold 1; Wage 1; Stack 15; Seconds 12 | Money at Scale 0–15 | ✅ pass (NASA diameters + ~2,800 mi, koi map/border nahi (road bar), voice nahi, naya visual, hook 2m) | VIRAL WINNER: EVERLOOP "Who Is the Biggest of Them All?" 1.8M | Niche switch ka pehla din. vidIQ ~605 credits |
 | 27 Dec 2026 | Grow mEFCNKpXjHg (26 Dec live, ~2.5 h par) 0; Reach 2; Weigh 0; Penny 0; Spend 0; Gold 1 | Money at Scale 0–15 (lagatar < 50; format 25 Dec ko badal diya, naya hook aaj raat Pluto se test) | ✅ pass (NASA distance, New Horizons, Apollo 11 + apna math; voice nahi, map nahi, hook 2m: light real speed par 1.3 s mein pohanchti hai) | VIRAL WINNER: Kilonaut "The Biggest Star vs TON 618" (9 Dec, 12 s, 1.4M, 64x, 645 subs): do extremes aamne saamne, foran payoff. vidIQ credits 525. |
 | 30 Dec 2026 | Sea Giants jgMdjfoHveE (29 Dec live, ~5 h par) 7; Moon race dr8C71_PISM 1 (29 h); Pluto 0 (53 h) | total 2,613, 13 videos dikhin; haal ki videos ~0–7 | ✅ pass (size comparison, voice/brand/log nahi, sources + saal, variety/strategy/gate sab OK) | VIRAL WINNER: DeepField "What If Other Stars Replaced Our Sun..." (1.5M, 10 s, 27.6K subs) + Economies of Scale "Moon vs Earth vs Jupiter vs Sun vs Stephenson 2-18" (1.3M, 85x, 7.4K subs): sirf format. Hook: frame 0 par Rigel poore aasman mein, "THIS ISN'T YOUR SUN". **Strategy: 5/5 (you, extreme, picture, science, demand)**, series: giant stars (Part 2 of #1). vidIQ 190 se ~175 credits |
+| 31 Dec 2026 | Betelgeuse b7xjdw8pkEM 4 (~10 h); Sea Giants 22–28; Moon race 1; Pluto 0 | haal ki videos ab bhi 0–28; 3+ videos lagatar < 50 (masla distribution, phone test 31 Dec se pata chalega) | ✅ pass (jaanwar + gehrai, voice/brand nahi, sources, naya papercut look, versus + question, 17.6 s) hook: 6 divers ek saath girte + "WHO DIVES DEEPEST?" |
 | 29 Dec 2026 | Moon race dr8C71_PISM (28 Dec live, ~7 h par) 0; Pluto 0 (31 h); House Cat 8. Sea giants aaj raat 10 PM | haal ki videos 0, channel total 2,643, 17 videos | ✅ pass (speed comparison, voice nahi, brand/log nahi, sources + saal, variety [] + content_rules OK) | VIRAL WINNER: STYLE X WXE X-15 (1.7M, 1,433x, 2.5K subs). Aaj hook 2m, phone upload test. vidIQ credits 285 (300 se kam, 14 Jan ko reset) |
 | 28 Dec 2026 | Pluto HC_Py4syPAk (27 Dec live, pehli 2m hook, ~3 h par) 0; Grow 0; Reach 3; Weigh 0; Penny 0; Spend 0; Gold 1; Wage 1 | haal ki videos 0–3, channel total 2,643 | ✅ pass (animals size comparison, voice nahi, map/brand nahi, sources + saal, naya visual) | VIRAL WINNER: MaxiRanks "Ranking Animals Bigger Than You Think" (26 Oct, 40 s, 24.4M, 157x): har step pichhle se bara, aakhir mein sab se chaunkane wala. Hook type: shark ka camera se aana + 4 lafz. Pluto ka faisla 48 h par (29 Dec raat ke baad) |
 | 20 Dec 2026 | Money seconds vK17xBMeAPs 11 (19 Dec 05:00Z live); Stack UwdRWdVPEKA 0 (19 Dec 17:00Z live, schedule 21 Dec tha); Race 7 | ~160 avg, median ~5 | ✅ pass (sirf math + ek tareekhi date, real log/brand nahi, visual naya: tank + calendar + timeline, hook 2j) | "Make your predictions below when I'll finish!" (1.2M, 3.6K subs) | Owner khud videos jaldi publish kar raha hai aur titles se #shorts/emoji hata rahe hain (Studio). Money videos abhi naye (<1 din). vidIQ 10 credits |
@@ -461,7 +464,7 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 | M16 | 🌌 $1 bills end to end, $1M → $1T: kahan tak? | ✅ Video bani (23 Dec subah), `tools/ss_reach.py` (25.5 s), upload **28 Dec** 10 PM PKT: https://studio.youtube.com/video/NE14rT_pS3g/edit |
 | M13 | 📈 1% more every day vs 1% less, 1 saal | ✅ Video bani (24 Dec subah), `tools/ss_grow.py` (25.5 s), upload **29 Dec** 10 PM PKT: https://studio.youtube.com/video/mEFCNKpXjHg/edit |
 
-### 4b. SIZE / SPEED COMPARISON ideas (30 Dec se order: S8, S5, S3, S6, #49, S9, #43, #44, #45, #46)
+### 4b. SIZE / SPEED COMPARISON ideas (31 Dec se order: S5, S3, S6, #49, S9, #43, #44, #45, #46)
 
 > **29 Dec, YouTube AI ka doosra jawab (owner ne bheja):** 28 din, 28 Shorts, 2,663 views, 0 net subs, stayed-to-watch 32.76% (25 Dec ko 32.78%, yani koi badlaav nahi), 89.82% Shorts feed; "koi technical masla nahi". Stars 1,204 + Fastest 1,199 = ~90% views. Series rule: **#41 (stars) agla**, phir animals (S8); lagatar do episode nahi. Purana data yaad rahe: 3 Dec ke baad animals/space topics bhi ~0 rahe aur #42 (race part 2) sirf 8, is liye topic akela hal nahi; phone test ka natija 2 Jan ko.
 
@@ -477,7 +480,7 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 | S5 | ✈️ How long to fly around every planet? jaisa travel-time ladder, magar hamara: drive around the Moon, Mars, Earth, Jupiter at 60 mph | 🔥🔥 Idea (Mon 28 Dec; EVERLOOP travel-time 127K), circumference NASA se verify karna |
 | S6 | 🦖 T. rex vs elephant vs giraffe: height at a basketball hoop (10 ft) | 🔥 Idea (28 Dec), sizes "~ est.", museum sources |
 | S7 | 🥚 Smallest to biggest eggs: hummingbird → hen → ostrich → elephant bird | 🔥 Idea (28 Dec), Guinness + museum sources verify |
-| S8 | 🌊 How deep can they dive? human → penguin → sperm whale → Cuvier's beaked whale (depth counter) | 🔥🔥 Idea (28 Dec), NOAA verify; Ocean Short se alag: jaanwaron ki race |
+| S8 | 🌊 Kaun sab se gehra dive karta hai (6 divers) | ✅ Video bani (31 Dec subah), `tools/ss_dive.py` (17.6 s), upload **1 Jan** 10 PM PKT: https://studio.youtube.com/video/kyz3Vvm1F3g/edit |
 | S9 | 🌋 Tallest on other worlds: Everest vs Olympus Mons vs Rheasilvia peak | 🔥 Idea (28 Dec), NASA verify |
 | 49 | 🐜 1 ant vs 1,000 vs 1 million...: kitni cheentiyan = 1 haathi (weight)? (2i model: 1 vs 1000) | 🔥🔥 Idea (2i), weights "~" |
 | 41 | ⭐ Earth vs the biggest stars, sky view: agar ye stars hamare Sun ki jagah hon | ✅ Video bani (30 Dec subah), `tools/ss_sunswap.py` (20.6 s), upload **30 Dec** 10 PM PKT: https://studio.youtube.com/video/b7xjdw8pkEM/edit |
@@ -521,6 +524,8 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 > **Owner ki request (7 Dec):** "naye ideas le kar isi topic par shorts banao" → abhi **animals series** chal rahi hai. Subah wala task pehle animals wale ideas banaye (27, 28, 30, 29, 31, 20), phir baaqi list.
 
 ## 4b. Data sources
+
+**S8 Deepest dives (31 Dec):** scuba 332.35 m = 1,090 ft (Guinness 2014); emperor penguin 564 m = 1,850 ft (Guinness, 2006); leatherback 1,344 m = 4,409 ft (The Nature Conservancy, 25 Mar 2024, satellite tag; Guinness par abhi purana 1,280 m / 4,199 ft); sperm whale 2,250 m = 7,380 ft (CSIRO 2023); southern elephant seal 2,388 m = 7,835 ft (CSIRO 2023); Cuvier's beaked whale 2,992 m = 9,816 ft (Schorr et al. 2014, PLOS ONE, doi 10.1371/journal.pone.0092633, abstract parha). CSIRO/Guinness/TNC ke numbers search results se (pages yahan khul nahi sakte). Empire State 1,454 ft: 9,816 / 1,454 = 6.75.
 
 **#41 Stars in place of the Sun (30 Dec):** Betelgeuse 764 (+116/-62) R☉ (Joyce et al. 2020, ApJ 902) = 3.55 AU, Mars 1.52 aur Jupiter 5.2 ke beech (NASA: "near the orbit of Jupiter"); Arcturus ~25x (StarDate; Ramirez & Allende Prieto 2011: 25.4); Pollux ~9x; Rigel 78.9 ya 74.1; Stephenson 2-18 ~2,150x (unreliable, "rough estimate") = 10 AU, Saturn 9.58. Sky size = 2·asin(R/1 AU): Sun 0.5°, Pollux 4.8°, Arcturus 13.6°, Rigel 43°.
 
@@ -608,6 +613,7 @@ ExplainX wali checklist (`channels/ExplainX-T7P/CHANNEL_PLAN.md`, section 8b) ya
 
 | Date | Kya hua |
 |---|---|
+| 31 Dec 2026 (subah auto) | S8 "Can Anything Out-Dive a Sperm Whale?" (`ss_dive.py`, 17.6 s, -14.7 LUFS, 12.7 MB): Impact Zoo "Who Holds Their Breath The LONGEST" (1.6M, 10.5K subs) ka elimination format. Strategy: 5/5. SHIP + READY. Upload private, scheduled **1 Jan 10 PM PKT**: https://studio.youtube.com/video/kyz3Vvm1F3g/edit. Altered content API se ON nahi hua, owner Studio mein kare. Betelgeuse comment POSTED. |
 | 30 Dec 2026 (subah auto) | #41 "Betelgeuse vs Our Sun: Would It Swallow Earth?" (`ss_sunswap.py`, 20.6 s, -14.6 LUFS, 14.9 MB), dock se asal angular size, phir orbit map; retention rules lagaye (4.5 s Arcturus, 6.7 s Rigel, 10 s "inside the star", ending 3.1 s, Subscribe 17.3–20.2 s). READY + SHIP → scheduled **30 Dec** 10 PM PKT b7xjdw8pkEM (verified, DONE). API ne AI disclosure ON nahi ki: owner Studio mein kare. Sea Giants ka comment post hua (pin baaqi). Agla: S8 (jaanwar), pehla khaali din **1 Jan** (31 Dec phone test); structure "one growing picture" aur ending "loop" dobara nahi |
 | 29 Dec 2026 (subah auto) | #48 "What If Your Speed Doubled Every Second?" (`ss_double.py`, 22 s, -14.6 LUFS, 22 MB), naya look, naya cover, Subscribe button 18.7–21.55 s. **Upload NAHI** (phone test): video + cover + text owner ko bheja, 31 Dec 10 PM PKT app se. ready/ mein nahi hai, is liye 30 Dec ko variety.py isay nahi dikhayega: "journey" structure, "fact" ending aur 22 s dobara na lo |
 | 28 Dec 2026 (subah auto, Monday) | S2 "School Bus vs Sea Giants: Which Is 3 Buses Long?" (`ss_seagiants.py`, 24 s, -14.2 LUFS, 8.7 MB), hook 2m, pehli dafa Subscribe button (20.7–23.74 s, loop frame par nahi; cta.py ka enable `between` se), content_rules OK + preflight READY → scheduled **29 Dec** 10 PM PKT jgMdjfoHveE (verified, DONE). 5 naye ideas S5–S9. Khaali din: 31 Dec, 1 Jan, 3 Jan. Agla: #48 speed doubling. |
