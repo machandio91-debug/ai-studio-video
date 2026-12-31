@@ -212,8 +212,17 @@ class YouTube:
         else:
             pid = self._json('POST', 'playlists?part=snippet,status', {
                 'snippet': {'title': title, 'description': description, 'defaultLanguage': 'en'}, 'status': {'privacyStatus': 'public'}})['id']
-        self._json('POST', 'playlistItems?part=snippet', {
-            'snippet': {'playlistId': pid, 'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}})
+        for wait in (3, 6, 12, 0):      # several adds in a row: YouTube sometimes answers 409 although the video is not in the list
+            try:
+                self._json('POST', 'playlistItems?part=snippet', {
+                    'snippet': {'playlistId': pid, 'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}})
+                break
+            except YouTubeError as e:
+                if 'HTTP 409' not in str(e) or not wait:
+                    raise
+                time.sleep(wait)
+                if self._json('GET', f'playlistItems?part=snippet&playlistId={pid}&videoId={video_id}').get('items'):
+                    break
         return f'ADDED https://www.youtube.com/playlist?list={pid}'
 
     def set_watermark(self, channel_id, png_path):

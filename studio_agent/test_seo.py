@@ -55,4 +55,45 @@ posts = [c for c in calls if c[0] == 'POST']; assert len(posts) == 3
 assert seo.after_upload(yt, 'V', ok, ch, d) == 0 and len([c for c in calls if c[0] == 'POST']) == 3      # again = nothing twice
 state['fail'] = 'captions'; assert seo.after_upload(yt, 'V', ok, ch, d) == 1                             # a warning, no crash
 state['fail'] = 'playlist'; assert seo.after_upload(yt, 'V', ok, ch, d) == 1
+
+state.update(fail=None, items=[]); youtube.time.sleep = lambda s: None; plain = fake; once = [409, 409]         # two false 409 answers
+youtube._req = lambda m, u, *a, **k: (once.pop(), {}, b'exists') if m == 'POST' and 'playlistItems' in u and once else plain(m, u, *a, **k)
+assert yt.add_to_playlist('V', 'Space').startswith('ADDED') and len(state['items']) == 1
+youtube._req = fake
 print('seo OK')
+
+import channel_care as care                                               # videos that are already up
+sent = []
+
+
+class Old:
+    def add_to_playlist(self, v, name, text): sent.append(('list', v)); return 'ADDED'
+    def add_captions(self, v, data): sent.append(('srt', v)); return 'ADDED'
+
+
+def vid(i, cap='false', privacy='public', owner='ME'):
+    return {'id': i, 'snippet': {'channelId': owner, 'title': i}, 'status': {'privacyStatus': privacy}, 'contentDetails': {'caption': cap}}
+
+
+care._get = lambda yt, path: {'items': [vid('a'), vid('b', 'true'), vid('c'), vid('p', privacy='private'), vid('x', owner='OTHER')]}
+f = os.path.join(d, seo.SRT)
+rows = [{'id': i, 'playlist': 'Space', 'srt': f} for i in 'abcpx']
+assert care.add_seo(Old(), rows, ch['playlists'], 'ME', True, [1]) == 1 and not sent                     # dry run sends nothing
+assert care.add_seo(Old(), rows, ch['playlists'], 'ME', False, [1]) == 1                                 # x is not ours
+assert sent == [('list', 'a'), ('srt', 'a'), ('list', 'b'), ('list', 'c')]                               # b has subtitles, c waits, p is private
+print('old videos OK')
+
+t = 'Old lead.\nDead line\n\nSources:\n- NASA\nDROP\n\n#a #b'                                          # new search words on old videos
+r = {'id': 'a', 'lead': 'New lead?', 'cut': ['DROP'], 'link': 'Space', 'tags': ['x y', 'z']}
+n = care.meta_description(t, r, 'http://l')
+assert n == 'New lead?\n\nSources:\n- NASA\n\nMore like this: Space http://l\n\n#a #b' and care.meta_description(n, r, 'http://l') == n, n
+r = {'first': 'Why?', 'tags': []}
+assert care.meta_description(t, r).startswith('Why? Old lead.') and care.meta_description(care.meta_description(t, r), r).count('Why?') == 1
+puts, kept = [], {i: vid(i) for i in 'ax'}; kept.update(p=vid('p', privacy='private')); kept['x']['snippet']['channelId'] = 'OTHER'
+care._get = lambda yt, path: {'items': [json.loads(json.dumps(kept[i])) for i in path.split('id=')[1].split(',')]}
+care.put = lambda yt, part, body: (puts.append(body), kept[body['id']]['snippet'].update(body['snippet'])); care.WAITS = (0,)
+rows = [{'id': i, 'first': 'Why?', 'tags': ['x']} for i in 'apx']
+assert care.set_meta(Old(), rows, 'ME', True) == 1 and not puts
+assert care.set_meta(Old(), rows, 'ME', False) == 1                                                      # 1 = only the foreign one
+assert care.set_meta(Old(), rows, 'ME', False) == 1 and [b['id'] for b in puts] == ['a'] and puts[0]['snippet']['title'] == 'a'  # private + foreign left alone
+print('meta OK')
