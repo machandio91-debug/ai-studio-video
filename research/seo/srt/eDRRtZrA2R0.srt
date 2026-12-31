@@ -1,0 +1,47 @@
+1
+00:00:00,150 --> 00:00:04,203
+On Mercury, a single day lasts longer than
+two of its years.
+
+2
+00:00:05,003 --> 00:00:12,583
+It spins so slowly that one sunrise to the
+next takes 176 Earth days, while one trip
+
+3
+00:00:12,583 --> 00:00:15,200
+around the Sun takes just 88.
+
+4
+00:00:16,001 --> 00:00:23,450
+With almost no air to hold heat, days
+reach about 430 degrees Celsius, and
+nights
+
+5
+00:00:23,450 --> 00:00:25,750
+drop to around minus 180.
+
+6
+00:00:26,550 --> 00:00:31,393
+Yet in craters near its poles, where
+sunlight never reaches, there is ice.
+
+7
+00:00:32,193 --> 00:00:36,076
+Inside, a giant iron core fills most of
+the planet.
+
+8
+00:00:36,376 --> 00:00:39,277
+And as it cooled, Mercury actually shrank.
+
+9
+00:00:40,077 --> 00:00:46,072
+Now a spacecraft called BepiColombo has
+reached Mercury to uncover its secrets.
+
+10
+00:00:46,871 --> 00:00:50,690
+Because on Mercury, one day lasts longer
+than two years.
