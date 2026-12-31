@@ -1,0 +1,100 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "This year, you flew five hundred and eighty-four million miles.",
+    "start": 0.2,
+    "end": 3.92
+   }
+  ],
+  "dur": 4.25
+ },
+ {
+  "key": "speed",
+  "title": "Speed",
+  "start": 4.250000000000001,
+  "sents": [
+   {
+    "text": "Earth carried you around the Sun at sixty-seven thousand miles an hour.",
+    "start": 0.2,
+    "end": 4.36
+   },
+   {
+    "text": "That is New York to London in three minutes.",
+    "start": 4.54,
+    "end": 6.9
+   }
+  ],
+  "dur": 7.23
+ },
+ {
+  "key": "twist",
+  "title": "Twist",
+  "start": 11.480000000000002,
+  "sents": [
+   {
+    "text": "So tonight you are back where you started, right?",
+    "start": 0.2,
+    "end": 2.8
+   },
+   {
+    "text": "Not even close.",
+    "start": 2.98,
+    "end": 4.22
+   },
+   {
+    "text": "The Sun is moving too.",
+    "start": 4.4,
+    "end": 5.76
+   }
+  ],
+  "dur": 6.09
+ },
+ {
+  "key": "drift",
+  "title": "The drift",
+  "start": 17.57,
+  "sents": [
+   {
+    "text": "In one year, it pulled us about four billion miles through the galaxy.",
+    "start": 0.2,
+    "end": 4.28
+   }
+  ],
+  "dur": 4.61
+ },
+ {
+  "key": "empty",
+  "title": "Empty space",
+  "start": 22.18,
+  "sents": [
+   {
+    "text": "So the place where you stood last New Year's Eve?",
+    "start": 0.2,
+    "end": 2.76
+   },
+   {
+    "text": "It is empty space now, far behind us.",
+    "start": 2.94,
+    "end": 5.58
+   }
+  ],
+  "dur": 5.91
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 28.089999999999996,
+  "sents": [
+   {
+    "text": "Follow, and ride the next lap with us.",
+    "start": 0.2,
+    "end": 2.4
+   }
+  ],
+  "dur": 2.73
+ }
+]

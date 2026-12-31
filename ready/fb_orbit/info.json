@@ -1,0 +1,26 @@
+{
+  "facebook_page": "1",
+  "description": "You finished a lap around the Sun this year: about 584 million miles (940 million km), at roughly 67,000 miles an hour. At that speed, New York to London would take about three minutes.\n\nBut you are not back where you started. Measured against the center of our galaxy, the Sun carried us along too. Estimates of its speed run from about 448,000 to 515,000 miles an hour, which adds up to roughly four billion miles in a year.\n\nHappy New Year from a moving planet.\n\nSources: Space.com, How fast is Earth moving?; Live Science, How fast does Earth move? Distances and sizes in the drawings are not to scale.\n\nDrawings, script and edit by Science Wonders. Narration: the creator's own voice, AI-cloned.\n\n#space #earth #newyear",
+  "ai_disclosure": true,
+  "cta": "Follow, and ride the next lap with us.",
+  "publish_at": "2026-12-31T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "post": {
+    "text": "On January 3, 2027 (still January 2 in the Americas), Earth reaches its closest point to the Sun: about 91.4 million miles. In early July it will be about 3 million miles farther away.\n\nSo why is it cold in the north right now? Because the northern half of Earth is tilted away from the Sun. The tilt makes the seasons, not the distance.\n\nIs it winter or summer where you are today?\n\nSources: EarthSky; timeanddate.com. Drawing not to scale.\n\n#earth #sun #seasons",
+    "publish_at": "2026-12-31T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: \"This year YOU flew 584 million miles\" on New Year's Eve, readable at once",
+    "cover": "PASS: first frame is a small person riding the Earth with speed lines",
+    "opening": "PASS: Earth already racing at second 0, speed shown by second 5",
+    "promise": "PASS: gives the distance, the speed, and why you are not back at the start",
+    "only us": "PASS: own star-atlas drawing, New York to London check and the ghost Earth ending"
+  }
+}

@@ -60,6 +60,9 @@ import { Meerkat } from './videos/fb/Meerkat';
 import { Sunsets } from './videos/fb/Sunsets';
 import { Woodpecker } from './videos/fb/Woodpecker';
 import { JupiterFall } from './videos/fb/JupiterFall';
+import { CrowFaces } from './videos/fb/CrowFaces';
+import { YearTrip } from './videos/fb/YearTrip';
+import { CrowPost, CrowStory, NeonShrinkPost, NeonShrinkStory, OrbitPost, OrbitStory } from './videos/fb/SocialStills6';
 import { Chameleon } from './videos/fb/Chameleon';
 import { ChameleonPost, ChameleonStory, JupiterPost, JupiterStory, NeonBlinkPost, NeonBlinkStory } from './videos/fb/SocialStills5';
 import { NeonCalfPost, NeonCalfStory, SunsetsPost, SunsetsStory, WoodpeckerPost, WoodpeckerStory } from './videos/fb/SocialStills4';
@@ -226,10 +229,20 @@ export const RemotionRoot: React.FC = () => (
     <Still id="FbSunsetsStory" component={SunsetsStory} width={1080} height={1920} />
     <Still id="FbWoodpeckerPost" component={WoodpeckerPost} width={1080} height={1350} />
     <Still id="FbWoodpeckerStory" component={WoodpeckerStory} width={1080} height={1920} />
+    <Composition id="FbYearTrip" component={YearTrip} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_orbit', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbCrow" component={CrowFaces} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_crow', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbJupiter" component={JupiterFall} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_jupiter', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbChameleon" component={Chameleon} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_chameleon', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbOrbitPost" component={OrbitPost} width={1080} height={1350} />
+    <Still id="FbOrbitStory" component={OrbitStory} width={1080} height={1920} />
+    <Still id="FbCrowPost" component={CrowPost} width={1080} height={1350} />
+    <Still id="FbCrowStory" component={CrowStory} width={1080} height={1920} />
+    <Still id="FbNeonShrinkPost" component={NeonShrinkPost} width={1080} height={1350} />
+    <Still id="FbNeonShrinkStory" component={NeonShrinkStory} width={1080} height={1920} />
     <Still id="FbJupiterPost" component={JupiterPost} width={1080} height={1350} />
     <Still id="FbJupiterStory" component={JupiterStory} width={1080} height={1920} />
     <Still id="FbChameleonPost" component={ChameleonPost} width={1080} height={1350} />
