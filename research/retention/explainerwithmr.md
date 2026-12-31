@@ -1,6 +1,6 @@
 # Where viewers leave: explainerwithmr (@explainerwithmr)
 
-Updated 2026-12-29 21:52 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-30 21:28 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -8,8 +8,9 @@ Best to worst (only videos with 100+ views):
 
 | Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
 |---|---|---|---|---|---|
+| 139% | 51% | 193% | 331 | 0:29 | Can an Atom-Sized Black Hole Kill You? |
 | 106% | 60% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
-| 88% | 38% | 138% | 304 | 0:35 | The Sound That Can Burst Your Eardrums |
+| 87% | 38% | 134% | 305 | 0:35 | The Sound That Can Burst Your Eardrums |
 | 73% | 63% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
 | 67% | 50% | 119% | 1233 | 0:32 | Why Do We Get Goosebumps? |
 | 61% | 37% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
@@ -27,33 +28,44 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [What If You Slipped Off the Space Station?](https://youtu.be/Hme1pw3tye4)
+
+0:34 | 82 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [How Hot Can Air Get Before It Kills You?](https://youtu.be/2sVMnQL_D8o)
 
-0:34 | 56 views
+0:34 | 70 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Can an Atom-Sized Black Hole Kill You?](https://youtu.be/5I2kRPiuJqs)
 
-0:29 | 330 views
+0:29 | 331 views | watched on average 40 s (139%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 51%, the others swiped on early or it was a replay
+
+Still watching: 3 s = 193%, 14 s = 133%, 28 s = 112%
+- **Leaves 1-3 s:** 14 points lost. Said there: "You just got hit by 100 trillion kilos,"
+- **Leaves 4-6 s:** 25 points lost. Said there: "but nothing touched your skin. It was a black hole smaller than an atom. A"
+- **Leaves 6-8 s:** 19 points lost. Said there: "black hole smaller than an atom. A lighter one. It passes right through"
 
 ### [What If Earth Turned Flat Overnight?](https://youtu.be/5qNMDLPeabA)
 
-10:26 | 8 views | watched on average 179 s (29%)
+10:26 | 8 views | watched on average 156 s (25%)
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [The Sound That Can Burst Your Eardrums](https://youtu.be/EMYMzxiO3Tg)
 
-0:35 | 304 views | watched on average 30 s (88%)
+0:35 | 305 views | watched on average 30 s (87%)
 
 Stayed (about): 38%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 138%, 18 s = 87%, 33 s = 60%
-- **Leaves 0-2 s:** 16 points lost. Said there: "You're 64 km from a volcano. Your"
-- **Leaves 5-7 s:** 23 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
+Still watching: 3 s = 134%, 18 s = 84%, 33 s = 59%
+- **Leaves 0-2 s:** 18 points lost. Said there: "You're 64 km from a volcano. Your"
+- **Leaves 5-7 s:** 22 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
 - **Leaves 7-9 s:** 13 points lost. Said there: "too loud? 60 dB. Two people talking."
 
 ### [What 6 Months in Space Does to Your Body](https://youtu.be/bxxJhjdQzwQ)
@@ -71,15 +83,15 @@ Still watching: 3 s = 114%, 18 s = 50%, 33 s = 25%
 
 ### [How High Can You Climb Without Oxygen?](https://youtu.be/M5_fe5WXwSk)
 
-0:34 | 93 views | watched on average 13 s (40%)
+0:34 | 93 views | watched on average 14 s (44%)
 
 Stayed (about): 37%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
-Still watching: 3 s = 100%, 17 s = 33%, 32 s = 15%
+Still watching: 3 s = 106%, 17 s = 41%, 32 s = 18%
 - **Leaves 0-2 s:** 12 points lost. Said there: "You're dying with every step. 8 km up,"
-- **Leaves 4-6 s:** 33 points lost. Said there: "but you keep climbing. Rewind."
+- **Leaves 4-6 s:** 35 points lost. Said there: "but you keep climbing. Rewind."
 - **Leaves 7-9 s:** 21 points lost. Said there: "No oxygen tank, just your lungs. 2 and"
 
 ### [How Many G Can Your Body Survive?](https://youtu.be/wcJh_4aNbS4)
@@ -88,8 +100,8 @@ Still watching: 3 s = 100%, 17 s = 33%, 32 s = 15%
 
 Stayed (about): 46%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 103%, 18 s = 50%, 35 s = 25%
-- **Leaves 5-7 s:** 13 points lost. Said there: "but you live. 1G, touch you right now, sitting still. 3G, like a rocket"
+Still watching: 3 s = 103%, 18 s = 50%, 35 s = 26%
+- **Leaves 6-8 s:** 13 points lost. Said there: "but you live. 1G, touch you right now, sitting still. 3G, like a rocket"
 - **Leaves 9-11 s:** 9 points lost. Said there: "sitting still. 3G, like a rocket launch, your chest feels three times"
 - **Leaves 14-16 s:** 9 points lost. Said there: "heavier. 5G, blood drains from your eyes, the world turns gray. Now 9G,"
 
@@ -172,9 +184,9 @@ Still watching: 3 s = 107%, 21 s = 75%, 40 s = 28%
 Stayed (about): 48%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 106%, 26 s = 39%, 50 s = 23%
-- **Leaves 1-3 s:** 8 points lost. Said there: (words come with one of the next runs)
-- **Leaves 4-7 s:** 18 points lost. Said there: (words come with one of the next runs)
-- **Leaves 9-12 s:** 13 points lost. Said there: (words come with one of the next runs)
+- **Leaves 1-3 s:** 8 points lost. Said there: "On Mercury, a single day lasts longer than two of its years. It spins so"
+- **Leaves 4-7 s:** 18 points lost. Said there: "than two of its years. It spins so slowly that one sunrise to the next"
+- **Leaves 9-12 s:** 13 points lost. Said there: "takes 176 Earth days, while one trip"
 
 ### [What If Earth's Magnetic Shield Switched Off?](https://youtu.be/FGaS9ExHCn4)
 

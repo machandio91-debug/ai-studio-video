@@ -1,6 +1,6 @@
 # Where viewers leave: scalescope (@scalescopeshort)
 
-Updated 2026-12-29 21:52 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2026-12-30 21:28 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -15,9 +15,15 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [Betelgeuse vs Our Sun: Would It Swallow Earth?](https://youtu.be/b7xjdw8pkEM)
+
+0:21 | 0 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [School Bus vs Sea Giants: Which Is 3 Buses Long?](https://youtu.be/jgMdjfoHveE)
 
-0:25 | 7 views
+0:25 | 22 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
@@ -85,20 +91,6 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 Stayed (about): 33%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
-
-### [The World's Tallest Building Every Era](https://youtu.be/QNd8ro9wWoI)
-
-0:29 | 20 views | watched on average 16 s (58%)
-
-Stayed (about): 70%, the others swiped on early or it was a replay
-
-Under 100 views: the line can jump by chance. Do not change the format because of it.
-
-Still watching: 3 s = 93%, 14 s = 57%, 28 s = 43%
-- **Leaves 1-3 s:** 21 points lost. Said there: no words found: look at our mp4 there
-- **Leaves 5-7 s:** 21 points lost. Said there: no words found: look at our mp4 there
-- **Leaves 17-19 s:** 14 points lost. Said there: no words found: look at our mp4 there
-- **Watched again 23-25 s:** 7 points up. Said there: no words found: look at our mp4 there
 
 ### [Who's The Fastest Animal? The Answer Isn't The Cheetah](https://youtu.be/AC-S5UklmBM)
 
