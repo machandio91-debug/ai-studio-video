@@ -2,22 +2,52 @@
   "channel": "neonpulse2d",
   "title": "He Cracked One Hand's Knuckles for 50 Years",
   "description": "Is cracking your knuckles bad for you? Studies have not found a link to arthritis, and one doctor tested it on his own left hand for 50 years.\n\nDonald Unger cracked only his left hand, at least twice a day, and left the right one alone. He counted about 36,500 cracks and reported no arthritis in either hand. That is one person, so a 2011 study matters more: among 215 people with hand X-rays, hand osteoarthritis was about as common in knuckle crackers (18.1%) as in everyone else (21.5%). The pop goes with a gas bubble forming in the joint fluid; scientists still debate the exact moment that makes the sound. Harvard Health notes that the habit may be linked to weaker grip in some people, and a later small study found no difference.\n\nSources:\n- Unger, Arthritis & Rheumatism, 1998: https://pubmed.ncbi.nlm.nih.gov/9588755/\n- deWeber et al., J Am Board Fam Med, 2011: https://pubmed.ncbi.nlm.nih.gov/21383216/\n- Kawchuk et al., PLoS One, 2015 (bubble on MRI, about 20 minutes between cracks): https://pubmed.ncbi.nlm.nih.gov/25875374/\n- Hand grip and cartilage study, 2017: https://pubmed.ncbi.nlm.nih.gov/28137441/\n- Harvard Health: https://www.health.harvard.edu/pain/does-knuckle-cracking-cause-arthritis\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. See a doctor if a joint hurts, swells or locks.\n\n#knuckles #bodyfacts #humanbody",
-  "tags": ["is cracking your knuckles bad", "cracking knuckles", "knuckle cracking", "does cracking knuckles cause arthritis", "why do knuckles crack", "donald unger", "joint popping", "human body facts", "body facts"],
+  "tags": [
+    "is cracking your knuckles bad",
+    "cracking knuckles",
+    "knuckle cracking",
+    "does cracking knuckles cause arthritis",
+    "why do knuckles crack",
+    "donald unger",
+    "joint popping",
+    "human body facts",
+    "body facts"
+  ],
   "ai_disclosure": false,
   "cta": "Your next pop needs about twenty minutes. Subscribe while you wait.",
   "search": "is cracking your knuckles bad",
   "playlist": "Body Facts in Neon",
   "timeline": "remotion/public/neon_knuckles/timeline.json",
-  "variety": {"structure": "story", "ending": "subscribe line", "look": "giant glowing hand popping its knuckles, inside of a joint, wagging finger, two hands with a year counter, hand X-ray"},
-  "strategy": {"passes": ["you", "picture", "science", "demand"], "proof": "https://www.youtube.com/watch?v=8Brhz5CpxeY"},
+  "variety": {
+    "structure": "story",
+    "ending": "subscribe line",
+    "look": "giant glowing hand popping its knuckles, inside of a joint, wagging finger, two hands with a year counter, hand X-ray"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=8Brhz5CpxeY"
+  },
   "hook": {
     "line": "Is cracking your knuckles bad for you?",
     "next": "That pop comes from a gas bubble, not your bones.",
     "subject": "knuckles",
     "first_picture": "a giant hand fills the screen, stretches its fingers and the knuckles pop one by one",
-    "second_picture": {"at": 2.1, "what": "inside the joint: two bones part and a red bubble opens"},
+    "second_picture": {
+      "at": 2.1,
+      "what": "inside the joint: two bones part and a red bubble opens"
+    },
     "answer_at": 13.5,
-    "others": ["Crack one knuckle. What just popped?", "Your knuckles pop because of a bubble.", "One man cracked only his left hand for 50 years.", "Look at your hand. Which knuckle pops first?"]
+    "others": [
+      "Crack one knuckle. What just popped?",
+      "Your knuckles pop because of a bubble.",
+      "One man cracked only his left hand for 50 years.",
+      "Look at your hand. Which knuckle pops first?"
+    ]
   },
   "gate": {
     "click": "PASS: one hand cracked for fifty years makes you want to know what happened to it",
@@ -26,5 +56,6 @@
     "promise": "PASS: both hands turn green with NO ARTHRITIS, then the 215 person study backs it up",
     "only us": "PASS: left and right hand side by side with a running year counter and crack totals"
   },
-  "publish_at": "2027-01-01T18:00:00Z"
+  "publish_at": "2027-01-01T18:00:00Z",
+  "video_id": "G4DwAcwCyD8"
 }
