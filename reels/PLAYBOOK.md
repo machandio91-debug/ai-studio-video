@@ -168,4 +168,6 @@ Private Google Sheet "Channels ke views" in the owner's Drive (find it by title 
 Follow `docs/HOOKS.md` before the script is fixed: 10 first lines in 3 shapes, choose by the picture at second 0 and 2, not by the words.
 One big moving thing in the middle at second 0 (Page 2: a real animal that moves in frame 1), the subject named in the first line, a new picture with the first fact at 2 to 6 s,
 the answer by two thirds, the last picture meets the first. `info.json` needs `"hook"` (`studio_agent/hook_score.py`, 9 of 10). The checker is the minimum: look at stills 0, 0.5, 1, 2, 4, 6 s.
+**Then the story (owner, 1 Jan 2027): `docs/STORY.md`.** Something true at stake, the next thing starts before the last one is over (first at second 3 to 7, then at most every 9 s), one turn where the guess is wrong, the end meets the start.
+Never "Day one" / "Rewind" / the question again at second 4 to 9. `info.json` needs `"story"` (`studio_agent/story_score.py`; check the words with `--timeline reels/<folder>/timeline.json`). Page 4 is exempt.
 Log the hook shape in `reels/LOG.md`. Page 4 is exempt.
