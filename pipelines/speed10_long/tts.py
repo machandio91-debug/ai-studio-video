@@ -7,7 +7,7 @@ sys.path.insert(0, '../../studio_agent'); import narrator
 exec(open('script.py').read())
 STYLE = os.environ.get('NARRATOR_STYLE', 'calm'); TARGET_WPM = float(os.environ.get('TARGET_WPM', '120'))
 ACC = narrator.pick_accent()  # 'us' = American accent in the owner's voice (owner 21 Dec, choice C)
-SR = 24000; LEAD = 0.6; TAIL = 1.4
+SR = 24000; LEAD = 0.6; TAIL = 1.1
 items = [(k, ti, [s.strip() for s in re.split(r'(?<=[.?!])\s+(?=[A-Z0-9])', tx) if s.strip()]) for k, ti, tx in SCENES]
 SAY = {}
 lines = [SAY.get(s, s) for _, _, ss in items for s in ss]
@@ -23,12 +23,12 @@ for b in range(0, len(todo), 8):              # small batches, saved as they fin
     print(f'saved {min(b + 8, len(todo))}/{len(todo)}', flush=True)
 def trim(a, thr=0.01):
     idx = np.where(np.abs(a) > thr)[0]
-    return a[max(0, idx[0] - 1400): idx[-1] + 480] if len(idx) else a
+    return a[max(0, idx[0] - 1400): idx[-1] + 2000] if len(idx) else a
 waves = [trim(sf.read(key(x), dtype='float32')[0]) for x in lines]
 words = sum(len(re.sub(r'[^\w\s]', '', x).split()) for x in lines)
 speech = sum(len(a) for a in waves) / SR
 fixed = LEAD * len(items) + TAIL * len(items)
-GAP = min(1.25, max(0.4, (words / TARGET_WPM * 60 - speech - fixed) / max(1, len(lines) - len(items))))
+GAP = min(1.25, max(0.28, (words / TARGET_WPM * 60 - speech - fixed) / max(1, len(lines) - len(items))))
 print(f'speech {speech:.0f}s, raw {words / speech * 60:.0f} wpm, gap {GAP:.2f}s', flush=True)
 sil = lambda s: np.zeros(int(s * SR), dtype=np.float32)
 out = []; timeline = []; t = 0.0; i = 0

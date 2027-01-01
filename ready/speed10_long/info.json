@@ -1,0 +1,61 @@
+{
+ "channel": "explainerwithmr",
+ "title": "What If You Went 10x Faster Every Minute?",
+ "description": "What if you went 10x faster every minute, from walking all the way to the speed of light? You start at 5 km/h, and nine minutes later the universe says no.\n\nOn the way you pass Usain Bolt, a bullet train, Apollo 10 and the Moon. One of the nine minutes kills you, and it isn't the fastest one. You'll also find out why you have been moving at more than a million km/h your whole life.\n\nChapters\n0:00 Cold open\n0:37 The rules\n1:06 Minute 1: You outrun Usain Bolt\n1:49 Minute 2: The wind weighs as much as a car\n2:36 Minute 3: The air gets as hot as lava\n3:44 Minute 4: This is where you die\n4:51 Minute 5: You were already this fast\n5:56 Minute 6: The galaxy lets you go\n6:54 Minute 7: Your watch is wrong\n7:51 Minute 8: The stars change color\n8:49 Minute 9: The universe says no\n10:03 Two versions of the trip\n10:55 Back to walking\n\nSources\n- World Athletics: Usain Bolt, top speed in the 2009 100 m final (Berlin)\n- FAI: speed skydiving world record, Marco Hepp, 2022 (529 km/h)\n- NASA / Edwards AFB: X-15 flight by Pete Knight, October 1967\n- Aviation Safety Network: SR-71 breakup, 25 January 1966 (Bill Weaver, Jim Zwayer)\n- NASA: Apollo 10 (39,897 km/h), Parker Solar Probe (692,000 km/h, December 2024)\n- Smithsonian / US Air Force: John Stapp, rocket sled, December 1954\n- Koposov et al. 2019: the star S5-HVS1, thrown out by the Milky Way's black hole\n- Edelstein & Edelstein 2012, Natural Science: hydrogen and near-light-speed ships\n- Bussard 1960; Schattschneider & Jackson 2022, Acta Astronautica: the ramjet and its magnetic trap\n- Brookhaven / Fermilab: Muon g-2 (muons at 99.94% of light speed)\nWind load, air temperature, g-force, travel times, dust energy and time dilation are our own rounded calculations. The suit is imaginary.\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#speedoflight #space #physics",
+ "tags": [
+  "speed of light",
+  "what if you went 10x faster every minute",
+  "what if you traveled at the speed of light",
+  "how fast can a human go",
+  "fastest speed in the universe",
+  "time dilation explained",
+  "g force on the human body",
+  "light speed travel",
+  "parker solar probe speed",
+  "bussard ramjet",
+  "what if space"
+ ],
+ "search": "speed of light",
+ "playlist": "Your Body in Extreme Places",
+ "timeline": "remotion/public/speed10_long/timeline.json",
+ "ai_disclosure": true,
+ "publish_at": "2027-01-24T17:00:00Z",
+ "cta": "Subscribe, and mind your speed.",
+ "hook": {
+  "line": "In nine minutes, you hit the speed of light.",
+  "next": "Right now, you're walking at five kilometers an hour.",
+  "subject": "minute",
+  "first_picture": "a person in a yellow suit with a long red scarf flies into a tunnel of rainbow star streaks",
+  "others": [
+   "You're at half the speed of light, and every star just turned blue.",
+   "You have four minutes to live, and you're only walking."
+  ],
+  "second_picture": {
+   "at": 3.5,
+   "what": "hard cut back to an ordinary street: the same person just walking, 5 KM/H"
+  }
+ },
+ "variety": {
+  "structure": "ladder",
+  "ending": "a or b",
+  "look": "rainbow scratch art: black board scratched open to show fire, ice and rainbow colours, one flat yellow runner with a red scarf"
+ },
+ "gate": {
+  "click": "PASS: 41 characters, the whole game is clear in one line and nobody has seen the end of it",
+  "cover": "PASS: huge shocked face in a yellow suit flying into rainbow streaks, MINUTE ? KILLS YOU reads well at phone size",
+  "opening": "PASS: frame 0 is the runner already flying into the star tunnel, hard cut to a slow walk on the street at 3.5 seconds",
+  "promise": "PASS: all nine minutes happen in order with a live speedometer, each one really ten times faster until light speed stops it",
+  "payoff": "PASS: the killer is the acceleration in minute four, then your own 1.3 million km/h, then light speed as the wall, each answered out loud",
+  "only us": "PASS: own scratch board drawings, own cloned voice, own numbers such as 51,000 km from home after six minutes"
+ },
+ "strategy": {
+  "passes": [
+   "you",
+   "extreme",
+   "picture",
+   "science",
+   "demand"
+  ],
+  "proof": "https://www.youtube.com/watch?v=gpLC_ELulyg"
+ }
+}

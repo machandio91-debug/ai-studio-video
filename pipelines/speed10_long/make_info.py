@@ -35,6 +35,7 @@ info = {
   "others": ["You're at half the speed of light, and every star just turned blue.", "You have four minutes to live, and you're only walking."],
   "second_picture": {"at": 3.5, "what": "hard cut back to an ordinary street: the same person just walking, 5 KM/H"}},
  "variety": {"structure": "ladder", "ending": "a or b", "look": "rainbow scratch art: black board scratched open to show fire, ice and rainbow colours, one flat yellow runner with a red scarf"},
+ "gate": {"click": "PASS: 41 characters, the whole game is clear in one line and nobody has seen the end of it", "cover": "PASS: huge shocked face in a yellow suit flying into rainbow streaks, MINUTE ? KILLS YOU reads well at phone size", "opening": "PASS: frame 0 is the runner already flying into the star tunnel, hard cut to a slow walk on the street at 3.5 seconds", "promise": "PASS: all nine minutes happen in order with a live speedometer, each one really ten times faster until light speed stops it", "payoff": "PASS: the killer is the acceleration in minute four, then your own 1.3 million km/h, then light speed as the wall, each answered out loud", "only us": "PASS: own scratch board drawings, own cloned voice, own numbers such as 51,000 km from home after six minutes"},
  "strategy": {"passes": ["you", "extreme", "picture", "science", "demand"], "proof": "https://www.youtube.com/watch?v=gpLC_ELulyg"},
 }
 json.dump(info, open(F + 'info.json', 'w'), indent=1, ensure_ascii=False); print(ch, len(desc), len(','.join(info['tags'])))

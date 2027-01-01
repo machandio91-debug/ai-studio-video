@@ -2,1285 +2,1270 @@
  {
   "key": "hook",
   "title": "Cold open",
-  "start": 0,
+  "start": 0.0,
   "sents": [
    {
     "text": "In nine minutes, you hit the speed of light.",
     "start": 0.6,
-    "end": 3.413
+    "end": 3.24
    },
    {
     "text": "Right now, you're walking at five kilometers an hour.",
-    "start": 3.763,
-    "end": 6.575
+    "start": 3.52,
+    "end": 6.48
    },
    {
     "text": "But every minute, you go ten times faster.",
-    "start": 6.925,
-    "end": 9.425
+    "start": 6.76,
+    "end": 9.4
    },
    {
     "text": "By minute three, the air in front of you is as hot as lava.",
-    "start": 9.775,
-    "end": 14.15
+    "start": 9.68,
+    "end": 13.24
    },
    {
     "text": "By minute five, the Moon is less than an hour away.",
-    "start": 14.5,
-    "end": 17.938
+    "start": 13.52,
+    "end": 16.5
    },
    {
     "text": "By minute eight, the stars change color.",
-    "start": 18.288,
-    "end": 20.475
+    "start": 16.78,
+    "end": 19.26
    },
    {
     "text": "And one of these minutes kills you.",
-    "start": 20.825,
-    "end": 23.013
+    "start": 19.54,
+    "end": 21.26
    },
    {
     "text": "It isn't the fastest one.",
-    "start": 23.363,
-    "end": 24.925
+    "start": 21.54,
+    "end": 23.34
    },
    {
     "text": "So here are three questions.",
-    "start": 25.275,
-    "end": 26.838
+    "start": 23.62,
+    "end": 25.46
    },
    {
     "text": "Which minute ends your life?",
-    "start": 27.188,
-    "end": 28.75
+    "start": 25.74,
+    "end": 27.54
    },
    {
     "text": "Why have you been moving at over a million kilometers an hour since the day you were born?",
-    "start": 29.1,
-    "end": 34.725
+    "start": 27.82,
+    "end": 32.7
    },
    {
     "text": "And what happens in minute nine, when the universe says no?",
-    "start": 35.075,
-    "end": 38.513
+    "start": 32.98,
+    "end": 36.42
    }
   ],
-  "dur": 39.863
+  "dur": 37.52
  },
  {
   "key": "rules",
   "title": "The rules",
-  "start": 39.863,
+  "start": 37.52025000000001,
   "sents": [
    {
     "text": "Here are the rules.",
     "start": 0.6,
-    "end": 1.85
+    "end": 1.96
    },
    {
     "text": "You start at walking speed.",
-    "start": 2.2,
-    "end": 3.763
+    "start": 2.24,
+    "end": 3.96
    },
    {
     "text": "Every minute, your speed climbs until it's ten times higher.",
-    "start": 4.113,
-    "end": 7.238
+    "start": 4.24,
+    "end": 7.68
    },
    {
     "text": "Each chapter is about a minute long too, so you can feel it almost in real time.",
-    "start": 7.588,
-    "end": 12.9
+    "start": 7.96,
+    "end": 13.0
    },
    {
     "text": "You get a special suit.",
-    "start": 13.25,
-    "end": 14.812
+    "start": 13.28,
+    "end": 14.76
    },
    {
     "text": "It blocks the wind, the heat and the radiation.",
-    "start": 15.162,
-    "end": 17.975
+    "start": 15.04,
+    "end": 17.92
    },
    {
     "text": "So I'll tell you what you'd see, and what would happen without it.",
-    "start": 18.325,
-    "end": 22.387
+    "start": 18.2,
+    "end": 21.52
    },
    {
     "text": "But there's one thing the suit can't block.",
-    "start": 22.737,
-    "end": 25.237
+    "start": 21.8,
+    "end": 24.04
    },
    {
     "text": "Try to guess what it is.",
-    "start": 25.587,
-    "end": 27.462
+    "start": 24.32,
+    "end": 25.8
    },
    {
     "text": "You have about four minutes.",
-    "start": 27.812,
-    "end": 29.375
+    "start": 26.08,
+    "end": 27.76
    }
   ],
-  "dur": 30.725
+  "dur": 28.86
  },
  {
   "key": "m1",
   "title": "Minute 1: You outrun Usain Bolt",
-  "start": 70.588,
+  "start": 66.38025000000002,
   "sents": [
    {
     "text": "Minute one.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.52
    },
    {
     "text": "You walk.",
-    "start": 1.575,
-    "end": 2.2
+    "start": 1.8,
+    "end": 2.68
    },
    {
     "text": "You jog.",
-    "start": 2.55,
-    "end": 3.175
+    "start": 2.96,
+    "end": 3.88
    },
    {
-    "text": "Then you sprint.",
-    "start": 3.525,
-    "end": 4.463
+    "text": "Then you run as fast as you can.",
+    "start": 4.16,
+    "end": 6.16
    },
    {
     "text": "And soon, your own legs can't keep up, so the suit takes over.",
-    "start": 4.812,
-    "end": 8.875
+    "start": 6.44,
+    "end": 10.28
    },
    {
     "text": "Usain Bolt is the fastest human ever measured.",
-    "start": 9.225,
-    "end": 11.725
+    "start": 10.56,
+    "end": 13.72
    },
    {
     "text": "His top speed was just under forty-five kilometers an hour.",
-    "start": 12.075,
-    "end": 15.2
+    "start": 14.0,
+    "end": 17.88
    },
    {
     "text": "You pass him at second fifty-three.",
-    "start": 15.55,
-    "end": 17.425
+    "start": 18.16,
+    "end": 20.24
    },
    {
     "text": "When the minute ends, you're doing fifty.",
-    "start": 17.775,
-    "end": 19.962
+    "start": 20.52,
+    "end": 22.84
    },
    {
     "text": "That's a car in the city.",
-    "start": 20.312,
-    "end": 22.188
+    "start": 23.12,
+    "end": 24.72
    },
    {
     "text": "It doesn't sound like much.",
-    "start": 22.538,
-    "end": 24.1
+    "start": 25.0,
+    "end": 26.52
    },
    {
     "text": "But hit a wall at this speed, and it's like falling ten meters, from a third floor window.",
-    "start": 24.45,
-    "end": 30.075
+    "start": 26.8,
+    "end": 32.0
    },
    {
     "text": "So remember that.",
-    "start": 30.425,
-    "end": 31.363
+    "start": 32.28,
+    "end": 33.6
    },
    {
     "text": "Fifty is already enough to break a body.",
-    "start": 31.713,
-    "end": 34.213
+    "start": 33.88,
+    "end": 36.4
    },
    {
     "text": "And you still have to add a zero.",
-    "start": 34.563,
-    "end": 37.063
+    "start": 36.68,
+    "end": 38.52
    },
    {
     "text": "And another one.",
-    "start": 37.413,
-    "end": 38.35
+    "start": 38.8,
+    "end": 40.04
    },
    {
     "text": "And another one.",
-    "start": 38.7,
-    "end": 39.638
+    "start": 40.32,
+    "end": 41.56
    }
   ],
-  "dur": 40.988
+  "dur": 42.66
  },
  {
   "key": "m2",
   "title": "Minute 2: The wind weighs as much as a car",
-  "start": 111.575,
+  "start": 109.04024999999999,
   "sents": [
    {
     "text": "Minute two.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.64
    },
    {
-    "text": "Highway speed.",
-    "start": 1.575,
-    "end": 2.2
-   },
-   {
-    "text": "Then a race car.",
-    "start": 2.55,
-    "end": 3.8
-   },
-   {
-    "text": "Then a bullet train.",
-    "start": 4.15,
-    "end": 5.4
+    "text": "First you pass the highway, then a race car, then a bullet train.",
+    "start": 1.92,
+    "end": 5.76
    },
    {
     "text": "The wind isn't a breeze anymore.",
-    "start": 5.75,
-    "end": 7.625
+    "start": 6.04,
+    "end": 8.04
    },
    {
     "text": "It's a wall.",
-    "start": 7.975,
-    "end": 8.912
+    "start": 8.32,
+    "end": 9.4
    },
    {
     "text": "At five hundred kilometers an hour, the air pushes on your chest with roughly eight hundred kilos.",
-    "start": 9.262,
-    "end": 14.575
+    "start": 9.68,
+    "end": 15.72
    },
    {
     "text": "That's a small car, leaning on you.",
-    "start": 14.925,
-    "end": 17.112
+    "start": 16.0,
+    "end": 18.16
    },
    {
     "text": "Without the suit, you couldn't open your eyes, and your cheeks would flap like a flag.",
-    "start": 17.462,
-    "end": 22.462
+    "start": 18.44,
+    "end": 23.0
    },
    {
     "text": "So can a human survive this speed?",
-    "start": 22.812,
-    "end": 25.0
+    "start": 23.28,
+    "end": 25.48
    },
    {
     "text": "Yes.",
-    "start": 25.35,
-    "end": 25.663
+    "start": 25.76,
+    "end": 26.44
    },
    {
     "text": "Some people do it for sport.",
-    "start": 26.013,
-    "end": 27.888
+    "start": 26.72,
+    "end": 28.44
    },
    {
     "text": "Speed skydivers fall head first, like an arrow.",
-    "start": 28.238,
-    "end": 30.738
+    "start": 28.72,
+    "end": 32.08
    },
    {
     "text": "In twenty twenty-two, Marco Hepp reached five hundred and twenty-nine kilometers an hour, with a helmet, a suit and a parachute.",
-    "start": 31.088,
-    "end": 37.65
+    "start": 32.36,
+    "end": 40.358
    },
    {
     "text": "Then he landed, and walked away.",
-    "start": 38.0,
-    "end": 39.875
+    "start": 40.638,
+    "end": 42.558
    },
    {
     "text": "The speed didn't kill him.",
-    "start": 40.225,
-    "end": 41.788
+    "start": 42.838,
+    "end": 44.438
    },
    {
     "text": "Hold on to that thought.",
-    "start": 42.138,
-    "end": 43.7
+    "start": 44.718,
+    "end": 46.278
    }
   ],
-  "dur": 45.05
+  "dur": 47.378
  },
  {
   "key": "m3",
   "title": "Minute 3: The air gets as hot as lava",
-  "start": 156.625,
+  "start": 156.41799999999998,
   "sents": [
    {
     "text": "Minute three.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.68
    },
    {
     "text": "Ten seconds in, you break the sound barrier.",
-    "start": 1.575,
-    "end": 4.075
+    "start": 1.96,
+    "end": 4.56
    },
    {
     "text": "You don't hear it.",
-    "start": 4.425,
-    "end": 5.675
+    "start": 4.84,
+    "end": 5.92
    },
    {
     "text": "The boom is behind you, rolling along the ground like thunder that follows you home.",
-    "start": 6.025,
-    "end": 10.713
+    "start": 6.2,
+    "end": 11.0
    },
    {
     "text": "Now the air can't get out of your way.",
-    "start": 11.062,
-    "end": 13.875
+    "start": 11.28,
+    "end": 13.4
    },
    {
     "text": "It piles up in front of you, and squeezed air gets hot.",
-    "start": 14.225,
-    "end": 17.975
+    "start": 13.68,
+    "end": 17.04
    },
    {
     "text": "At five thousand kilometers an hour near the ground, it reaches roughly a thousand degrees Celsius.",
-    "start": 18.325,
-    "end": 23.325
+    "start": 17.32,
+    "end": 23.48
    },
    {
-    "text": "That's as hot as lava.",
-    "start": 23.675,
-    "end": 25.237
+    "text": "That's the temperature of lava.",
+    "start": 23.76,
+    "end": 25.6
    },
    {
     "text": "A real rocket plane felt this.",
-    "start": 25.587,
-    "end": 27.462
+    "start": 25.88,
+    "end": 27.92
    },
    {
     "text": "In nineteen sixty-seven, the X-15 flew at more than seven thousand kilometers an hour, and came home with holes burned in its tail fin.",
-    "start": 27.812,
-    "end": 35.312
+    "start": 28.2,
+    "end": 37.36
    },
    {
     "text": "And here's the wildest story.",
-    "start": 35.663,
-    "end": 37.225
+    "start": 37.64,
+    "end": 39.56
    },
    {
     "text": "In nineteen sixty-six, test pilot Bill Weaver was flying at three times the speed of sound, when his plane broke apart around him.",
-    "start": 37.575,
-    "end": 44.763
+    "start": 39.84,
+    "end": 48.32
    },
    {
     "text": "He never ejected.",
-    "start": 45.113,
-    "end": 46.05
+    "start": 48.6,
+    "end": 49.96
    },
    {
     "text": "The plane was just gone, and he was outside, in the sky, in his pressure suit.",
-    "start": 46.4,
-    "end": 51.4
+    "start": 50.24,
+    "end": 54.8
    },
    {
     "text": "He blacked out.",
-    "start": 51.75,
-    "end": 52.688
+    "start": 55.08,
+    "end": 56.24
    },
    {
     "text": "He woke up falling.",
-    "start": 53.038,
-    "end": 54.288
+    "start": 56.52,
+    "end": 57.88
    },
    {
     "text": "And he lived.",
-    "start": 54.638,
-    "end": 55.575
+    "start": 58.16,
+    "end": 59.2
    },
    {
     "text": "Sadly, his crewmate Jim Zwayer did not.",
-    "start": 55.925,
-    "end": 58.113
+    "start": 59.48,
+    "end": 61.96
    },
    {
     "text": "The breakup killed him, not the speed itself.",
-    "start": 58.463,
-    "end": 60.963
+    "start": 62.24,
+    "end": 64.92
    },
    {
     "text": "So we still haven't found the killer.",
-    "start": 61.313,
-    "end": 63.5
+    "start": 65.2,
+    "end": 67.2
    }
   ],
-  "dur": 64.85
+  "dur": 68.3
  },
  {
   "key": "m4",
   "title": "Minute 4: This is where you die",
-  "start": 221.475,
+  "start": 224.71800000000002,
   "sents": [
    {
     "text": "Minute four.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.64
    },
    {
     "text": "Fifty thousand kilometers an hour.",
-    "start": 1.575,
-    "end": 3.138
+    "start": 1.92,
+    "end": 4.12
    },
    {
     "text": "No human has ever gone this fast.",
-    "start": 3.487,
-    "end": 5.675
+    "start": 4.4,
+    "end": 6.56
    },
    {
     "text": "The record belongs to three astronauts on Apollo ten, at just under forty thousand.",
-    "start": 6.025,
-    "end": 10.4
+    "start": 6.84,
+    "end": 12.04
    },
    {
-    "text": "You're also faster than Earth's escape speed, so if you point up, Earth can't pull you back.",
-    "start": 10.75,
-    "end": 16.062
+    "text": "You're also faster than Earth's escape speed, so if you point up, Earth can no longer pull you back.",
+    "start": 12.32,
+    "end": 18.48
    },
    {
     "text": "Inside the air, you'd glow like a shooting star.",
-    "start": 16.413,
-    "end": 19.225
+    "start": 18.76,
+    "end": 21.6
    },
    {
     "text": "Some real ones are slower than you.",
-    "start": 19.575,
-    "end": 21.763
+    "start": 21.88,
+    "end": 23.92
    },
    {
     "text": "It looks beautiful.",
-    "start": 22.113,
-    "end": 23.05
+    "start": 24.2,
+    "end": 25.52
    },
    {
     "text": "Oh.",
-    "start": 23.4,
-    "end": 23.713
+    "start": 25.8,
+    "end": 26.48
    },
    {
     "text": "Oh no.",
-    "start": 24.063,
-    "end": 24.688
+    "start": 26.76,
+    "end": 27.72
    },
    {
     "text": "You've probably been dead for thirty seconds.",
-    "start": 25.038,
-    "end": 27.225
+    "start": 28.0,
+    "end": 30.44
    },
    {
     "text": "It wasn't the wind.",
-    "start": 27.575,
-    "end": 28.825
+    "start": 30.72,
+    "end": 31.92
    },
    {
     "text": "It wasn't the heat.",
-    "start": 29.175,
-    "end": 30.425
+    "start": 32.2,
+    "end": 33.36
    },
    {
-    "text": "The suit stopped those.",
-    "start": 30.775,
-    "end": 32.025
+    "text": "The suit blocked both of them.",
+    "start": 33.64,
+    "end": 35.4
    },
    {
     "text": "It was the push.",
-    "start": 32.375,
-    "end": 33.625
+    "start": 35.68,
+    "end": 36.84
    },
    {
     "text": "To gain this much speed in one minute, something has to press on you with more than twenty times your own weight.",
-    "start": 33.975,
-    "end": 40.85
+    "start": 37.12,
+    "end": 43.32
    },
    {
     "text": "A rocket launch is about three or four.",
-    "start": 41.2,
-    "end": 43.7
+    "start": 43.6,
+    "end": 46.0
    },
    {
     "text": "In nineteen fifty-four, a doctor named John Stapp took forty-six on a rocket sled, and he lived.",
-    "start": 44.05,
-    "end": 49.363
+    "start": 46.28,
+    "end": 52.56
    },
    {
     "text": "But that lasted about one second.",
-    "start": 49.713,
-    "end": 51.588
+    "start": 52.84,
+    "end": 54.8
    },
    {
     "text": "You get twenty, for a whole minute.",
-    "start": 51.938,
-    "end": 54.125
+    "start": 55.08,
+    "end": 56.96
    },
    {
     "text": "Your blood gets too heavy for your heart to pump.",
-    "start": 54.475,
-    "end": 57.6
+    "start": 57.24,
+    "end": 59.72
    },
    {
     "text": "So that's the first answer.",
-    "start": 57.95,
-    "end": 59.513
+    "start": 60.0,
+    "end": 61.68
    },
    {
     "text": "Speed never killed you.",
-    "start": 59.863,
-    "end": 61.113
+    "start": 61.96,
+    "end": 63.48
    },
    {
-    "text": "Speeding up did.",
-    "start": 61.463,
-    "end": 62.4
+    "text": "What killed you was speeding up.",
+    "start": 63.76,
+    "end": 65.4
    }
   ],
-  "dur": 63.75
+  "dur": 66.5
  },
  {
   "key": "m5",
   "title": "Minute 5: You were already this fast",
-  "start": 285.225,
+  "start": 291.2179999999996,
   "sents": [
    {
     "text": "Minute five.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.64
    },
    {
     "text": "To go on, we have to cheat.",
-    "start": 1.575,
-    "end": 3.763
+    "start": 1.92,
+    "end": 3.6
    },
    {
-    "text": "New suit.",
-    "start": 4.112,
-    "end": 4.737
+    "text": "So you get a new suit.",
+    "start": 3.88,
+    "end": 5.36
    },
    {
     "text": "This one pulls on every atom in your body at the same time, so you feel nothing at all.",
-    "start": 5.087,
-    "end": 11.025
+    "start": 5.64,
+    "end": 10.88
    },
    {
     "text": "It sounds like magic, but gravity does it every day.",
-    "start": 11.375,
-    "end": 14.5
+    "start": 11.16,
+    "end": 14.4
    },
    {
-    "text": "That's why astronauts float while they fall around the Earth.",
-    "start": 14.85,
-    "end": 17.975
+    "text": "That's why astronauts float as they fall around the Earth.",
+    "start": 14.68,
+    "end": 17.92
    },
    {
     "text": "And now, the second answer.",
-    "start": 18.325,
-    "end": 19.887
+    "start": 18.2,
+    "end": 20.0
    },
    {
     "text": "You, right now, on your chair, are already fast.",
-    "start": 20.238,
-    "end": 23.05
+    "start": 20.28,
+    "end": 22.88
    },
    {
     "text": "Earth carries you around the Sun at a hundred and seven thousand kilometers an hour.",
-    "start": 23.4,
-    "end": 28.088
+    "start": 23.16,
+    "end": 28.2
    },
    {
     "text": "The Sun carries Earth around the galaxy at about eight hundred thousand.",
-    "start": 28.438,
-    "end": 32.188
+    "start": 28.48,
+    "end": 32.68
    },
    {
     "text": "And compared to the oldest light in the universe, all of us are moving at one point three million kilometers an hour.",
-    "start": 32.538,
-    "end": 39.413
+    "start": 32.96,
+    "end": 39.8
    },
    {
     "text": "Did you feel it?",
-    "start": 39.763,
-    "end": 41.013
+    "start": 40.08,
+    "end": 41.24
    },
    {
     "text": "No.",
-    "start": 41.363,
-    "end": 41.675
+    "start": 41.52,
+    "end": 42.2
    },
    {
     "text": "A steady speed feels like nothing.",
-    "start": 42.025,
-    "end": 43.9
+    "start": 42.48,
+    "end": 44.48
    },
    {
     "text": "Only a change does.",
-    "start": 44.25,
-    "end": 45.5
+    "start": 44.76,
+    "end": 46.36
    },
    {
     "text": "Minute five ends at five hundred thousand.",
-    "start": 45.85,
-    "end": 48.038
+    "start": 46.64,
+    "end": 49.36
    },
    {
     "text": "London to New York takes forty seconds.",
-    "start": 48.388,
-    "end": 50.575
+    "start": 49.64,
+    "end": 51.92
    },
    {
     "text": "The Moon takes forty-six minutes.",
-    "start": 50.925,
-    "end": 52.488
+    "start": 52.2,
+    "end": 54.2
    },
    {
     "text": "Only one machine has ever been faster.",
-    "start": 52.838,
-    "end": 55.025
+    "start": 54.48,
+    "end": 57.04
    },
    {
     "text": "In December twenty twenty-four, NASA's Parker Solar Probe fell past the Sun at six hundred and ninety-two thousand.",
-    "start": 55.375,
-    "end": 61.0
+    "start": 57.32,
+    "end": 64.36
    }
   ],
-  "dur": 62.35
+  "dur": 65.46
  },
  {
   "key": "m6",
   "title": "Minute 6: The galaxy lets you go",
-  "start": 347.575,
+  "start": 356.6779999999993,
   "sents": [
    {
     "text": "Minute six.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.64
    },
    {
     "text": "Five million kilometers an hour.",
-    "start": 1.575,
-    "end": 3.138
+    "start": 1.92,
+    "end": 4.16
    },
    {
     "text": "The Sun lost you a while ago.",
-    "start": 3.487,
-    "end": 5.675
+    "start": 4.44,
+    "end": 6.28
    },
    {
     "text": "Now the whole Milky Way loses you.",
-    "start": 6.025,
-    "end": 8.213
+    "start": 6.56,
+    "end": 8.6
    },
    {
     "text": "To leave our galaxy from here, you need around two million.",
-    "start": 8.562,
-    "end": 12.0
+    "start": 8.88,
+    "end": 12.2
    },
    {
     "text": "You have more than double.",
-    "start": 12.35,
-    "end": 13.912
+    "start": 12.48,
+    "end": 14.0
    },
    {
     "text": "Some stars can do this too.",
-    "start": 14.262,
-    "end": 16.137
+    "start": 14.28,
+    "end": 16.0
    },
    {
     "text": "Astronomers found one called S5-HVS1, flying at over six million.",
-    "start": 16.488,
-    "end": 19.613
+    "start": 16.28,
+    "end": 21.48
    },
    {
     "text": "About five million years ago, it came too close to the giant black hole in the middle of our galaxy, and got thrown out.",
-    "start": 19.963,
-    "end": 27.463
+    "start": 21.76,
+    "end": 29.08
    },
    {
     "text": "It's never coming back.",
-    "start": 27.812,
-    "end": 29.062
+    "start": 29.36,
+    "end": 30.84
    },
    {
     "text": "But out here, small things are dangerous.",
-    "start": 29.413,
-    "end": 31.6
+    "start": 31.12,
+    "end": 33.64
    },
    {
     "text": "A grain of dust, just a thousandth of a gram, now hits like a stick of explosive.",
-    "start": 31.95,
-    "end": 37.263
+    "start": 33.92,
+    "end": 39.08
    },
    {
     "text": "You won't crash into a planet.",
-    "start": 37.613,
-    "end": 39.488
+    "start": 39.36,
+    "end": 41.0
    },
    {
     "text": "You'll crash into dust.",
-    "start": 39.838,
-    "end": 41.088
+    "start": 41.28,
+    "end": 42.8
    },
    {
     "text": "And after six minutes, guess how far you are from home.",
-    "start": 41.438,
-    "end": 44.875
+    "start": 43.08,
+    "end": 46.32
    },
    {
     "text": "Halfway to Mars?",
-    "start": 45.225,
-    "end": 46.163
+    "start": 46.6,
+    "end": 48.0
    },
    {
     "text": "Past the Moon?",
-    "start": 46.513,
-    "end": 47.45
+    "start": 48.28,
+    "end": 49.36
    },
    {
     "text": "No.",
-    "start": 47.8,
-    "end": 48.113
+    "start": 49.64,
+    "end": 50.32
    },
    {
     "text": "About fifty thousand kilometers.",
-    "start": 48.463,
-    "end": 49.713
+    "start": 50.6,
+    "end": 52.68
    },
    {
     "text": "You haven't even reached the Moon.",
-    "start": 50.063,
-    "end": 51.938
+    "start": 52.96,
+    "end": 54.64
    },
    {
     "text": "Space is that big.",
-    "start": 52.288,
-    "end": 53.538
+    "start": 54.92,
+    "end": 56.36
    }
   ],
-  "dur": 54.888
+  "dur": 57.46
  },
  {
   "key": "m7",
   "title": "Minute 7: Your watch is wrong",
-  "start": 402.463,
+  "start": 414.1379999999988,
   "sents": [
    {
     "text": "Minute seven.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.64
    },
    {
     "text": "Now you pass the Moon.",
-    "start": 1.575,
-    "end": 3.138
+    "start": 1.92,
+    "end": 3.44
    },
    {
     "text": "Fifty million kilometers an hour.",
-    "start": 3.487,
-    "end": 5.05
+    "start": 3.72,
+    "end": 5.88
    },
    {
     "text": "At this speed, a trip from Earth to the Moon takes twenty-eight seconds.",
-    "start": 5.4,
-    "end": 9.463
+    "start": 6.16,
+    "end": 10.16
    },
    {
     "text": "The Sun takes three hours.",
-    "start": 9.812,
-    "end": 11.375
+    "start": 10.44,
+    "end": 12.08
    },
    {
     "text": "You're at almost five percent of the speed of light, and something quiet starts to happen.",
-    "start": 11.725,
-    "end": 16.725
+    "start": 12.36,
+    "end": 17.28
    },
    {
     "text": "Your watch runs slow.",
-    "start": 17.075,
-    "end": 18.325
+    "start": 17.56,
+    "end": 19.12
    },
    {
     "text": "It isn't broken.",
-    "start": 18.675,
-    "end": 19.613
+    "start": 19.4,
+    "end": 20.76
    },
    {
     "text": "Time itself is running slower for you.",
-    "start": 19.963,
-    "end": 22.15
+    "start": 21.04,
+    "end": 23.28
    },
    {
     "text": "For every day you live, Earth lives a day, plus about ninety seconds.",
-    "start": 22.5,
-    "end": 26.563
+    "start": 23.56,
+    "end": 27.8
    },
    {
     "text": "This is real.",
-    "start": 26.913,
-    "end": 27.85
+    "start": 28.08,
+    "end": 29.28
    },
    {
     "text": "Astronauts come home from the space station a tiny bit younger than they would have been.",
-    "start": 28.2,
-    "end": 33.2
+    "start": 29.56,
+    "end": 34.64
    },
    {
     "text": "For them, it's a small part of one second.",
-    "start": 33.55,
-    "end": 36.363
+    "start": 34.92,
+    "end": 37.44
    },
    {
     "text": "For you, it's a minute and a half, every single day, and it's growing.",
-    "start": 36.713,
-    "end": 41.088
+    "start": 37.72,
+    "end": 41.48
    },
    {
     "text": "But here's the bad news.",
-    "start": 41.438,
-    "end": 43.0
+    "start": 41.76,
+    "end": 43.4
    },
    {
     "text": "The nearest star after the Sun is Proxima Centauri.",
-    "start": 43.35,
-    "end": 46.163
+    "start": 43.68,
+    "end": 46.912
    },
    {
     "text": "Even at fifty million kilometers an hour, it's ninety-two years away.",
-    "start": 46.513,
-    "end": 49.95
+    "start": 47.192,
+    "end": 51.632
    },
    {
     "text": "You'd die of old age on the road.",
-    "start": 50.3,
-    "end": 52.8
+    "start": 51.912,
+    "end": 53.952
    },
    {
     "text": "You need another zero.",
-    "start": 53.15,
-    "end": 54.4
+    "start": 54.232,
+    "end": 55.872
    }
   ],
-  "dur": 55.75
+  "dur": 56.972
  },
  {
   "key": "m8",
   "title": "Minute 8: The stars change color",
-  "start": 458.213,
+  "start": 471.11049999999835,
   "sents": [
    {
     "text": "Minute eight.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.56
    },
    {
     "text": "Five hundred million kilometers an hour.",
-    "start": 1.575,
-    "end": 3.45
+    "start": 1.84,
+    "end": 4.28
    },
    {
     "text": "That's forty-six percent of the speed of light.",
-    "start": 3.8,
-    "end": 6.3
+    "start": 4.56,
+    "end": 7.12
    },
    {
     "text": "Look ahead.",
-    "start": 6.65,
-    "end": 7.275
+    "start": 7.4,
+    "end": 8.4
    },
    {
     "text": "The stars are moving.",
-    "start": 7.625,
-    "end": 8.875
+    "start": 8.68,
+    "end": 10.12
    },
    {
     "text": "They slide together in front of you, like rain that seems to come straight at your windshield when you drive faster.",
-    "start": 9.225,
-    "end": 15.787
+    "start": 10.4,
+    "end": 16.52
    },
    {
     "text": "And their light gets squeezed.",
-    "start": 16.137,
-    "end": 17.7
+    "start": 16.8,
+    "end": 18.44
    },
    {
     "text": "Red light from ahead turns violet.",
-    "start": 18.05,
-    "end": 19.925
+    "start": 18.72,
+    "end": 20.68
    },
    {
     "text": "Look behind you.",
-    "start": 20.275,
-    "end": 21.213
+    "start": 20.96,
+    "end": 22.08
    },
    {
     "text": "There, light gets stretched, and violet turns red.",
-    "start": 21.563,
-    "end": 24.063
+    "start": 22.36,
+    "end": 25.28
    },
    {
     "text": "Blue in front.",
-    "start": 24.413,
-    "end": 25.35
+    "start": 25.56,
+    "end": 26.68
    },
    {
     "text": "Red at the back.",
-    "start": 25.7,
-    "end": 26.95
+    "start": 26.96,
+    "end": 28.04
    },
    {
     "text": "And nobody on Earth sees it, only you.",
-    "start": 27.3,
-    "end": 29.8
+    "start": 28.32,
+    "end": 30.76
    },
    {
-    "text": "Time is slipping too.",
-    "start": 30.15,
-    "end": 31.4
+    "text": "Your time is changing too.",
+    "start": 31.04,
+    "end": 32.64
    },
    {
     "text": "One hour for you is an hour and eight minutes back home.",
-    "start": 31.75,
-    "end": 35.5
+    "start": 32.92,
+    "end": 36.32
    },
    {
     "text": "And empty space isn't really empty.",
-    "start": 35.85,
-    "end": 37.725
+    "start": 36.6,
+    "end": 38.88
    },
    {
     "text": "There's about one hydrogen atom in every cubic centimeter.",
-    "start": 38.075,
-    "end": 40.888
+    "start": 39.16,
+    "end": 42.8
    },
    {
     "text": "That sounds like nothing.",
-    "start": 41.238,
-    "end": 42.488
+    "start": 43.08,
+    "end": 44.64
    },
    {
     "text": "But at this speed, every atom is a tiny bullet of radiation, and you hit trillions of them every second.",
-    "start": 42.838,
-    "end": 49.088
+    "start": 44.92,
+    "end": 51.52
    },
    {
     "text": "Without the suit, this is the end again.",
-    "start": 49.438,
-    "end": 51.938
+    "start": 51.8,
+    "end": 54.12
    },
    {
     "text": "One minute left.",
-    "start": 52.288,
-    "end": 53.225
+    "start": 54.4,
+    "end": 55.64
    },
    {
     "text": "One more zero.",
-    "start": 53.575,
-    "end": 54.513
+    "start": 55.92,
+    "end": 57.16
    }
   ],
-  "dur": 55.863
+  "dur": 58.26
  },
  {
   "key": "m9",
   "title": "Minute 9: The universe says no",
-  "start": 514.075,
+  "start": 529.3704999999978,
   "sents": [
    {
     "text": "Minute nine.",
     "start": 0.6,
-    "end": 1.225
+    "end": 1.72
    },
    {
     "text": "The plan was five billion kilometers an hour.",
-    "start": 1.575,
-    "end": 4.075
+    "start": 2.0,
+    "end": 4.72
    },
    {
-    "text": "That's more than four times the speed of light.",
-    "start": 4.425,
-    "end": 7.237
+    "text": "That's more than four times as fast as light.",
+    "start": 5.0,
+    "end": 7.56
    },
    {
     "text": "And it doesn't happen.",
-    "start": 7.588,
-    "end": 8.838
+    "start": 7.84,
+    "end": 9.08
    },
    {
     "text": "You push, and you reach ninety percent.",
-    "start": 9.188,
-    "end": 11.375
+    "start": 9.36,
+    "end": 11.56
    },
    {
     "text": "You push harder.",
-    "start": 11.725,
-    "end": 12.662
+    "start": 11.84,
+    "end": 13.08
    },
    {
     "text": "Ninety-nine percent.",
-    "start": 13.012,
-    "end": 13.637
+    "start": 13.36,
+    "end": 14.8
    },
    {
     "text": "Harder.",
-    "start": 13.987,
-    "end": 14.3
+    "start": 15.08,
+    "end": 15.92
    },
    {
     "text": "Ninety-nine point nine.",
-    "start": 14.65,
-    "end": 15.587
+    "start": 16.2,
+    "end": 17.84
    },
    {
     "text": "The number creeps closer, and it never gets there.",
-    "start": 15.937,
-    "end": 18.75
+    "start": 18.12,
+    "end": 20.92
    },
    {
     "text": "Every push gives you less speed, and costs more energy.",
-    "start": 19.1,
-    "end": 22.225
+    "start": 21.2,
+    "end": 24.6
    },
    {
     "text": "To bring just your body to ninety-nine point nine four percent, you'd need roughly the energy all of humanity uses in three months.",
-    "start": 22.575,
-    "end": 29.762
+    "start": 24.88,
+    "end": 32.84
    },
    {
-    "text": "To reach the full speed of light, you'd need an endless amount.",
-    "start": 30.112,
-    "end": 33.862
+    "text": "To reach light speed itself, you'd need an endless amount.",
+    "start": 33.12,
+    "end": 36.59
    },
    {
-    "text": "So the speedometer stops.",
-    "start": 34.212,
-    "end": 35.462
+    "text": "So the speedometer gets stuck.",
+    "start": 36.87,
+    "end": 38.71
    },
    {
     "text": "But your clock goes crazy.",
-    "start": 35.812,
-    "end": 37.375
+    "start": 38.99,
+    "end": 40.59
    },
    {
     "text": "Scientists have tested this.",
-    "start": 37.725,
-    "end": 38.975
+    "start": 40.87,
+    "end": 42.59
    },
    {
     "text": "They raced tiny particles called muons at ninety-nine point nine four percent of the speed of light, and the muons lived about twenty-nine times longer.",
-    "start": 39.325,
-    "end": 47.138
+    "start": 42.87,
+    "end": 52.375
    },
    {
     "text": "So for you, the nearest star is less than two months away.",
-    "start": 47.488,
-    "end": 51.238
+    "start": 52.655,
+    "end": 55.975
    },
    {
     "text": "On Earth, more than four years go by.",
-    "start": 51.588,
-    "end": 54.088
+    "start": 56.255,
+    "end": 58.575
    },
    {
     "text": "Add more nines, and you cross the whole Milky Way in under five years.",
-    "start": 54.438,
-    "end": 58.813
+    "start": 58.855,
+    "end": 63.135
    },
    {
     "text": "But at home, a hundred thousand years have passed.",
-    "start": 59.163,
-    "end": 61.975
+    "start": 63.415,
+    "end": 66.175
    },
    {
     "text": "That's the third answer.",
-    "start": 62.325,
-    "end": 63.575
+    "start": 66.455,
+    "end": 67.975
    },
    {
     "text": "The universe won't let you go faster.",
-    "start": 63.925,
-    "end": 66.113
+    "start": 68.255,
+    "end": 70.575
    },
    {
     "text": "It only lets you go further into the future.",
-    "start": 66.463,
-    "end": 69.275
+    "start": 70.855,
+    "end": 73.455
    }
   ],
-  "dur": 70.625
+  "dur": 74.555
  },
  {
   "key": "versions",
   "title": "Two versions of the trip",
-  "start": 584.7,
+  "start": 603.9252499999976,
   "sents": [
    {
     "text": "So could anyone ever do this for real?",
     "start": 0.6,
-    "end": 3.1
+    "end": 3.08
    },
    {
     "text": "There are two versions.",
-    "start": 3.45,
-    "end": 4.7
+    "start": 3.36,
+    "end": 4.76
    },
    {
     "text": "Version one is the wall.",
-    "start": 5.05,
-    "end": 6.613
+    "start": 5.04,
+    "end": 6.68
    },
    {
     "text": "In twenty twelve, William and Arthur Edelstein worked out what hydrogen in space does to a ship near the speed of light.",
-    "start": 6.963,
-    "end": 13.838
+    "start": 6.96,
+    "end": 14.28
    },
    {
     "text": "It goes through the walls and the crew like the beam of a particle accelerator.",
-    "start": 14.188,
-    "end": 18.875
+    "start": 14.56,
+    "end": 19.44
    },
    {
     "text": "Their limit was about half the speed of light.",
-    "start": 19.225,
-    "end": 22.038
+    "start": 19.72,
+    "end": 22.2
    },
    {
     "text": "Version two says, don't fear the hydrogen.",
-    "start": 22.388,
-    "end": 24.575
+    "start": 22.48,
+    "end": 25.32
    },
    {
     "text": "Eat it.",
-    "start": 24.925,
-    "end": 25.55
+    "start": 25.6,
+    "end": 26.44
    },
    {
     "text": "In nineteen sixty, physicist Robert Bussard imagined a ship with a giant magnetic scoop, that collects this hydrogen and burns it as fuel.",
-    "start": 25.9,
-    "end": 33.088
+    "start": 26.72,
+    "end": 36.08
    },
    {
     "text": "A few years ago, two researchers checked his idea again.",
-    "start": 33.438,
-    "end": 36.563
+    "start": 36.36,
+    "end": 39.92
    },
    {
     "text": "The magnetic trap could work.",
-    "start": 36.913,
-    "end": 38.475
+    "start": 40.2,
+    "end": 42.04
    },
    {
     "text": "But it would have to be about a hundred and fifty million kilometers long.",
-    "start": 38.825,
-    "end": 43.2
+    "start": 42.32,
+    "end": 46.2
    },
    {
     "text": "That's from the Earth to the Sun.",
-    "start": 43.55,
-    "end": 45.738
+    "start": 46.48,
+    "end": 48.2
    },
    {
     "text": "So for now, the wall wins.",
-    "start": 46.088,
-    "end": 47.963
+    "start": 48.48,
+    "end": 50.4
    }
   ],
-  "dur": 49.313
+  "dur": 51.5
  },
  {
   "key": "end",
   "title": "Back to walking",
-  "start": 634.013,
+  "start": 655.4252499999974,
   "sents": [
    {
     "text": "Now slow down.",
     "start": 0.6,
-    "end": 1.538
+    "end": 1.92
    },
    {
     "text": "Past the stars.",
-    "start": 1.888,
-    "end": 2.825
+    "start": 2.2,
+    "end": 3.44
    },
    {
     "text": "Past the Moon.",
-    "start": 3.175,
-    "end": 4.113
+    "start": 3.72,
+    "end": 4.84
    },
    {
     "text": "Down through the clouds, to five kilometers an hour.",
-    "start": 4.463,
-    "end": 7.275
+    "start": 5.12,
+    "end": 8.28
    },
    {
-    "text": "Same street.",
-    "start": 7.625,
-    "end": 8.25
-   },
-   {
-    "text": "Same shoes.",
-    "start": 8.6,
-    "end": 9.225
+    "text": "It's the same street, and the same shoes.",
+    "start": 8.56,
+    "end": 10.92
    },
    {
     "text": "You're walking again.",
-    "start": 9.575,
-    "end": 10.512
+    "start": 11.2,
+    "end": 12.36
    },
    {
     "text": "And now you know.",
-    "start": 10.862,
-    "end": 12.112
+    "start": 12.64,
+    "end": 13.96
    },
    {
     "text": "Minute four killed you, and it wasn't the speed.",
-    "start": 12.462,
-    "end": 15.275
+    "start": 14.24,
+    "end": 16.84
    },
    {
-    "text": "You were moving at over a million kilometers an hour the whole time.",
-    "start": 15.625,
-    "end": 19.688
+    "text": "You were flying through space at over a million kilometers an hour the whole time.",
+    "start": 17.12,
+    "end": 22.08
    },
    {
     "text": "And nothing beats light, no matter how many zeros you add.",
-    "start": 20.037,
-    "end": 23.475
+    "start": 22.36,
+    "end": 25.88
    },
    {
     "text": "So, your turn.",
-    "start": 23.825,
-    "end": 24.762
+    "start": 26.16,
+    "end": 27.36
    },
    {
-    "text": "A, you stop at minute six, and leave the galaxy forever.",
-    "start": 25.113,
-    "end": 28.55
+    "text": "Choice A, you stop at minute six, and leave the galaxy forever.",
+    "start": 27.64,
+    "end": 31.4
    },
    {
-    "text": "Or B, you go on to minute nine, and come home a hundred thousand years in the future.",
-    "start": 28.9,
-    "end": 34.525
+    "text": "Or choice B, you go on to minute nine, and come home a hundred thousand years in the future.",
+    "start": 31.68,
+    "end": 37.4
    },
    {
-    "text": "Write A or B in the comments.",
-    "start": 34.875,
-    "end": 37.062
+    "text": "Tell me in the comments, A or B?",
+    "start": 37.68,
+    "end": 39.72
    },
    {
     "text": "Subscribe, and mind your speed.",
-    "start": 37.413,
-    "end": 38.975
+    "start": 40.0,
+    "end": 41.92
    }
   ],
-  "dur": 40.325
+  "dur": 43.02
  }
 ]
