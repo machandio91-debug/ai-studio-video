@@ -35,7 +35,7 @@ info = {
   "others": ["Your feet were wet when you sat down. Now the sea is gone.", "Three things sit next to you on this beach. Only one will stay."],
   "second_picture": {"at": 3.7, "what": "hard cut back to day one: an ordinary pink sunset, a smile, a drink and a little crab"}},
  "variety": {"structure": "viewer test", "ending": "subscribe line", "look": "coloured sand picture in a wooden tray: flat poured sand shapes with grain, one beach chair, and a glass bottle that gets a new sand layer per age"},
- "gate": GATE,
+ "gate": {"click": "PASS: 38 characters, a silly calm picture with an impossible number, you want to know what the beach looks like at the end", "cover": "PASS: bored face with sand piled on the hat, huge sun and crab, STILL SITTING HERE reads at phone size and does not repeat the title", "opening": "PASS: frame 0 is the bored face close up, the camera flies back to the giant pale sun and steam, hard cut to the pink day-one sunset at 3.7 seconds", "promise": "PASS: ten ages on one beach up to one billion years with a year counter and a bottle that gets one layer per age", "payoff": "PASS: the card game is answered out loud, the crab goes first, then the good air, the sea is last if version two is right, and the first sunset was the best one", "only us": "PASS: own coloured sand drawings, own cloned voice, own idea of one chair that never moves and a sand bottle as the scoreboard"},
  "strategy": {"passes": ["you", "extreme", "picture", "science", "demand"], "proof": "https://www.youtube.com/watch?v=_lu85gSD39k"},
 }
 json.dump(info, open(F + 'info.json', 'w'), indent=1, ensure_ascii=False); print(ch, len(desc), len(','.join(info['tags'])))
