@@ -10,6 +10,8 @@
 
 > 📈 **1 Jan 2027, ~8:45 AM PKT (~11 h):** phone wali YjNTLYu9RW0 par public page "1 thousand views"; usi waqt GitHub wali Betelgeuse 16, Sea Giants 23, Moon race 1, Pluto 0. Ishara bohat mazboot, magar ek hi video hai (topic ka farq bhi ho sakta hai). Mashwara phone upload tha; owner ne 1 Jan raat "Github" chuna, is liye uploads GitHub se jari. 2 Jan 10 PM par phone vs GitHub views phir dikhao.
 
+> 🏷️ **CATEGORY (owner, 1 Jan 2027 raat):** ScaleScope = Science & Technology (28). Sab 33 videos (private bhi) badli gayin, SAVED, aur kuch nahi badla; nayi uploads ke liye is branch ka channels.json 28 (main par abhi 27, lekin upload isi branch se hota hai). Phone wali YjNTLYu9RW0 bhi pehle 27 thi aur ~1,100 views par thi: category kam views ki wajah NAHI thi.
+
 > 📖 **STORY CHECK + 3D LOOKS (1 Jan 2027, main PR 84/85):** info.json mein `"story"` laazmi (`docs/STORY.md`): pehli nayi cheez second 3–7, phir har 9 s ke andar, ek jagah andaza ghalat (`"but": true`), end = shuru. 630 3D styles (film-styles skill) zaroorat par, ek scene 3–8 s, sizes asal nisbat mein.
 > ✅ **PHONE TEST SHURU (31 Dec 2026, 10:00 PM PKT):** owner ne #48 YouTube app se khud upload ki: YjNTLYu9RW0, public page par confirm (hashtags ke baghair, baaqi setup wohi). 10:03 PM par 1 view. Usi waqt GitHub wali: Betelgeuse 12 (24 h), Sea Giants 23 (48 h), Moon race 1 (72 h). Faisla **2 Jan 10 PM PKT** (48 h), Sea Giants ke 48 h = 23 se muqabla. Dobara upload NA karo.
 
