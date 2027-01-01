@@ -81,7 +81,7 @@ Put `"strategy": {"passes": [...], "proof": "<link>"}` in `info.json` (preflight
   number, Long: one "Oh. Oh no." deflate re-hook mid-video + chapter titles written as claims; Short: a new picture every 1–2 s.
   Audio: one "sound of the place" layer per scene in audio.py (wind hiss / roar / hum), music nearly stops before the reveal line.
 - Short: 7 scenes ≈ hook (≤9 words, "you", danger already on screen) → 4–5 escalation steps each starting with a
-  number → twist at ~70% → A/B question (= pinned comment) + loop. Subscribe button on the last ~3 s, one spoken line if it fits (`docs/CTA.md`).
+  number → twist at ~70% (`docs/STORY.md`: never "Rewind" / "Minute one" at second 4 to 9) → A/B question (= pinned comment) + loop. Subscribe button on the last ~3 s, one spoken line if it fits (`docs/CTA.md`).
 - Long: cold open (most dramatic moment + 3 promises, ≤40 s) → rules + open loop → 8–10 ladder chapters (each 45–75 s,
   new number, mini-cliffhanger "but that's not the worst part") → Version 1 vs Version 2 with real studies + years at
   70–80% → promises answered + A/B question. ~1,450–1,600 words ≈ 10.5–11 min.
