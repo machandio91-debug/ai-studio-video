@@ -59,7 +59,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 - **@explainerwithmr:** Shorts are the engine. Long video max 1 a week, on a topic with NO Short in the last 14 days
   (no Black Hole Short + Black Hole long). Mix title openings: Why / How / a number / "X vs Y" / What If.
 - **@ScaleScopeShort:** one series, "X vs Y: who wins?" scale battles (animals, space, buildings, money). Title = question or "vs", ≤50 characters.
-- **@NeonPulse2D:** 1 Short a day (11 PM PKT), health safety rules in its playbook; `content_rules` blocks cure / detox / "lose X kg in Y days" titles.
+- **@NeonPulse2D:** Monday to Saturday 1 Short a day, Sunday 1 long (4 to 6 min) and no Short (owner, 2 Jan 2027; trial of 3), all 11 PM PKT; health safety rules in its playbook; `content_rules` blocks cure / detox / "lose X kg in Y days" titles.
 - **Desert Crops World:** 1 Short every 2 days, question title, real process (see roadmap). Views fell to ~0 since 3 Dec: fewer, better Shorts.
 - **Titles already on YouTube:** fix them with `studio_agent/retitle.py` (list in `research/title_fixes.json`, workflow
   "YouTube - stop or re-time" with `fixes_file`, dry run first). Only the title changes.
@@ -84,7 +84,7 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
    in a playlist, next episode on the end screen. `variety.py` still applies: never two episodes back to back, max 1 in 3 videos.
 3. **Titles:** mix superlative ("The Deadliest Place in Our Solar System"), feeling ("Something Strange Is Happening Inside Uranus"),
    YOU question, "X vs Y". Must match the video; `content_rules.py` must say OK.
-4. **Watch time:** on channels that make long videos (now only @explainerwithmr; Shorts-only channels stay Shorts-only), one strong long video a week (8–12 min) beats many weak ones; Shorts bring subscribers and point to the long series, never repeat it.
+4. **Watch time:** on channels that make long videos (@explainerwithmr, and @NeonPulse2D on Sundays since 3 Jan 2027, 4 to 6 min; Shorts-only channels stay Shorts-only), one strong long video a week (8–12 min) beats many weak ones; Shorts bring subscribers and point to the long series, never repeat it.
 5. **Trust:** sources in every description, hedge, mysteries marked as mysteries.
 6. **Never:** their clips / characters / logo / music / script, "Kurzgesagt" or another channel's name in titles or tags, look-alike template videos,
    more than 2 uploads a day, a title or thumbnail the video does not deliver, bought views / sub4sub.
