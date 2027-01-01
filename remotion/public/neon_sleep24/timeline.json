@@ -1,0 +1,407 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "What happens if you don't sleep for twenty-four hours?",
+    "start": 0.0,
+    "end": 2.693
+   },
+   {
+    "text": "By dawn, some of your brain cells start to lag while your eyes are still open.",
+    "start": 2.953,
+    "end": 7.507
+   },
+   {
+    "text": "And near the end, something strange can happen. You start to feel better.",
+    "start": 7.767,
+    "end": 11.94
+   },
+   {
+    "text": "That's the moment you should trust yourself the least.",
+    "start": 12.2,
+    "end": 14.556
+   },
+   {
+    "text": "Scientists have tested this in the lab, so you don't have to.",
+    "start": 14.816,
+    "end": 18.147
+   }
+  ],
+  "dur": 18.857
+ },
+ {
+  "key": "wake",
+  "title": "red",
+  "start": 18.857,
+  "sents": [
+   {
+    "text": "It starts at seven in the morning, the second you wake up.",
+    "start": 0.0,
+    "end": 2.954
+   },
+   {
+    "text": "Inside your brain, a chemical called adenosine begins to build up.",
+    "start": 3.215,
+    "end": 7.436
+   },
+   {
+    "text": "Think of it as sand in an hourglass. The longer you're awake, the more sand.",
+    "start": 7.696,
+    "end": 11.979
+   },
+   {
+    "text": "Scientists call it sleep pressure. And only sleep really empties the glass.",
+    "start": 12.239,
+    "end": 16.683
+   }
+  ],
+  "dur": 17.393
+ },
+ {
+  "key": "coffee",
+  "title": "white",
+  "start": 36.25,
+  "sents": [
+   {
+    "text": "At hour four, you drink a coffee, and the tired feeling fades.",
+    "start": 0.0,
+    "end": 3.64
+   },
+   {
+    "text": "But the sand is still there. Caffeine just sits in the spots where adenosine would land.",
+    "start": 3.9,
+    "end": 8.943
+   },
+   {
+    "text": "So your brain can't read the glass. And the sand keeps falling.",
+    "start": 9.203,
+    "end": 12.649
+   }
+  ],
+  "dur": 13.359
+ },
+ {
+  "key": "evening",
+  "title": "white",
+  "start": 49.61,
+  "sents": [
+   {
+    "text": "Hour fourteen. Nine in the evening. So why aren't you asleep already?",
+    "start": 0.0,
+    "end": 4.158
+   },
+   {
+    "text": "Because a second system is pushing back: your body clock.",
+    "start": 4.418,
+    "end": 7.612
+   },
+   {
+    "text": "It pushes hardest in the evening, just before your normal bedtime.",
+    "start": 7.872,
+    "end": 11.806
+   },
+   {
+    "text": "Then it lets go. Your brain releases melatonin, its signal for night, and the sand starts to win.",
+    "start": 12.066,
+    "end": 18.388
+   }
+  ],
+  "dur": 19.098
+ },
+ {
+  "key": "late",
+  "title": "red",
+  "start": 68.708,
+  "sents": [
+   {
+    "text": "Hour sixteen. This is where you'd normally go to bed. Tonight, you don't.",
+    "start": 0.0,
+    "end": 4.253
+   },
+   {
+    "text": "In one study, thirty-nine people stayed awake, and were later tested again after measured drinks.",
+    "start": 4.513,
+    "end": 10.193
+   },
+   {
+    "text": "After seventeen to nineteen hours awake, some of their scores were as bad as with a blood alcohol level of zero point zero five percent. Or worse.",
+    "start": 10.453,
+    "end": 20.086
+   },
+   {
+    "text": "On some tests, they reacted up to fifty percent slower.",
+    "start": 20.346,
+    "end": 23.675
+   },
+   {
+    "text": "In many countries, that alcohol level is the legal limit for driving.",
+    "start": 23.935,
+    "end": 28.218
+   },
+   {
+    "text": "And for you, it's only one in the morning.",
+    "start": 28.478,
+    "end": 30.681
+   }
+  ],
+  "dur": 31.391
+ },
+ {
+  "key": "bottom",
+  "title": "red",
+  "start": 100.099,
+  "sents": [
+   {
+    "text": "Hour twenty-two. Five in the morning. This is the bottom.",
+    "start": 0.0,
+    "end": 3.428
+   },
+   {
+    "text": "Your body temperature drops to its lowest point of the day.",
+    "start": 3.688,
+    "end": 7.062
+   },
+   {
+    "text": "And your body clock has stopped helping. Now it pushes the same way as the sand.",
+    "start": 7.322,
+    "end": 11.992
+   }
+  ],
+  "dur": 12.702
+ },
+ {
+  "key": "micro",
+  "title": "red",
+  "start": 112.801,
+  "sents": [
+   {
+    "text": "This is when microsleeps creep in. Tiny naps, one to fifteen seconds long.",
+    "start": 0.0,
+    "end": 4.928
+   },
+   {
+    "text": "In one experiment, a hundred and forty-four men drove on a closed track after twenty-seven hours awake.",
+    "start": 5.188,
+    "end": 11.691
+   },
+   {
+    "text": "About three out of four had at least one microsleep behind the wheel.",
+    "start": 11.951,
+    "end": 15.747
+   },
+   {
+    "text": "At sixty miles an hour, three seconds is most of a football field. With nobody driving.",
+    "start": 16.007,
+    "end": 21.598
+   }
+  ],
+  "dur": 22.308
+ },
+ {
+  "key": "flicker",
+  "title": "red",
+  "start": 135.109,
+  "sents": [
+   {
+    "text": "So what's going on inside your head?",
+    "start": 0.0,
+    "end": 1.784
+   },
+   {
+    "text": "In rats kept awake for a long time, small groups of brain cells switched off for a moment, while the animals were still moving around.",
+    "start": 2.044,
+    "end": 9.753
+   },
+   {
+    "text": "In people, scientists listened to single brain cells after a night without sleep.",
+    "start": 10.013,
+    "end": 14.903
+   },
+   {
+    "text": "Just before a slow reaction, those cells answered late, and weakly.",
+    "start": 15.163,
+    "end": 19.063
+   },
+   {
+    "text": "So a tired brain doesn't shut down all at once. It flickers.",
+    "start": 19.323,
+    "end": 22.868
+   }
+  ],
+  "dur": 23.578
+ },
+ {
+  "key": "hunger",
+  "title": "red",
+  "start": 158.687,
+  "sents": [
+   {
+    "text": "Hour twenty-three. Suddenly, you're starving.",
+    "start": 0.0,
+    "end": 2.476
+   },
+   {
+    "text": "In a small study of nine men, one night without sleep raised the hunger hormone ghrelin by about twenty-two percent.",
+    "start": 2.736,
+    "end": 10.205
+   },
+   {
+    "text": "They rated their hunger more than twice as high.",
+    "start": 10.465,
+    "end": 13.054
+   }
+  ],
+  "dur": 13.764
+ },
+ {
+  "key": "dawn",
+  "title": "green",
+  "start": 172.451,
+  "sents": [
+   {
+    "text": "Then, hour twenty-four. The sun comes up. And you may even feel better.",
+    "start": 0.0,
+    "end": 4.322
+   },
+   {
+    "text": "Your body clock is climbing again, and it lifts you with it. Many people call it a second wind.",
+    "start": 4.582,
+    "end": 10.134
+   },
+   {
+    "text": "It feels like you made it. But look at the glass.",
+    "start": 10.394,
+    "end": 12.902
+   }
+  ],
+  "dur": 13.612
+ },
+ {
+  "key": "drive",
+  "title": "red",
+  "start": 186.063,
+  "sents": [
+   {
+    "text": "Being awake for twenty-four hours is similar to a blood alcohol level of zero point one percent.",
+    "start": 0.0,
+    "end": 6.347
+   },
+   {
+    "text": "That's over the driving limit in every American state.",
+    "start": 6.607,
+    "end": 9.682
+   },
+   {
+    "text": "Sixteen night workers drove on a closed track after their shift. In six of those drives, they nearly crashed.",
+    "start": 9.942,
+    "end": 16.866
+   },
+   {
+    "text": "After a normal night of sleep? Zero.",
+    "start": 17.126,
+    "end": 19.437
+   },
+   {
+    "text": "So you can feel fine, and still not be fine to drive.",
+    "start": 19.697,
+    "end": 22.978
+   }
+  ],
+  "dur": 23.688
+ },
+ {
+  "key": "memory",
+  "title": "red",
+  "start": 209.751,
+  "sents": [
+   {
+    "text": "There's a quieter cost, too. After one night without sleep, the brain is worse at storing new memories.",
+    "start": 0.0,
+    "end": 6.355
+   },
+   {
+    "text": "So an all-nighter before an exam gives you more hours to study, and a brain that keeps less of it.",
+    "start": 6.615,
+    "end": 12.434
+   }
+  ],
+  "dur": 13.144
+ },
+ {
+  "key": "rest",
+  "title": "green",
+  "start": 222.896,
+  "sents": [
+   {
+    "text": "Now the good part. You finally lie down.",
+    "start": 0.0,
+    "end": 2.527
+   },
+   {
+    "text": "Your brain goes for deep sleep first, and the glass begins to empty.",
+    "start": 2.787,
+    "end": 6.774
+   },
+   {
+    "text": "You don't have to pay back every lost hour, one by one.",
+    "start": 7.034,
+    "end": 10.268
+   },
+   {
+    "text": "Even a ninety-minute nap helped. In one study, people who napped after a lost night stopped forgetting. Those who stayed awake kept losing more.",
+    "start": 10.528,
+    "end": 19.375
+   },
+   {
+    "text": "So after a bad night: don't drive, take a nap, and go to bed at your usual time.",
+    "start": 19.635,
+    "end": 24.713
+   },
+   {
+    "text": "And if bad nights keep coming back, talk to a doctor.",
+    "start": 24.973,
+    "end": 27.935
+   }
+  ],
+  "dur": 28.645
+ },
+ {
+  "key": "end",
+  "title": "green",
+  "start": 251.541,
+  "sents": [
+   {
+    "text": "Adults need at least seven hours. Teenagers need eight to ten.",
+    "start": 0.0,
+    "end": 3.862
+   },
+   {
+    "text": "Tomorrow at seven, the glass turns over, and the sand starts again.",
+    "start": 4.122,
+    "end": 8.148
+   },
+   {
+    "text": "Tonight, let it run empty.",
+    "start": 8.408,
+    "end": 9.994
+   }
+  ],
+  "dur": 10.704
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 262.245,
+  "sents": [
+   {
+    "text": "Subscribe, and then go to bed.",
+    "start": 0.0,
+    "end": 1.879
+   }
+  ],
+  "dur": 8.589
+ }
+]

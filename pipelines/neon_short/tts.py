@@ -6,8 +6,8 @@ sys.path.insert(0, os.path.join(ROOT, 'studio_agent'))
 import narrator
 topic = sys.argv[1]; g = {}; exec(open(f'{HERE}/{topic}/script.py').read(), g)
 out = f'{ROOT}/remotion/public/neon_{topic}'; os.makedirs(out, exist_ok=True)
-SR = 24000; GAP = 0.12; TAIL = 0.18
-waves = iter(narrator.speak('neonpulse2d', [s for _, _, ss in g['SCENES'] for s in ss], kokoro_speed=1.0)[0])
+SR = 24000; GAP = g.get('GAP', 0.12); TAIL = g.get('TAIL', 0.18)   # a long (16:9) breathes more
+waves = iter(narrator.speak('neonpulse2d', [s for _, _, ss in g['SCENES'] for s in ss], kokoro_speed=g.get('SPEED', 1.0))[0])
 
 
 def trim(a):  # tight pacing: cut silence at both ends, keep 30 ms
@@ -24,6 +24,8 @@ for key, tone, ss in g['SCENES']:
         buf += [a, np.zeros(int(GAP * SR), np.float32)]; t += d + int(GAP * SR) / SR
     buf.append(np.zeros(int(TAIL * SR), np.float32)); t += int(TAIL * SR) / SR
     sc['dur'] = round(t - t0, 3); tl.append(sc)
+if g.get('HOLD'):
+    buf.append(np.zeros(int(g['HOLD'] * SR), np.float32)); t += g['HOLD']; tl[-1]['dur'] = round(tl[-1]['dur'] + g['HOLD'], 3)
 nar = np.concatenate(buf); n = len(nar)
 rng = np.random.default_rng(3); T = lambda d: np.arange(int(d * SR)) / SR
 
