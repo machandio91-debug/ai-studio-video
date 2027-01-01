@@ -1,0 +1,29 @@
+1
+00:00:00,000 --> 00:00:01,980
+A giraffe's neck alone is taller than you.
+
+2
+00:00:02,160 --> 00:00:03,500
+Here's you at five foot nine.
+
+3
+00:00:03,840 --> 00:00:05,420
+An ostrich, up to nine feet.
+
+4
+00:00:05,660 --> 00:00:06,980
+A school bus, 10 and a half.
+
+5
+00:00:07,300 --> 00:00:09,940
+An African elephant, just as tall as the
+bus.
+
+6
+00:00:10,380 --> 00:00:12,220
+But the giraffe, up to 18 feet.
+
+7
+00:00:12,600 --> 00:00:15,440
+Just its neck is about six feet, taller
+than you.

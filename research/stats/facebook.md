@@ -1,4 +1,4 @@
-# Facebook Pages stats (2026-12-30 UTC)
+# Facebook Pages stats (2026-12-31 UTC)
 
 Plays = Reel plays, Reach = people reached, Avg watch = seconds watched on average (vs Reel length).
 Use it when picking the next topics: more of what is watched longest, less of what is skipped.
@@ -11,6 +11,7 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | [On 7 December 1995, NASA's Galileo probe hit the air of Jupiter at abo](https://www.facebook.com/reel/1180638607656001/) | - | - | - / 31.0 | 0 | 0 |
 | 2026-12-29 | [A sunset looks different on every world, because each sky is made of d](https://www.facebook.com/reel/1757790042433837/) | - | - | - / 28.6 | 2 | 0 |
 | 2026-12-28 | [Mercury is the smallest planet, yet its metal core fills about 85 perc](https://www.facebook.com/reel/2417674472327370/) | - | - | - / 32.7 | 0 | 0 |
 | 2026-12-27 | [The coldest places we know, one step at a time: Vostok station in Anta](https://www.facebook.com/reel/1202352462131689/) | - | - | - / 29.5 | 0 | 0 |
@@ -25,12 +26,13 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 
 ## Nature & Wildlife World (Page 2)
 
-Followers: 1 | Page likes: 1 | [Page](https://www.facebook.com/1398802116655644)
+Followers: 2 | Page likes: 2 | [Page](https://www.facebook.com/1398802116655644)
 
 Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/r); the token may need the read_insights permission
 
 | Date | Reel | Plays | Reach | Avg watch / length (s) | Likes | Comments |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | [A chameleon does not copy whatever it stands on. It can blend in a lit](https://www.facebook.com/reel/1193842386356215/) | - | - | - / 34.6 | 0 | 0 |
 | 2026-12-29 | [A woodpecker's tongue is too long to fit in its mouth. It rides on thi](https://www.facebook.com/reel/872442005964130/) | - | - | - / 30.5 | 1 | 0 |
 | 2026-12-28 | [Meerkat pups learn to eat scorpions step by step. In the Kalahari, res](https://www.facebook.com/reel/1747011537080034/) | - | - | - / 29.5 | 2 | 0 |
 | 2026-12-27 | [Who sleeps the least? Koalas can sleep up to 22 hours a day and lions ](https://www.facebook.com/reel/1162057603403833/) | - | - | - / 31.4 | 1 | 0 |
@@ -43,9 +45,6 @@ Note: Facebook gave no plays/reach (post_video_avg_time_watched: HTTP 403: (#200
 | 2026-12-20 | [Flamingos are not born pink. The chicks hatch grey, and the pink comes](https://www.facebook.com/reel/1444602277657073/) | - | - | - / 25.5 | 0 | 0 |
 | 2026-12-19 | [How does an octopus change color so fast? Its skin is full of tiny col](https://www.facebook.com/reel/2700377687064787/) | - | - | - / 26.3 | 0 | 0 |
 | 2026-11-29 | [This bird copies a camera… and it doesn't even own one 📸](https://www.facebook.com/reel/1179859241062931/) | - | - | - / 71.3 | 1 | 0 |
-| 2026-11-28 | [Deep in the Amazon rainforest, this bird makes a sound you won't forge](https://www.facebook.com/reel/1168349799055810/) | - | - | - / 15.0 | 0 | 0 |
-| 2026-11-25 | [This Amazon Bird Has the Most Beautiful Sound! 🦜🌿](https://www.facebook.com/reel/1944249536957679/) | - | - | - / 15.0 | 1 | 0 |
-| 2026-11-22 | [🌿 Listen closely… Did you hear that strange sound coming from deep ins](https://www.facebook.com/reel/1621737222515471/) | - | - | - / 15.0 | 7 | 0 |
 
 ## Desert Crops World (Page 3)
 
