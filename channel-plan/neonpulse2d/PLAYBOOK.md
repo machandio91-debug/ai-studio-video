@@ -97,3 +97,7 @@ Endings (hint from one @explainerwithmr Short, 29 Dec 2026): the best point come
 
 **Fact check at the source (30 Dec 2026):** Europe PMC (`www.ebi.ac.uk`) and PubMed (`eutils.ncbi.nlm.nih.gov`) are open in this environment. Read the study's own abstract
 before a number goes into the script (studio-tools, Paper Lookup), and say how many people were studied. The 30 Dec height Short was checked this way: every number matches.
+
+## Search words (31 Dec 2026)
+Start the description with the question people type (first 150 characters). Use 8 to 12 tags that fit this one video: no "fitness myths" or "workout tips" on a body-fact video.
+vidIQ monthly searches: "body facts" 358K, "human body facts" 265K, "weird body facts" 22K. YouTube quota is shared by all channels (reset 1 PM PKT): on a quota error, wait for the reset.
