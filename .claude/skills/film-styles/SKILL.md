@@ -1,6 +1,6 @@
 ---
 name: film-styles
-description: Pick and use one of 99 flat film looks (Lemo-Opuscar) or 630 real-3D looks made in C++ (claymation, origami, needle felt, woodblock, voxel, neon, pixel art) for our own videos. Use when the owner names a style, says "Lemo", "Opuscar", "630 styles", "clay", "3D" or "naya style / alag look", when a scene needs real 3D depth or a handmade look, or when a Facebook Reel or a new project needs a look different from our last ones. Not for the locked house styles of @explainerwithmr, @ScaleScopeShort and @NeonPulse2D unless the owner asks for that video.
+description: Pick and use one of 99 flat film looks (Lemo-Opuscar) or 630 real-3D looks made in C++ (claymation, origami, needle felt, woodblock, voxel, neon, pixel art) for our own videos. Use when the owner names a style, says "Lemo", "Opuscar", "630 styles", "clay", "3D" or "naya style / alag look", when a scene needs real 3D depth or a handmade look, or when a Facebook Reel or a new project needs a look different from our last ones. Not for the locked house styles of @explainerwithmr, @ScaleScopeShort and @NeonPulse2D unless the owner asks for that video; the C++ 3D looks are allowed there too, as one scene that needs it (owner, 1 Jan 2027).
 ---
 
 # Film styles (Lemo-Opuscar: 99 flat looks; C++ 3D Styles: 630 real-3D looks, section below)
