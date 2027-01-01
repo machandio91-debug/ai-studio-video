@@ -1107,7 +1107,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
 
 ### Long Video #21 – You Sit on a Beach for 1 Billion Years (8:55) – bana 1 Jan, publish 3 Jan 10 PM
-- **YouTube:** VIDEOID (private, scheduled 2027-01-03T17:00:00Z). Replaces the older-voice "All 8 Planets Merged" (qzp614GnOeU, private) in the same slot, owner's ask of 1 Jan.
+- **YouTube:** Mhsvv68sJtw (private, scheduled 2027-01-03T17:00:00Z). Replaces the older-voice "All 8 Planets Merged" (qzp614GnOeU, private) in the same slot, owner's ask of 1 Jan.
 - **Benchmark:** Stargaze ("YOU" journey). **Reference (demand, pace, structure only):** OminiAM "What If You Traveled One Billion Years Into the Future?" _lu85gSD39k (1.2M views, 9.2K subs), ref_pace 155 wpm, style calm. Other openings studied: Jack Stone G8MSG1hx8tc (1.6M), Ink Explainer aY9gD8_wQs4 (2.8M). Ours has no time machine: one chair, one beach, you never move.
 - **Hook (hook_check AUTO 7/7):** "You've been sitting in this chair for a billion years. But you only sat down for the sunset." Viewer picks sea, air or one crab; answer: crab first, good air next, sea last (if the newer models are right).
 - **Voice:** owner's cloned voice, American accent, style calm, 148 wpm with pauses; every line whisper-checked, 16 lines reworded or retaken.
