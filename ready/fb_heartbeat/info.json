@@ -1,0 +1,42 @@
+{
+  "facebook_page": "2",
+  "description": "How fast does a hummingbird heart beat? In flight, over 1,200 times a minute, about 20 beats every second. Turn the sound on: every heart here beats at its real speed.\n\nA resting cat is around 120 to 140 beats a minute, a resting adult 60 to 100, an elephant about 25 to 35. In 2019 scientists published the first heart recording from a wild blue whale. On dives it was mostly 4 to 8 beats a minute and as low as 2, then 25 to 37 at the surface. That was one whale, so others may differ.\n\nSources: Smithsonian's National Zoo, Hummingbirds; MSD and Merck Veterinary Manual, Resting Heart Rates; Goldbogen et al., PNAS 2019: https://pmc.ncbi.nlm.nih.gov/articles/PMC6911174\n\nFootage: Pixabay (TariqShehzad, yuvi7078, NickyPe, tahagem_nin). The whale, the hand and the heartbeat sounds are made by us. Narration: the creator's own voice, AI-cloned.\n\n#hummingbird #animals #wildlife",
+  "search": "hummingbird heart beat",
+  "ai_disclosure": true,
+  "cta": "Follow for more wild records you can feel.",
+  "publish_at": "2027-01-01T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "hook": {
+    "line": "A hummingbird's heart can beat twelve hundred times a minute.",
+    "next": "That's twenty beats, every single second.",
+    "subject": "heart",
+    "first_picture": "real hummingbird hovers close up while its heart line races",
+    "others": [
+      "Listen to this tiny heart.",
+      "This heart beats twenty times a second."
+    ],
+    "second_picture": {
+      "at": 3.8,
+      "what": "a second hummingbird in flight while a counter runs to 20 in one second"
+    },
+    "answer_at": 22.5
+  },
+  "post": {
+    "text": "Three seconds inside six hearts.\n\nA flying hummingbird fits in about 60 beats. A resting cat about 6, you about 3 or 4, an elephant 1 or 2. A blue whale deep in a dive may not beat at all in that time.\n\nEven the hummingbird slows down: about 225 beats a minute when it rests.\n\nCount your own pulse for 15 seconds and multiply by 4. What number did you get?\n\nSources: Smithsonian's National Zoo; MSD and Merck Veterinary Manual; Goldbogen et al., PNAS 2019.\n\n#hummingbird #bluewhale #wildlife",
+    "publish_at": "2027-01-01T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: 'How fast is this tiny heart?' on a hovering hummingbird, with a racing red line",
+    "cover": "PASS: first frame is a sharp green hummingbird at a purple flower",
+    "opening": "PASS: wings and heart line move at second 0, the number is spoken in the first line",
+    "promise": "PASS: gives the rate, then walks down to the whale and its single beat",
+    "only us": "PASS: beats are heard at the real speed of each heart, own whale drawing, one beat at the end"
+  }
+}

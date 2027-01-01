@@ -1,0 +1,126 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "What if Saturn was as close as our Moon?",
+    "start": 0.2,
+    "end": 2.48
+   }
+  ],
+  "dur": 2.81
+ },
+ {
+  "key": "moon",
+  "title": "The real Moon",
+  "start": 2.81,
+  "sents": [
+   {
+    "text": "Your little finger easily covers the real Moon.",
+    "start": 0.2,
+    "end": 3.12
+   }
+  ],
+  "dur": 3.45
+ },
+ {
+  "key": "mars",
+  "title": "Mars",
+  "start": 6.260000000000001,
+  "sents": [
+   {
+    "text": "Mars would look twice as wide.",
+    "start": 0.2,
+    "end": 2.2
+   }
+  ],
+  "dur": 2.53
+ },
+ {
+  "key": "neptune",
+  "title": "Neptune",
+  "start": 8.790000000000001,
+  "sents": [
+   {
+    "text": "Neptune, fourteen times as wide.",
+    "start": 0.2,
+    "end": 2.32
+   }
+  ],
+  "dur": 2.65
+ },
+ {
+  "key": "jupiter",
+  "title": "Jupiter",
+  "start": 11.440000000000001,
+  "sents": [
+   {
+    "text": "Jupiter, forty times.",
+    "start": 0.2,
+    "end": 1.88
+   },
+   {
+    "text": "Its red storm alone would be about four Moons across.",
+    "start": 2.06,
+    "end": 5.3
+   }
+  ],
+  "dur": 5.63
+ },
+ {
+  "key": "saturn",
+  "title": "Saturn",
+  "start": 17.07,
+  "sents": [
+   {
+    "text": "And Saturn, with its rings?",
+    "start": 0.2,
+    "end": 1.84
+   },
+   {
+    "text": "Almost eighty Moons, side by side.",
+    "start": 2.02,
+    "end": 4.54
+   }
+  ],
+  "dur": 4.87
+ },
+ {
+  "key": "twist",
+  "title": "Who is the moon?",
+  "start": 21.939999999999998,
+  "sents": [
+   {
+    "text": "But Saturn is ninety five times heavier than Earth.",
+    "start": 0.2,
+    "end": 3.08
+   },
+   {
+    "text": "So it would not be our moon.",
+    "start": 3.26,
+    "end": 4.98
+   },
+   {
+    "text": "We would be its moon.",
+    "start": 5.16,
+    "end": 6.6
+   }
+  ],
+  "dur": 6.93
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 28.869999999999994,
+  "sents": [
+   {
+    "text": "Follow for more skies you will never see.",
+    "start": 0.2,
+    "end": 2.52
+   }
+  ],
+  "dur": 2.85
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "A hummingbird's heart can beat twelve hundred times a minute.",
+    "start": 0.2,
+    "end": 3.44
+   }
+  ],
+  "dur": 3.77
+ },
+ {
+  "key": "sec",
+  "title": "Twenty a second",
+  "start": 3.7700000000000005,
+  "sents": [
+   {
+    "text": "That's twenty beats, every single second.",
+    "start": 0.2,
+    "end": 2.72
+   }
+  ],
+  "dur": 3.05
+ },
+ {
+  "key": "cat",
+  "title": "Cat",
+  "start": 6.820000000000001,
+  "sents": [
+   {
+    "text": "What about a cat?",
+    "start": 0.2,
+    "end": 1.48
+   },
+   {
+    "text": "Just over two a second.",
+    "start": 1.66,
+    "end": 3.26
+   }
+  ],
+  "dur": 3.59
+ },
+ {
+  "key": "you",
+  "title": "You",
+  "start": 10.41,
+  "sents": [
+   {
+    "text": "You?",
+    "start": 0.2,
+    "end": 0.88
+   },
+   {
+    "text": "About one.",
+    "start": 1.06,
+    "end": 2.14
+   },
+   {
+    "text": "Go on, feel it.",
+    "start": 2.32,
+    "end": 3.6
+   }
+  ],
+  "dur": 3.93
+ },
+ {
+  "key": "elephant",
+  "title": "Elephant",
+  "start": 14.339999999999998,
+  "sents": [
+   {
+    "text": "An elephant at rest?",
+    "start": 0.2,
+    "end": 1.72
+   },
+   {
+    "text": "One beat, about every two seconds.",
+    "start": 1.9,
+    "end": 4.06
+   }
+  ],
+  "dur": 4.39
+ },
+ {
+  "key": "whale",
+  "title": "Blue whale",
+  "start": 18.729999999999997,
+  "sents": [
+   {
+    "text": "Then scientists put a heart monitor on a wild blue whale.",
+    "start": 0.2,
+    "end": 3.64
+   },
+   {
+    "text": "Deep in a dive, its heart slowed to just two beats a minute.",
+    "start": 3.82,
+    "end": 7.38
+   }
+  ],
+  "dur": 7.71
+ },
+ {
+  "key": "once",
+  "title": "Once",
+  "start": 26.439999999999998,
+  "sents": [
+   {
+    "text": "So in this whole video, that giant heart might beat only once.",
+    "start": 0.2,
+    "end": 4.12
+   }
+  ],
+  "dur": 4.45
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 30.889999999999993,
+  "sents": [
+   {
+    "text": "Follow for more wild records you can feel.",
+    "start": 0.2,
+    "end": 2.8
+   }
+  ],
+  "dur": 3.13
+ }
+]

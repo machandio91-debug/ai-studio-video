@@ -1,0 +1,41 @@
+{
+  "facebook_page": "1",
+  "description": "What if Saturn was as close as our Moon? Its rings would stretch across almost 80 Moons side by side, about 40 degrees of your sky.\n\nEvery planet here is drawn at the Moon's average distance, 384,400 km (238,900 miles), on one scale. Mars looks about 2 Moons wide, Neptune 14, Jupiter 40. Jupiter's Great Red Spot alone is about 4 Moons across, and it has been shrinking for decades.\n\nThis is only the view. Saturn has about 95 times the mass of Earth, so its gravity would take over and we would circle Saturn, with terrible tides on the way.\n\nSources: NASA Science, Saturn Facts; NASA, Hubble shows Jupiter's Great Red Spot is smaller than ever measured. Sizes in Moons are our own sums from planet diameters. The orbit scene is not to scale.\n\nDrawings, script and edit by Science Wonders. Narration: the creator's own voice, AI-cloned.\n\n#saturn #space #planets",
+  "search": "what if Saturn was",
+  "ai_disclosure": true,
+  "cta": "Follow for more skies you will never see.",
+  "publish_at": "2027-01-01T14:00:00Z",
+  "strategy": {
+    "passes": [
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "hook": {
+    "line": "What if Saturn was as close as our Moon?",
+    "next": "Your little finger easily covers the real Moon.",
+    "subject": "Moon",
+    "first_picture": "giant ringed Saturn rises over a small town and one person",
+    "others": [
+      "Count the Moons across Saturn's rings.",
+      "This planet would fill your night sky."
+    ],
+    "second_picture": {
+      "at": 2.9,
+      "what": "zoom to the real tiny Moon and a little finger covers it"
+    },
+    "answer_at": 19.1
+  },
+  "post": {
+    "text": "Saturn has a moon called Dione. It sits about 377,400 km from Saturn, almost the same distance as our Moon from Earth.\n\nOur Moon needs 27.3 days for one lap. Dione needs only 2.7 days, because Saturn has about 95 times the mass of Earth and its pull is that much stronger.\n\nWould you like a full moon every three days?\n\nSources: NASA Science, Dione; NASA Science, Saturn Facts. Drawing not to scale.\n\n#saturn #moon #space",
+    "publish_at": "2027-01-01T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: 'What if Saturn was our Moon?' over a giant ringed planet, understood at once",
+    "cover": "PASS: first frame is a huge Saturn above a town and a tiny person",
+    "opening": "PASS: Saturn is already rising at second 0, the real Moon under a finger by second 3",
+    "promise": "PASS: shows the true size in Moons, then the twist that we would be its moon",
+    "only us": "PASS: own dusk print drawing on one true scale, Moons counted under the rings"
+  }
+}
