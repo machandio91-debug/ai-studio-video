@@ -2,10 +2,10 @@
   python studio_agent/monthly_review.py fb.jsonl 2026-12 [extra.jsonl]   -> markdown tables on stdout
 research/stats only keeps each channel's newest 15 videos, so pass the rest in extra.jsonl (from vidiq_channel_videos, popular=true),
 one line per video: {"outlet": "@explainerwithmr", "date": "2026-12-13", "title": "...", "views": 1283, "url": "https://youtu.be/ID", "dur": "PT42S"}
-Videos under 48 h old are left out (too early). YouTube lengths come from research/stats on origin/main.
+Videos of the last 2 days are left out (too early). YouTube lengths come from research/stats on origin/main.
 Median = half the videos got more, half less. A "winner" needs 100+ views and 3x the outlet's median."""
 import datetime as dt, json, re, statistics as st, subprocess, sys
-from views_sheet import load, YT, FB
+from views_sheet import load, YT, FB, NEW
 
 
 def lengths(fb_file):
@@ -22,7 +22,7 @@ def lengths(fb_file):
 
 def main():
     fb_file, month = sys.argv[1:3]
-    _, _, videos = load(fb_file)
+    _, _, _, videos = load(fb_file)
     lens = lengths(fb_file)
     if len(sys.argv) > 3:
         best = {v[4]: v for v in videos}
@@ -35,10 +35,11 @@ def main():
             m = re.fullmatch(r'PT(?:(\d+)M)?(?:(\d+)S)?', r['dur'])
             lens[r['url']] = f"{int(m[1] or 0)}:{int(m[2] or 0):02d}"
         videos = sorted(best.values(), key=lambda v: -v[3])
+    videos = [v for v in videos if 'Desert' not in v[0]]  # shut down by the owner, 27 Dec 2026
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)).date().isoformat()
-    print(f'# Monthly review {month}: numbers\n\nViews so far, videos published in {month} and at least 48 h old (cutoff {cutoff}). Newer videos had less time to collect views.\n')
+    print(f'# Monthly review {month}: numbers\n\nViews so far, videos published in {month}, up to {cutoff} (about 2 days old or more). Newer videos had less time to collect views.\n')
     is_long = lambda v: int(lens.get(v[4], '0:00').split(':')[0]) >= 3
-    for name, long in [(n, k) for _, n in YT for k in (False, True)] + [(n, False) for _, n in FB]:
+    for name, long in [(n, k) for _, n in YT for k in (False, True) if 'Desert' not in n] + [(n, False) for _, n in FB + NEW if 'Desert' not in n]:
         mine = [v for v in videos if v[0] == name and is_long(v) == long and v[1].startswith(month) and v[1] <= cutoff]
         name += ' (long videos)' if long else ''
         if not mine and long:

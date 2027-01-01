@@ -132,14 +132,16 @@ Part of the "Daily Facebook Reels" task: do it for each Page AFTER its Reel says
 
 ## What won last month (updated on the 1st by the monthly review; full report in `research/monthly/`)
 Use it when choosing the topic and idea type, next to the rotation and the rules above. It is a hint, not a new formula: never repeat a topic, never make several look-alikes.
-- **Page 1:** size / speed / strength ladder (fastest winds, 278 views on day 1).
-- **Page 2:** ranked list (longest animal journeys as laps of the Earth, 262 on day 1): one ranked list a week, real clips where possible.
-- **Page 3:** no winner yet.
+- **Page 1:** "How does X form?" (northern lights, 427 views, the only Reel above the usual 205-281) and ladders (fastest winds, 281), in turn.
+- **Page 2:** ranked list (sleeps least 282, longest journeys 265): one a week; the rest one animal with one odd behaviour (meerkat school 277).
+- **Page 4:** nothing yet (5 Reels, 22 views, new Page). Judge on 1 Feb.
+- **Both Pages:** viewers of our Shorts leave at second 4 to 9, when the explanation starts. Show the next example at once, explain later.
+- **Worth saving, once a week per Page, list topics only:** the last card shows the whole list on one screen for about 2 seconds, then Follow.
 - Do not count 19-24 Dec Reels against any topic or look: the Meta app was only published on 25 Dec, so almost nobody could see them.
 
 ## Monthly review (owner, 26 Dec 2026: "ek achha idea jo bataya hai wo kar do"), on the 1st for the month before
 1. Facebook workflow `action=views` -> `fb.jsonl` (as for the sheet). `vidiq_balance`; if 100+ credits, `vidiq_channel_videos` with popular=true for @explainerwithmr (short, long),
-   ScaleScope, NeonPulse2D and Desert (short) = 25 credits, because `research/stats` keeps only 15 videos per channel. Write them to `extra.jsonl` (format in the script).
+   ScaleScope (short), NeonPulse2D only once it has more than 15 videos = 15 to 20 credits, because `research/stats` keeps only 15 videos per channel. Write them to `extra.jsonl` (format in the script).
 2. `python3 studio_agent/monthly_review.py fb.jsonl <YYYY-MM> extra.jsonl` = the tables. Then think: what do the winners share that the weak ones do not? Say how small the numbers are.
    Compare with the month before in `research/monthly/`. Did January's advice work?
 3. Write `research/monthly/<YYYY-MM>.md` (same shape as 2026-12.md) and update "What won last month" above. Commit + push on `fb-reels-videos`.
