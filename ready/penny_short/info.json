@@ -28,7 +28,10 @@
    "A penny just hit your head.",
    "Could one coin crack your skull?"
   ],
-  "second_picture": {"at": 2.3, "what": "the view flips: straight down from the roof, the penny drops away toward a tiny face, 400 M"},
+  "second_picture": {
+   "at": 2.3,
+   "what": "the view flips: straight down from the roof, the penny drops away toward a tiny face, 400 M"
+  },
   "answer_at": 17
  },
  "variety": {
@@ -37,7 +40,13 @@
   "look": "banknote engraving: pale green paper, deep green ink, hatching and guilloche rosettes, one copper coin, red only for danger"
  },
  "strategy": {
-  "passes": ["you", "extreme", "picture", "science", "demand"],
+  "passes": [
+   "you",
+   "extreme",
+   "picture",
+   "science",
+   "demand"
+  ],
   "proof": "https://www.youtube.com/watch?v=MSo3EElVUDY"
  },
  "gate": {
@@ -46,5 +55,6 @@
   "opening": "PASS: frame 0 has the big coin in the air over the face, it flips by second 1, the face braces by 1.5, the view changes at 2.3",
   "promise": "PASS: answered at about 17 s (it stings, that is all), then the pen and the rain go one step further",
   "only us": "PASS: own engraving drawing, own cloned voice, own no-air numbers for the coin and the rain"
- }
+ },
+ "video_id": "iuuepkVjUdk"
 }
