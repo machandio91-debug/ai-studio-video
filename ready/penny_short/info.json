@@ -1,0 +1,50 @@
+{
+ "channel": "explainerwithmr",
+ "title": "Can a Penny From a Skyscraper Kill You?",
+ "description": "Can a penny from a skyscraper kill you? It falls about 400 metres straight at your head, but air stops it from speeding up long before it reaches you.\n\nWith no air at all, a coin dropped from 400 metres would arrive at about 319 km/h. In real air a falling penny flips and flutters, reaches its top speed after roughly 15 metres (about five floors) and lands at around 40 km/h. It would sting, not kill. Other tests give a somewhat higher speed, because it depends on how the coin tumbles. A ballpoint pen is a different story: it can fall point first and hardly flutters, so never drop anything from a height.\n\nThe rain number is a thought experiment: a drop from a cloud 2 km up, with no air in the way, would hit at about 710 km/h. Real raindrops fall at up to about 35 km/h.\n\nSources:\n- Louis Bloomfield, physicist, University of Virginia, in Live Science / NBC News: Could a penny dropped off a skyscraper actually kill you?\n- Scientific American: Could a penny dropped off a skyscraper actually kill you?\n- NASA Global Precipitation Measurement: How fast do raindrops fall?\n- Speeds without air: own calculation from height and gravity\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#physics #science #skyscraper",
+ "tags": [
+  "can a penny from a skyscraper kill you",
+  "penny dropped from skyscraper",
+  "penny off empire state building",
+  "falling penny",
+  "terminal velocity",
+  "air resistance",
+  "how fast does rain fall",
+  "falling objects",
+  "penny myth"
+ ],
+ "search": "penny from a skyscraper",
+ "playlist": "Your Body in Extreme Places",
+ "timeline": "remotion/public/penny_short/timeline.json",
+ "ai_disclosure": true,
+ "publish_at": "2027-01-02T10:00:00Z",
+ "cta": "Subscribe, and look up.",
+ "hook": {
+  "line": "Can a penny from a skyscraper kill you?",
+  "next": "It's falling four hundred meters, straight at your head.",
+  "subject": "penny",
+  "first_picture": "a huge copper penny tumbles between two skyscrapers, right above the head of a person looking up",
+  "others": [
+   "A penny just hit your head.",
+   "Could one coin crack your skull?"
+  ],
+  "second_picture": {"at": 2.3, "what": "the view flips: straight down from the roof, the penny drops away toward a tiny face, 400 M"},
+  "answer_at": 17
+ },
+ "variety": {
+  "structure": "one question",
+  "ending": "fact",
+  "look": "banknote engraving: pale green paper, deep green ink, hatching and guilloche rosettes, one copper coin, red only for danger"
+ },
+ "strategy": {
+  "passes": ["you", "extreme", "picture", "science", "demand"],
+  "proof": "https://www.youtube.com/watch?v=MSo3EElVUDY"
+ },
+ "gate": {
+  "click": "PASS: 39 characters, a question almost everybody has heard, plain words",
+  "cover": "PASS: one giant copper coin on a shocked face between two towers, CAN THIS KILL YOU? readable at phone size, unlike the last covers",
+  "opening": "PASS: frame 0 has the big coin in the air over the face, it flips by second 1, the face braces by 1.5, the view changes at 2.3",
+  "promise": "PASS: answered at about 17 s (it stings, that is all), then the pen and the rain go one step further",
+  "only us": "PASS: own engraving drawing, own cloned voice, own no-air numbers for the coin and the rain"
+ }
+}

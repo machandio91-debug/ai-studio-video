@@ -1,0 +1,136 @@
+[
+ {
+  "key": "hook",
+  "title": "PENNY",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Can a penny from a skyscraper kill you?",
+    "start": 0.05,
+    "end": 2.21
+   },
+   {
+    "text": "It's falling four hundred meters, straight at your head.",
+    "start": 2.33,
+    "end": 5.29
+   },
+   {
+    "text": "But watch its speed.",
+    "start": 5.41,
+    "end": 6.81
+   }
+  ],
+  "dur": 7.13
+ },
+ {
+  "key": "fast",
+  "title": "NO AIR",
+  "start": 7.13,
+  "sents": [
+   {
+    "text": "Without air, it would hit you at over three hundred kilometers an hour.",
+    "start": 0.043,
+    "end": 3.557
+   }
+  ],
+  "dur": 3.835
+ },
+ {
+  "key": "air",
+  "title": "AIR PUSHES BACK",
+  "start": 10.965,
+  "sents": [
+   {
+    "text": "But air pushes back.",
+    "start": 0.043,
+    "end": 1.296
+   },
+   {
+    "text": "After about five floors, it stops speeding up.",
+    "start": 1.4,
+    "end": 3.974
+   }
+  ],
+  "dur": 4.252
+ },
+ {
+  "key": "hit",
+  "title": "40 KM/H",
+  "start": 15.217,
+  "sents": [
+   {
+    "text": "So it taps you at about forty.",
+    "start": 0.043,
+    "end": 1.817
+   },
+   {
+    "text": "It stings, and that's all.",
+    "start": 1.922,
+    "end": 3.313
+   }
+  ],
+  "dur": 3.591
+ },
+ {
+  "key": "pen",
+  "title": "THE PEN",
+  "start": 18.808,
+  "sents": [
+   {
+    "text": "A ballpoint pen is worse.",
+    "start": 0.043,
+    "end": 1.47
+   },
+   {
+    "text": "It falls like a dart, and it could kill.",
+    "start": 1.574,
+    "end": 3.591
+   }
+  ],
+  "dur": 3.87
+ },
+ {
+  "key": "rain",
+  "title": "RAIN",
+  "start": 22.678,
+  "sents": [
+   {
+    "text": "And rain?",
+    "start": 0.043,
+    "end": 0.878
+   },
+   {
+    "text": "Without air, every drop would hit at about seven hundred.",
+    "start": 0.983,
+    "end": 3.939
+   }
+  ],
+  "dur": 4.217
+ },
+ {
+  "key": "safe",
+  "title": "AIR SAVES YOU",
+  "start": 26.895,
+  "sents": [
+   {
+    "text": "Air saves your head every time it rains.",
+    "start": 0.043,
+    "end": 2.235
+   }
+  ],
+  "dur": 2.513
+ },
+ {
+  "key": "cta",
+  "title": "SUBSCRIBE",
+  "start": 29.408,
+  "sents": [
+   {
+    "text": "Subscribe, and look up.",
+    "start": 0.043,
+    "end": 1.4
+   }
+  ],
+  "dur": 1.678
+ }
+]
