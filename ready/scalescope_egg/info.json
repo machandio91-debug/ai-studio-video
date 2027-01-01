@@ -1,0 +1,61 @@
+{
+  "channel": "scalescope",
+  "title": "Whose Egg Is Bigger Than a Basketball?",
+  "description": "Whose is the biggest egg in the world? This egg size comparison starts with one smaller than a quarter and ends with one longer than a basketball is wide.\nVervain hummingbird under 0.4 in (10 mm), hen ~2.2 in, brown kiwi ~4.9 in (125 mm), ostrich ~6 in and ~3 lb, elephant bird ~13 in (33 cm). The elephant bird of Madagascar stood about 10 ft tall and is now extinct. Its egg held roughly as much as 150 hen eggs (estimates run from about 120 to 200). Some dinosaur eggs were even longer, up to about 24 in (61 cm), but much thinner.\n\nEggs are drawn to scale with each other. Shell colors of extinct animals are our guess. Animation made with code.\n\nSources (checked January 2027): Guinness World Records (smallest and largest bird egg); Kiwi Coast NZ (Northland brown kiwi egg); Columbia University, Lamont-Doherty (150 hen eggs); National Geographic (elephant bird height); Montana State University thesis (Macroelongatoolithus eggs, 34 to 61 cm); Pu et al. 2017, Nature Communications, https://doi.org/10.1038/ncomms14952\n\n👇 How many people could you feed with one elephant bird egg?\n\n#eggs #animals #sizecomparison",
+  "tags": [
+    "biggest egg in the world",
+    "egg size comparison",
+    "elephant bird egg",
+    "elephant bird",
+    "ostrich egg",
+    "kiwi egg",
+    "hummingbird egg",
+    "dinosaur egg",
+    "size comparison",
+    "animal size comparison"
+  ],
+  "ai_disclosure": true,
+  "skip_base_tags": true,
+  "cta": "button only",
+  "publish_at": "2027-01-02T22:00:00+05:00",
+  "search": "egg size comparison",
+  "playlist": "Animal Size and Speed Battles",
+  "timeline": "no speech",
+  "hook": {
+    "line": "Whose egg is this?",
+    "next": "Hummingbird egg: under 0.4 inch",
+    "subject": "egg",
+    "first_picture": "a giant spotted egg rocks and cracks open beside a spinning bouncing basketball",
+    "others": [
+      "Can an egg be bigger than a basketball?",
+      "This egg holds 150 hen eggs",
+      "Which animal laid the biggest egg?"
+    ],
+    "second_picture": {
+      "at": 2.4,
+      "what": "a tiny white hummingbird egg beside a quarter"
+    },
+    "answer_at": 9.9
+  },
+  "variety": {
+    "structure": "ladder",
+    "ending": "fact",
+    "look": "bright sunny farm with straw floor, red barn and sun rays, glossy eggs at true relative size, camera zooms from a quarter to a ten foot bird, 150 eggs rain into a pile"
+  },
+  "strategy": {
+    "passes": [
+      "extreme",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=EsU1PNKTzQo"
+  },
+  "gate": {
+    "click": "PASS: an egg taller than a basketball is a strange sight and the question asks who laid it",
+    "cover": "PASS: cracked spotted egg, orange ball and tiny hen egg with four big words, readable at phone size",
+    "opening": "PASS: at frame 0 the giant egg rocks and cracks while the ball bounces, big question on top",
+    "promise": "PASS: the elephant bird egg is named at 9.9 seconds, then the bird stands beside a person",
+    "only us": "PASS: our own code-drawn farm, x-ray kiwi and a counted heap of exactly 150 hen eggs"
+  }
+}
