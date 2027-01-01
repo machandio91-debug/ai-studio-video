@@ -57,5 +57,36 @@
     "opening": "PASS: at frame 0 the giant egg rocks and cracks while the ball bounces, big question on top",
     "promise": "PASS: the elephant bird egg is named at 9.9 seconds, then the bird stands beside a person",
     "only us": "PASS: our own code-drawn farm, x-ray kiwi and a counted heap of exactly 150 hen eggs"
+  },
+  "story": {
+    "stake": "you see a cracking egg taller than a basketball and have to find out which animal laid it",
+    "turns": [
+      {
+        "at": 4.0,
+        "new": "a hen egg slides in and dwarfs the hummingbird egg"
+      },
+      {
+        "at": 5.8,
+        "new": "x-ray shows the huge egg still inside the kiwi"
+      },
+      {
+        "at": 8.0,
+        "new": "the ostrich egg, the usual guess, stands beside the kiwi egg"
+      },
+      {
+        "at": 9.95,
+        "new": "the ostrich guess is wrong, an elephant bird egg is twice as long",
+        "but": true
+      },
+      {
+        "at": 14.1,
+        "new": "150 hen eggs rain down beside it"
+      },
+      {
+        "at": 16.3,
+        "new": "a dinosaur egg slides in that is even longer"
+      }
+    ],
+    "end": "the cracking egg and the basketball from second 0 come back for the loop"
   }
 }
