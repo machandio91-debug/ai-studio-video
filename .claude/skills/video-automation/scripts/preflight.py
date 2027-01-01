@@ -64,6 +64,9 @@ def check(folder):
     import hook_score
     problems += hook_score.problems(folder, info, dur)
 
+    import story_score
+    problems += story_score.problems(folder, info, dur)
+
     when = info.get('publish_at')
     if when:
         try:

@@ -13,6 +13,8 @@ Proof and numbers: `research/hooks/2026-12-31.md`. @explainerwithmr also keeps i
 | **2 to 6** | A NEW picture with the first real fact | Never "Rewind", "Day one", "Minute one", a definition or a well-known first step: that is where we lose 25 to 36 points |
 | **by 2/3 of the video** | The first line is answered. The best fact comes last, and the last picture meets the first one again | All three winners we watched picture by picture end where they began |
 
+**After the hook: `docs/STORY.md`** (seconds 4 to 9 are where we lose most viewers).
+
 ## Five shapes (never the same as the last video of that channel)
 1. **Plain question** the viewer could type: "Can a fish drown?"
 2. **Do it now:** "Hold your breath. Your heart just slowed down."

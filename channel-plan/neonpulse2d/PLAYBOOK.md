@@ -26,7 +26,7 @@ A Short at 3x+ our usual views can become a series, never two in a row. The heal
 | Time | Beat | Colour |
 |---|---|---|
 | 0-3 s | Hook (`docs/HOOKS.md`: a plain question or something to do, one big body part moving; no riddle): the mistake or myth, first word at frame 0 ("100 crunches won't burn belly fat.") | red |
-| 3-14 s | Why: 1-2 simple facts with a number from a trusted source | white |
+| 3-14 s | Why: 1-2 simple facts with a number from a trusted source. Second 4 to 7 already shows the next thing, never the question again (`docs/STORY.md`) | white |
 | 14-22 s | Fix: one habit, concrete and safe ("Walk 20-30 minutes after dinner.") | green |
 | last 1 s | Loop line back into the hook, or a comment question | white |
 | last ~3 s | Subscribe button, one short spoken line if it fits (`docs/CTA.md`) | red button |
@@ -97,3 +97,7 @@ Endings (hint from one @explainerwithmr Short, 29 Dec 2026): the best point come
 
 **Fact check at the source (30 Dec 2026):** Europe PMC (`www.ebi.ac.uk`) and PubMed (`eutils.ncbi.nlm.nih.gov`) are open in this environment. Read the study's own abstract
 before a number goes into the script (studio-tools, Paper Lookup), and say how many people were studied. The 30 Dec height Short was checked this way: every number matches.
+
+## Search words (31 Dec 2026)
+Start the description with the question people type (first 150 characters). Use 8 to 12 tags that fit this one video: no "fitness myths" or "workout tips" on a body-fact video.
+vidIQ monthly searches: "body facts" 358K, "human body facts" 265K, "weird body facts" 22K. YouTube quota is shared by all channels (reset 1 PM PKT): on a quota error, wait for the reset.

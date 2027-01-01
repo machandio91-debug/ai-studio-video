@@ -100,6 +100,9 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
   FIX = repair and look again. KILL = no small repair helps: new idea, or no video today. Page 4 (the finished YouTube Short) is exempt; videos already made stay.
 - **Hook score, every channel and Page (owner, 31 Dec 2026):** write 10 first lines, choose by the first picture, follow `docs/HOOKS.md`. `info.json` needs `"hook"`
   (`studio_agent/hook_score.py`, 9 of 10; preflight also measures the movement of the first 2 seconds). One big moving thing at second 0, a plain first line, a new picture with the first fact by second 6.
+- **Story after the hook, every channel and Page (owner, 1 Jan 2027: "han laga do"):** follow `docs/STORY.md`. 25 of our 26 measured Shorts lose viewers at second 4 to 9. Something true at stake,
+  the next thing starts before the last one is over (first at second 3 to 7, then at most every 9 s), one turn where the guess is wrong, the end meets the start. Never "Rewind" / "Day one" after the hook.
+  `info.json` needs `"story"` (`studio_agent/story_score.py`, in preflight).
 - **Retention graph from the owner, or "log kahan chhor rahe hain":** skill `viral-research` part C. **Reviewer View** (monthly, and before a monetization request): part D.
 
 ## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat
