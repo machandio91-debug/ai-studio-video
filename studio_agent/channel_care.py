@@ -16,6 +16,7 @@ YouTube allows 10,000 points a day for all channels together and one subtitles f
 MAX_CAPTIONS files (all jobs together); run it again the next day for the rest.
 "meta" = search words for videos that are up: only the first paragraph, the "cut" words and the tags change (50 points a video).
 What is done already is skipped, so run it again after a quota stop.
+"category": "28" = that category on every upload of the channel (28 = Science & Technology).
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 "descriptions" goes over every public or scheduled video: swaps the words, keeps at most N hashtags and drops #shorts.
 Title, tags, category, privacy and schedule stay.
@@ -277,6 +278,35 @@ def set_meta(yt, rows, own_id, dry):
     return bad
 
 
+def set_category(yt, cat, own_id, dry):
+    """Same category on every upload of the channel, private ones too. Title, description, tags, privacy and schedule stay."""
+    vids, bad = [v for v in uploads(yt) if v['snippet']['channelId'] == own_id], 0
+    jobs = [v for v in vids if v['snippet'].get('categoryId') != cat]
+    for v in jobs:
+        sn = v['snippet']
+        print(f"{'would set' if dry else 'set'} category {sn.get('categoryId')} -> {cat}: {v['id']} ({privacy_text(v['status'])}) {sn['title']}")
+        if dry:
+            continue
+        keep = {k: sn[k] for k in ('title', 'description', 'tags', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}
+        try:
+            put(yt, 'videos:snippet', {'id': v['id'], 'snippet': dict(keep, categoryId=cat)})
+        except YouTubeError as e:
+            print(f'   FAILED {e}'); bad += 1
+            if 'quota' in str(e).lower():
+                print('STOP: the daily points are used up, run it again tomorrow'); break
+            continue
+        for wait in WAITS:
+            time.sleep(wait)
+            now = _get(yt, f"videos?part=snippet,status&id={v['id']}")['items'][0]
+            if now['snippet'].get('categoryId') == cat:
+                break
+        ok = now['snippet'].get('categoryId') == cat
+        other = [k for k in keep if now['snippet'].get(k) != keep[k]] + [k for k in ('privacyStatus', 'publishAt') if now['status'].get(k) != v['status'].get(k)]
+        print(f"   {'SAVED' if ok else 'FAILED'} | anything else changed: {other or 'no'}"); bad += (not ok) or bool(other)
+    print(f'category: {len(jobs)} of {len(vids)} videos to change')
+    return bad
+
+
 def set_about(yt, text, dry):
     if len(text) > 1000:
         print('SKIP about: longer than 1000 characters'); return 1
@@ -333,6 +363,8 @@ def main(argv):
             bad += set_meta(yt, job['meta'], ch['expected_channel_id'], dry)
         if job.get('seo'):
             bad += add_seo(yt, job['seo'], ch.get('playlists') or {}, ch['expected_channel_id'], dry, left)
+        if job.get('category'):
+            bad += set_category(yt, str(job['category']), ch['expected_channel_id'], dry)
         if job.get('about'):
             bad += set_about(yt, job['about'], dry)
     return 1 if bad else 0
