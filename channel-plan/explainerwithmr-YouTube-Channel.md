@@ -1106,7 +1106,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
 
 ### Long Video #20 – What If You Went 10x Faster Every Minute? (11:38) – bana 1 Jan, publish 24 Jan 10 PM
-- **YouTube:** haSawK8unhE (private, scheduled 2027-01-24T17:00:00Z ✅). YouTube daily quota ran out during the upload: thumbnail, subtitles, playlist and AI disclosure are added by a second run after the 1 PM PKT reset (video_id is in info.json, never upload again).
+- **YouTube:** haSawK8unhE (private, scheduled 2027-01-24T17:00:00Z ✅). Thumbnail A, English subtitles, playlist "Your Body in Extreme Places" and AI disclosure added by a second run on 1 Jan 1:15 PM PKT (the daily quota had run out during the upload).
 - **Benchmark:** Stargaze ("YOU" journey step by step). **Topic demand:** Minute Zero "What If You Sped Up and Couldn't Stop?" gpLC_ELulyg (2.6M, 24.5K subs; no speech) and Etzal Studio, same theme (1.2M). **Pace + structure reference:** Unattended "What Actually Happens to an Astronaut Lost in Space?" 51kVbdlgHbQ (2.8M, 5.3K subs), ref_pace 172 wpm, style hook.
 - **Hook (H3, hook_check AUTO 7/7):** "In nine minutes, you hit the speed of light. Right now, you're walking at five kilometers an hour." Runner-ups: "You're at half the speed of light, and every star just turned blue." / "You have four minutes to live, and you're only walking." 3 promises (which minute kills you, why you were always fast, who says no) all paid off. Mid re-hook "Oh. Oh no." in minute 4. Ending A/B.
 - **Voice:** owner's cloned voice, American accent, style hook, 159 wpm with pauses. Every line whisper-checked, about 20 lines reworded or retaken; line tails were clipped ("light" heard as "life") -> trim keeps 83 ms.
