@@ -1,0 +1,1084 @@
+[
+ {
+  "key": "hook",
+  "title": "Cold open",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You've been sitting in this chair for a billion years.",
+    "start": 0.6,
+    "end": 3.44
+   },
+   {
+    "text": "But you only sat down for the sunset.",
+    "start": 3.72,
+    "end": 6.16
+   },
+   {
+    "text": "Since then, the sea has left and come back.",
+    "start": 6.44,
+    "end": 9.0
+   },
+   {
+    "text": "Your stars are gone.",
+    "start": 9.28,
+    "end": 10.92
+   },
+   {
+    "text": "Saturn has lost its rings.",
+    "start": 11.2,
+    "end": 13.08
+   },
+   {
+    "text": "And something you never even noticed is running out.",
+    "start": 13.36,
+    "end": 16.8
+   },
+   {
+    "text": "There are three things on this beach with you.",
+    "start": 17.08,
+    "end": 19.44
+   },
+   {
+    "text": "The sea.",
+    "start": 19.72,
+    "end": 20.68
+   },
+   {
+    "text": "The air.",
+    "start": 20.96,
+    "end": 21.88
+   },
+   {
+    "text": "And one crab.",
+    "start": 22.16,
+    "end": 23.48
+   },
+   {
+    "text": "Only one of them will still be here at the end.",
+    "start": 23.76,
+    "end": 26.68
+   },
+   {
+    "text": "Pick one now.",
+    "start": 26.96,
+    "end": 28.16
+   }
+  ],
+  "dur": 29.26
+ },
+ {
+  "key": "rules",
+  "title": "The rules",
+  "start": 29.26000000000001,
+  "sents": [
+   {
+    "text": "Here's how it works.",
+    "start": 0.6,
+    "end": 2.12
+   },
+   {
+    "text": "The chair can't break.",
+    "start": 2.4,
+    "end": 4.0
+   },
+   {
+    "text": "You don't age, and nothing can hurt you.",
+    "start": 4.28,
+    "end": 6.72
+   },
+   {
+    "text": "All you can do is watch.",
+    "start": 7.0,
+    "end": 8.72
+   },
+   {
+    "text": "The sun goes down, and comes back up, faster and faster.",
+    "start": 9.0,
+    "end": 12.8
+   },
+   {
+    "text": "And this glass bottle keeps the score.",
+    "start": 13.08,
+    "end": 15.68
+   },
+   {
+    "text": "Every age adds one layer of sand.",
+    "start": 15.96,
+    "end": 18.32
+   },
+   {
+    "text": "The dates are what scientists expect today.",
+    "start": 18.6,
+    "end": 21.12
+   },
+   {
+    "text": "Where they disagree, I'll tell you.",
+    "start": 21.4,
+    "end": 23.72
+   },
+   {
+    "text": "Are you ready?",
+    "start": 24.0,
+    "end": 25.2
+   },
+   {
+    "text": "Don't get up.",
+    "start": 25.48,
+    "end": 26.56
+   }
+  ],
+  "dur": 27.66
+ },
+ {
+  "key": "sea",
+  "title": "The sea comes to you",
+  "start": 56.92000000000002,
+  "sents": [
+   {
+    "text": "The first thousand years are the busy ones.",
+    "start": 0.6,
+    "end": 3.12
+   },
+   {
+    "text": "The sea is already rising when you sit down.",
+    "start": 3.4,
+    "end": 6.16
+   },
+   {
+    "text": "It touches your toes.",
+    "start": 6.44,
+    "end": 8.04
+   },
+   {
+    "text": "Then your knees.",
+    "start": 8.32,
+    "end": 9.52
+   },
+   {
+    "text": "By the year three thousand, it could be several meters higher.",
+    "start": 9.8,
+    "end": 13.44
+   },
+   {
+    "text": "So now you're sitting on the bottom of the ocean.",
+    "start": 13.72,
+    "end": 16.796
+   },
+   {
+    "text": "The town behind you moved away long ago.",
+    "start": 17.076,
+    "end": 20.076
+   },
+   {
+    "text": "A little fish lives in your hat now.",
+    "start": 20.356,
+    "end": 22.876
+   },
+   {
+    "text": "And the crab walks right past you.",
+    "start": 23.156,
+    "end": 25.396
+   },
+   {
+    "text": "Well, not the same crab.",
+    "start": 25.676,
+    "end": 27.396
+   },
+   {
+    "text": "That's its grandchild, about three hundred times over.",
+    "start": 27.676,
+    "end": 31.396
+   }
+  ],
+  "dur": 32.496
+ },
+ {
+  "key": "stars",
+  "title": "Your stars walk out",
+  "start": 89.41604166666669,
+  "sents": [
+   {
+    "text": "Twelve thousand years.",
+    "start": 0.6,
+    "end": 2.04
+   },
+   {
+    "text": "Look up through the water at night.",
+    "start": 2.32,
+    "end": 4.32
+   },
+   {
+    "text": "The North Star has lost its job.",
+    "start": 4.6,
+    "end": 6.96
+   },
+   {
+    "text": "Earth wobbles like a slow spinning top, and one wobble takes about twenty-six thousand years.",
+    "start": 7.24,
+    "end": 13.8
+   },
+   {
+    "text": "So now, north points near a brighter star, called Vega.",
+    "start": 14.08,
+    "end": 17.8
+   },
+   {
+    "text": "But that's the small change.",
+    "start": 18.08,
+    "end": 19.88
+   },
+   {
+    "text": "Every star you can see is moving.",
+    "start": 20.16,
+    "end": 22.4
+   },
+   {
+    "text": "After a hundred thousand years, the Big Dipper is bent out of shape.",
+    "start": 22.68,
+    "end": 27.08
+   },
+   {
+    "text": "The sky you learned as a kid is gone.",
+    "start": 27.36,
+    "end": 29.96
+   },
+   {
+    "text": "Nobody took it.",
+    "start": 30.24,
+    "end": 31.56
+   },
+   {
+    "text": "You just stayed too long.",
+    "start": 31.84,
+    "end": 33.6
+   }
+  ],
+  "dur": 34.7
+ },
+ {
+  "key": "ice",
+  "title": "The sea walks away",
+  "start": 124.11604166666667,
+  "sents": [
+   {
+    "text": "Then one day, your feet are dry.",
+    "start": 0.6,
+    "end": 2.88
+   },
+   {
+    "text": "The cold is back.",
+    "start": 3.16,
+    "end": 4.56
+   },
+   {
+    "text": "Ice is piling up on the land, kilometers thick, and all that ice is made from the sea.",
+    "start": 4.84,
+    "end": 10.873
+   },
+   {
+    "text": "In the last ice age, the ocean dropped about a hundred and twenty meters.",
+    "start": 11.153,
+    "end": 15.947
+   },
+   {
+    "text": "So the water walks away from you.",
+    "start": 16.227,
+    "end": 18.147
+   },
+   {
+    "text": "Ten kilometers.",
+    "start": 18.427,
+    "end": 19.787
+   },
+   {
+    "text": "Maybe a hundred.",
+    "start": 20.067,
+    "end": 21.467
+   },
+   {
+    "text": "Your beach is a grassy hill now, and something furry is sleeping on your feet.",
+    "start": 21.747,
+    "end": 26.427
+   },
+   {
+    "text": "The next ice age could start in about fifty thousand years.",
+    "start": 26.707,
+    "end": 30.587
+   },
+   {
+    "text": "But the gas we put in the air may push that back, to a hundred thousand years or more.",
+    "start": 30.867,
+    "end": 35.867
+   },
+   {
+    "text": "Then the ice melts, and the sea walks back in.",
+    "start": 36.147,
+    "end": 39.347
+   },
+   {
+    "text": "And then it leaves again.",
+    "start": 39.627,
+    "end": 41.267
+   },
+   {
+    "text": "Over and over.",
+    "start": 41.547,
+    "end": 42.827
+   },
+   {
+    "text": "The sea isn't leaving you.",
+    "start": 43.107,
+    "end": 44.907
+   },
+   {
+    "text": "It's breathing.",
+    "start": 45.187,
+    "end": 46.387
+   }
+  ],
+  "dur": 47.487
+ },
+ {
+  "key": "star",
+  "title": "A star comes to visit",
+  "start": 171.60283333333334,
+  "sents": [
+   {
+    "text": "One point three million years.",
+    "start": 0.6,
+    "end": 2.56
+   },
+   {
+    "text": "One of those stars is acting strange.",
+    "start": 2.84,
+    "end": 5.36
+   },
+   {
+    "text": "It gets a little brighter every century.",
+    "start": 5.64,
+    "end": 8.0
+   },
+   {
+    "text": "Today, it's sixty-two light-years away, and too faint to see.",
+    "start": 8.28,
+    "end": 12.2
+   },
+   {
+    "text": "But it's coming almost straight at us.",
+    "start": 12.48,
+    "end": 14.64
+   },
+   {
+    "text": "At its closest, it's only about two light-months away.",
+    "start": 14.92,
+    "end": 18.64
+   },
+   {
+    "text": "In your sky, it shines about as bright as Jupiter.",
+    "start": 18.92,
+    "end": 22.36
+   },
+   {
+    "text": "Don't worry, it won't hit us.",
+    "start": 22.64,
+    "end": 24.4
+   },
+   {
+    "text": "It just brushes past the cloud of icy comets around our solar system.",
+    "start": 24.68,
+    "end": 29.44
+   },
+   {
+    "text": "But that's like kicking a snowdrift.",
+    "start": 29.72,
+    "end": 31.72
+   },
+   {
+    "text": "For a very long time after that, extra comets fall toward the Sun.",
+    "start": 32.0,
+    "end": 36.6
+   },
+   {
+    "text": "And you've got the best seat on Earth.",
+    "start": 36.88,
+    "end": 38.88
+   }
+  ],
+  "dur": 39.98
+ },
+ {
+  "key": "moved",
+  "title": "You moved",
+  "start": 211.58283333333333,
+  "sents": [
+   {
+    "text": "Ten million years.",
+    "start": 0.6,
+    "end": 2.0
+   },
+   {
+    "text": "And now, a small surprise.",
+    "start": 2.28,
+    "end": 4.36
+   },
+   {
+    "text": "You never left your chair.",
+    "start": 4.64,
+    "end": 6.32
+   },
+   {
+    "text": "But you're not where you sat down.",
+    "start": 6.6,
+    "end": 8.64
+   },
+   {
+    "text": "The ground slides about as fast as your fingernails grow.",
+    "start": 8.92,
+    "end": 12.56
+   },
+   {
+    "text": "After ten million years, that's hundreds of kilometers.",
+    "start": 12.84,
+    "end": 16.56
+   },
+   {
+    "text": "You've crossed a whole country, sitting down.",
+    "start": 16.84,
+    "end": 19.48
+   },
+   {
+    "text": "Far away, East Africa has torn open, and a new sea has poured in.",
+    "start": 19.76,
+    "end": 24.52
+   },
+   {
+    "text": "And everything people built is gone.",
+    "start": 24.8,
+    "end": 27.16
+   },
+   {
+    "text": "The towers.",
+    "start": 27.44,
+    "end": 28.52
+   },
+   {
+    "text": "The bridges.",
+    "start": 28.8,
+    "end": 29.84
+   },
+   {
+    "text": "The roads.",
+    "start": 30.12,
+    "end": 31.12
+   },
+   {
+    "text": "All of it got pressed into one thin line in the rock.",
+    "start": 31.4,
+    "end": 34.72
+   },
+   {
+    "text": "Look at your bottle.",
+    "start": 35.0,
+    "end": 36.36
+   },
+   {
+    "text": "See that thin grey line?",
+    "start": 36.64,
+    "end": 38.44
+   },
+   {
+    "text": "That line is us.",
+    "start": 38.72,
+    "end": 40.08
+   },
+   {
+    "text": "That's everybody.",
+    "start": 40.36,
+    "end": 41.84
+   }
+  ],
+  "dur": 42.94
+ },
+ {
+  "key": "rock",
+  "title": "Oh no",
+  "start": 254.52283333333335,
+  "sents": [
+   {
+    "text": "One hundred million years.",
+    "start": 0.6,
+    "end": 2.32
+   },
+   {
+    "text": "There's a light in the sky, in the middle of the day.",
+    "start": 2.6,
+    "end": 5.64
+   },
+   {
+    "text": "It's getting bigger.",
+    "start": 5.92,
+    "end": 7.24
+   },
+   {
+    "text": "Oh.",
+    "start": 7.52,
+    "end": 8.28
+   },
+   {
+    "text": "Oh no.",
+    "start": 8.56,
+    "end": 9.56
+   },
+   {
+    "text": "A rock ten kilometers wide hits Earth about once every hundred million years.",
+    "start": 9.84,
+    "end": 15.16
+   },
+   {
+    "text": "That's only an average.",
+    "start": 15.44,
+    "end": 17.04
+   },
+   {
+    "text": "But you've been sitting here a long time.",
+    "start": 17.32,
+    "end": 19.68
+   },
+   {
+    "text": "First the sky burns.",
+    "start": 19.96,
+    "end": 21.56
+   },
+   {
+    "text": "Then a wave goes right over your head.",
+    "start": 21.84,
+    "end": 24.258
+   },
+   {
+    "text": "Then it gets dark, and it stays dark.",
+    "start": 24.538,
+    "end": 26.951
+   },
+   {
+    "text": "No birds.",
+    "start": 27.231,
+    "end": 28.351
+   },
+   {
+    "text": "No leaves.",
+    "start": 28.631,
+    "end": 29.671
+   },
+   {
+    "text": "Nothing moves.",
+    "start": 29.951,
+    "end": 31.111
+   },
+   {
+    "text": "Until one morning, the sand moves.",
+    "start": 31.391,
+    "end": 33.591
+   },
+   {
+    "text": "It's the crab.",
+    "start": 33.871,
+    "end": 35.111
+   },
+   {
+    "text": "Well, something shaped like a crab.",
+    "start": 35.391,
+    "end": 37.511
+   },
+   {
+    "text": "Nature has come up with that shape at least five separate times.",
+    "start": 37.791,
+    "end": 41.951
+   },
+   {
+    "text": "So this one may not even be family.",
+    "start": 42.231,
+    "end": 44.631
+   },
+   {
+    "text": "Oh, and Saturn's rings are gone.",
+    "start": 44.911,
+    "end": 47.151
+   },
+   {
+    "text": "They had a good run.",
+    "start": 47.431,
+    "end": 48.911
+   }
+  ],
+  "dur": 50.011
+ },
+ {
+  "key": "wall",
+  "title": "Your view is ruined",
+  "start": 304.53379166666633,
+  "sents": [
+   {
+    "text": "Two hundred and fifty million years.",
+    "start": 0.6,
+    "end": 2.88
+   },
+   {
+    "text": "There's something on the horizon.",
+    "start": 3.16,
+    "end": 5.04
+   },
+   {
+    "text": "It's land.",
+    "start": 5.32,
+    "end": 6.4
+   },
+   {
+    "text": "The other side of the ocean is coming over.",
+    "start": 6.68,
+    "end": 9.32
+   },
+   {
+    "text": "The continents are crashing back together, into one.",
+    "start": 9.6,
+    "end": 12.68
+   },
+   {
+    "text": "Your ocean turns into a lake.",
+    "start": 12.96,
+    "end": 14.92
+   },
+   {
+    "text": "Your lake turns into a mountain.",
+    "start": 15.2,
+    "end": 17.08
+   },
+   {
+    "text": "And now you're sitting in a desert, looking at a wall.",
+    "start": 17.36,
+    "end": 20.44
+   },
+   {
+    "text": "Scientists built this world inside a computer, and it's a bad one.",
+    "start": 20.72,
+    "end": 25.0
+   },
+   {
+    "text": "In the hottest months, most of the land goes above forty degrees.",
+    "start": 25.28,
+    "end": 29.52
+   },
+   {
+    "text": "Only about a tenth of it still works for animals like us.",
+    "start": 29.8,
+    "end": 33.286
+   },
+   {
+    "text": "And each day is about an hour longer now.",
+    "start": 33.566,
+    "end": 36.406
+   },
+   {
+    "text": "So you get extra time to enjoy it.",
+    "start": 36.686,
+    "end": 39.086
+   }
+  ],
+  "dur": 40.186
+ },
+ {
+  "key": "eclipse",
+  "title": "The last eclipse",
+  "start": 344.7194166666659,
+  "sents": [
+   {
+    "text": "Then, slowly, the rock cracks.",
+    "start": 0.6,
+    "end": 2.48
+   },
+   {
+    "text": "The land pulls apart.",
+    "start": 2.76,
+    "end": 4.327
+   },
+   {
+    "text": "And one morning, you hear waves.",
+    "start": 4.607,
+    "end": 6.567
+   },
+   {
+    "text": "The sea came back.",
+    "start": 6.847,
+    "end": 8.287
+   },
+   {
+    "text": "Six hundred million years.",
+    "start": 8.567,
+    "end": 10.287
+   },
+   {
+    "text": "Look up, because this is the last show.",
+    "start": 10.567,
+    "end": 12.847
+   },
+   {
+    "text": "The Moon has been drifting away, almost four centimeters a year.",
+    "start": 13.127,
+    "end": 17.327
+   },
+   {
+    "text": "Now it's nearly too small to cover the Sun.",
+    "start": 17.607,
+    "end": 20.355
+   },
+   {
+    "text": "But today, for a few seconds, it still does.",
+    "start": 20.635,
+    "end": 23.235
+   },
+   {
+    "text": "The sky goes dark.",
+    "start": 23.515,
+    "end": 25.115
+   },
+   {
+    "text": "The crab freezes.",
+    "start": 25.395,
+    "end": 26.795
+   },
+   {
+    "text": "Then the light comes back.",
+    "start": 27.075,
+    "end": 28.715
+   },
+   {
+    "text": "And that was it.",
+    "start": 28.995,
+    "end": 30.275
+   },
+   {
+    "text": "Around this time, Earth gets its last total eclipse.",
+    "start": 30.555,
+    "end": 34.155
+   },
+   {
+    "text": "After this, the Moon only leaves a ring.",
+    "start": 34.435,
+    "end": 37.115
+   }
+  ],
+  "dur": 38.215
+ },
+ {
+  "key": "green",
+  "title": "The green goes",
+  "start": 382.9342499999989,
+  "sents": [
+   {
+    "text": "Eight hundred million years.",
+    "start": 0.6,
+    "end": 2.36
+   },
+   {
+    "text": "Something's wrong with the hills.",
+    "start": 2.64,
+    "end": 4.48
+   },
+   {
+    "text": "They used to be green.",
+    "start": 4.76,
+    "end": 6.28
+   },
+   {
+    "text": "The Sun is slowly getting brighter, about ten percent every billion years.",
+    "start": 6.56,
+    "end": 11.4
+   },
+   {
+    "text": "And a warmer Earth pulls more carbon dioxide out of the air, and locks it away in rock.",
+    "start": 11.68,
+    "end": 17.52
+   },
+   {
+    "text": "But that gas is what plants eat.",
+    "start": 17.8,
+    "end": 19.8
+   },
+   {
+    "text": "So the plants are starving, in the best sunshine they've ever had.",
+    "start": 20.08,
+    "end": 24.16
+   },
+   {
+    "text": "First, the trees die.",
+    "start": 24.44,
+    "end": 26.04
+   },
+   {
+    "text": "Then the grass.",
+    "start": 26.32,
+    "end": 27.48
+   },
+   {
+    "text": "And this is the thing you never noticed.",
+    "start": 27.76,
+    "end": 30.2
+   },
+   {
+    "text": "Plants, and tiny green things in the sea, kept your air fresh.",
+    "start": 30.48,
+    "end": 34.32
+   }
+  ],
+  "dur": 35.42
+ },
+ {
+  "key": "air",
+  "title": "You take a breath",
+  "start": 418.35424999999856,
+  "sents": [
+   {
+    "text": "One billion years.",
+    "start": 0.6,
+    "end": 2.0
+   },
+   {
+    "text": "Take a deep breath.",
+    "start": 2.28,
+    "end": 3.72
+   },
+   {
+    "text": "It doesn't work.",
+    "start": 4.0,
+    "end": 5.28
+   },
+   {
+    "text": "The oxygen is almost gone.",
+    "start": 5.56,
+    "end": 7.68
+   },
+   {
+    "text": "Two scientists ran a computer model of this about four hundred thousand times.",
+    "start": 7.96,
+    "end": 13.84
+   },
+   {
+    "text": "On average, our oxygen lasts about one billion more years.",
+    "start": 14.12,
+    "end": 18.68
+   },
+   {
+    "text": "And when it goes, it goes fast.",
+    "start": 18.96,
+    "end": 20.88
+   },
+   {
+    "text": "Well, fast for a planet.",
+    "start": 21.16,
+    "end": 22.92
+   },
+   {
+    "text": "With no oxygen, there's no ozone layer.",
+    "start": 23.2,
+    "end": 26.24
+   },
+   {
+    "text": "So now, the sunlight burns.",
+    "start": 26.52,
+    "end": 28.56
+   },
+   {
+    "text": "And the crab?",
+    "start": 28.84,
+    "end": 30.08
+   },
+   {
+    "text": "It walked into the water a while ago.",
+    "start": 30.36,
+    "end": 32.68
+   },
+   {
+    "text": "It didn't come back.",
+    "start": 32.96,
+    "end": 34.36
+   }
+  ],
+  "dur": 35.46
+ },
+ {
+  "key": "versions",
+  "title": "Two endings",
+  "start": 453.81424999999825,
+  "sents": [
+   {
+    "text": "So, is the sea the winner?",
+    "start": 0.6,
+    "end": 2.24
+   },
+   {
+    "text": "That depends on who you ask.",
+    "start": 2.52,
+    "end": 4.28
+   },
+   {
+    "text": "Version one.",
+    "start": 4.56,
+    "end": 5.72
+   },
+   {
+    "text": "The Sun is ten percent brighter, and that's enough.",
+    "start": 6.0,
+    "end": 9.0
+   },
+   {
+    "text": "The sea turns to steam, and the steam slowly leaks into space.",
+    "start": 9.28,
+    "end": 13.52
+   },
+   {
+    "text": "Your beach becomes a desert of salt.",
+    "start": 13.8,
+    "end": 16.12
+   },
+   {
+    "text": "For a long time, that's what most scientists expected.",
+    "start": 16.4,
+    "end": 19.96
+   },
+   {
+    "text": "Version two.",
+    "start": 20.24,
+    "end": 21.36
+   },
+   {
+    "text": "Newer models, with real clouds and real wind, say, not yet.",
+    "start": 21.64,
+    "end": 25.88
+   },
+   {
+    "text": "They give the sea at least half a billion years more.",
+    "start": 26.16,
+    "end": 29.16
+   },
+   {
+    "text": "Nobody knows for sure which one is right.",
+    "start": 29.44,
+    "end": 31.92
+   },
+   {
+    "text": "But if it's version two, then you're not alone.",
+    "start": 32.2,
+    "end": 35.08
+   },
+   {
+    "text": "No fish.",
+    "start": 35.36,
+    "end": 36.4
+   },
+   {
+    "text": "No birds.",
+    "start": 36.68,
+    "end": 37.8
+   },
+   {
+    "text": "Just germs, and waves, and you.",
+    "start": 38.08,
+    "end": 40.2
+   }
+  ],
+  "dur": 41.3
+ },
+ {
+  "key": "end",
+  "title": "One last sunset",
+  "start": 495.114249999998,
+  "sents": [
+   {
+    "text": "So, which one did you pick?",
+    "start": 0.6,
+    "end": 2.44
+   },
+   {
+    "text": "The crab is gone.",
+    "start": 2.72,
+    "end": 4.2
+   },
+   {
+    "text": "The good air is gone.",
+    "start": 4.48,
+    "end": 6.0
+   },
+   {
+    "text": "And if version two is right, the last one sitting next to you is the sea.",
+    "start": 6.28,
+    "end": 10.8
+   },
+   {
+    "text": "Now look at your bottle.",
+    "start": 11.08,
+    "end": 12.76
+   },
+   {
+    "text": "Every forest.",
+    "start": 13.04,
+    "end": 14.36
+   },
+   {
+    "text": "Every whale.",
+    "start": 14.64,
+    "end": 15.84
+   },
+   {
+    "text": "Every person who ever lived.",
+    "start": 16.12,
+    "end": 18.12
+   },
+   {
+    "text": "It's all in there, in a few layers of sand.",
+    "start": 18.4,
+    "end": 21.03
+   },
+   {
+    "text": "And the day you sat down was one of the good ones.",
+    "start": 21.31,
+    "end": 24.39
+   },
+   {
+    "text": "Green hills.",
+    "start": 24.67,
+    "end": 25.95
+   },
+   {
+    "text": "Blue water.",
+    "start": 26.23,
+    "end": 27.35
+   },
+   {
+    "text": "Air you could breathe.",
+    "start": 27.63,
+    "end": 29.15
+   },
+   {
+    "text": "You spent a billion years waiting for a better sunset.",
+    "start": 29.43,
+    "end": 32.71
+   },
+   {
+    "text": "It was the first one.",
+    "start": 32.99,
+    "end": 34.59
+   },
+   {
+    "text": "You can get up now.",
+    "start": 34.87,
+    "end": 36.31
+   },
+   {
+    "text": "Subscribe, and I'll save you a chair.",
+    "start": 36.59,
+    "end": 38.83
+   }
+  ],
+  "dur": 39.93
+ }
+]

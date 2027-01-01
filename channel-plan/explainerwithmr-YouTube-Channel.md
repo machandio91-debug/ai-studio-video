@@ -793,6 +793,7 @@ Woh AI se un ka format copy karne walon ke khilaf bol rahe hain. Is liye hamare 
 | #24 G-force (Short) | CHALKBOARD: dark green board in a wooden frame, doubled chalk strokes, dust specks, half-erased formulas | big chalk G-dial 1→46, chalk figure on a chair squashed by yellow weight arrows, rocket launch, grayout tunnel, jet + squeeze, 1954 rocket sled on rails, 5 G / 9 G circles | ERASER-WIPE transitions, built in Remotion, "space" music (seed 24) + chalk taps / rocket / sled sfx, cloned voice (hook) |
 | #23 No suit (Short) | X-RAY / MEDICAL MONITOR: dark x-ray film + cyan scan grid, glowing x-ray body (skeleton, pink lungs, red heart), vitals monitor (timer, ECG, blood O2, 0 kPa), status-light tags (no filters) | 15 SEC dial + crossed-out explosion, breath out + cracked lungs, tongue bubbles + 100°→37° thermometer, swelling outline SKIN HOLDS, brain oxygen bar + dark fade, 1966 vacuum chamber + air rush, A DOOR / B HELMET cards | vitals-monitor HUD, SCANNER-BAR transitions, built in Remotion, "mystery" music (seed 23) + monitor beeps/bubbles/heartbeat sfx, cloned voice (hook) |
 → Agli videos me navy/purple space se HATKAR palette aur world chuno.
+| #21 Beach 1 Billion Years (Long) | sunset pink/orange, sea teal, sand gold, steam white | one beach that changes through 10 ages | coloured sand picture in a wooden tray, grain, glass bottle filling with sand layers |
 
 **⭐ FINAL SCHEDULE (8 Dec 2026 – user: "ab koi time change nahi"):**
 | Kya | Kaam shuru | Publish (PKT) | publish_at (UTC) |
@@ -1104,6 +1105,17 @@ Public numbers (vidIQ, 10 Dec raat):
 - Reference: The Guy That Asked – "What If YOU were Born In SPACE?" (527K in 4 days, 152-sub channel, 16 Dec; their Titan 29K, Mars 3K in hours) – mechanism copied: "born on ___" life told age by age with an AGE badge. Our own facts (NASA, Chang'e 4 radiation 2020), script, art, diver, voice; no characters copied.
 - Template `pipelines/moonborn_short/` + `remotion/src/videos/MoonBornShort.tsx` · `videos/moonborn_short.mp4` (1080×1920, -15.0 LUFS, music 17.5 dB under voice, stills + final QA ✅).
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
+
+### Long Video #21 – You Sit on a Beach for 1 Billion Years (8:55) – bana 1 Jan, publish 3 Jan 10 PM
+- **YouTube:** VIDEOID (private, scheduled 2027-01-03T17:00:00Z). Replaces the older-voice "All 8 Planets Merged" (qzp614GnOeU, private) in the same slot, owner's ask of 1 Jan.
+- **Benchmark:** Stargaze ("YOU" journey). **Reference (demand, pace, structure only):** OminiAM "What If You Traveled One Billion Years Into the Future?" _lu85gSD39k (1.2M views, 9.2K subs), ref_pace 155 wpm, style calm. Other openings studied: Jack Stone G8MSG1hx8tc (1.6M), Ink Explainer aY9gD8_wQs4 (2.8M). Ours has no time machine: one chair, one beach, you never move.
+- **Hook (hook_check AUTO 7/7):** "You've been sitting in this chair for a billion years. But you only sat down for the sunset." Viewer picks sea, air or one crab; answer: crab first, good air next, sea last (if the newer models are right).
+- **Voice:** owner's cloned voice, American accent, style calm, 148 wpm with pauses; every line whisper-checked, 16 lines reworded or retaken.
+- **Look:** NEW "COLOURED SAND PICTURE" (see Visual log). Remotion `Beach` (remotion/src/videos/Beach.tsx), pipeline `pipelines/beach_long/`.
+- **Music/mix:** code style "life" (first use), seed 121, 21.2 dB under speech; waves and wind beds.
+- **Thumbnails:** A "STILL / SITTING HERE"; B (Test & Compare) SCIENCE ALERT "WHO'S LEFT?" → `videos/beach_long_thumbnail_B.jpg`.
+- **Facts:** in the header of `pipelines/beach_long/script.py`, sources in the description.
+- Pinned comment (3 Jan): "Which one did you pick at the start: the sea, the air, or the crab?"
 
 ### Long Video #20 – What If You Went 10x Faster Every Minute? (11:38) – bana 1 Jan, publish 24 Jan 10 PM
 - **YouTube:** haSawK8unhE (private, scheduled 2027-01-24T17:00:00Z ✅). Thumbnail A, English subtitles, playlist "Your Body in Extreme Places" and AI disclosure added by a second run on 1 Jan 1:15 PM PKT (the daily quota had run out during the upload).

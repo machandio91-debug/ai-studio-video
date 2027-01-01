@@ -33,7 +33,7 @@ info = {
  "hook": {"line": "You've been sitting in this chair for a billion years.", "next": "But you only sat down for the sunset.", "subject": "billion",
   "first_picture": "a bored person with a pile of sand on the hat, camera flies back to show a giant pale sun and a steaming white sea",
   "others": ["Your feet were wet when you sat down. Now the sea is gone.", "Three things sit next to you on this beach. Only one will stay."],
-  "second_picture": {"at": HOOK2, "what": "hard cut back to day one: an ordinary pink sunset, a smile, a drink and a little crab"}},
+  "second_picture": {"at": 3.7, "what": "hard cut back to day one: an ordinary pink sunset, a smile, a drink and a little crab"}},
  "variety": {"structure": "viewer test", "ending": "subscribe line", "look": "coloured sand picture in a wooden tray: flat poured sand shapes with grain, one beach chair, and a glass bottle that gets a new sand layer per age"},
  "gate": GATE,
  "strategy": {"passes": ["you", "extreme", "picture", "science", "demand"], "proof": "https://www.youtube.com/watch?v=_lu85gSD39k"},

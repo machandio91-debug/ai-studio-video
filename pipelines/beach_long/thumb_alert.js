@@ -8,8 +8,8 @@ const { chromium } = require('playwright'); const fs = require('fs');
   const art = 'data:image/png;base64,' + fs.readFileSync(__dirname + '/thumb_art.png').toString('base64');
   const d = await p.evaluate(async (art) => {
     const cv = document.getElementById('c'); cv.width = 1920; cv.height = 1080; const ctx = cv.getContext('2d');
-    const im = new Image(); im.src = art; await im.decode(); ctx.drawImage(im, 0, 0, 1920, 1080);
-    alertFrame(ctx, 1920, 1080, { top: '1 BILLION YEARS, 1 BEACH', big: "WHO'S LEFT?", banner: 'SEA, AIR, OR ONE CRAB.', side: 'right' });
+    const im = new Image(); im.src = art; await im.decode(); ctx.drawImage(im, 30, 0, 150, 1080, 0, 0, 330, 1080); ctx.drawImage(im, 180, 0, 1590, 1080, 330, 0, 1590, 1080);
+    alertFrame(ctx, 1920, 1080, { top: '1 BILLION YEARS', big: "WHO'S LEFT?", banner: 'SEA, AIR, OR ONE CRAB.', side: 'right' });
     return cv.toDataURL('image/jpeg', 0.92);
   }, art);
   fs.writeFileSync(process.argv[2], Buffer.from(d.split(',')[1], 'base64')); await b.close();
