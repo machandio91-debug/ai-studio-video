@@ -227,9 +227,11 @@ const SHOTS: Record<string, (p: SP) => Shot[]> = { hook: hookShots, rules: rules
 
 // HUD: the climbing speed + minute clock + distance from home
 const AVG = SPEEDS.slice(1).map((s, i) => (s + SPEEDS[i]) / 2 / 60);
+// minute 9: same percentages (and moments) as the gauge and the narration
+const c9 = (p: number) => { const K = [[0, 0.4633], [0.14, 0.9], [0.195, 0.99], [0.235, 0.999], [0.37, 0.9994], [1, 0.9999]]; for (let i = 1; i < K.length; i++) if (p <= K[i][0]) return lerp(K[i - 1][1], K[i][1], (p - K[i - 1][0]) / (K[i][0] - K[i - 1][0])); return 0.9999; };
 const Hud: React.FC<{ k: string; p: number; freeze?: number }> = ({ k, p }) => {
-  const m = Number(k.slice(1)); const v = m < 9 ? lerp(SPEEDS[m - 1], SPEEDS[m], p) : lerp(5e8, 1.0785e9, 1 - Math.pow(1 - p, 4));
-  const dist = AVG.slice(0, Math.min(m, 9) - 1).reduce((a, b) => a + b, 0) + (m < 9 ? p * (SPEEDS[m - 1] + (v - SPEEDS[m - 1]) / 2) / 60 : p * 1.4e7);
+  const m = Number(k.slice(1)); const v = m < 9 ? lerp(SPEEDS[m - 1], SPEEDS[m], p) : 1.07925e9 * c9(p);
+  const dist = AVG.slice(0, Math.min(m, 9) - 1).reduce((a, b) => a + b, 0) + (m < 9 ? p * (SPEEDS[m - 1] + (v - SPEEDS[m - 1]) / 2) / 60 : p * 1.75e7);
   const rv = v < 1000 ? v : Number(v.toPrecision(3)); const rd = dist < 10 ? dist.toFixed(1) : num(dist < 1000 ? dist : Number(dist.toPrecision(3)));
   const s = `${num(m === 9 ? Number(v.toPrecision(4)) : rv)} KM/H`; const a = p * 6.283 - Math.PI / 2; const big = p > 0.5 ? 1 : 0;
   return <g>
