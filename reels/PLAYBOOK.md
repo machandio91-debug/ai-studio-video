@@ -39,6 +39,7 @@ The YouTube channel Desert Crops World is shut down too (its chat, 27 Dec; workf
 ## Page 4: Neon Pulse 2D: CONNECTED (27 Dec 2026, `action=check` OK)
 Daily at 7 PM PKT, like the other Pages: 1 Reel + 1 photo post (10 PM) + 1 story. First one: `ready/fb_neon_textneck` (the only one with its own Follow ending).
 - **Content:** our own @NeonPulse2D Short from YouTube, one day after it went public there (11 PM PKT the evening before), newest not yet in `reels/LOG.md`.
+  **From 3 Jan 2027 (told by the Neon chat): no Neon Short on Sundays, one 16:9 long instead. Never put the long on Page 4.** So on Mondays there may be no new Short: use an older public one not yet in `reels/LOG.md` (not on the skip list); none left = no Neon Reel that day, and say so in the report, it is not an error.
   Its chat makes the Short; never change its videos, files, branch or tasks. Take the files from `origin/main`, else from its branch (`ccr-53685db4-hllimb`), read-only.
   No new Short to use = no Reel for Page 4 that day; say so. The older one not yet used (crunches) may fill such a day.
 - **Page 4, skip:** `neonpulse2d_steps7000` (10,000 steps): made private on YouTube 30 Dec 2026 because it looks like the crunches Short. Next one: "Taller in the Morning, Shorter by Night" (4gRAPN7Zu30).
