@@ -8,7 +8,7 @@
     "blink rate phone",
     "20 20 20 rule"
   ],
-  "ai_disclosure": false,
+  "ai_disclosure": true,
   "cta": "Subscribe before your next blink.",
   "variety": {
     "structure": "viewer test",
