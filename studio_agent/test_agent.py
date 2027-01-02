@@ -374,7 +374,7 @@ def upload_gate_tests(tmp):
     """The upload itself must refuse a video that breaks the rules, before it talks to YouTube."""
     d = os.path.join(tmp, 'bad_upload'); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'video.mp4'), 'wb').write(b'x')
-    json.dump({'channel': 'scalescope', 'title': '\U0001F631 Egg #shorts', 'description': 'x', 'variety': {'structure': 'zz1', 'ending': 'zz2', 'look': 'zz3', 'music': 'zz4'}},
+    json.dump({'channel': 'desertcropsworld', 'title': '\U0001F631 Egg #shorts', 'description': 'x'},
               open(os.path.join(d, 'info.json'), 'w'))
     r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'upload_ready.py'), d], capture_output=True, text=True)
     out = r.stdout + r.stderr
