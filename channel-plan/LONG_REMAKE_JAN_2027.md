@@ -28,3 +28,6 @@ Starting ideas (change them if the research gives something better):
 Anything fails or the video is not good enough: the old copy stays scheduled, tell the owner plainly.
 YouTube quota resets 1 PM PKT: upload after that if an upload or subtitle step says quota.
 Comment 15 min after each goes public (send_later), owner pins it.
+
+**Upload check since 3 Jan (PR 94):** the upload workflow runs the full preflight with the newest rules from main. The old copy of the same topic is still scheduled at that moment, so if only that blocks the new one, add
+`"replacement_ok": "owner, 2 Jan 2027: 10/17/24 in teeno long videos ko new rules k mutabiq bana kar upload karna hai"` to `info.json` (true here: the owner asked for these three new copies). Any other problem is fixed in the video, never with a false value.
