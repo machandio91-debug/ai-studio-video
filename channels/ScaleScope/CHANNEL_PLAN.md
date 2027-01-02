@@ -436,6 +436,13 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
    numbers ya labels ko na dhake, is liye end card mein us ki jagah khaali chhoro (y ~1150–1400) aur "FOLLOW FOR MORE" text hata do (button wahi kaam karta hai).
    Loop frame (aakhri 0.25 s) par button na ho. Uploaded / scheduled videos ko dobara mat banao.
 
+## 2n. Facts and sameness check (owner, 2 Jan 2027; every new video from 3 Jan)
+- `info.json` needs `"facts": [{"say": "<number exactly as on screen>", "source": "https://..."}]`, one for EVERY number on screen (the check wants at least 2).
+  Open and read the page for this video, never from memory; `"own calculation: <the sum>"` is allowed. Look twice at longer / shorter / equal, units and missing limits.
+- `python studio_agent/same_check.py ready/<folder>` compares the finished mp4 with our last 8 videos: new seed, chords and style for the music, words not always in the same place.
+- The same idea as another of our channels within 30 days is refused. All tools and rules in one list: `docs/STUDIO_INDEX.md`.
+- Checked 2 Jan: egg (EvEOBOTUgvQ) and sitting still (DEr34wurUJY) have neither the same music nor the same layout as the 8 videos before them.
+
 ## 3. Schedule
 
 - Roz 1 Short. **Post 7 PM PKT (9 AM New York), video 10 PM PKT (12 PM New York).** YouTube Studio ke "Schedule" se set karna hai
