@@ -33,7 +33,7 @@ Take the structure only. Never its lines, clips, characters, logo or look.
 
 ## B. Risk check (per channel, about once a month or when a format is repeated)
 1. `python .claude/skills/viral-research/scripts/risk_check.py <channel>`: counts title shapes and lengths from the daily stats (free).
-2. Read YouTube's current rules: https://support.google.com/youtube/answer/1311392 . If the network blocks it, use WebSearch and say so.
+2. Read `docs/YPP_RULES.md` and YouTube's current rules: https://support.google.com/youtube/answer/1311392 (update the file when they changed). If the network blocks it, use WebSearch and say so.
 3. Look, do not guess: a contact sheet of the last 15-25 covers and five scripts side by side. A video counts as repetitive when
    - its script would still work with the names and numbers swapped into an earlier one, or it follows the same beat order and ending;
    - its cover and screen layout are the same as the others with one object changed.

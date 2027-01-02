@@ -118,10 +118,11 @@ The full YPP needs (check the current numbers on YouTube's help page before you 
 - **From 1 Feb 2027, new applicants for ads:** 1,000 subscribers + **8,000 qualified watch hours in 365 days** or **20M qualified Shorts views in 90 days**; the 500-subscriber tier
   (fan funding, Shopping) stays at 3,000 hours or 3M Shorts views ([YouTube, checked through search 29 Dec 2026](https://support.google.com/youtube/thread/451804019)).
 
+Checked on the real Help pages 2 Jan 2027, details in `docs/YPP_RULES.md`. The lower tier is not open in Pakistan.
 There is also a lower tier with fan funding only (about 500 subscribers plus recent uploads and watch hours). Exact numbers vary by country.
 
 How we get there faster without risk:
-1. **Long videos make the watch hours.** Example: a 10-minute video with 20K views, watched about half on average, is about 1,600 hours (40% of the goal). Our real average may be lower.
+1. **Long videos make the watch hours.** Example: a 10-minute video with 20K views, watched about half on average, is about 1,600 hours (40% of the old 4,000 goal, 20% of the new 8,000). Our real average may be lower.
    So one strong long video a week matters more than 10 weak Shorts.
 2. **Shorts bring subscribers.** They should point to the long series (end screen, pinned comment), never repeat it.
 3. **Series and playlists keep people watching.** Put every series in a playlist and link the next episode on the end screen.
