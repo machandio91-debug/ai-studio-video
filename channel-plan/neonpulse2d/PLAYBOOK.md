@@ -51,12 +51,23 @@ Tags: base_tags + 3 topic tags. First comment (owner, 26 Dec 2026: "Coment ka se
 Never ask viewers for symptoms, weight or medical details. The API cannot pin: give the owner the link to pin it in the app.
 
 ## Cadence and upload
-1 Short a day, publish **11 PM PKT** (`T18:00:00Z`, 1 PM US Eastern), private + scheduled via `ready/neonpulse2d_<topic>/`
+**Monday to Saturday 1 Short a day; Sunday 1 LONG and no Short** (see "Weekly long"). Publish **11 PM PKT** (`T18:00:00Z`, 1 PM US Eastern), private + scheduled via `ready/neonpulse2d_<topic>/`
 and `upload-ready.yml`. `"ai_disclosure": false` (no realistic AI people; synthetic voice is TTS narration) unless realistic
 AI imagery is ever used. Log every video in `research/neonpulse2d.md`.
 
 **After every upload (owner, 27 Dec 2026):** `bash pipelines/neon_short/keep_video.sh neonpulse2d_<topic>` puts the same video.mp4 on the
 branch `neon-videos`, so the Facebook chat can post it on the Page "Neon Pulse 2D". Keep that branch; never merge it into main.
+
+## Weekly long (owner, 2 Jan 2027: "Han")
+Every **Sunday 11 PM PKT** (`T18:00:00Z`), made by the Sunday run of the daily task. No Short that day.
+- 4 to 6 min, 16:9, same black + neon look and voice, one question told hour by hour / day by day. Topic with no Short in the last 14 days. Health safety rules as above.
+- Organs are never cartoon characters (that is other channels' style). Not the same device twice: the first long used a red-sand hourglass and an hour counter, the next one needs its own.
+- Build: `pipelines/neon_short/<topic>/script.py` with `GAP, TAIL, SPEED, HOLD` (HOLD = 6 quiet seconds for YouTube's end screen), then `tts.py`; `remotion/src/videos/neon/NeonWide.tsx`
+  (16:9 frame, captions, `V` = a new picture per sentence) and `Sleep24.tsx` as the example. Keep drawings inside x 60 to 1640, y 150 to 870 when the side picture is on.
+- Look at two stills of EVERY sentence before the render. `info.json`: `"format": "long"`, gate also needs `payoff`, chapters in the description, `"skip_base_tags": true`, folder name ends in `_long`.
+- Give the owner the Studio link to add the clickable end screen (Subscribe + a video) in the Editor.
+- Topics: (1) 24 hours without sleep, 3 Jan; (2) food through the body, hour by hour, 10 Jan; (3) what 30 days of daily walking changes, 17 Jan.
+- **Decision after 3 longs** (our own line, not a YouTube rule): at least one with 500+ views and about 40% watched on average = every third day; else go back to Shorts only.
 
 ## Reference winners (vidIQ, 23 Dec 2026, Shorts 1M+, channels < 500K): mechanism only, never their words or look
 - "10,000 steps was never science. It was an ad." (Quiet Wolf, 2.2M): myth-bust hook that names a famous number.
