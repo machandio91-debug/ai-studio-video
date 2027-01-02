@@ -37,6 +37,29 @@ def spoken(info):
         return []      # seo.py reports a broken timeline
 
 
+def dead_links(info, opener=None):
+    """Sources whose page does not exist (an invented or mistyped link). Runs in the upload job, which has open internet.
+    A site that blocks robots or answers late is only noted, never counted."""
+    import urllib.error, urllib.request
+    opener, out = opener or urllib.request.urlopen, []
+    for url in sorted({str(f.get('source')).strip() for f in info.get('facts') or [] if isinstance(f, dict) and str(f.get('source')).startswith('http')}):
+        try:
+            opener(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; link check)'}), timeout=15).close()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                out.append(f'facts: this source page does not exist ({e.code}): {url}')
+            else:
+                print(f'note: could not open {url} ({e.code})')
+        except urllib.error.URLError as e:
+            if 'Name or service not known' in str(e) or 'No address associated' in str(e):
+                out.append(f'facts: this source site does not exist: {url}')
+            else:
+                print(f'note: could not open {url} ({e.reason})')
+        except Exception as e:
+            print(f'note: could not open {url} ({type(e).__name__})')
+    return out
+
+
 def problems(info):
     facts = info.get('facts')
     if not isinstance(facts, list) or not all(isinstance(f, dict) for f in facts or [0]):
