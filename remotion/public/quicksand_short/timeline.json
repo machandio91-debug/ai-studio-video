@@ -1,0 +1,141 @@
+[
+ {
+  "key": "hook",
+  "title": "QUICKSAND",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "You're up to your knees in quicksand.",
+    "start": 0.05,
+    "end": 1.85
+   },
+   {
+    "text": "One kick, and it's at your waist.",
+    "start": 1.97,
+    "end": 3.77
+   },
+   {
+    "text": "Then you stop.",
+    "start": 3.89,
+    "end": 5.09
+   }
+  ],
+  "dur": 5.41
+ },
+ {
+  "key": "float",
+  "title": "YOU FLOAT",
+  "start": 5.41,
+  "sents": [
+   {
+    "text": "You can't sink any deeper.",
+    "start": 0.044,
+    "end": 1.447
+   },
+   {
+    "text": "Quicksand is about twice as dense as you.",
+    "start": 1.553,
+    "end": 3.658
+   },
+   {
+    "text": "So you float.",
+    "start": 3.763,
+    "end": 4.746
+   }
+  ],
+  "dur": 5.026
+ },
+ {
+  "key": "grip",
+  "title": "THE GRIP",
+  "start": 10.436,
+  "sents": [
+   {
+    "text": "But try to leave, and the sand packs tight around your feet.",
+    "start": 0.044,
+    "end": 2.991
+   }
+  ],
+  "dur": 3.272
+ },
+ {
+  "key": "car",
+  "title": "LIKE A CAR",
+  "start": 13.708,
+  "sents": [
+   {
+    "text": "Pulling one foot out takes about the force to lift a car.",
+    "start": 0.044,
+    "end": 3.026
+   }
+  ],
+  "dur": 3.307
+ },
+ {
+  "key": "tide",
+  "title": "THE TIDE",
+  "start": 17.015,
+  "sents": [
+   {
+    "text": "And that's the real danger.",
+    "start": 0.044,
+    "end": 1.412
+   },
+   {
+    "text": "The tide comes back.",
+    "start": 1.518,
+    "end": 2.816
+   }
+  ],
+  "dur": 3.096
+ },
+ {
+  "key": "out",
+  "title": "WIGGLE",
+  "start": 20.112,
+  "sents": [
+   {
+    "text": "So don't pull.",
+    "start": 0.044,
+    "end": 0.991
+   },
+   {
+    "text": "Lean back, and wiggle your legs.",
+    "start": 1.096,
+    "end": 2.746
+   },
+   {
+    "text": "Water slips in, and the sand lets go.",
+    "start": 2.851,
+    "end": 4.921
+   }
+  ],
+  "dur": 5.202
+ },
+ {
+  "key": "up",
+  "title": "IT HOLDS YOU",
+  "start": 25.314,
+  "sents": [
+   {
+    "text": "Now the same sand is holding you up.",
+    "start": 0.044,
+    "end": 1.939
+   }
+  ],
+  "dur": 2.219
+ },
+ {
+  "key": "cta",
+  "title": "SUBSCRIBE",
+  "start": 27.533,
+  "sents": [
+   {
+    "text": "Subscribe, and stay afloat.",
+    "start": 0.044,
+    "end": 1.658
+   }
+  ],
+  "dur": 1.939
+ }
+]

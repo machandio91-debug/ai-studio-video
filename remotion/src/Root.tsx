@@ -20,6 +20,7 @@ import { OrbitShort, OrbitShortProps, OrbitShortCover } from './videos/OrbitShor
 import { LoudShort, LoudShortProps, LoudShortCover } from './videos/LoudShort';
 import { PbhShort, PbhShortProps, PbhShortCover } from './videos/PbhShort';
 import { StopShort, StopShortProps, StopShortCover } from './videos/StopShort';
+import { QuicksandShort, QuicksandShortProps, QuicksandShortCover } from './videos/QuicksandShort';
 import { PennyShort, PennyShortProps, PennyShortCover } from './videos/PennyShort';
 import { LiftShort, LiftShortProps, LiftShortCover } from './videos/LiftShort';
 import { SlipShort, SlipShortProps, SlipShortCover } from './videos/SlipShort';
@@ -118,6 +119,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="StopShort" component={StopShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'stop_short', timeline: [] } as StopShortProps} calculateMetadata={fromTimeline} />
     <Still id="StopShortCover" component={StopShortCover} width={1080} height={1920} />
+    <Composition id="QuicksandShort" component={QuicksandShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'quicksand_short', timeline: [] } as QuicksandShortProps} calculateMetadata={fromTimeline} />
+    <Still id="QuicksandShortCover" component={QuicksandShortCover} width={1080} height={1920} />
     <Composition id="PennyShort" component={PennyShort} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'penny_short', timeline: [] } as PennyShortProps} calculateMetadata={fromTimeline} />
     <Still id="PennyShortCover" component={PennyShortCover} width={1080} height={1920} />

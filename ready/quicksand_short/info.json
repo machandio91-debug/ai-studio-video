@@ -1,0 +1,86 @@
+{
+ "channel": "explainerwithmr",
+ "title": "Why Quicksand Can't Swallow You Whole",
+ "description": "Can quicksand swallow you? No. You sink to about your waist and then you float, because quicksand is about twice as dense as your body. The real trap is getting your feet back out.\n\nWhen you move, the wet sand turns runny and you sink. Then the grains settle and pack tightly around your feet. Researchers in Amsterdam estimated that pulling one foot out at one centimetre per second takes about 10,000 newtons, roughly the force needed to lift a medium-sized car. The real danger is being stuck when the tide comes in. Their advice: stay calm, lie back and move your legs in small wiggles, so water gets between the grains. On a real beach, call for help at once.\n\nSources:\n- Khaldoun, Eiser, Wegdam and Bonn, \"Liquefaction of quicksand under stress\", Nature 437, 635 (2005): https://www.nature.com/articles/437635a\n- Nature News, 28 September 2005: https://www.nature.com/news/2005/050926/full/news050926-9.html\n- National Geographic: Quicksand Science, Why It Traps, How to Escape\n- Live Science: Quicksand Myth Debunked\n\nNarration: the creator's own voice, AI-cloned. Animation made with code.\n\n#quicksand #physics #science",
+ "tags": [
+  "can quicksand swallow you",
+  "quicksand",
+  "how to escape quicksand",
+  "quicksand myth",
+  "what happens in quicksand",
+  "how deep is quicksand",
+  "quicksand science",
+  "density",
+  "physics of sand"
+ ],
+ "search": "can quicksand swallow you",
+ "playlist": "Your Body in Extreme Places",
+ "timeline": "remotion/public/quicksand_short/timeline.json",
+ "ai_disclosure": true,
+ "publish_at": "2027-01-03T10:00:00Z",
+ "cta": "Subscribe, and stay afloat.",
+ "hook": {
+  "line": "You're up to your knees in quicksand.",
+  "next": "One kick, and it's at your waist.",
+  "subject": "quicksand",
+  "first_picture": "a big figure with wide eyes and waving arms, legs already inside the cut-away sand, still sinking",
+  "others": [
+   "Quicksand has your legs.",
+   "The ground just ate your legs."
+  ],
+  "second_picture": {
+   "at": 1.9,
+   "what": "one leg kicks out of the sand, grains fly, and the body drops to the belt"
+  },
+  "answer_at": 5.5
+ },
+ "variety": {
+  "structure": "myth fix",
+  "ending": "subscribe line",
+  "look": "ancient Greek vase: orange clay, black figures, cream skin, sliding key-pattern bands, cut-away sand with the legs inside"
+ },
+ "strategy": {
+  "passes": [
+   "you",
+   "extreme",
+   "picture",
+   "science",
+   "demand"
+  ],
+  "proof": "https://www.youtube.com/watch?v=4rPzdGYKMcU"
+ },
+ "gate": {
+  "click": "PASS: 36 characters, an old film fear turned around in plain words, nothing promised that the video does not show",
+  "cover": "PASS: one big shocked face with raised hands, sand at the belt, YOU STOP HERE readable at phone size; orange vase look unlike the last covers",
+  "opening": "PASS: frame 0 is a big figure already in the sand with arms waving, still sinking; the kick at 1.9 s, the drop to the belt by 3 s, STOP at 3.9 s",
+  "promise": "PASS: the title is answered at 5.5 to 10 s (twice as dense, you float), then the packed sand, the car, the tide and the way out",
+  "only us": "PASS: own vase drawing, own cut-away of the legs, one foot against one car on a rope, own cloned voice"
+ },
+ "story": {
+  "stake": "you are stuck in quicksand and have to get out before the tide comes back",
+  "turns": [
+   {
+    "at": 5.5,
+    "new": "a hand pushes you down but you pop up again: you float",
+    "but": true
+   },
+   {
+    "at": 10.4,
+    "new": "you try to leave and the sand packs around your feet"
+   },
+   {
+    "at": 13.7,
+    "new": "one foot needs the pull that lifts a car"
+   },
+   {
+    "at": 18.5,
+    "new": "the tide comes back toward you"
+   },
+   {
+    "at": 21.2,
+    "new": "you lean back, wiggle, and the feet come free"
+   }
+  ],
+  "end": "the same sand that pulled you down at the start now carries you on your back"
+ }
+}
