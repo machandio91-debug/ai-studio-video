@@ -141,6 +141,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 - **Har video ka alag music (owner, 2 Jan 2027, `docs/YPP_RULES.md` section 7):** `music.py` ka 8wan lafz = style: `halftime` (~96 BPM), `breaks` (~132), `disco` (~118), `tribal` (~108), `waltz` (~150), `drive` (purana, aglay 5 videos tak band). Har dafa naya style, key AUR speed. `info.json` `"variety"` mein `"music": "disco F major 118 BPM"` zaroori. Upar hamesha peele lafz bhi nahi: rang scene ke hisaab se badlo.
 - **30 din mein wohi khayal hamare doosre channel par na ho:** script se pehle `research/stats/explainerwithmr.md` aur `neonpulse2d.md` dekho ("speed doubled" dono par aa chuka, dobara nahi).
 - **2 Jan 2027: 10 purani look-alike Shorts PRIVATE** (owner ke kehne par, setup chat ne ki, run 53298111111): s1Coj-Tt88k, S4jqNVQJQZQ, sC_MlK8ZGW0, r2k2PKAJzDU, QNd8ro9wWoI, awo_Pad2u-0, Vs6Fg6oN97k, dr8C71_PISM, HC_Py4syPAk, jgMdjfoHveE. Dobara public, upload ya delete NAHI karna; un ke comment pin karne ki zaroorat nahi.
+- **2 Jan 2027, do aur PRIVATE** (owner ke kehne par, setup chat, run 53299216517): AC-S5UklmBM (Fastest Animal, 1,199 views), 2QVTkZhfH2Y (Giraffe vs School Bus, 8). Dobara public / upload / delete NAHI, jab tak owner na kahe. Public ab sirf: Biggest Star, Betelgeuse, Speed Doubled, Sperm Whale (+ egg 2 Jan, sitting still 3 Jan).
 - **Mana:** PolyForm Noncommercial, CC-BY-NC, ya bina license wale repos/assets.
 
 ## 2c. Gumroad books
