@@ -371,6 +371,18 @@ def variety_tests(tmp):
     check('channel care: About changes, name + banner stay', new == {'channel': {'title': 'T', 'keywords': 'k', 'description': 'new'}, 'image': {'bannerExternalUrl': 'u'}})
 
 
+def upload_gate_tests(tmp):
+    """The upload itself must refuse a video that breaks the rules, before it talks to YouTube."""
+    d = os.path.join(tmp, 'bad_upload'); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'video.mp4'), 'wb').write(b'x')
+    json.dump({'channel': 'desertcropsworld', 'title': '\U0001F631 Egg #shorts', 'description': 'x'},
+              open(os.path.join(d, 'info.json'), 'w'))
+    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'upload_ready.py'), d], capture_output=True, text=True)
+    out = r.stdout + r.stderr
+    check('upload refuses a video that breaks the rules', r.returncode != 0 and 'NOT UPLOADED' in out and 'emoji in the title' in out
+          and 'list the sources' in out and '"hook"' in out)
+
+
 def facebook_tests():
     import facebook as fb
     env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
@@ -421,6 +433,7 @@ if __name__ == '__main__':
     variety_tests(tmp)
     facebook_tests()
     upload_tests(tmp)
+    upload_gate_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()
     if '--render' in sys.argv:
