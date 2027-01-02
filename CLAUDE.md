@@ -6,6 +6,10 @@ This repo is a free, open-source video studio for one creator who runs two YouTu
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
+## Everything in one place (owner, 2 Jan 2027): read `docs/STUDIO_INDEX.md` at the start of every chat
+Every repo, tool, method and rule file we have, with the step of a video where it is used. It only points: each channel keeps its own category, voice, plan and schedule.
+Add a new tool there too. Use a tool only when a scene needs it, never all of them in every video.
+
 ## Hard rules (always)
 - **Original content only.** Take a reference video's idea, format and genre, never its script, characters,
   mascots, logos or exact look. Kurzgesagt-like means the *genre* (flat vector, glow, science), not their birds or style copy.
@@ -119,6 +123,10 @@ Read from YouTube's own Help pages; full list, AI label, applying and appeal: `d
 ## The upload itself checks every rule (owner, 2 Jan 2027: "kal se usi hisaab se uploading hogi"): all YouTube channels
 - "Upload Ready Video" runs the newest `preflight.py` from main before it uploads: title rules, 14-day topic, max 2 a day, sources, AI label, hook, story, gate, music, look,
   search words, playlist, subtitles. One problem = nothing is uploaded. Fix the video or `info.json` honestly; never fill in a false value to pass, never upload another way.
+- **No video may need to be hidden later (owner, 2 Jan 2027).** The reasons for 30+ hidden videos are now checked BEFORE the upload, on the finished file, not on what the chat wrote:
+  `same_check.py` listens for the same music and looks for the same layout as the channel's last 8 videos; `fact_check.py` needs `"facts": [{"say", "source"}]` for every spoken number,
+  record and "safe" line (open the source and read it, never from memory); `content_rules.py` also blocks the same idea on two of our channels within 30 days.
+  Every day before the videos go public the Facebook chat looks at each scheduled one with fresh eyes; what it finds is fixed while the video is still private.
 - A machine cannot see everything: `docs/YPP_RULES.md` (spam, copied material, children, shock, health and money advice) is still read by the chat for each video.
 
 ## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat

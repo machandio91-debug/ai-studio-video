@@ -3,6 +3,8 @@
 Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Sirf wohi lagaye jo commercial (paise wale) istemal ki ijazat dete hain.
 ⭐ = GitHub stars (December 2026).
 
+**Sab kuch aik jagah: `docs/STUDIO_INDEX.md`** (kaunsa tool kis kaam ke liye, kaise). Ye file licence aur wajah ke liye hai.
+
 ## ✅ System mein lag gaye
 
 | Repo | License | Kya kaam | Kahan |
@@ -23,6 +25,8 @@ Aapke channels **monetized** hain, isliye har repo ka **license** check kiya. Si
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | GPL-3.0 (renders hamare) | Claude se Blender app chalana, **sirf laptop par** | skill `studio-tools` |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐7.8k | MIT (sounds bhi commercial free, credit zaroori nahi) | Sound effects likh kar banayein: whoosh, pop, dhamaka, pani, hawa. Bina GPU, seconds mein | skill `studio-tools` |
 | [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox) (naya naam Mirli) | App MIT, har model ki apni licence: sirf MiDashengLM-Gen (Apache-2.0) aur ACE-Step (MIT) | AI sound effects aur music. GPU ke baghair bohat slow. Us ki aawaz / clone **use nahi** karni | skill `studio-tools` |
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | MIT | 630 handmade 3D looks (clay, origami, voxel), bina GPU | skill `film-styles` |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Apache-2.0 | Bahar ki nayi skill lagane se pehle khatra dhoondta hai | skill `studio-tools` |
 | [bynne2602/muse2api](https://github.com/bynne2602/muse2api) | MIT (unofficial) | Meta Muse clips. Account ka khatra hai, sirf doosra account use karein | `studio_agent/muse_provider.py` |
 
 **Note:** LTX aur Wan GPU par chalte hain. Yahan GPU nahi hai, isliye inka code sirf bina-GPU wale raste se test hua hai. Pehli dafa Kaggle/Colab par chala kar dekhein.

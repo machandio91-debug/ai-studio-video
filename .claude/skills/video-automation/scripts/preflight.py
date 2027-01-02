@@ -52,7 +52,8 @@ def title_rules(info, dur):
     if info.get('replacement_ok'):      # the owner said yes to a new copy of this very video
         rows = [r for r in rows if r[1].strip().lower() != info.get('title', '').strip().lower()]
     short = info.get('format', 'short' if (dur or 0) < 60 else 'long') == 'short'
-    return ['title: ' + p for p in content_rules.check(info.get('title', ''), info['channel'], info.get('tags', []), short, day, rows)]
+    return ['title: ' + p for p in content_rules.check(info.get('title', ''), info['channel'], info.get('tags', []), short, day, rows)
+            + content_rules.other_channel_problems(info.get('title', ''), info['channel'], day)]
 
 
 def check(folder):
@@ -101,6 +102,9 @@ def check(folder):
     elif 'channel' in info:
         ch = info['channel']
         problems += title_rules(info, dur)
+        import fact_check, same_check
+        problems += fact_check.problems(info)
+        problems += same_check.problems(folder, info)
         if 'source' not in desc.lower():
             problems.append('description: list the sources ("Sources: ...")')
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'studio_agent', 'upload_ready.py'), folder, '--dry-run'],
