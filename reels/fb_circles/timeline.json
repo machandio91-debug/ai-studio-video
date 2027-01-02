@@ -1,0 +1,142 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "What are these green dots in the desert?",
+    "start": 0.2,
+    "end": 2.36
+   }
+  ],
+  "dur": 2.69
+ },
+ {
+  "key": "size",
+  "title": "One farm",
+  "start": 2.6900000000000004,
+  "sents": [
+   {
+    "text": "Each one is a farm field, about one kilometer wide.",
+    "start": 0.2,
+    "end": 3.76
+   }
+  ],
+  "dur": 4.09
+ },
+ {
+  "key": "arm",
+  "title": "The arm",
+  "start": 6.780000000000001,
+  "sents": [
+   {
+    "text": "A long arm of sprinklers rolls around the middle, so the field grows as a circle.",
+    "start": 0.2,
+    "end": 5.24
+   }
+  ],
+  "dur": 5.57
+ },
+ {
+  "key": "rain",
+  "title": "The problem",
+  "start": 12.350000000000001,
+  "sents": [
+   {
+    "text": "But almost no rain falls here.",
+    "start": 0.2,
+    "end": 2.2
+   },
+   {
+    "text": "So where does the water come from?",
+    "start": 2.38,
+    "end": 4.3
+   }
+  ],
+  "dur": 4.63
+ },
+ {
+  "key": "deep",
+  "title": "The well",
+  "start": 16.98,
+  "sents": [
+   {
+    "text": "From wells that go down as far as one kilometer.",
+    "start": 0.2,
+    "end": 3.12
+   }
+  ],
+  "dur": 3.45
+ },
+ {
+  "key": "old",
+  "title": "Old rain",
+  "start": 20.43,
+  "sents": [
+   {
+    "text": "This water fell as rain tens of thousands of years ago, when Arabia was wetter.",
+    "start": 0.2,
+    "end": 5.12
+   }
+  ],
+  "dur": 5.45
+ },
+ {
+  "key": "refill",
+  "title": "No refill",
+  "start": 25.879999999999995,
+  "sents": [
+   {
+    "text": "Today's rain is too little to fill it back up.",
+    "start": 0.2,
+    "end": 2.84
+   }
+  ],
+  "dur": 3.17
+ },
+ {
+  "key": "wheat",
+  "title": "Wheat",
+  "start": 29.049999999999994,
+  "sents": [
+   {
+    "text": "Saudi Arabia once grew so much desert wheat that it sold it abroad.",
+    "start": 0.2,
+    "end": 4.56
+   },
+   {
+    "text": "Then it ended the program, to save the water.",
+    "start": 4.74,
+    "end": 7.3
+   }
+  ],
+  "dur": 7.63
+ },
+ {
+  "key": "back",
+  "title": "The dots again",
+  "start": 36.67999999999999,
+  "sents": [
+   {
+    "text": "So every green dot you see is drinking rain from the Ice Age.",
+    "start": 0.2,
+    "end": 4.08
+   }
+  ],
+  "dur": 4.41
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 41.089999999999996,
+  "sents": [
+   {
+    "text": "Follow to see how deserts grow food.",
+    "start": 0.2,
+    "end": 2.4
+   }
+  ],
+  "dur": 2.73
+ }
+]

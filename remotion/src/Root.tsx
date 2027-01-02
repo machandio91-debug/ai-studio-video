@@ -66,6 +66,7 @@ import { Heartbeat } from './videos/fb/Heartbeat';
 import { CometTail } from './videos/fb/CometTail';
 import { CometPost, CometStory, OwlPost, OwlStory, NeonKnucklesPost, NeonKnucklesStory } from './videos/fb/SocialStills8';
 import { OwlNeck } from './videos/fb/OwlNeck';
+import { DesertCircles } from './videos/fb/DesertCircles';
 import { CrowFaces } from './videos/fb/CrowFaces';
 import { YearTrip } from './videos/fb/YearTrip';
 import { CrowPost, CrowStory, NeonShrinkPost, NeonShrinkStory, OrbitPost, OrbitStory } from './videos/fb/SocialStills6';
@@ -255,6 +256,8 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_comet', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbOwl" component={OwlNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_owl', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbDesertCircles" component={DesertCircles} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_circles', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="FbCometPost" component={CometPost} width={1080} height={1350} />
     <Still id="FbCometStory" component={CometStory} width={1080} height={1920} />
     <Still id="FbOwlPost" component={OwlPost} width={1080} height={1350} />

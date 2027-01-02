@@ -1,0 +1,76 @@
+{
+  "facebook_page": "3",
+  "description": "What are these green circles in the desert? Farm fields, each about 1 km wide, seen from space in the north of Saudi Arabia.\n\nAn arm of sprinklers on wheels rolls around a point in the middle, so the crop grows as a circle. Only about 100 to 200 mm of rain falls here in a year. The water comes from wells that can reach about 1 km down, into rock that filled up in a much wetter time. NASA gives about 20,000 years for this area, and carbon dating at another Saudi farm area gave more than 30,000. Today's rain does not refill it.\n\nIn the early 1990s Saudi Arabia was a big wheat exporter. It ended its wheat program around 2016 to save water.\n\nSources: NASA Earth Observatory, Crop Circles in the Desert: https://science.nasa.gov/earth/earth-observatory/crop-circles-in-the-desert-77900/ and Desert Crops Thrive as the Aquifer Shrinks; World-Grain; Middle East Quarterly\n\nSatellite picture: contains modified Copernicus Sentinel data 2018, colours brightened. Footage: Pixabay (Kmeel_com, Amirirani, ChristianBodhi), filmed in other places. Underground drawings are ours, not to scale: the real water sits in tiny gaps in the rock. Narration: the creator's own voice, AI-cloned.\n\n#desert #farming #water",
+  "search": "green circles in the desert",
+  "ai_disclosure": true,
+  "publish_at": "2027-01-02T14:00:00Z",
+  "cta": "Follow to see how deserts grow food.",
+  "strategy": {
+    "passes": [
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "hook": {
+    "line": "What are these green dots in the desert?",
+    "next": "Each one is a farm field, about one kilometer wide.",
+    "subject": "desert",
+    "first_picture": "a real satellite view pulls back from a few green circles to hundreds of them",
+    "others": [
+      "Someone is farming the middle of a desert.",
+      "This desert is covered in perfect green circles."
+    ],
+    "second_picture": {
+      "at": 2.7,
+      "what": "close view of single round fields with a 1 km ruler"
+    },
+    "answer_at": 2.9
+  },
+  "story": {
+    "stake": "Hundreds of farms live on water that today's rain does not put back",
+    "turns": [
+      {
+        "at": 2.9,
+        "new": "each dot is a farm field one kilometer wide"
+      },
+      {
+        "at": 7.0,
+        "new": "a rolling arm of sprinklers makes the circle"
+      },
+      {
+        "at": 12.5,
+        "new": "almost no rain falls here, so the water must come from somewhere else",
+        "but": true
+      },
+      {
+        "at": 17.2,
+        "new": "wells go down as far as one kilometer"
+      },
+      {
+        "at": 20.6,
+        "new": "the water is rain that fell tens of thousands of years ago"
+      },
+      {
+        "at": 26.1,
+        "new": "today's rain is too little to refill it"
+      },
+      {
+        "at": 29.2,
+        "new": "the desert grew wheat to sell abroad, then the program ended"
+      },
+      {
+        "at": 36.9,
+        "new": "the same dots again: they drink Ice Age rain"
+      }
+    ],
+    "end": "The satellite picture from the first second comes back and now we know what the dots are drinking"
+  },
+  "gate": {
+    "click": "PASS: hundreds of perfect green circles on orange sand make you ask what they are",
+    "cover": "PASS: sharp satellite circles fill the first frame, four-word title is readable",
+    "opening": "PASS: the view pulls back from a few circles to hundreds from second 0",
+    "promise": "PASS: dots explained at 3 s, the water's age at 20 s, same dots return at the end",
+    "only us": "PASS: our own crop of Sentinel-2 data, own arm and well drawings, owner's voice"
+  }
+}
