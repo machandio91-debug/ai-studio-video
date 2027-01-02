@@ -2,6 +2,8 @@
 Usage: python studio_agent/schedule_check.py      (changes nothing; exit 1 = something needs a look)"""
 import datetime as dt
 import json
+import os
+import re
 import subprocess
 import sys
 
@@ -43,6 +45,27 @@ def scheduled(branch):
     return days
 
 
+def youtube_decisions():
+    """What YouTube did to our videos by itself (decisions.py writes it every evening into the private repo). Lines for the owner's report only."""
+    path = 'decisions/status.md'
+    try:
+        text = run('gh', 'api', '-H', 'Accept: application/vnd.github.raw', f'repos/{REPO.split("/")[0]}/studio-private-reports/contents/{path}')
+    except RuntimeError:
+        here = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'studio-private-reports')
+        try:
+            run('git', '-C', here, 'pull', '-q')
+            text = open(os.path.join(here, path), encoding='utf-8').read()
+        except (RuntimeError, OSError):
+            return ['UNKNOWN  YouTube decisions: open the private repo studio-private-reports (add_repo) and read decisions/status.md'], 1
+    day = re.search(r'checked (\d{4}-\d\d-\d\d)', text)
+    old = not day or (dt.datetime.now(dt.timezone.utc).date() - dt.date.fromisoformat(day.group(1))).days > 2
+    found = [x for x in text.splitlines() if x.startswith('- ')]
+    out = ['YOUTUBE  ' + x[2:] for x in found] or ['OK       YouTube did nothing to our videos by itself (strikes: only Studio and e-mail show them)']
+    if old:
+        out.append('UNKNOWN  YouTube decisions: the report is more than 2 days old, the evening job did not write it')
+    return out, len(found) + old
+
+
 def main():
     today, bad, cache = dt.datetime.now(PKT).date(), 0, {}
     for name, (branch, ahead) in OUTLETS.items():
@@ -67,6 +90,9 @@ def main():
     except RuntimeError as e:
         print(f'UNKNOWN  GitHub jobs: {e}')
         bad += 1
+    lines, n = youtube_decisions()
+    print('\n'.join(lines))
+    bad += n
     print('Note: ready/ shows what was planned; the upload log is the proof that it is on the channel.')
     return 1 if bad else 0
 
