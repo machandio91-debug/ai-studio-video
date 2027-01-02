@@ -348,8 +348,19 @@ def variety_tests(tmp):
     check('ScaleScope: another subject passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', money) == [])
     v = {'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'containsSyntheticMedia': True}}
     check('channel care: private stops the schedule, keeps the AI label', cc.private_body(v)['status'] == {'privacyStatus': 'private', 'containsSyntheticMedia': True})
-    lab = cc.label_body({'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'license': 'youtube'}})['status']
-    check('channel care: AI label on, schedule and license stay', lab == {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'license': 'youtube', 'containsSyntheticMedia': True})
+    import ai_disclose as ad
+    sent, keep = {}, ad._req
+    def fake(method, url, data=None, headers=None, **k):
+        st = {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'license': 'youtube'}
+        if method == 'PUT':
+            sent.update(json.loads(data)['status']); return 200, {}, json.dumps({'status': sent}).encode()
+        return 200, {}, json.dumps({'items': [{'status': st, 'snippet': {'title': 't'}}]}).encode()
+    ad._req = fake
+    try:
+        ok = ad.set_ai_on(type('Y', (), {'_auth': lambda self, h=None: h or {}})(), 'x')
+    finally:
+        ad._req = keep
+    check('AI label: on, schedule and license stay', ok and sent == {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'license': 'youtube', 'containsSyntheticMedia': True})
     ch = {'id': 'c', 'brandingSettings': {'channel': {'title': 'T', 'keywords': 'k', 'description': 'old'}, 'image': {'bannerExternalUrl': 'u'}}}
     new = cc.about_body(ch, 'new')['brandingSettings']
     check('channel care: About changes, name + banner stay', new == {'channel': {'title': 'T', 'keywords': 'k', 'description': 'new'}, 'image': {'bannerExternalUrl': 'u'}})
