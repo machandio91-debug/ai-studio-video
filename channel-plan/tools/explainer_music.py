@@ -26,7 +26,6 @@ STYLES = {
   'life':    dict(prog=[[53, 60, 64, 67, 69], [48, 55, 60, 64, 67], [50, 57, 60, 65, 69], [46, 53, 58, 62, 65]], bar=3.2, arp=[0, 2, 3, 4, 3, 2, 1, 2], arp_div=8, seed=2),
   'mystery': dict(prog=[[45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [38, 45, 50, 53, 57], [40, 47, 52, 56, 59]], bar=4.4, arp=[4, 3, 2, 1, 2, 3], arp_div=6, seed=3),
   'wonder':  dict(prog=[[48, 55, 60, 64, 67], [45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [43, 50, 55, 59, 62]], bar=3.4, arp=[0, 2, 4, 2, 3, 4, 3, 1], arp_div=8, seed=4),
-  'drive':   dict(prog=[[40, 52, 55, 59, 62], [36, 48, 52, 55, 59], [43, 50, 55, 59, 62], [38, 50, 54, 57, 61]], bar=2.6, arp=[0, 3, 1, 4, 2, 3, 1, 2], arp_div=8, seed=5),
 }
 
 # ---------------- instruments (return mono arrays) ----------------
@@ -119,6 +118,10 @@ def render(tl, total, style='space', levels=None, seed=None):
     st = STYLES[style]; rng = np.random.default_rng(seed if seed is not None else st['seed'])
     L = level_curve(tl, total, levels or {}); lv = lambda x: float(L[min(len(L) - 1, max(0, int(x)))])
     n = int((total + 3) * SR); bed = np.zeros((n, 2)); rhythm = np.zeros((n, 2))
+    # The seed really changes the tune: key, speed, chord order and melody order (until 2 Jan 2027 it changed nothing).
+    key = int(rng.integers(-4, 5)); turn = int(rng.integers(0, len(st['prog'])))
+    prog = [[m + key for m in ch] for ch in st['prog'][turn:] + st['prog'][:turn]]
+    st = dict(st, prog=prog, bar=st['bar'] * float(rng.uniform(0.88, 1.12)), arp=[int(x) for x in rng.permutation(st['arp'])])
     bar, prog = st['bar'], st['prog']; nb = int(np.ceil(total / bar)) + 1
     for b in range(nb):
         t0 = b * bar; ch = prog[b % len(prog)]; I = lv(t0)
