@@ -988,7 +988,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Would you live under the ring (A) or by the frozen tide (B)? 👇"
 
 ### Video #34 – Why Quicksand Can't Swallow You Whole (Short, 29.5 s) – bana 2 Jan, publish 3 Jan 3 PM
-- **Uploaded:** https://studio.youtube.com/video/1CkmdNQ_YAY/edit (private, scheduled 2027-01-03T10:00:00Z), thumbnail SET, AI disclosure ON, subtitles ADDED, playlist "Your Body in Extreme Places" ADDED. Cover "YOU STOP HERE".
+- **Uploaded:** https://studio.youtube.com/video/Pe1kizh3iio/edit (private, scheduled 2027-01-03T10:00:00Z), thumbnail SET, AI disclosure ON, subtitles ADDED, playlist "Your Body in Extreme Places" ADDED. Cover "YOU STOP HERE".
 - Benchmark: BOU. Structure "myth fix" (belief, why you float, the real trap, the way out), ending = subscribe line. Strategy: 5/5.
 - Reference (pace + reversal only): The Whoosh MSo3EElVUDY (10.4M in 3 days), 229 wpm → style hook, 175 wpm. Demand: LOYA 4rPzdGYKMcU (9.2M, 222x). Also studied: Zack D. 6b-gC-1Bu0c (3.7M in 1 day).
 - Hook: H1 "You're up to your knees in quicksand. One kick, and it's at your waist. Then you stop." auto 6/7 + manual 3/3 = 9/10, hook_score OK. Runner-ups: H6 "Quicksand will never pull you under...", H2 "Ten thousand newtons..." (all 10 in pipelines/quicksand_short/script.py).
@@ -1116,7 +1116,7 @@ Public numbers (vidIQ, 10 Dec raat):
 - Pinned comment: "Stay on the Moon (A) or learn to walk on Earth (B)? 👇"
 
 ### Long Video #21 – You Sit on a Beach for 1 Billion Years (8:55) – bana 1 Jan, publish 3 Jan 10 PM
-- **YouTube:** Mhsvv68sJtw (private, scheduled 2027-01-03T17:00:00Z). Replaces the older-voice "All 8 Planets Merged" (qzp614GnOeU, private) in the same slot, owner's ask of 1 Jan.
+- **YouTube:** hq11yRtD-v4 (private, scheduled 2027-01-03T17:00:00Z). Replaces the older-voice "All 8 Planets Merged" (qzp614GnOeU, private) in the same slot, owner's ask of 1 Jan.
 - **Benchmark:** Stargaze ("YOU" journey). **Reference (demand, pace, structure only):** OminiAM "What If You Traveled One Billion Years Into the Future?" _lu85gSD39k (1.2M views, 9.2K subs), ref_pace 155 wpm, style calm. Other openings studied: Jack Stone G8MSG1hx8tc (1.6M), Ink Explainer aY9gD8_wQs4 (2.8M). Ours has no time machine: one chair, one beach, you never move.
 - **Hook (hook_check AUTO 7/7):** "You've been sitting in this chair for a billion years. But you only sat down for the sunset." Viewer picks sea, air or one crab; answer: crab first, good air next, sea last (if the newer models are right).
 - **Voice:** owner's cloned voice, American accent, style calm, 148 wpm with pauses; every line whisper-checked, 16 lines reworded or retaken.
