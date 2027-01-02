@@ -34,6 +34,7 @@ Numbers: vidIQ, 21 Dec 2026 (earnings = vidIQ estimate, not the channel's real r
 ## Page 3 is STOPPED (owner, 27 Dec 2026: "Desert wala page ab band kar do")
 No new Reel, post or story for Desert Crops World. 28 public Reels had 71 views in all; on 25 and 26 Dec its Reels got 0 while Pages 1 and 2 got about 250 each.
 The Page is not deleted, and its last scheduled Reel and post (27 Dec) stay. Start again only when the owner asks.
+2 Jan 2027: the owner asked for ONE Reel (`fb_circles`, real satellite picture). That does not restart the daily plan: nothing more here until the owner asks.
 The YouTube channel Desert Crops World is shut down too (its chat, 27 Dec; workflow "Desert Daily Short" is disabled): no checks, and send its chat no messages.
 
 ## Page 4: Neon Pulse 2D: CONNECTED (27 Dec 2026, `action=check` OK)
