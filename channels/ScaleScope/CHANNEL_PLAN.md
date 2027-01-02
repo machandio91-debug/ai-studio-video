@@ -54,9 +54,9 @@
 
 > 📏 **LENGTH RULE (30 Dec 2026, main PR 77, `research/risk/2026-12-31.md`):** 1 second ke andar wali lengths ek jaisi ginti hain; aakhri 5 mein se 3 = upload ruk jata hai. Script se PEHLE `python studio_agent/variety.py scalescope` chalao aur blocked lengths dekho (30 Dec raat: 24, 25, 26 s). Kahani jitni ho utni lambi, na kheencho na bhagao. Titles: "X vs Y" aur "How ...?" 15 mein se 5-5 hain, is liye doosre sawal wale andaz bhi. #48 (22 s, phone se) variety.py ko nazar nahi aata, khud yaad rakho.
 
-> 📉 **RETENTION (29 Dec 2026, main PR 72, `research/retention/scalescope.md`, har shaam update):** har naye video se pehle parho (skill viral-research part C). Biggest Star 62% avg, 4–8 s mein bari giravat; Fastest Animal 52%, 4–11 s mein giravat. Sirf 2 videos 100+ views wali hain = ishara, saboot nahi. Nayi video mein (30 Dec ke run se) aazmao, natija log karo:
+> 📉 **RETENTION (29 Dec 2026, har shaam update; 2 Jan 2027 se PRIVATE repo `studio-private-reports`, `retention/scalescope.md`: add_repo (access read) + clone. Number is public repo, video ya post mein KABHI na likho):** har naye video se pehle parho (skill viral-research part C). Dono purani winners mein bari giravat 4–11 s mein. Sirf 2 videos 100+ views wali hain = ishara, saboot nahi. Nayi video mein (30 Dec ke run se) aazmao, natija log karo:
 > 1. **Doosra surprise 4–8 s par** (scale ki bari chhalang; sab se chhoti/jaani cheez se shuru na karo). 2. Jo step viewer ko pehle se pata hai wo chhota. 3. Sab se bari cheez aakhir mein, lekin shuru mein hi ishara do ke wo aa rahi hai.
-> 4. **Second 0 sab se pehle (PR 73):** "Stayed (about)" Biggest Star 38%, Fastest Animal 27% = 3 channels mein sab se kam (Studio wale number jaisa, bilkul wahi nahi; sirf apni Shorts ka aapas mein muqabla). Frame 0 par hi SAB SE BARA size farq screen par aur harkat mein; khaali background ya akela title nahi; pehle lafz chhote, fit ho to viewer tasveer mein ("YOU next to ..."). "3 s par baaqi" wala number foran swipe karne walon ko nahi dikhata.
+> 4. **Second 0 sab se pehle (PR 73):** "Stayed" hamare 3 channels mein sab se kam (number private report mein). Frame 0 par hi SAB SE BARA size farq screen par aur harkat mein; khaali background ya akela title nahi; pehle lafz chhote, fit ho to viewer tasveer mein ("YOU next to ..."). "3 s par baaqi" wala number foran swipe karne walon ko nahi dikhata.
 > 5. **Ending chhoti** (@explainerwithmr ki ek video ka sabaq, saboot nahi): sab se bari cheez sab se aakhir mein, us ke baad sirf ~2–3 s jin mein sawal + Subscribe button saath, alag end card nahi, tasveer chalti rahe. docs/CTA.md wahi.
 > #48 (ban chuki, waisi hi): sound barrier 4.9 s, Earth chhorna 7.9 s.
 
@@ -65,8 +65,8 @@
 **25 Dec 2026 se (OWNER FAISLA, "Han"): wapas SIZE / SPEED COMPARISONS (space + animals + nature).** vidIQ 25 Dec:
 "size comparison" ~1.59M searches/month (competition 64) vs "money visualized" ~18K (24); chhote channels ke size-comparison
 Shorts 0.5M–21.5M (1.5K–77K subs), money Shorts zyadatar 10–30K. Apne channel par bhi 1,200-views wali dono videos space/animal
-comparison theen; Money at Scale 0–15 views. YouTube AI (owner ne 25 Dec ko share kiya): stayed-to-watch 32.78% (67% pehle 1–2 s
-mein swipe), retention 59.91%, 90% traffic Shorts feed → **masla pehla second hai**, koi pabandi nahi.
+comparison theen; Money at Scale 0–15 views. YouTube AI (owner ne 25 Dec ko share kiya): stayed-to-watch kam (zyadatar log pehle 1–2 s
+mein swipe), traffic Shorts feed se → **masla pehla second hai**, koi pabandi nahi.
 - Formula: ek familiar cheez → hairan karne wala size/speed comparison → har 3–4 s escalation → aakhri twist → loop. 18–25 s.
 - Money at Scale ab **kabhi kabhi** (hafte mein max 1), behtar "space ko paise se naapo" mix (jaise "agar paani ka ek qatra $1M ho").
   Money wali videos par purane rules (no advice, disclaimer line, source + saal) wahi.
@@ -141,7 +141,7 @@ Topics aur plan wohi rahenge. Owner ki file (OPEN_SOURCE_REPOS.md) aur reference
 - **Har video ka alag music (owner, 2 Jan 2027, `docs/YPP_RULES.md` section 7):** `music.py` ka 8wan lafz = style: `halftime` (~96 BPM), `breaks` (~132), `disco` (~118), `tribal` (~108), `waltz` (~150), `drive` (purana, aglay 5 videos tak band). Har dafa naya style, key AUR speed. `info.json` `"variety"` mein `"music": "disco F major 118 BPM"` zaroori. Upar hamesha peele lafz bhi nahi: rang scene ke hisaab se badlo.
 - **30 din mein wohi khayal hamare doosre channel par na ho:** script se pehle `research/stats/explainerwithmr.md` aur `neonpulse2d.md` dekho ("speed doubled" dono par aa chuka, dobara nahi).
 - **2 Jan 2027: 10 purani look-alike Shorts PRIVATE** (owner ke kehne par, setup chat ne ki, run 53298111111): s1Coj-Tt88k, S4jqNVQJQZQ, sC_MlK8ZGW0, r2k2PKAJzDU, QNd8ro9wWoI, awo_Pad2u-0, Vs6Fg6oN97k, dr8C71_PISM, HC_Py4syPAk, jgMdjfoHveE. Dobara public, upload ya delete NAHI karna; un ke comment pin karne ki zaroorat nahi.
-- **2 Jan 2027, do aur PRIVATE** (owner ke kehne par, setup chat, run 53299216517): AC-S5UklmBM (Fastest Animal, 1,199 views), 2QVTkZhfH2Y (Giraffe vs School Bus, 8). Dobara public / upload / delete NAHI, jab tak owner na kahe. Public ab sirf: Biggest Star, Betelgeuse, Speed Doubled, Sperm Whale (+ egg 2 Jan, sitting still 3 Jan).
+- **2 Jan 2027, do aur PRIVATE** (owner ke kehne par, setup chat, run 53299216517): AC-S5UklmBM (Fastest Animal, 1,199 views), 2QVTkZhfH2Y (Giraffe vs School Bus, 8). Dobara public / upload / delete NAHI, jab tak owner na kahe. Phir Betelgeuse b7xjdw8pkEM aur Sperm Whale kyz3Vvm1F3g bhi PRIVATE (wohi dhun, setup chat, PR 92). Public ab sirf: Biggest Star, Speed Doubled (+ egg 2 Jan, sitting still 3 Jan).
 - **2 Jan 2027, music badal kar dobara upload (owner ki ijazat se, sirf yehi do, aam rule wohi: video EK dafa upload):** Egg = EvEOBOTUgvQ (disco F major 118 BPM, run 53301782197), Sitting Still = DEr34wurUJY (breaks D minor 132 BPM, run 53301838477), wohi waqt. Purani copies Yf_CLfPGybU aur XekG2ThdFEw PRIVATE, schedule hata diya (run 53301992185, list se check): dobara public / upload / delete NAHI.
 - **Mana:** PolyForm Noncommercial, CC-BY-NC, ya bina license wale repos/assets.
 
@@ -421,7 +421,7 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 - **Data check:** 10 Dec ki voiceover videos (2–18 views) music-only (1,200) se kamzor chali thin. Is liye voice wali videos ke views Daily check log mein alag likho; 5 videos baad owner ko comparison batao.
 - Sample aane tak videos bina voice bante rahenge, aur roz ki report mein owner ko yaad dilaya jayega.
 
-## 2m. FIRST-SECOND HOOK RULE (25 Dec 2026, YouTube AI data: stayed-to-watch 32.78%) — HAR video par laazmi
+## 2m. FIRST-SECOND HOOK RULE (25 Dec 2026, YouTube AI data: zyadatar log pehle 1–2 s mein chale jate hain) — HAR video par laazmi
 1. **Frame 0 = poori screen par HARKAT** (cheez badh rahi/gir rahi/zoom/race) + upar sirf **3–5 bade lafz** (jaise "PLUTO vs USA").
    Koi dim overlay, laal quiz box, A/B/C chips ya title card pehle 3 s mein NAHI.
 2. News header/ticker pehle 2 s mein NAHI (fade in 2 s ke baad ho sakta hai, ya bilkul chhor do). Tag "SCALE SCOPE".
@@ -493,7 +493,7 @@ Owner: "aage se upload hone wali videos meri clone voice mein, waisa andaaz jais
 
 ### 4b. SIZE / SPEED COMPARISON ideas (31 Dec se order: S5, S3, S6, #49, S9, #43, #44, #45, #46)
 
-> **29 Dec, YouTube AI ka doosra jawab (owner ne bheja):** 28 din, 28 Shorts, 2,663 views, 0 net subs, stayed-to-watch 32.76% (25 Dec ko 32.78%, yani koi badlaav nahi), 89.82% Shorts feed; "koi technical masla nahi". Stars 1,204 + Fastest 1,199 = ~90% views. Series rule: **#41 (stars) agla**, phir animals (S8); lagatar do episode nahi. Purana data yaad rahe: 3 Dec ke baad animals/space topics bhi ~0 rahe aur #42 (race part 2) sirf 8, is liye topic akela hal nahi; phone test ka natija 2 Jan ko.
+> **29 Dec, YouTube AI ka doosra jawab (owner ne bheja):** 28 din, 28 Shorts, 2,663 views, 0 net subs, stayed-to-watch mein 25 Dec se koi badlaav nahi, traffic Shorts feed se; "koi technical masla nahi". Stars 1,204 + Fastest 1,199 = ~90% views. Series rule: **#41 (stars) agla**, phir animals (S8); lagatar do episode nahi. Purana data yaad rahe: 3 Dec ke baad animals/space topics bhi ~0 rahe aur #42 (race part 2) sirf 8, is liye topic akela hal nahi; phone test ka natija 2 Jan ko.
 
 | # | Idea | Status |
 |---|---|---|
