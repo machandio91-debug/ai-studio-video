@@ -1,0 +1,73 @@
+{
+  "facebook_page": "2",
+  "description": "How far can an owl turn its head? Up to 270 degrees, three quarters of a full circle. Most people manage about 80 to either side.\n\nAn owl's eyes are long tubes held in place by bone, so it cannot roll them. It turns the whole head instead. In 2013 a Johns Hopkins team looked at the necks of snowy, barred and great horned owls. The holes in the neck bones were about 10 times wider than the artery running through them, which leaves room to move. Blood vessels below the brain also widen into small pools, which may keep the brain supplied while the neck is twisted.\n\nSources: Johns Hopkins University, 2013: https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury/ ; National Geographic; Smithsonian\n\nFootage: Pixabay (Jari-Lobo, mds524680, Eaktas06, Lirofilm). The dial, eyes, bone and blood vessels are drawn by us. Narration: the creator's own voice, AI-cloned.\n\n#owl #birds #wildlife",
+  "search": "owl turn its head",
+  "ai_disclosure": true,
+  "publish_at": "2027-01-02T14:00:00Z",
+  "cta": "Follow for more animals with impossible bodies.",
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "hook": {
+    "line": "How far can an owl turn its head?",
+    "next": "Yours stops near your shoulder.",
+    "subject": "owl",
+    "first_picture": "the back of a real owl's head snaps round until it stares at us",
+    "others": [
+      "Turn your head as far as you can.",
+      "This owl is looking at its own back."
+    ],
+    "second_picture": {
+      "at": 2.9,
+      "what": "your own head seen from above turns and stops"
+    },
+    "answer_at": 5.4
+  },
+  "story": {
+    "stake": "A twist like that should squeeze off the blood to its brain",
+    "turns": [
+      {
+        "at": 5.2,
+        "new": "an owl goes three quarters of a full circle"
+      },
+      {
+        "at": 10.7,
+        "new": "its eyes are locked in place"
+      },
+      {
+        "at": 14.8,
+        "new": "the twist should squeeze the blood vessels to its brain",
+        "but": true
+      },
+      {
+        "at": 18.8,
+        "new": "neck bones have holes ten times wider than the artery"
+      },
+      {
+        "at": 24.0,
+        "new": "small pools of blood feed the brain"
+      },
+      {
+        "at": 26.9,
+        "new": "the same owl stares at us over its own back"
+      }
+    ],
+    "end": "The first owl again, and now we see it has its back turned"
+  },
+  "post": {
+    "text": "You have 7 bones in your neck. A giraffe has 7 too. An owl has 14.\n\nTwice as many small bones means more places to bend, and that is part of how an owl can look behind itself without moving its body.\n\nTurn your head slowly and comfortably to one side. Can you see anything behind you?\n\nSources: barn owl neck bones, 2014: https://pmc.ncbi.nlm.nih.gov/articles/PMC3961260 ; giraffe neck bones, 2016: https://pmc.ncbi.nlm.nih.gov/articles/PMC4785981 . Drawing, not to scale.\n\n#owl #giraffe #wildlife",
+    "publish_at": "2027-01-02T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: the back of an owl's head under 'How far can it turn?' makes you wait for the face",
+    "cover": "PASS: sharp real owl, yellow eyes appear within a second, short title",
+    "opening": "PASS: real head snap in the first seconds, then your own limit as a dial",
+    "promise": "PASS: 270 degrees at 5 s, then how the brain keeps its blood",
+    "only us": "PASS: own dial, eye, neck bone and blood pool drawings, owner's voice, order of the story is ours"
+  }
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Which way is this comet flying?",
+    "start": 0.2,
+    "end": 2.2
+   }
+  ],
+  "dur": 2.53
+ },
+ {
+  "key": "first",
+  "title": "Tail first",
+  "start": 2.5300000000000002,
+  "sents": [
+   {
+    "text": "It is flying tail first.",
+    "start": 0.2,
+    "end": 2.04
+   }
+  ],
+  "dur": 2.37
+ },
+ {
+  "key": "rock",
+  "title": "No tail",
+  "start": 4.9,
+  "sents": [
+   {
+    "text": "Far from the Sun, it has no tail at all.",
+    "start": 0.2,
+    "end": 2.76
+   }
+  ],
+  "dur": 3.09
+ },
+ {
+  "key": "warm",
+  "title": "It wakes up",
+  "start": 7.990000000000001,
+  "sents": [
+   {
+    "text": "Then sunlight hits it, and gas and dust burst out.",
+    "start": 0.2,
+    "end": 3.36
+   }
+  ],
+  "dur": 3.69
+ },
+ {
+  "key": "push",
+  "title": "The push",
+  "start": 11.680000000000001,
+  "sents": [
+   {
+    "text": "The Sun blows all that away from itself, into a tail millions of miles long.",
+    "start": 0.2,
+    "end": 4.96
+   }
+  ],
+  "dur": 5.29
+ },
+ {
+  "key": "turn",
+  "title": "The turn",
+  "start": 16.97,
+  "sents": [
+   {
+    "text": "But the comet keeps turning.",
+    "start": 0.2,
+    "end": 1.92
+   },
+   {
+    "text": "And the tail keeps pointing away from the Sun.",
+    "start": 2.1,
+    "end": 4.58
+   }
+  ],
+  "dur": 4.91
+ },
+ {
+  "key": "home",
+  "title": "Going home",
+  "start": 21.879999999999995,
+  "sents": [
+   {
+    "text": "So on the way home, the tail goes first.",
+    "start": 0.2,
+    "end": 2.68
+   }
+  ],
+  "dur": 3.01
+ },
+ {
+  "key": "cost",
+  "title": "The price",
+  "start": 24.889999999999993,
+  "sents": [
+   {
+    "text": "But every visit costs it.",
+    "start": 0.2,
+    "end": 1.88
+   },
+   {
+    "text": "A comet like Halley can lose ten feet of its surface.",
+    "start": 2.06,
+    "end": 5.1
+   }
+  ],
+  "dur": 5.43
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 30.31999999999999,
+  "sents": [
+   {
+    "text": "Follow for more space that moves backwards.",
+    "start": 0.2,
+    "end": 2.76
+   }
+  ],
+  "dur": 3.09
+ }
+]

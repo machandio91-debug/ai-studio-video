@@ -1,0 +1,72 @@
+{
+  "facebook_page": "1",
+  "description": "Which way is this comet flying? Tail first. A comet tail does not trail behind like smoke. It points away from the Sun.\n\nFar from the Sun a comet is a dark lump of ice and dust a few miles wide, with no tail. Near the Sun it heats up and lets out gas and dust. Sunlight and the solar wind push these away from the Sun, into tails that can be millions of miles long. So on the way back out, the tail leads. The dust tail also curves a little, and comets differ a lot.\n\nNASA says Halley's Comet loses between 3 and 10 feet of its surface each time it comes back near the Sun. It is due again in 2061.\n\nSources: NASA Science, Comets Facts and 1P/Halley: https://science.nasa.gov/solar-system/comets/1p-halley/ ; Swinburne Astronomy Online (COSMOS), Cometary Tails; Sky & Telescope\n\nDrawings, script and edit by Science Wonders. Sizes are not to scale. Narration: the creator's own voice, AI-cloned.\n\n#comet #space #astronomy",
+  "search": "comet tail",
+  "ai_disclosure": true,
+  "publish_at": "2027-01-02T14:00:00Z",
+  "cta": "Follow for more space that moves backwards.",
+  "strategy": {
+    "passes": [
+      "extreme",
+      "picture",
+      "science"
+    ]
+  },
+  "hook": {
+    "line": "Which way is this comet flying?",
+    "next": "It is flying tail first.",
+    "subject": "comet",
+    "first_picture": "a huge comet fills the frame and two arrows point opposite ways",
+    "others": [
+      "A comet can fly backwards.",
+      "Look at the tail of this comet."
+    ],
+    "second_picture": {
+      "at": 2.4,
+      "what": "stars rush past and show the comet moving tail first"
+    },
+    "answer_at": 2.4
+  },
+  "story": {
+    "stake": "Every trip past the Sun costs the comet part of itself",
+    "turns": [
+      {
+        "at": 4.7,
+        "new": "far out the comet has no tail at all"
+      },
+      {
+        "at": 7.8,
+        "new": "sunlight makes gas and dust burst out"
+      },
+      {
+        "at": 11.5,
+        "new": "the Sun blows it into a tail millions of miles long"
+      },
+      {
+        "at": 16.8,
+        "new": "the comet turns but the tail keeps pointing away from the Sun",
+        "but": true
+      },
+      {
+        "at": 21.7,
+        "new": "on the way home the tail leads"
+      },
+      {
+        "at": 24.7,
+        "new": "each visit strips up to ten feet of its surface"
+      }
+    ],
+    "end": "Back to the first comet, now clearly flying tail first"
+  },
+  "post": {
+    "text": "One comet, two tails.\n\nThe gas tail is straight, because the solar wind pushes it directly away from the Sun. The dust tail is heavier and slower, so it spreads out and curves along the comet's path. Both start at the same small lump of ice and dust.\n\nHave you ever seen a comet with your own eyes? Which one?\n\nSources: NASA Science, Comets Facts; Swinburne Astronomy Online (COSMOS). Drawing, not to scale.\n\n#comet #space #astronomy",
+    "publish_at": "2027-01-02T17:00:00Z"
+  },
+  "gate": {
+    "click": "PASS: one plain question on a huge comet with two arrows pointing opposite ways",
+    "cover": "PASS: big comet with a wide orange and blue tail, short title, readable when small",
+    "opening": "PASS: the comet moves from second 0, arrows pop in, answer with rushing stars at 2.5 s",
+    "promise": "PASS: answered at once, then the orbit from above shows why the tail leads on the way home",
+    "only us": "PASS: own clay comet made in code, own screen-print drawings, owner's voice"
+  }
+}

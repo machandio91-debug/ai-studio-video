@@ -63,6 +63,9 @@ import { JupiterFall } from './videos/fb/JupiterFall';
 import { SaturnPost, SaturnStory, HeartPost, HeartStory, NeonPoolPost, NeonPoolStory } from './videos/fb/SocialStills7';
 import { SaturnMoon } from './videos/fb/SaturnMoon';
 import { Heartbeat } from './videos/fb/Heartbeat';
+import { CometTail } from './videos/fb/CometTail';
+import { CometPost, CometStory, OwlPost, OwlStory, NeonKnucklesPost, NeonKnucklesStory } from './videos/fb/SocialStills8';
+import { OwlNeck } from './videos/fb/OwlNeck';
 import { CrowFaces } from './videos/fb/CrowFaces';
 import { YearTrip } from './videos/fb/YearTrip';
 import { CrowPost, CrowStory, NeonShrinkPost, NeonShrinkStory, OrbitPost, OrbitStory } from './videos/fb/SocialStills6';
@@ -247,6 +250,16 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ folder: 'fb_saturnmoon', timeline: [] }} calculateMetadata={fromTimeline} />
     <Composition id="FbHeartbeat" component={Heartbeat} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'fb_heartbeat', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbComet" component={CometTail} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_comet', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Composition id="FbOwl" component={OwlNeck} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'fb_owl', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="FbCometPost" component={CometPost} width={1080} height={1350} />
+    <Still id="FbCometStory" component={CometStory} width={1080} height={1920} />
+    <Still id="FbOwlPost" component={OwlPost} width={1080} height={1350} />
+    <Still id="FbOwlStory" component={OwlStory} width={1080} height={1920} />
+    <Still id="FbNeonKnucklesPost" component={NeonKnucklesPost} width={1080} height={1350} />
+    <Still id="FbNeonKnucklesStory" component={NeonKnucklesStory} width={1080} height={1920} />
     <Still id="FbSaturnPost" component={SaturnPost} width={1080} height={1350} />
     <Still id="FbSaturnStory" component={SaturnStory} width={1080} height={1920} />
     <Still id="FbHeartPost" component={HeartPost} width={1080} height={1350} />

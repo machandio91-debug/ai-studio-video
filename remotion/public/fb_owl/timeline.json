@@ -1,0 +1,124 @@
+[
+ {
+  "key": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "How far can an owl turn its head?",
+    "start": 0.2,
+    "end": 2.48
+   }
+  ],
+  "dur": 2.81
+ },
+ {
+  "key": "you",
+  "title": "You",
+  "start": 2.81,
+  "sents": [
+   {
+    "text": "Yours stops near your shoulder.",
+    "start": 0.2,
+    "end": 2.04
+   }
+  ],
+  "dur": 2.37
+ },
+ {
+  "key": "owl",
+  "title": "The owl",
+  "start": 5.180000000000001,
+  "sents": [
+   {
+    "text": "An owl can go two hundred and seventy degrees.",
+    "start": 0.2,
+    "end": 3.04
+   },
+   {
+    "text": "Three quarters of a full circle.",
+    "start": 3.22,
+    "end": 5.14
+   }
+  ],
+  "dur": 5.47
+ },
+ {
+  "key": "eyes",
+  "title": "Why",
+  "start": 10.65,
+  "sents": [
+   {
+    "text": "Its eyes are locked in place, so the whole head has to turn.",
+    "start": 0.2,
+    "end": 3.8
+   }
+  ],
+  "dur": 4.13
+ },
+ {
+  "key": "risk",
+  "title": "The danger",
+  "start": 14.78,
+  "sents": [
+   {
+    "text": "But a twist like that should squeeze the blood vessels to its brain.",
+    "start": 0.2,
+    "end": 3.72
+   }
+  ],
+  "dur": 4.05
+ },
+ {
+  "key": "holes",
+  "title": "The trick",
+  "start": 18.83,
+  "sents": [
+   {
+    "text": "So its neck bones have holes about ten times wider than the artery inside.",
+    "start": 0.2,
+    "end": 4.8
+   }
+  ],
+  "dur": 5.13
+ },
+ {
+  "key": "pool",
+  "title": "Spare blood",
+  "start": 23.959999999999994,
+  "sents": [
+   {
+    "text": "And small pools of blood feed the brain.",
+    "start": 0.2,
+    "end": 2.56
+   }
+  ],
+  "dur": 2.89
+ },
+ {
+  "key": "back",
+  "title": "The stare",
+  "start": 26.84999999999999,
+  "sents": [
+   {
+    "text": "So this owl can stare right at you, with its back turned.",
+    "start": 0.2,
+    "end": 3.44
+   }
+  ],
+  "dur": 3.77
+ },
+ {
+  "key": "cta",
+  "title": "Follow",
+  "start": 30.61999999999999,
+  "sents": [
+   {
+    "text": "Follow for more animals with impossible bodies.",
+    "start": 0.2,
+    "end": 3.28
+   }
+  ],
+  "dur": 3.61
+ }
+]
