@@ -1,10 +1,11 @@
 """Stops look-alike videos before upload (risk check, 28 Dec 2026). YouTube judges the whole channel: videos that look
 template-made can cost it the monetization. Runs inside upload_ready.py and preflight.py for every YouTube folder.
 
-info.json needs:  "variety": {"structure": "...", "ending": "...", "look": "..."}
+info.json needs:  "variety": {"structure": "...", "ending": "...", "look": "...", "music": "..."}
   structure  how the story is built, one of STRUCTURES. Say what the script really does, not what passes.
   ending     how the last line ends, one of ENDINGS
   look       the setting and camera of THIS video in a few words ("one coin pile growing on a kitchen table, slow push in")
+  music      style + seed / key + speed of the track ("lofi seed 4711", "synth A minor 118 BPM"), or "none". Not one of the last 5
 
   python studio_agent/variety.py <channel>      # what the last videos used, so you can plan something else
 """
@@ -63,7 +64,7 @@ def earlier(folder, info, last=5):
 
 def story_problems(info, before):
     v = info.get('variety')
-    need = f'"variety": {{"structure": one of {list(STRUCTURES)}, "ending": one of {list(ENDINGS)}, "look": "<this video\'s setting and camera>"}}'
+    need = f'"variety": {{"structure": one of {list(STRUCTURES)}, "ending": one of {list(ENDINGS)}, "look": "<this video\'s setting and camera>", "music": "<style + seed or key and speed>"}}'
     if not isinstance(v, dict):
         return [f'info.json needs {need} (studio_agent/variety.py)']
     out, st, en, look = [], v.get('structure'), v.get('ending'), str(v.get('look') or '').strip()
@@ -78,6 +79,11 @@ def story_problems(info, before):
         out.append('one of the last 2 videos also ended on "A or B?": at most 1 of 3, end this one another way')
     if look.lower() in [str(o.get('look', '')).strip().lower() for o in old]:
         out.append('the same "look" as a recent video: change the setting, background or camera')
+    tune = lambda x: ' '.join(re.findall(r'[a-z0-9#.]+', str(x.get('music') or '').lower()))
+    if not tune(v):
+        out.append('"variety" needs "music": style + seed (or key and speed) of this video\'s track, or "none"')
+    elif tune(v) != 'none' and tune(v) in [tune(o) for o in old]:
+        out.append(f'the music "{v["music"]}" was used in one of the last 5 videos: make a new track (another seed, key or speed)')
     return out
 
 

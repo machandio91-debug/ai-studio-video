@@ -331,12 +331,16 @@ def variety_tests(tmp):
     import variety as va
     import channel_care as cc
     from PIL import Image
-    V = lambda s, e='fact', l='a kitchen table seen from above': {'variety': {'structure': s, 'ending': e, 'look': l}}
+    V = lambda s, e='fact', l='a kitchen table seen from above', m='none': {'variety': {'structure': s, 'ending': e, 'look': l, 'music': m}}
     old = [('d', V('ladder', 'a or b')), ('d', V('versus')), ('d', V('ladder'))]
     check('variety: missing block caught', len(va.story_problems({}, [])) == 1)
     check('variety: same structure as the last video caught', va.story_problems(V('ladder', l='deep sea, slow fall'), old) != [])
     check('variety: second "A or B?" in 3 videos caught', any('A or B' in p for p in va.story_problems(V('journey', 'a or b', 'deep sea, slow fall'), old)))
     check('variety: a different story passes', va.story_problems(V('journey', 'fact', 'deep sea, slow fall'), old) == [])
+    tune = [('d', V('ladder', m='lofi seed 7'))]
+    check('variety: same music as a recent video caught', len(va.story_problems(V('journey', l='deep sea, slow fall', m='Lofi, seed 7'), tune)) == 1)
+    check('variety: new music passes, missing music caught', va.story_problems(V('journey', l='deep sea, slow fall', m='lofi seed 8'), tune) == []
+          and len(va.story_problems(V('journey', l='deep sea, slow fall', m=''), tune)) == 1)
     check('variety: fourth Short of the same length caught', va.length_problems(26.2, [26, 26, 25, 26]) and not va.length_problems(31, [26, 26, 26]))
     check('variety: 1 second apart is still the same length', va.length_problems(26, [25, 25, 25, 26, 34]) and not va.length_problems(28, [26, 26, 25, 26]))
     check('variety: thumbnail-only folder is skipped', va.problems('x', {'channel': 'scalescope', 'title': 't', 'video_id': 'a'}) == [])
