@@ -22,3 +22,8 @@ Status: waiting for the user's pick in the daily chat.
 Idea note from the @explainerwithmr chat (20 Dec, vidIQ): Beyond the Observable Universe's 15–25 s "every planet" comparison
 Shorts get 14–30M views (comparison from frame 0, a new row every 1–2 s, question / "X vs Y" title). Owner: comparisons belong
 to this channel. For the ScaleScope chat to use (with our own voice bm_george, own music and art); nothing was made here.
+
+## Videos WE made private (so the evening check does not read it as YouTube's act)
+- 2 Jan 2027, owner's yes in this chat: Yf_CLfPGybU (egg) and XekG2ThdFEw (sitting still). Replaced before publishing by new copies with their own music: EvEOBOTUgvQ, DEr34wurUJY.
+- 2 Jan 2027, setup chat on the owner's ask (look-alike template or same tune): s1Coj-Tt88k, S4jqNVQJQZQ, sC_MlK8ZGW0, r2k2PKAJzDU, QNd8ro9wWoI, awo_Pad2u-0, Vs6Fg6oN97k, dr8C71_PISM, HC_Py4syPAk, jgMdjfoHveE, AC-S5UklmBM, 2QVTkZhfH2Y, b7xjdw8pkEM, kyz3Vvm1F3g.
+- Nothing was deleted. From now on every private or delete gets a line here with the reason.
