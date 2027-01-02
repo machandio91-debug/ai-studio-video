@@ -167,7 +167,7 @@ Do content pillars:
 - Shorts roz + long video har hafte.
 - Community posts (polls: "Agla What-If kaunsa?").
 - Ek "big" long video (15 min) – e.g. "10 What-Ifs That Would End the World".
-- **Target:** 1,000 subscribers ka raasta (monetization ke liye 1,000 subs + 10M Shorts views/90 din ya 4,000 watch hours chahiye).
+- **Target:** 1,000 subscribers ka raasta (monetization ke liye 1,000 subs + 10M Shorts views/90 din ya 4,000 watch hours chahiye; 1 Feb 2027 se 20M ya 8,000, dekho `docs/YPP_RULES.md`).
 
 ### Weekly schedule (misal)
 | Din | Kaam |

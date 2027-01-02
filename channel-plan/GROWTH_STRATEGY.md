@@ -161,8 +161,8 @@ retention and traffic sources. **Every Sunday:** the weekly stats task compares 
 
 ## 7. Monetization path
 YouTube Partner Program (check the exact numbers in Studio → Earn, they can change):
-- **Full (ads):** 1,000 subscribers + 4,000 public watch hours in 12 months, **or** 1,000 subscribers + 10M Shorts views in 90 days.
-- **Early tier (memberships, Super Thanks):** 500 subscribers + 3 uploads in 90 days + 3,000 watch hours (12 months) or 3M Shorts views (90 days).
+- **Full (ads):** 1,000 subscribers + 4,000 public watch hours in 12 months, **or** 1,000 subscribers + 10M Shorts views in 90 days. **From 1 Feb 2027 new applicants need 8,000 hours or 20M Shorts views: see `docs/YPP_RULES.md`.**
+- **Early tier (memberships, Super Thanks):** 500 subscribers + 3 uploads in 90 days + 3,000 watch hours (12 months) or 3M Shorts views (90 days). Not open in Pakistan (list of 2 Jan 2027).
 Our route: Shorts bring subscribers (1 viral Short can bring hundreds); long 10–12 min videos + playlists + later
 "sleep" compilations of our own videos bring watch hours. Milestones to track weekly: 100 subs → 500 subs → 1,000 subs; watch hours.
 Never: buy views/subs, sub4sub, re-uploading others' videos, mass-posting the same video, misleading thumbnails.
