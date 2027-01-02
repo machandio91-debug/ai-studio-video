@@ -37,7 +37,8 @@
  "variety": {
   "structure": "one question",
   "ending": "fact",
-  "look": "banknote engraving: pale green paper, deep green ink, hatching and guilloche rosettes, one copper coin, red only for danger"
+  "look": "banknote engraving: pale green paper, deep green ink, hatching and guilloche rosettes, one copper coin, red only for danger",
+  "music": "mystery seed 33"
  },
  "strategy": {
   "passes": [

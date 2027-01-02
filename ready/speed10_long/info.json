@@ -38,7 +38,8 @@
  "variety": {
   "structure": "ladder",
   "ending": "a or b",
-  "look": "rainbow scratch art: black board scratched open to show fire, ice and rainbow colours, one flat yellow runner with a red scarf"
+  "look": "rainbow scratch art: black board scratched open to show fire, ice and rainbow colours, one flat yellow runner with a red scarf",
+  "music": "drive seed 120"
  },
  "gate": {
   "click": "PASS: 41 characters, the whole game is clear in one line and nobody has seen the end of it",
