@@ -121,6 +121,19 @@ def repeat_problems(title, channel, day=None, rows=None):
     return out
 
 
+def other_channel_problems(title, channel, day=None, rows=None, days=30):
+    """The same idea on two of our YouTube channels inside a month (it happened in December: "speed doubles every second")."""
+    d0, mine, out = dt.date.fromisoformat(day or dt.date.today().isoformat()), words(title), []
+    if rows is None:
+        rows = [(c, d, t) for c in ('explainerwithmr', 'scalescope', 'neonpulse2d') if c != channel.split('_')[0] for d, t in stats_rows(c)]
+    for c, d, t in rows:
+        other = words(t)
+        shared = mine & other
+        if abs((dt.date.fromisoformat(d) - d0).days) <= days and mine and other and (len(shared) >= 3 or len(shared) / len(mine | other) >= 0.5):
+            out.append(f'same idea as "{t}" on our channel {c} ({d}): shared words {sorted(shared)}')
+    return out
+
+
 def template_warning(title, channel, rows=None):
     """Not a block: warns when most recent titles start the same way."""
     rows = stats_rows(channel) if rows is None else rows
