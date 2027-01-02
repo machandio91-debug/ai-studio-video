@@ -30,3 +30,8 @@ Filled every morning by the Short task (see `GROWTH_STRATEGY.md` section 0b). ðŸ
 > **Music fix (2 Jan):** before today the seed in `explainer_music.py` changed nothing, so videos with the same style name share one tune (quicksand Short and beach Long are both "life"). Fixed now: every seed gives its own key, speed and melody. Next videos: also another style name than "life", and listen once.
 > **Private since 2 Jan (owner, through the channel check):** 6 months in space, climb without oxygen, Moon 20x closer, 11 km ocean, loud sound, hot air, Mercury. Never publish them again. Avoid the numbered ladder + "A or B / your pick" shape; say time limit and harm aloud when something dangerous is shown.
 > **5 more private (2 Jan, owner, through the channel check):** How Many G, Born on the Moon, You Fell Through Earth, Gravity Doubled, Tiny (atom-sized) Black Hole. Never publish again, never use as "Related video".
+
+**From 3 Jan 2027, every new Short and Long (PRs 97, 98; checked by preflight and by the upload):**
+- `info.json` `"facts"`: a source for every spoken number, comparison and "safe" line, opened and read for this video (`python studio_agent/fact_check.py ready/<f>` lists what is missing). Write it while scripting, not at the end.
+- `studio_agent/same_check.py` hears the finished mp4: new music style AND seed, new screen layout compared with the last 8 videos.
+- The same idea on another of our channels within 30 days is refused. Everything in one place: `docs/STUDIO_INDEX.md`.
