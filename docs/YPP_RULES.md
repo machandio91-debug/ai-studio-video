@@ -70,7 +70,7 @@ We cannot see or judge that from here. Before any application the owner checks t
 
 **API (our upload tool)**
 - Allowed: uploading our own original videos with the owner's consent. Not allowed: several Google Cloud projects for more quota, keys in the repo, downloading YouTube videos, keeping other channels' numbers longer than 30 days.
-- Numbers only the owner can see (retention, "stayed") are for the owner and people they approve. Our `research/retention/` is in a public repo: open point, the owner decides where it moves.
+- Numbers only the owner can see (retention, "stayed") are for the owner and people they approve. They live in the private repo `studio-private-reports`; never write them in this public repo, a video or a post.
 
 **Safety:** YouTube never asks for a password. Real mails end in @youtube.com or @google.com. Careful with "sponsor" files.
 
