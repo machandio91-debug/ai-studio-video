@@ -1,11 +1,12 @@
 """
 What did YouTube decide about our videos? (owner, 2 Jan 2027)
 Every evening (Channel Stats job) this asks YouTube for every upload of our channels and writes down what YouTube did by itself:
-rejected (copyright, duplicate, terms of use ...), blocked in countries, age-restricted, set to "made for kids", AI label off,
+rejected (copyright, duplicate, terms of use ...), blocked in countries, age-restricted, set to "made for kids",
 a schedule that did not run, a video that is gone. Reading only, nothing is changed.
 
 Result: <DECISIONS_DIR>/status.md + last.json in the PRIVATE repo. This job's log is public, so it prints no details.
-Not visible with any tool: strikes, warnings and monetization decisions (YouTube gives them only in Studio and by e-mail).
+Not visible with any tool: strikes, warnings and monetization decisions (YouTube gives them only in Studio and by e-mail), and the
+"altered or synthetic" label: YouTube confirms it when we set it, but reading a video later shows no value (see ai_disclose.py).
 
   DECISIONS_DIR=... python studio_agent/decisions.py [--channel scalescope]
 """
@@ -67,7 +68,7 @@ def main(argv=None):
     last = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
     now, failed = datetime.now(timezone.utc), 0
     md = [f'# What YouTube decided, checked {now:%Y-%m-%d %H:%M} UTC', '',
-          'Not visible here: strikes, warnings, monetization decisions. Look in YouTube Studio and the e-mail.', '']
+          'Not visible here: strikes, warnings, monetization decisions, and whether the AI label is still on. Look in YouTube Studio and the e-mail.', '']
     for name, c in channels_to_check(a.channel):
         tok = os.environ.get(c['token_secret'])
         if not tok or name in SKIP:
