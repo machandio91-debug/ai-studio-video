@@ -33,6 +33,7 @@ import { Steps7000, Steps7000Cover } from './videos/neon/Steps7000';
 import { Blink, BlinkCover } from './videos/neon/Blink';
 import { HeartPool, HeartPoolCover } from './videos/neon/HeartPool';
 import { Sleep24, Sleep24Thumb } from './videos/neon/Sleep24';
+import { Yawn, YawnCover } from './videos/neon/Yawn';
 import { Knuckles, KnucklesCover } from './videos/neon/Knuckles';
 import { Shrink as NeonShrink, ShrinkCover } from './videos/neon/Shrink';
 import { NeonBanner, NeonLogo, NeonWatermark } from './videos/neon/NeonBrand';
@@ -129,6 +130,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NeonSleep24" component={Sleep24} width={1920} height={1080} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_sleep24', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonSleep24Thumb" component={Sleep24Thumb} width={1920} height={1080} />
+    <Composition id="NeonYawn" component={Yawn} width={1080} height={1920} fps={FPS} durationInFrames={300}
+      defaultProps={{ folder: 'neon_yawn', timeline: [] }} calculateMetadata={fromTimeline} />
+    <Still id="NeonYawnCover" component={YawnCover} width={1080} height={1920} />
     <Composition id="NeonKnuckles" component={Knuckles} width={1080} height={1920} fps={FPS} durationInFrames={300}
       defaultProps={{ folder: 'neon_knuckles', timeline: [] }} calculateMetadata={fromTimeline} />
     <Still id="NeonKnucklesCover" component={KnucklesCover} width={1080} height={1920} />

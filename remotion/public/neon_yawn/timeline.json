@@ -1,0 +1,98 @@
+[
+ {
+  "key": "hook",
+  "title": "red",
+  "start": 0.0,
+  "sents": [
+   {
+    "text": "Try not to yawn for fifteen seconds.",
+    "start": 0.0,
+    "end": 2.014
+   }
+  ],
+  "dur": 2.314
+ },
+ {
+  "key": "fish",
+  "title": "white",
+  "start": 2.314,
+  "sents": [
+   {
+    "text": "Careful. Even a yawning fish can set you off.",
+    "start": 0.0,
+    "end": 2.65
+   }
+  ],
+  "dur": 2.95
+ },
+ {
+  "key": "hold",
+  "title": "red",
+  "start": 5.264,
+  "sents": [
+   {
+    "text": "So hold it in? In one study, that made the urge stronger.",
+    "start": 0.0,
+    "end": 3.393
+   }
+  ],
+  "dur": 3.693
+ },
+ {
+  "key": "oxygen",
+  "title": "white",
+  "start": 8.957,
+  "sents": [
+   {
+    "text": "And you're not short of air. Pure oxygen didn't stop yawns.",
+    "start": 0.0,
+    "end": 3.377
+   }
+  ],
+  "dur": 3.677
+ },
+ {
+  "key": "cold",
+  "title": "green",
+  "start": 12.634,
+  "sents": [
+   {
+    "text": "But a cold pack on the neck? Fewer than half felt the urge.",
+    "start": 0.0,
+    "end": 3.184
+   },
+   {
+    "text": "With a warm one, eighty-five percent did.",
+    "start": 3.304,
+    "end": 5.704
+   }
+  ],
+  "dur": 6.004
+ },
+ {
+  "key": "end",
+  "title": "white",
+  "start": 18.638,
+  "sents": [
+   {
+    "text": "Time's up. Did you make it?",
+    "start": 0.0,
+    "end": 1.485
+   }
+  ],
+  "dur": 1.785
+ },
+ {
+  "key": "cta",
+  "title": "green",
+  "start": 20.423,
+  "sents": [
+   {
+    "text": "If you yawned, you owe me a subscribe.",
+    "start": 0.0,
+    "end": 2.077
+   }
+  ],
+  "dur": 2.377
+ }
+]

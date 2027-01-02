@@ -93,6 +93,15 @@ Videos already made, uploaded or scheduled stay as they are. Everything not yet 
 - **Log it:** the research line of every video gets `Strategy: <score>/5 (<which 3+>)`, and `series: <name>` when it is an episode.
 - Millions of views are the aim, not a promise: this raises the odds; the stats decide what to repeat.
 
+## YouTube money rules (owner, 2 Jan 2027: "Rules setup mein likho"): every YouTube channel, every chat
+Read from YouTube's own Help pages; full list, AI label, applying and appeal: `docs/YPP_RULES.md`. Read it before planning a channel, a clean-up or an application.
+- **From 1 Feb 2027 a new channel needs 1,000 subscribers + 8,000 watch hours (365 days) or 20M Shorts views (90 days).** Shorts feed views give no watch hours, so the
+  weekly long videos of @explainerwithmr and @NeonPulse2D matter most. The 500-subscriber tier is not open in Pakistan. Never tell the owner the old 4,000 / 10M numbers.
+- **Earns nothing:** template look-alikes, same situation with the same outcome, others' material with little change, shock or sad tricks (animals in danger as a series),
+  an AI "doctor" or money / law expert giving advice, bought views.
+- **Applying:** clean up first, then apply; during the month of review delete nothing and change no titles in bulk.
+- Earlier removed channels are an open risk (section 6 there): the owner checks the old e-mails before applying; never suggest a way around it.
+
 ## SHIP / FIX / KILL before every upload (owner, 29 Dec 2026: "jo zaroorat k mutabiq hain wo laga do"): every NEW video, every chat
 - Watch the finished mp4 and the cover once, then write `"gate"` in `info.json`: `click`, `cover`, `opening`, `promise`, `only us` (Long also `payoff`), each
   `"PASS: <what you saw>"` or `"FAIL: <exact change>"`. `preflight.py` says NOT READY until all pass (`studio_agent/ship_gate.py`). Be honest: a false PASS helps nobody.
