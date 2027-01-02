@@ -1,12 +1,13 @@
 # Three Longs made again by the new rules (owner, 2 Jan 2027)
 Owner: "10/17/24 in teeno long videos ko new rules k mutabiq bana kar upload karna hai, Monday ko ya usi din subha, jaise sahi lage aap ko."
-Chosen: **one each Monday, 6 days before it publishes** (time to look again and fix; never two in one go).
+Owner changed it the same day ("4 ko 10 kar do 11 ko 18 kar do aur 18 wale ko bhi aise he"): **each one is made on the morning of its own publish day, from 9:15 AM PKT** (18 read as 17, the day the Moons Long publishes).
+**Deadline that day:** new copy scheduled and old copy private by 8 PM PKT. Not ready or not good enough by then: stop, leave the old copy, it publishes at 10 PM; tell the owner. Never let both go public.
 
 | Make on (PKT) | Publishes (stays the same) | Old copy | Topic |
 |---|---|---|---|
-| Mon 4 Jan | Sun 10 Jan 10 PM (`2027-01-10T17:00:00Z`) | `XpMF5TytUng` (`air_long`) | Earth loses its air |
-| Mon 11 Jan | Sun 17 Jan 10 PM (`2027-01-17T17:00:00Z`) | `uQPXJspwtYU` (`moons_long`) | Moons of the solar system |
-| Mon 18 Jan | Sun 24 Jan 10 PM (`2027-01-24T17:00:00Z`) | `haSawK8unhE` (`speed10_long`) | 10x faster |
+| Sun 10 Jan | Sun 10 Jan 10 PM (`2027-01-10T17:00:00Z`) | `XpMF5TytUng` (`air_long`) | Earth loses its air |
+| Sun 17 Jan | Sun 17 Jan 10 PM (`2027-01-17T17:00:00Z`) | `uQPXJspwtYU` (`moons_long`) | Moons of the solar system |
+| Sun 24 Jan | Sun 24 Jan 10 PM (`2027-01-24T17:00:00Z`) | `haSawK8unhE` (`speed10_long`) | 10x faster |
 
 **What is wrong with all three now:** numbered ladder ("Step one... eight", "Stop one... nine", "Minute one... nine") with the same frame: hook, "Here are the rules", steps, "Version one / two", a list of everything again at the end.
 That is the shape the channel check took down 12 Shorts for. Air and Moons also have no Subscribe line, story, hook, strategy, gate, search, playlist or timeline, and their old tunes came from the tool whose seed did nothing.
@@ -26,5 +27,5 @@ Starting ideas (change them if the research gives something better):
 **Swap order:** upload new (same publish time) -> check it is scheduled, cover, subtitles, playlist, AI label ON -> care file with the old id, dry run, then private -> `care_file=list`: exactly one Long in that slot. Never delete.
 Anything fails or the video is not good enough: the old copy stays scheduled, tell the owner plainly.
 YouTube quota resets 1 PM PKT: upload after that if an upload or subtitle step says quota.
-**After 18 Jan:** the scheduled task "12 older-voice Shorts private (25 Jan)" checks for `haSawK8unhE`: give it the new id.
+**After the 24 Jan swap:** the scheduled task "12 older-voice Shorts private (25 Jan)" checks for `haSawK8unhE`: give it the new id.
 Comment 15 min after each goes public (send_later), owner pins it.
