@@ -1,6 +1,6 @@
 """
 Where do viewers leave? Reads the real retention curve of our own videos (YouTube Analytics API, free)
-and writes research/retention/<channel>.md: how much is watched, the seconds where people leave, and the words said there.
+and writes retention/<channel>.md in the PRIVATE repo studio-private-reports (never in this public one): how much is watched, the seconds where people leave, and the words said there.
 
   python studio_agent/retention.py [--channel neonpulse2d]
 
@@ -17,7 +17,7 @@ from channel_stats import _get, build_rows, channels_to_check, fetch  # noqa: E4
 from youtube import API, YouTube, YouTubeError, _req  # noqa: E402
 
 ANALYTICS = os.environ.get('YT_ANALYTICS_BASE', 'https://youtubeanalytics.googleapis.com/v2/reports')
-OUT = os.path.join(os.path.dirname(HERE), 'research', 'retention')
+OUT = os.environ.get('RETENTION_DIR', '')      # a folder of the private repo; only the owner may see these numbers
 MIN_VIEWS = 100      # under this the curve jumps by chance
 NEWEST = 10          # always in the report; older videos only with MIN_VIEWS or more
 NEW_WORDS = 2        # captions read per channel per run: one costs 250 of the 10,000 daily YouTube units that uploads need too
@@ -187,6 +187,8 @@ def check(yt, name, now):
 def main(argv=None):
     ap = argparse.ArgumentParser(); ap.add_argument('--channel')
     a = ap.parse_args(argv)
+    if not OUT:
+        print('RETENTION_DIR is not set (a folder of the private repo studio-private-reports): nothing read, nothing written'); return 0
     os.makedirs(OUT, exist_ok=True)
     now, failed = datetime.now(timezone.utc), 0
     for name, c in channels_to_check(a.channel):

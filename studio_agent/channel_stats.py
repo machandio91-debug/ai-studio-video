@@ -131,6 +131,10 @@ def to_markdown(name, ch, rows, med, now):
     for r in rows:
         title = r['title'].replace('|', '/')
         vs = f"{r['vs']:.1f}x" if r['vs'] is not None else '-'
+        if r['privacy'] != 'public':      # this file is public: the numbers of a private video are for the owner only
+            out.append(f"| {r['published']:%Y-%m-%d %H:%M} | [{title}](https://youtu.be/{r['id']}) | {r['dur']} | {r['privacy']} | "
+                       f"{r['hours']:.0f} | - | - | - | - | - | {verdict(r)} |")
+            continue
         out.append(f"| {r['published']:%Y-%m-%d %H:%M} | [{title}](https://youtu.be/{r['id']}) | {r['dur']} | {r['privacy']} | "
                    f"{r['hours']:.0f} | {r['views']} | {r['likes']} | {r['comments']} | {r['vph']:.1f} | {vs} | {verdict(r)} |")
     return '\n'.join(out) + '\n'
