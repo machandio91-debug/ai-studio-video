@@ -1,0 +1,87 @@
+{
+  "channel": "neonpulse2d",
+  "title": "Try Not to Yawn for 15 Seconds",
+  "description": "Try not to yawn while you watch this 15 second test. Yawns are so catching that, in one online study, even videos of yawning fish and frogs set people off.\n\nHolding it in does not help much: when 36 adults were told to resist, the urge to yawn got stronger. It is not a lack of oxygen either, because breathing pure oxygen did not change how often students yawned in a 1987 test. In a small 2019 study, 48.5% of people with a cold pack on the neck felt the urge, against 84.8% with a warm pack. Scientists still debate why we yawn at all.\n\nSources:\n- Resisting a yawn, 36 adults (Brown et al., Current Biology, 2017): https://pubmed.ncbi.nlm.nih.gov/28867202/\n- Yawns from fish to apes, 296 people (2022): https://pubmed.ncbi.nlm.nih.gov/35892558/\n- Oxygen and yawning (Provine et al., 1987): https://pubmed.ncbi.nlm.nih.gov/3120687/\n- Warm and cold neck packs (2019): https://pubmed.ncbi.nlm.nih.gov/31022409/\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. If you are very sleepy most days, talk to a doctor.\n\n#yawning #bodyfacts #humanbody",
+  "tags": [
+    "try not to yawn",
+    "try not to yawn challenge",
+    "yawning",
+    "why do we yawn",
+    "contagious yawning",
+    "why is yawning contagious",
+    "human body facts",
+    "body facts"
+  ],
+  "skip_base_tags": true,
+  "ai_disclosure": false,
+  "cta": "If you yawned, you owe me a subscribe.",
+  "search": "try not to yawn",
+  "playlist": "Body Facts in Neon",
+  "timeline": "remotion/public/neon_yawn/timeline.json",
+  "variety": {
+    "structure": "viewer test",
+    "ending": "subscribe line",
+    "look": "giant yawning face from the front, real 15 second countdown, green yawning fish, oxygen tank, rows of tiny yawning faces"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=YM8ZxlpYsS0"
+  },
+  "hook": {
+    "line": "Try not to yawn for fifteen seconds.",
+    "next": "Careful. Even a yawning fish can set you off.",
+    "subject": "yawn",
+    "first_picture": "a huge face yawns straight at you and the red mouth grows until it fills the screen",
+    "second_picture": {
+      "at": 2.3,
+      "what": "a big green fish opens its mouth and yawns beside a 15 second clock"
+    },
+    "answer_at": 18.6,
+    "others": [
+      "You will yawn before this video ends.",
+      "Watch this mouth and keep yours shut.",
+      "This yawn is coming for you.",
+      "Hold your yawn. The clock is running."
+    ]
+  },
+  "story": {
+    "stake": "you lose the test the moment your mouth opens",
+    "end": "the face that started it yawns again after the clock hits zero",
+    "turns": [
+      {
+        "at": 3.3,
+        "new": "even a fish can set you off"
+      },
+      {
+        "at": 5.3,
+        "new": "holding it in makes the urge stronger",
+        "but": true
+      },
+      {
+        "at": 8.96,
+        "new": "pure oxygen does not stop yawns"
+      },
+      {
+        "at": 12.6,
+        "new": "a cold neck cuts the urge"
+      },
+      {
+        "at": 18.6,
+        "new": "the clock hits zero"
+      }
+    ]
+  },
+  "gate": {
+    "click": "PASS: it is a dare that anyone can take at once",
+    "cover": "PASS: an enormous yawning mouth with GOT YOU, which works on the viewer before the tap",
+    "opening": "PASS: the mouth is already opening at frame 0 and swallows the screen by second 2",
+    "promise": "PASS: a true fifteen second clock runs and ends on Time's up",
+    "only us": "PASS: our own yawning fish and 33 tiny faces per group drawn from the study's numbers"
+  },
+  "publish_at": "2027-01-02T18:00:00Z"
+}
