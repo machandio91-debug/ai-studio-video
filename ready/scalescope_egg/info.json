@@ -40,7 +40,8 @@
   "variety": {
     "structure": "ladder",
     "ending": "fact",
-    "look": "bright sunny farm with straw floor, red barn and sun rays, glossy eggs at true relative size, camera zooms from a quarter to a ten foot bird, 150 eggs rain into a pile"
+    "look": "bright sunny farm with straw floor, red barn and sun rays, glossy eggs at true relative size, camera zooms from a quarter to a ten foot bird, 150 eggs rain into a pile",
+    "music": "disco F major 118 BPM"
   },
   "strategy": {
     "passes": [

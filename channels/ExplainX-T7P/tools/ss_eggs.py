@@ -233,7 +233,7 @@ if __name__ == "__main__":
     render(frame_at, DUR, f"{B}/video_silent.mp4", f"{B}/cover.png", 1.0)
     import soundfile as sfl
     HIT = 9.95
-    subprocess.run([sys.executable, f"{HERE}/music.py", f"{B}/music.wav", f"{DUR:.2f}", f"{HIT:.2f}", f"{HIT - 1.2:.2f}", f"{HIT:.2f}", "124", "48"], check=True)
+    subprocess.run([sys.executable, f"{HERE}/music.py", f"{B}/music.wav", f"{DUR:.2f}", f"{HIT:.2f}", f"{HIT - 1.2:.2f}", f"{HIT:.2f}", "118", "53", "disco"], check=True)
     mus, sr = sfl.read(f"{B}/music.wav"); mus = duck(mus, sr, HIT); fx = sfx(len(mus) / sr, sr)
     if mus.ndim > 1: fx = np.stack([fx, fx], 1)
     out = mus * .8 + fx; sfl.write(f"{B}/mix.wav", out / max(1, np.abs(out).max()), sr)
