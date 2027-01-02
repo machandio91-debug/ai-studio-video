@@ -382,6 +382,19 @@ def upload_gate_tests(tmp):
           and 'list the sources' in out and '"hook"' in out)
 
 
+def decisions_tests():
+    import decisions
+    now = dt.datetime(2027, 1, 2, 12, tzinfo=dt.timezone.utc)
+    p = lambda st, cd=None: ' '.join(decisions.video_problems({'status': st, 'contentDetails': cd or {}}, now))
+    check('decisions: a normal video has no problem', p({'uploadStatus': 'processed', 'privacyStatus': 'public', 'containsSyntheticMedia': True}) == '')
+    check('decisions: rejected', 'copyright' in p({'uploadStatus': 'rejected', 'rejectionReason': 'copyright'}))
+    check('decisions: blocked + 18+', all(x in p({}, {'regionRestriction': {'blocked': ['DE', 'US']}, 'contentRating': {'ytRating': 'ytAgeRestricted'}}) for x in ('2 countries', '18+')))
+    check('decisions: made for kids by YouTube', 'kids' in p({'madeForKids': True, 'selfDeclaredMadeForKids': False}))
+    check('decisions: missed schedule', 'still private' in p({'privacyStatus': 'private', 'publishAt': '2027-01-01T10:00:00Z'}) and p({'privacyStatus': 'private', 'publishAt': '2027-01-03T10:00:00Z'}) == '')
+    gone = decisions.compare({'a': {'title': 'A', 'privacy': 'public'}, 'b': {'title': 'B', 'privacy': 'public'}}, {'b': {'title': 'B', 'privacy': 'private'}})
+    check('decisions: gone / no longer public is noticed', len(gone) == 2)
+
+
 def facebook_tests():
     import facebook as fb
     env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
@@ -433,6 +446,7 @@ if __name__ == '__main__':
     facebook_tests()
     upload_tests(tmp)
     upload_gate_tests(tmp)
+    decisions_tests()
     muse_tests(tmp)
     omniroute_tests()
     if '--render' in sys.argv:
