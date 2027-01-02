@@ -52,8 +52,8 @@ Never ask viewers for symptoms, weight or medical details. The API cannot pin: g
 
 ## Cadence and upload
 **Monday to Saturday 1 Short a day; Sunday 1 LONG and no Short** (see "Weekly long"). Publish **11 PM PKT** (`T18:00:00Z`, 1 PM US Eastern), private + scheduled via `ready/neonpulse2d_<topic>/`
-and `upload-ready.yml`. `"ai_disclosure": false` (no realistic AI people; synthetic voice is TTS narration) unless realistic
-AI imagery is ever used. Log every video in `research/neonpulse2d.md`.
+and `upload-ready.yml`. `"ai_disclosure": true` on EVERY video (owner, 2 Jan 2027: "yes kar do": "altered or synthetic" = Yes on all old and new videos;
+preflight checks it). Log every video in `research/neonpulse2d.md`.
 
 **After every upload (owner, 27 Dec 2026):** `bash pipelines/neon_short/keep_video.sh neonpulse2d_<topic>` puts the same video.mp4 on the
 branch `neon-videos`, so the Facebook chat can post it on the Page "Neon Pulse 2D". Keep that branch; never merge it into main.

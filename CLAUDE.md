@@ -13,7 +13,7 @@ style, short and clear, with exact steps (they mostly use a phone).
 - **Licenses:** channels are monetized. Only use tools/assets that allow commercial use. See `OPEN_SOURCE_REPOS.md`
   (e.g. NOT anything2explainer, MusicGen weights, FLUX.1-dev, OpenMoji share-alike).
 - **Facts:** verify numbers before they go in a script; hedge when unsure; list sources in the description.
-- **AI disclosure:** realistic AI clips/images → tell the user to turn on YouTube "altered or synthetic" / Facebook "AI info".
+- **AI disclosure:** @NeonPulse2D: always `"ai_disclosure": true`, every video (owner, 2 Jan 2027). Everywhere: realistic AI clips/images → tell the user to turn on YouTube "altered or synthetic" / Facebook "AI info".
 - **Secrets:** never ask for keys or tokens in chat. They go in GitHub / Kaggle / Colab Secrets.
 - Uploads are **private** by default; the user reviews and publishes.
 - **Never mass-produced / repetitive (owner, 18 Dec 2026):** every channel has its OWN narrator voice

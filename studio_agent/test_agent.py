@@ -348,6 +348,8 @@ def variety_tests(tmp):
     check('ScaleScope: another subject passes', cr.shape_problems('Blue Whale vs Megalodon: Who Is Bigger?', 'scalescope', money) == [])
     v = {'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'containsSyntheticMedia': True}}
     check('channel care: private stops the schedule, keeps the AI label', cc.private_body(v)['status'] == {'privacyStatus': 'private', 'containsSyntheticMedia': True})
+    lab = cc.label_body({'id': 'x', 'status': {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'uploadStatus': 'processed', 'license': 'youtube'}})['status']
+    check('channel care: AI label on, schedule and license stay', lab == {'privacyStatus': 'private', 'publishAt': '2026-12-30T17:00:00Z', 'license': 'youtube', 'containsSyntheticMedia': True})
     ch = {'id': 'c', 'brandingSettings': {'channel': {'title': 'T', 'keywords': 'k', 'description': 'old'}, 'image': {'bannerExternalUrl': 'u'}}}
     new = cc.about_body(ch, 'new')['brandingSettings']
     check('channel care: About changes, name + banner stay', new == {'channel': {'title': 'T', 'keywords': 'k', 'description': 'new'}, 'image': {'bannerExternalUrl': 'u'}})

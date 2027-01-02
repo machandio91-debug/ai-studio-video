@@ -16,6 +16,8 @@ YouTube allows 10,000 points a day for all channels together and one subtitles f
 MAX_CAPTIONS files (all jobs together); run it again the next day for the rest.
 "meta" = search words for videos that are up: only the first paragraph, the "cut" words and the tags change (50 points a video).
 What is done already is skipped, so run it again after a quota stop.
+"ai_label": true = YouTube's "altered or synthetic content" answer set to Yes on every upload of that channel (50 points a video);
+privacy, schedule and everything else stay, and a video that has it already is skipped.
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 "descriptions" goes over every public or scheduled video: swaps the words, keeps at most N hashtags and drops #shorts.
 Title, tags, category, privacy and schedule stay.
@@ -64,6 +66,14 @@ def private_body(video):
     st = {k: v for k, v in video['status'].items() if k not in READ_ONLY}
     st.pop('publishAt', None)
     st['privacyStatus'] = 'private'
+    return {'id': video['id'], 'status': st}
+
+
+def label_body(video):
+    st = {k: v for k, v in video['status'].items() if k not in READ_ONLY}
+    if st.get('privacyStatus') != 'private':
+        st.pop('publishAt', None)
+    st['containsSyntheticMedia'] = True
     return {'id': video['id'], 'status': st}
 
 
@@ -299,6 +309,28 @@ def set_about(yt, text, dry):
     return int(bool(changed) or new['channel'].get('description', '').strip() != text.strip())
 
 
+def set_ai_label(yt, own_id, dry):
+    bad = 0
+    for v in uploads(yt):
+        vid, old = v['id'], v['status']
+        if v['snippet']['channelId'] != own_id:
+            print(f'SKIP {vid}: not on this channel'); bad += 1; continue
+        if old.get('containsSyntheticMedia') is True:
+            print(f"AI LABEL {vid}: already on | {v['snippet']['title']}"); continue
+        print(f"AI LABEL {vid}: {'would turn on' if dry else 'turn on'} ({privacy_text(old)}) | {v['snippet']['title']}")
+        if dry:
+            continue
+        put(yt, 'videos:status', label_body(v))
+        for wait in WAITS:
+            time.sleep(wait)
+            new = _get(yt, f'videos?part=status&id={vid}')['items'][0]['status']
+            ok = new.get('containsSyntheticMedia') is True and privacy_text(new) == privacy_text(old)
+            if ok:
+                break
+        print(f"   {'OK' if ok else 'CHECK BY HAND'}: label {new.get('containsSyntheticMedia')}, {privacy_text(new)}"); bad += not ok
+    return bad
+
+
 def main(argv):
     if argv[0] in ('list', 'dump'):
         for name, ch in channels_to_check():
@@ -325,6 +357,8 @@ def main(argv):
         print(f"== {job['channel']}: {job.get('why', '')}")
         yt = client(ch)
         bad += make_private(yt, job.get('private', []), ch['expected_channel_id'], dry)
+        if job.get('ai_label'):
+            bad += set_ai_label(yt, ch['expected_channel_id'], dry)
         if job.get('covers'):
             bad += set_covers(yt, job['covers'], ch['expected_channel_id'], dry)
         if job.get('descriptions'):

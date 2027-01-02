@@ -12,6 +12,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..',
 sys.path.insert(0, os.path.join(ROOT, 'studio_agent'))
 AI_LINE = "the creator's own voice, AI-cloned"
 CLONE_CHANNELS = {'explainerwithmr', 'explainerwithmr_shorts'}
+AI_LABEL_CHANNELS = {'neonpulse2d'}   # owner, 2 Jan 2027: "altered or synthetic" = Yes on every video
 
 
 def duration(path):
@@ -96,6 +97,8 @@ def check(folder):
             problems += variety.length_problems(dur, variety.recent_lengths(ch)) if dur < 180 else []
         if ch in CLONE_CHANNELS and (not info.get('ai_disclosure') or AI_LINE not in desc):
             problems.append('cloned voice: need "ai_disclosure": true and the line "Narration: ' + AI_LINE + '."')
+        if ch in AI_LABEL_CHANNELS and not info.get('ai_disclosure'):
+            problems.append('this channel always says Yes to "altered or synthetic": need "ai_disclosure": true')
         if dur and info.get('format', 'short' if dur < 60 else 'long') == 'short' and dur > 45:
             problems.append(f'Short is {dur:.0f}s (keep it under 45 s)')
         if desc.count('#') > 3:
