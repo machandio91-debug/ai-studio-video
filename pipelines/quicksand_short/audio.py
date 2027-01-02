@@ -1,9 +1,9 @@
 import numpy as np, json, sys
 sys.path.insert(0, '../../channel-plan/tools'); from explainer_music import render, write_wav, SR
 tl = json.load(open('timeline.json')); D = tl[-1]['start'] + tl[-1]['dur'] + 1; n = int(SR * D)
-# Music: "life" seed 34. Sound of the place: gloop, sand rush, rope creak, tide, bubbles.
+# Music: "drive" seed 134 (music re-made 2 Jan). Sound of the place: gloop, sand rush, rope creak, tide, bubbles.
 LEVELS = {'hook': 0.9, 'float': 0.7, 'grip': 0.85, 'car': 0.9, 'tide': 0.95, 'out': 0.7, 'up': 0.6, 'cta': 0.55}
-mus = render(tl, D, 'life', LEVELS, seed=34)[:n]
+mus = render(tl, D, 'drive', LEVELS, seed=134)[:n]
 if len(mus) < n: mus = np.vstack([mus, np.zeros((n - len(mus), 2))])
 rng = np.random.default_rng(34); sfx = np.zeros(n)
 def add(x, sig): s = int(x * SR); e = min(n, s + len(sig)); sfx[s:e] += sig[:e - s]

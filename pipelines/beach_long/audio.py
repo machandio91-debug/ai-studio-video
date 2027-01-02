@@ -2,7 +2,7 @@ import numpy as np, json, sys
 sys.path.insert(0, '../../channel-plan/tools'); from explainer_music import render, write_wav, SR
 tl = json.load(open('timeline.json')); D = tl[-1]['start'] + tl[-1]['dur'] + 1; n = int(SR * D)
 LEVELS = {'hook': 0.75, 'rules': 0.55, 'sea': 0.55, 'stars': 0.55, 'ice': 0.6, 'star': 0.65, 'moved': 0.55, 'rock': 0.9, 'wall': 0.65, 'eclipse': 0.75, 'green': 0.55, 'air': 0.7, 'versions': 0.6, 'end': 0.7}
-mus = render(tl, D, 'life', LEVELS, seed=121)[:n]
+mus = render(tl, D, 'tide', LEVELS, seed=221)[:n]
 if len(mus) < n: mus = np.vstack([mus, np.zeros((n - len(mus), 2))])
 rng = np.random.default_rng(3); sfx = np.zeros(n)
 def add(x, sig): s = int(x * SR); e = min(n, s + len(sig)); sfx[s:e] += sig[:e - s]
