@@ -1,6 +1,6 @@
 # Where viewers leave: scalescope (@scalescopeshort)
 
-Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2027-01-01 21:43 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -15,25 +15,38 @@ Best to worst (only videos with 100+ views):
 
 ## Video by video (newest first)
 
+### [Can Anything Out-Dive a Sperm Whale?](https://youtu.be/kyz3Vvm1F3g)
+
+0:18 | 4 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [What If Your Speed Doubled Every Second?](https://youtu.be/YjNTLYu9RW0)
 
-0:23 | 295 views
+0:23 | 1205 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Betelgeuse vs Our Sun: Would It Swallow Earth?](https://youtu.be/b7xjdw8pkEM)
 
-0:21 | 15 views
+0:21 | 17 views | watched on average 22 s (109%)
+
+Stayed (about): 55%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [School Bus vs Sea Giants: Which Is 3 Buses Long?](https://youtu.be/jgMdjfoHveE)
 
-0:25 | 23 views | watched on average 13 s (53%)
+0:25 | 23 views | watched on average 14 s (58%)
 
-Stayed (about): 47%, the others swiped on early or it was a replay
+Stayed (about): 50%, the others swiped on early or it was a replay
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Under 100 views: the line can jump by chance. Do not change the format because of it.
+
+Still watching: 3 s = 91%, 12 s = 55%, 24 s = 9%
+- **Leaves 6-8 s:** 18 points lost. Said there: no words found: look at our mp4 there
+- **Leaves 10-12 s:** 18 points lost. Said there: no words found: look at our mp4 there
+- **Leaves 21-23 s:** 36 points lost. Said there: no words found: look at our mp4 there
 
 ### [How Long Would It Take to Reach the Moon?](https://youtu.be/dr8C71_PISM)
 
@@ -51,7 +64,7 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Titanoboa vs You: How Big Was the Biggest Snake?](https://youtu.be/Vs6Fg6oN97k)
 
-0:21 | 67 views | watched on average 21 s (101%)
+0:21 | 68 views | watched on average 21 s (101%)
 
 Stayed (about): 35%, the others swiped on early or it was a replay
 
@@ -83,14 +96,6 @@ No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 0:29 | 21 views | watched on average 24 s (85%)
 
 Stayed (about): 48%, the others swiped on early or it was a replay
-
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
-
-### [Which Animal Lives the Longest?](https://youtu.be/sC_MlK8ZGW0)
-
-0:29 | 4 views | watched on average 79 s (273%)
-
-Stayed (about): 25%, the others swiped on early or it was a replay
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 

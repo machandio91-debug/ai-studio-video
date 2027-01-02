@@ -85,7 +85,7 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - **Playbook:** `channel-plan/neonpulse2d/PLAYBOOK.md` (owner's proposal: black background, white neon line art, red = mistake,
   green = fix, 18-25 s, 3 beats hook / why / fix).
 - **Voice:** own Kokoro voice `af_bella`. **Safety:** evidence-based sources, no medical promises, "not medical advice" line.
-- **Topics:** `studio_agent/queue/neonpulse2d.txt` + vidIQ health/fitness outliers. **Publish:** 11 PM PKT, one a day.
+- **Topics:** `studio_agent/queue/neonpulse2d.txt` + vidIQ health/fitness outliers. **Publish:** 11 PM PKT, one a day; Sunday a 4 to 6 min long instead of the Short (playbook "Weekly long").
 - Made by the "Neon Pulse 2D daily Short" scheduled task; log `research/neonpulse2d.md`.
 
 ### @DesertCropsWorld: desert farming Shorts (hand-made)
@@ -147,3 +147,4 @@ Weekly (Sunday, one time per channel): `vidiq_similar_channels` (niche mode) to 
 - 2026-12-29: Owner asked for the useful parts of two GitHub YouTube skills: SHIP / FIX / KILL `"gate"` in `info.json` before every upload, retention check and monthly Reviewer View (`viral-research` parts C and D).
 - 2026-12-31: Owner asked for the strongest possible hooks: `docs/HOOKS.md` for all outlets, `"hook"` in `info.json`, checked by `studio_agent/hook_score.py` in preflight (study: `research/hooks/2026-12-31.md`).
 - 2027-01-01: Owner: keep viewers after the hook too: `docs/STORY.md` for all outlets, `"story"` in `info.json`, checked by `studio_agent/story_score.py` in preflight (study: `research/hooks/2027-01-01_story.md`).
+- 2027-01-02: Owner ("Han"): @NeonPulse2D makes one 4 to 6 min long every Sunday and no Short that day, trial of 3 (playbook "Weekly long").
