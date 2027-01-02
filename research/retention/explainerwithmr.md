@@ -1,6 +1,6 @@
 # Where viewers leave: explainerwithmr (@explainerwithmr)
 
-Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2027-01-01 21:43 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -10,8 +10,9 @@ Best to worst (only videos with 100+ views):
 |---|---|---|---|---|---|
 | 138% | 51% | 192% | 331 | 0:29 | Can an Atom-Sized Black Hole Kill You? |
 | 106% | 60% | 159% | 700 | 0:55 | Born on the Moon: Your First 18 Years |
-| 86% | 38% | 134% | 305 | 0:35 | The Sound That Can Burst Your Eardrums |
+| 85% | 39% | 133% | 305 | 0:35 | The Sound That Can Burst Your Eardrums |
 | 73% | 63% | 107% | 1283 | 0:42 | How High Can You Jump on Every World? |
+| 68% | 57% | 130% | 108 | 0:34 | What If You Slipped Off the Space Station? |
 | 67% | 50% | 119% | 1234 | 0:32 | Why Do We Get Goosebumps? |
 | 61% | 37% | 112% | 816 | 0:33 | 1 Hour Near a Black Hole = Years on Earth? |
 | 61% | 42% | 109% | 504 | 0:48 | What If You Sank 11 km Into the Ocean? |
@@ -19,39 +20,48 @@ Best to worst (only videos with 100+ views):
 | 56% | 59% | 106% | 1152 | 0:53 | What If Gravity Doubled for 5 Seconds? |
 | 55% | 46% | 103% | 455 | 0:37 | How Many G Can Your Body Survive? |
 | 55% | 44% | 112% | 645 | 0:51 | What If Earth's Magnetic Shield Switched Off? |
-| 53% | 38% | 110% | 1026 | 0:54 | You Fell 12,742 km Through Earth |
+| 53% | 38% | 110% | 1027 | 0:54 | You Fell 12,742 km Through Earth |
 | 49% | 48% | 106% | 383 | 0:53 | Mercury: Where One Day Lasts Two Years |
-| 46% | 49% | 106% | 841 | 0:41 | Why Do We Yawn? |
 | 44% | 50% | 111% | 244 | 0:47 | What If the Moon Came 20x Closer? |
 
 "Stayed (about)" = engaged views / all views. Near to Studio's "Stayed to watch", not the same number: compare our own videos with it. Low = the first picture and the first words did not stop the thumb. Low "Watched" = the middle is slow.
 
 ## Video by video (newest first)
 
+### [Earth Stops for One Second. You Don't.](https://youtu.be/-5mvPl4WDWY)
+
+0:31 | 63 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [Can One Jump Save You in a Falling Elevator?](https://youtu.be/RE-_3PnPWxM)
 
-0:33 | 772 views
+0:33 | 832 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [What If You Slipped Off the Space Station?](https://youtu.be/Hme1pw3tye4)
 
-0:34 | 86 views
+0:34 | 108 views | watched on average 23 s (68%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 57%, the others swiped on early or it was a replay
+
+Still watching: 3 s = 130%, 17 s = 60%, 32 s = 47%
+- **Leaves 4-6 s:** 30 points lost. Said there: "could fall for 216 days, but you never hit the ground. Is gravity gone"
+- **Leaves 8-10 s:** 21 points lost. Said there: "up here? No, it's still about 90%. But"
 
 ### [How Hot Can Air Get Before It Kills You?](https://youtu.be/2sVMnQL_D8o)
 
-0:34 | 80 views | watched on average 20 s (61%)
+0:34 | 82 views | watched on average 17 s (52%)
 
-Stayed (about): 30%, the others swiped on early or it was a replay
+Stayed (about): 29%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
-Still watching: 3 s = 106%, 17 s = 50%, 32 s = 28%
-- **Leaves 7-9 s:** 17 points lost. Said there: "that can kill you. In wet air, your sweat can't dry, so it can't cool you."
-- **Leaves 10-12 s:** 22 points lost. Said there: "sweat can't dry, so it can't cool you. Dry air at 54, like Death"
-- **Leaves 30-32 s:** 17 points lost. Said there: "or dry air at 120. Pick your room. Subscribe. Your body has more limits to"
+Still watching: 3 s = 100%, 17 s = 39%, 32 s = 22%
+- **Leaves 1-3 s:** 13 points lost. Said there: "You think a 120°ree air would kill you."
+- **Leaves 7-9 s:** 30 points lost. Said there: "that can kill you. In wet air, your sweat can't dry, so it can't cool you."
+- **Leaves 10-12 s:** 17 points lost. Said there: "sweat can't dry, so it can't cool you. Dry air at 54, like Death"
 
 ### [Can an Atom-Sized Black Hole Kill You?](https://youtu.be/5I2kRPiuJqs)
 
@@ -64,35 +74,29 @@ Still watching: 3 s = 192%, 14 s = 132%, 28 s = 111%
 - **Leaves 4-6 s:** 25 points lost. Said there: "but nothing touched your skin. It was a black hole smaller than an atom. A"
 - **Leaves 6-8 s:** 17 points lost. Said there: "black hole smaller than an atom. A lighter one. It passes right through"
 
-### [What If Earth Turned Flat Overnight?](https://youtu.be/5qNMDLPeabA)
-
-10:26 | 8 views | watched on average 156 s (25%)
-
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
-
 ### [The Sound That Can Burst Your Eardrums](https://youtu.be/EMYMzxiO3Tg)
 
-0:35 | 305 views | watched on average 30 s (86%)
+0:35 | 305 views | watched on average 29 s (85%)
 
-Stayed (about): 38%, the others swiped on early or it was a replay
+Stayed (about): 39%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 134%, 18 s = 84%, 33 s = 59%
-- **Leaves 0-2 s:** 18 points lost. Said there: "You're 64 km from a volcano. Your"
+Still watching: 3 s = 133%, 18 s = 83%, 33 s = 58%
+- **Leaves 0-2 s:** 19 points lost. Said there: "You're 64 km from a volcano. Your"
 - **Leaves 5-7 s:** 21 points lost. Said there: "eardrums still burst. So, how loud is too loud? 60 dB. Two people talking."
 - **Leaves 7-9 s:** 14 points lost. Said there: "too loud? 60 dB. Two people talking."
 
 ### [What 6 Months in Space Does to Your Body](https://youtu.be/bxxJhjdQzwQ)
 
-0:35 | 71 views | watched on average 18 s (53%)
+0:35 | 73 views | watched on average 18 s (52%)
 
-Stayed (about): 40%, the others swiped on early or it was a replay
+Stayed (about): 41%, the others swiped on early or it was a replay
 
 Under 100 views: the line can jump by chance. Do not change the format because of it.
 
-Still watching: 3 s = 114%, 18 s = 50%, 33 s = 25%
-- **Leaves 4-6 s:** 11 points lost. Said there: "6 months later, you can barely walk. Day"
-- **Leaves 6-8 s:** 36 points lost. Said there: "6 months later, you can barely walk. Day one, fluid rushes up. Your face puffs"
-- **Leaves 9-11 s:** 11 points lost. Said there: "out. Your legs go thin. By week two,"
+Still watching: 3 s = 114%, 18 s = 48%, 33 s = 24%
+- **Leaves 6-8 s:** 38 points lost. Said there: "6 months later, you can barely walk. Day one, fluid rushes up. Your face puffs"
+- **Leaves 9-11 s:** 10 points lost. Said there: "out. Your legs go thin. By week two,"
+- **Leaves 23-25 s:** 10 points lost. Said there: "the room spins. Your new height is gone in weeks. The bone. In one study,"
 
 ### [How High Can You Climb Without Oxygen?](https://youtu.be/M5_fe5WXwSk)
 
@@ -118,12 +122,6 @@ Still watching: 3 s = 103%, 18 s = 50%, 35 s = 26%
 - **Leaves 9-11 s:** 9 points lost. Said there: "sitting still. 3G, like a rocket launch, your chest feels three times"
 - **Leaves 14-16 s:** 9 points lost. Said there: "heavier. 5G, blood drains from your eyes, the world turns gray. Now 9G,"
 
-### [The Sky You'd See From 9 Other Worlds](https://youtu.be/pwQZsFUmxY4)
-
-10:58 | 1 views | watched on average 38 s (6%)
-
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
-
 ### [Born on the Moon: Your First 18 Years](https://youtu.be/a67Qs9h5-PE)
 
 0:55 | 700 views | watched on average 58 s (106%)
@@ -137,7 +135,7 @@ Still watching: 3 s = 159%, 28 s = 102%, 52 s = 84%
 
 ### [You Fell 12,742 km Through Earth](https://youtu.be/v467MacuT_I)
 
-0:54 | 1026 views | watched on average 28 s (53%)
+0:54 | 1027 views | watched on average 28 s (53%)
 
 Stayed (about): 38%, the others swiped on early or it was a replay
 
@@ -219,9 +217,9 @@ Still watching: 3 s = 112%, 26 s = 49%, 48 s = 34%
 Stayed (about): 34%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 110%, 18 s = 49%, 34 s = 29%
-- **Leaves 0-2 s:** 15 points lost. Said there: (words come with one of the next runs)
-- **Leaves 4-6 s:** 17 points lost. Said there: (words come with one of the next runs)
-- **Leaves 6-8 s:** 15 points lost. Said there: (words come with one of the next runs)
+- **Leaves 0-2 s:** 15 points lost. Said there: "Every night your brain paralyzes your"
+- **Leaves 4-6 s:** 17 points lost. Said there: "body and you never even notice. It happens during sleep, the stage where"
+- **Leaves 6-8 s:** 15 points lost. Said there: "happens during sleep, the stage where"
 
 ### [1 Hour Near a Black Hole = Years on Earth?](https://youtu.be/Ncg8lrLf4-c)
 
@@ -243,14 +241,3 @@ Stayed (about): 50%, the others swiped on early or it was a replay
 Still watching: 3 s = 119%, 16 s = 60%, 30 s = 33%
 - **Leaves 5-7 s:** 15 points lost. Said there: (words come with one of the next runs)
 - **Leaves 10-12 s:** 14 points lost. Said there: (words come with one of the next runs)
-
-### [Why Do We Yawn?](https://youtu.be/2KjW5MeE_iQ)
-
-0:41 | 841 views | watched on average 18 s (46%)
-
-Stayed (about): 49%, the others swiped on early or it was a replay
-
-Still watching: 3 s = 106%, 20 s = 37%, 39 s = 20%
-- **Leaves 5-7 s:** 25 points lost. Said there: (words come with one of the next runs)
-- **Leaves 7-9 s:** 11 points lost. Said there: (words come with one of the next runs)
-- **Leaves 11-13 s:** 10 points lost. Said there: (words come with one of the next runs)

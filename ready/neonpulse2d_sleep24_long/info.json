@@ -1,0 +1,107 @@
+{
+  "channel": "neonpulse2d",
+  "format": "long",
+  "title": "24 Hours Without Sleep, Hour by Hour",
+  "description": "What happens after 24 hours without sleep? This video follows one body through the whole night, hour by hour, from a normal morning to the next sunrise.\n\nSleep pressure builds like sand in an hourglass, coffee hides it, the body clock holds it back, and around 5 AM both push the same way. Then the sun comes up and you may feel better, which is exactly when your judgment is least reliable.\n\n0:00 What happens if you don't sleep\n0:19 Hour 0: the sand starts falling\n0:36 Hour 4: what coffee really does\n0:50 Hour 14: the system that keeps you up\n1:09 Hour 16: past your bedtime\n1:40 Hour 22: the bottom of the night\n2:15 Brain cells that go quiet\n2:39 Hour 23: why you get so hungry\n2:52 Hour 24: the second wind\n3:43 What sleep gives back\n\nSources:\n- 17 to 19 hours awake and alcohol, 39 people (Williamson and Feyer, 2000): https://pubmed.ncbi.nlm.nih.gov/10984335/\n- 24 hours awake and blood alcohol (NIOSH / CDC): https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html\n- Adenosine builds up while awake, in cats (Porkka-Heiskanen et al., 1997): https://pubmed.ncbi.nlm.nih.gov/9157887/\n- Brain cells switching off in awake rats (Vyazovskiy et al., 2011): https://pubmed.ncbi.nlm.nih.gov/21525926/\n- Single brain cells in people after a night awake (Nir et al., 2017): https://pubmed.ncbi.nlm.nih.gov/29106402/\n- Microsleeps of 1 to 15 seconds (Skorucak et al., 2020): https://pubmed.ncbi.nlm.nih.gov/32038155/\n- 144 men driving a closed track after 27 hours awake (Hidalgo-Gadea et al., 2021): https://pubmed.ncbi.nlm.nih.gov/33538641/\n- Hunger and ghrelin, nine men (Schmid et al., 2008): https://pubmed.ncbi.nlm.nih.gov/18564298/\n- Night-shift workers, near-crashes in 6 of 16 drives (Lee et al., 2016): https://pubmed.ncbi.nlm.nih.gov/26699470/\n- Memory after a night without sleep (Yoo et al., 2007): https://pubmed.ncbi.nlm.nih.gov/17293859/\n- 90-minute nap after a lost night (Cunningham et al., 2026): https://pubmed.ncbi.nlm.nih.gov/41659305/\n- Recovery night after 38 hours awake (Pauchon et al., 2024): https://pubmed.ncbi.nlm.nih.gov/39458438/\n- How much sleep you need (CDC): https://www.cdc.gov/healthy-schools/sleep/index.html\n\nPeople differ: these are averages from studies, some of them small. Please do not try this yourself, and never drive after a night without sleep.\n\nOriginal animation by Neon Pulse 2D, computer-generated narration.\nGeneral information, not medical advice. If bad nights keep coming back, talk to a doctor.\n\n#sleep #humanbody #bodyfacts",
+  "tags": [
+    "24 hours without sleep",
+    "no sleep for 24 hours",
+    "what happens if you don't sleep",
+    "sleep deprivation",
+    "staying up all night",
+    "all nighter effects",
+    "microsleep",
+    "sleep pressure",
+    "adenosine and caffeine",
+    "human body facts"
+  ],
+  "skip_base_tags": true,
+  "ai_disclosure": false,
+  "cta": "Subscribe, and then go to bed.",
+  "search": "24 hours without sleep",
+  "playlist": "Body Facts in Neon",
+  "timeline": "remotion/public/neon_sleep24/timeline.json",
+  "variety": {
+    "structure": "journey",
+    "ending": "action",
+    "look": "widescreen night with an hour counter, red sand hourglass filling up, giant tired eye, boulder of sleep pressure, flickering brain"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=2MkYmUGbyi4"
+  },
+  "hook": {
+    "line": "What happens if you don't sleep for 24 hours?",
+    "next": "By dawn, some of your brain cells start to lag while your eyes are still open.",
+    "subject": "sleep",
+    "first_picture": "one giant red eye fills the screen and fights to stay open",
+    "second_picture": {
+      "at": 3.0,
+      "what": "a head from the side, groups of brain cells inside go dark red one after another"
+    },
+    "others": [
+      "Stay awake for 24 hours and your brain starts to flicker.",
+      "At 5 AM, your own brain starts taking naps without you.",
+      "One night without sleep, and your body clock turns against you.",
+      "You have been awake for 24 hours. Why do you feel better?"
+    ]
+  },
+  "story": {
+    "stake": "you lose the ability to notice how tired you really are",
+    "end": "the glass turns over again at seven, and tonight it may run empty",
+    "turns": [
+      {
+        "at": 12.2,
+        "new": "you start to feel better near the end"
+      },
+      {
+        "at": 18.9,
+        "new": "sleep pressure falls like sand"
+      },
+      {
+        "at": 54.0,
+        "new": "a second system pushes back"
+      },
+      {
+        "at": 79.2,
+        "new": "scores as bad as 0.05% alcohol"
+      },
+      {
+        "at": 112.8,
+        "new": "microsleeps creep in at 5 AM"
+      },
+      {
+        "at": 137.2,
+        "new": "single brain cells switch off"
+      },
+      {
+        "at": 172.5,
+        "new": "the sun lifts you although the glass is full",
+        "but": true
+      },
+      {
+        "at": 196.0,
+        "new": "six of sixteen drives nearly crashed"
+      },
+      {
+        "at": 222.9,
+        "new": "sleep empties the glass again"
+      }
+    ]
+  },
+  "publish_at": "2027-01-03T18:00:00Z",
+  "gate": {
+    "click": "PASS: most people have stayed up a whole night and want to know what it did to them",
+    "cover": "PASS: a wide open red eye beside a huge 24, which the title does not show",
+    "opening": "PASS: the giant red eye is there at frame 0 and its lid starts to drop at once",
+    "promise": "PASS: an hour counter runs from hour 0 to hour 24 and every stop shows what changes",
+    "only us": "PASS: our own red sand hourglass and boulder carry the whole night as one picture",
+    "payoff": "PASS: coffee at 0:40, body clock 0:54, alcohol level 1:19, microsleeps 1:53, second wind 2:57, near-crashes 3:16, nap 3:53"
+  },
+  "video_id": "JkY4QiSNwEU"
+}

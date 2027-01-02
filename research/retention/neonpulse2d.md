@@ -1,6 +1,6 @@
 # Where viewers leave: neonpulse2d (@neonpulse2d)
 
-Updated 2026-12-31 21:26 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
+Updated 2027-01-01 21:43 UTC by `studio_agent/retention.py` (free, YouTube Analytics API). YouTube's numbers are about 2 to 3 days behind. Over 100% = watched again.
 
 **Before a new script:** read the drops below, use them on the NEXT video only (a published video cannot be re-cut). How to read it: skill `viral-research` part C.
 
@@ -9,51 +9,62 @@ Best to worst (only videos with 100+ views):
 | Watched | Stayed (about) | Still there at 3 s | Views | Length | Video |
 |---|---|---|---|---|---|
 | 90% | 41% | 127% | 380 | 0:22 | Why 100 Crunches Won't Burn Belly Fat |
-| 77% | 60% | 111% | 1203 | 0:21 | Count Your Blinks Until I Say Stop |
-| 67% | 39% | 115% | 174 | 0:21 | Your Calves Work Like a Second Heart |
-| 63% | 55% | 109% | 1017 | 0:20 | How Heavy Is Your Head When You Text? |
-| 54% | 31% | 102% | 131 | 0:21 | You Breathe Out Most of the Fat You Lose |
+| 77% | 60% | 111% | 1218 | 0:21 | Count Your Blinks Until I Say Stop |
+| 65% | 58% | 107% | 1139 | 0:20 | Taller in the Morning, Shorter by Night |
+| 63% | 41% | 112% | 176 | 0:21 | Your Calves Work Like a Second Heart |
+| 63% | 55% | 109% | 1019 | 0:20 | How Heavy Is Your Head When You Text? |
+| 54% | 31% | 102% | 132 | 0:21 | You Breathe Out Most of the Fat You Lose |
 
 "Stayed (about)" = engaged views / all views. Near to Studio's "Stayed to watch", not the same number: compare our own videos with it. Low = the first picture and the first words did not stop the thumb. Low "Watched" = the middle is slow.
 
 ## Video by video (newest first)
 
+### [He Cracked One Hand's Knuckles for 50 Years](https://youtu.be/G4DwAcwCyD8)
+
+0:25 | 1129 views
+
+No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+
 ### [Your Heart Fills an Olympic Pool Every Year](https://youtu.be/hrLCXOnAtaE)
 
-0:16 | 633 views
+0:16 | 861 views
 
 No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
 
 ### [Taller in the Morning, Shorter by Night](https://youtu.be/4gRAPN7Zu30)
 
-0:20 | 470 views
+0:20 | 1139 views | watched on average 12 s (65%)
 
-No curve yet: YouTube is 2 to 3 days behind, or there are too few views.
+Stayed (about): 58%, the others swiped on early or it was a replay
+
+Still watching: 3 s = 107%, 10 s = 61%, 19 s = 19%
+- **Leaves 5-7 s:** 23 points lost. Said there: "About the width of a penny, in one small study. Over half of it goes in your first hour awake."
+- **Leaves 17-19 s:** 23 points lost. Said there: "Now go grow back. Subscribe first."
 
 ### [Count Your Blinks Until I Say Stop](https://youtu.be/BLsrdJLHSaQ)
 
-0:21 | 1203 views | watched on average 16 s (77%)
+0:21 | 1218 views | watched on average 16 s (77%)
 
 Stayed (about): 60%, the others swiped on early or it was a replay
 
 Still watching: 3 s = 111%, 10 s = 79%, 20 s = 36%
 - **Leaves 4-6 s:** 13 points lost. Said there: "in one study blinked 21 times a minute while talking. 1 minute into a"
-- **Leaves 18-20 s:** 16 points lost. Said there: "is phone pace. Subscribe before your next blink."
+- **Leaves 18-20 s:** 15 points lost. Said there: "is phone pace. Subscribe before your next blink."
 
 ### [Your Calves Work Like a Second Heart](https://youtu.be/vJTEe0h_TeU)
 
-0:21 | 174 views | watched on average 13 s (67%)
+0:21 | 176 views | watched on average 13 s (63%)
 
-Stayed (about): 39%, the others swiped on early or it was a replay
+Stayed (about): 41%, the others swiped on early or it was a replay
 
-Still watching: 3 s = 115%, 10 s = 63%, 20 s = 23%
-- **Leaves 4-6 s:** 16 points lost. Said there: "calves. Each step squeezes your leg veins, and one-way valves keep blood"
-- **Leaves 7-9 s:** 21 points lost. Said there: "veins, and one-way valves keep blood moving up. In one small study, after 3"
-- **Leaves 9-11 s:** 16 points lost. Said there: "moving up. In one small study, after 3"
+Still watching: 3 s = 112%, 10 s = 60%, 20 s = 21%
+- **Leaves 4-6 s:** 17 points lost. Said there: "calves. Each step squeezes your leg veins, and one-way valves keep blood"
+- **Leaves 7-9 s:** 19 points lost. Said there: "veins, and one-way valves keep blood moving up. In one small study, after 3"
+- **Leaves 9-11 s:** 17 points lost. Said there: "moving up. In one small study, after 3"
 
 ### [You Breathe Out Most of the Fat You Lose](https://youtu.be/hWLwymmqFgY)
 
-0:21 | 131 views | watched on average 11 s (54%)
+0:21 | 132 views | watched on average 11 s (54%)
 
 Stayed (about): 31%, the others swiped on early or it was a replay
 
@@ -64,7 +75,7 @@ Still watching: 3 s = 102%, 10 s = 54%, 20 s = 22%
 
 ### [How Heavy Is Your Head When You Text?](https://youtu.be/a4n-NrayDO8)
 
-0:20 | 1017 views | watched on average 12 s (63%)
+0:20 | 1019 views | watched on average 12 s (63%)
 
 Stayed (about): 55%, the others swiped on early or it was a replay
 
