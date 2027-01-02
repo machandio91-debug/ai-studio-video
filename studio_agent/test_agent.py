@@ -395,6 +395,22 @@ def decisions_tests():
     check('decisions: gone / no longer public is noticed', len(gone) == 2)
 
 
+def index_tests():
+    """docs/STUDIO_INDEX.md is the one place for everything: its paths exist, and no skill or tool is missing."""
+    import re
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+    text = open(os.path.join(root, 'docs', 'STUDIO_INDEX.md'), encoding='utf-8').read()
+    other_branch = ('channels/ExplainX-T7P/', 'reels/PLAYBOOK.md', 'reels/LOG.md', 'retention/')
+    paths = [p for p in re.findall(r'`((?:\.claude|\.github|docs|studio_agent|channel-plan|research|remotion|night_studio|reels|channels)/[^`<> ]*)`', text)]
+    gone = [p for p in paths if not p.startswith(other_branch) and not os.path.exists(os.path.join(root, p))]
+    check(f'studio index: every path exists {gone}', len(paths) > 20 and not gone)
+    skills = [s for s in os.listdir(os.path.join(root, '.claude', 'skills')) if f'`{s}`' not in text and f'/{s}/' not in text]
+    check(f'studio index: every skill is listed {skills}', not skills)
+    setup = open(os.path.join(root, '.claude', 'skills', 'studio-tools', 'scripts', 'setup.sh'), encoding='utf-8').read()
+    tools = [t for t in re.findall(r'^  ([a-z]+)\) ', setup, re.M) if t != 'all' and f'`{t}`' not in text]
+    check(f'studio index: every studio tool is listed {tools}', not tools)
+
+
 def facebook_tests():
     import facebook as fb
     env = {'FB_SECRETS': json.dumps({'FB_PAGE_ID_DIY': '111', 'FB_PAGE_TOKEN_DIY': 'tok', 'FB_PAGE_ID_NATURE': '222',
@@ -447,6 +463,7 @@ if __name__ == '__main__':
     upload_tests(tmp)
     upload_gate_tests(tmp)
     decisions_tests()
+    index_tests()
     muse_tests(tmp)
     omniroute_tests()
     if '--render' in sys.argv:

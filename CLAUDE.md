@@ -6,6 +6,10 @@ This repo is a free, open-source video studio for one creator who runs two YouTu
 and a Facebook page with DIY / nature Reels. The user writes in Roman Urdu / Hinglish: reply in the same
 style, short and clear, with exact steps (they mostly use a phone).
 
+## Everything in one place (owner, 2 Jan 2027): read `docs/STUDIO_INDEX.md` at the start of every chat
+Every repo, tool, method and rule file we have, with the step of a video where it is used. It only points: each channel keeps its own category, voice, plan and schedule.
+Add a new tool there too. Use a tool only when a scene needs it, never all of them in every video.
+
 ## Hard rules (always)
 - **Original content only.** Take a reference video's idea, format and genre, never its script, characters,
   mascots, logos or exact look. Kurzgesagt-like means the *genre* (flat vector, glow, science), not their birds or style copy.
