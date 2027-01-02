@@ -395,6 +395,35 @@ def decisions_tests():
     check('decisions: gone / no longer public is noticed', len(gone) == 2)
 
 
+def measured_tests(tmp):
+    """Finished files are measured: the same track under another voice is found, another track is not; a number needs a source."""
+    import fact_check, same_check, content_rules
+    import numpy as np
+    rng = np.random.default_rng(1)
+    def tune(seed):
+        r = np.random.default_rng(seed); t = np.arange(8000 * 2) / 8000
+        return np.concatenate([sum(np.sin(2 * np.pi * f * t + r.random()) for f in r.uniform(110, 1500, 4)) for _ in range(8)])
+    def wav(name, music):
+        p = os.path.join(tmp, name)
+        voice = rng.normal(0, 1, len(music)) * (1 + np.sin(np.arange(len(music)) / 900)) * 4
+        x = ((music + voice) / 40 * 20000).clip(-32000, 32000).astype('<i2')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', '8000', '-ac', '1', '-i', '-', p], input=x.tobytes(), check=True)
+        return same_check.sound(p)
+    a, b, c = wav('m1.wav', tune(1)), wav('m2.wav', tune(1)), wav('m3.wav', tune(2))
+    check('same_check: same tune under another voice is found', same_check.sound_likeness(a, b)[0] >= same_check.VOICE)
+    check('same_check: another tune passes', same_check.sound_likeness(a, c)[0] < same_check.VOICE)
+    tl = os.path.join(tmp, 'tl.json')
+    json.dump([{'start': 0, 'sents': [{'text': "A day there is longer than two of its years."}, {'text': 'Look at it.'}]}], open(tl, 'w'))
+    i = {'timeline': tl, 'facts': [{'say': 'look at', 'source': 'https://nasa.gov/x'}]}
+    check('fact_check: a line without a source is named', any('longer than two' in p for p in fact_check.problems(i)))
+    i['facts'].append({'say': 'longer than two of its years', 'source': 'https://science.nasa.gov/mercury/facts'})
+    check('fact_check: with a source it passes', fact_check.problems(i) == [])
+    check('fact_check: a made-up source text is refused', bool(fact_check.problems({**i, 'facts': [{'say': 'longer than two of its years', 'source': 'NASA'}]})))
+    rows = [('explainerwithmr', '2027-01-01', 'Your Speed Doubles Every Second')]
+    check('content_rules: same idea on our other channel is blocked', bool(content_rules.other_channel_problems('What If Your Speed Doubles Every Second?', 'scalescope', '2027-01-05', rows))
+          and not content_rules.other_channel_problems('Whose Egg Is Biggest?', 'scalescope', '2027-01-05', rows))
+
+
 def index_tests():
     """docs/STUDIO_INDEX.md is the one place for everything: its paths exist, and no skill or tool is missing."""
     import re
@@ -464,6 +493,7 @@ if __name__ == '__main__':
     upload_gate_tests(tmp)
     decisions_tests()
     index_tests()
+    measured_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()
     if '--render' in sys.argv:

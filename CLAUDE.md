@@ -123,6 +123,10 @@ Read from YouTube's own Help pages; full list, AI label, applying and appeal: `d
 ## The upload itself checks every rule (owner, 2 Jan 2027: "kal se usi hisaab se uploading hogi"): all YouTube channels
 - "Upload Ready Video" runs the newest `preflight.py` from main before it uploads: title rules, 14-day topic, max 2 a day, sources, AI label, hook, story, gate, music, look,
   search words, playlist, subtitles. One problem = nothing is uploaded. Fix the video or `info.json` honestly; never fill in a false value to pass, never upload another way.
+- **No video may need to be hidden later (owner, 2 Jan 2027).** The reasons for 30+ hidden videos are now checked BEFORE the upload, on the finished file, not on what the chat wrote:
+  `same_check.py` listens for the same music and looks for the same layout as the channel's last 8 videos; `fact_check.py` needs `"facts": [{"say", "source"}]` for every spoken number,
+  record and "safe" line (open the source and read it, never from memory); `content_rules.py` also blocks the same idea on two of our channels within 30 days.
+  Every day before the videos go public the Facebook chat looks at each scheduled one with fresh eyes; what it finds is fixed while the video is still private.
 - A machine cannot see everything: `docs/YPP_RULES.md` (spam, copied material, children, shock, health and money advice) is still read by the chat for each video.
 
 ## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat

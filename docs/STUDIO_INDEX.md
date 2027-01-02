@@ -22,13 +22,13 @@ A chat may have a newer copy of its own plan on its own branch: that chat uses i
 | 1. Start | `CLAUDE.md`, the channel's plan, newest file in `research/risk/`, `research/stats/`, `python studio_agent/variety.py <channel>` |
 | 2. Topic | `docs/DAILY_ROADMAP.md` (vidIQ), skill `viral-research`, 3 of 5 test in `studio_agent/strategy.py` |
 | 3. Hook and story | `docs/HOOKS.md`, `docs/STORY.md`; where viewers left our last videos: `retention/` in the private repo `studio-private-reports` |
-| 4. Facts | sources checked, studies with `papers` (section 3), YouTube's rules in `docs/YPP_RULES.md` |
+| 4. Facts | `studio_agent/fact_check.py` (a source for every number), sources checked, studies with `papers` (section 3), YouTube's rules in `docs/YPP_RULES.md` |
 | 5. Voice | `studio_agent/narrator.py`, voice from `studio_agent/channels.json` |
 | 6. Picture | `remotion/`, skill `remotion-best-practices`, and ONE extra from section 3 if a scene needs it |
 | 7. Music and sound | `channel-plan/tools/explainer_music.py` or `night_studio/make_music.py` with a new seed, `channel-plan/tools/check_mix.py` |
 | 8. Ending | `docs/CTA.md` |
 | 9. Title, description, search | `studio_agent/content_rules.py`, `studio_agent/seo.py` |
-| 10. Last look | `studio_agent/ship_gate.py`, then `python .claude/skills/video-automation/scripts/preflight.py ready/<folder>` must say READY |
+| 10. Last look | `studio_agent/same_check.py` (same music or layout?), `studio_agent/ship_gate.py`, then `python .claude/skills/video-automation/scripts/preflight.py ready/<folder>` must say READY |
 | 11. Upload | workflow "Upload Ready Video" (`.github/workflows/upload-ready.yml`): checks every rule again and refuses a video that fails |
 | 12. After | log line in the channel's log; `studio_agent/decisions.py`, `studio_agent/retention.py`, `studio_agent/channel_stats.py` run every evening |
 
