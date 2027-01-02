@@ -28,6 +28,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Newest rules and stats from main (so an old branch cannot upload by old rules)
+        run: |
+          git fetch -q --depth 1 origin main
+          cp studio_agent/channels.json /tmp/channels.json
+          git checkout -q FETCH_HEAD -- studio_agent .claude/skills/video-automation research/stats
+          cp /tmp/channels.json studio_agent/channels.json    # the branch may have a new playlist name
+          command -v ffmpeg >/dev/null || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+          pip install -q pillow numpy
       - name: Upload (private)
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
