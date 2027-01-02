@@ -75,7 +75,7 @@ export const Man: React.FC<{ x: number; y: number; k?: number; ph?: number; stri
 };
 
 // Spoken number words -> digits on screen.
-const digits = (x: string) => ([[/ten thousand/gi, '10,000'], [/nineteen sixty-five/gi, '1965'], [/seven thousand/gi, '7,000'],
+const digits = (x: string) => ([[/fifteen seconds/gi, '15 seconds'], [/eighty-five percent/gi, '85%'], [/ten thousand/gi, '10,000'], [/nineteen sixty-five/gi, '1965'], [/seven thousand/gi, '7,000'],
   [/two thousand/gi, '2,000'], [/a thousand/gi, '1,000'], [/forty-seven percent/gi, '47%'], [/ten minute/gi, '10 minute'],
   [/a hundred/gi, '100'], [/eleven hundred/gi, '1,100'], [/thirteen/gi, '13'], [/thirty minutes/gi, '30 minutes'], [/five days/gi, '5 days'],
   [/two inches/gi, '2 inches'], [/five quarts/gi, '5 quarts'], [/twenty-one/gi, '21'], [/twenty minutes/gi, '20 minutes'], [/twenty seconds/gi, '20 seconds'], [/sixty/gi, '60'], [/thirty degrees/gi, '30 degrees'], [/ten to twelve/gi, '10 to 12'], [/says forty/gi, 'says 40'], [/fifteen minutes/gi, '15 minutes'],
