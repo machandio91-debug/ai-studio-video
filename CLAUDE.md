@@ -67,7 +67,7 @@ From the channel review (`research/stats/*.md`): Shorts get the views, long vide
 ## No look-alike videos (owner, 28 Dec 2026): every YouTube channel, every chat
 YouTube judges the whole channel; one template repeated can cost the monetization. Checked by `studio_agent/variety.py` (upload stops, preflight says NOT READY).
 - **Before planning:** `python studio_agent/variety.py <channel>` + the newest `research/risk/*.md`. Pick a story, look and length the last videos did not use.
-- **`info.json` needs** `"variety": {"structure", "ending", "look"}`: write what the video really does. Not twice in a row the same structure,
+- **`info.json` needs** `"variety": {"structure", "ending", "look", "music"}` (music = style + seed or key + speed, never one of the last 5): write what the video really does. Not twice in a row the same structure,
   "A or B?" ending at most 1 of 3, a new look each time, not the same length again and again, no cover on the same template. Never fill in a false value to pass.
 - **@ScaleScopeShort:** the old news-bar cover and layout (`ss_news.news_wrap`) is retired. One growing picture per video, new setting each time. Money sums at most
   1 a week (owner, 25 Dec); the channel is size and speed comparisons: animals, space, sea, nature. 3 to 4 good videos a week: no good idea today = no video today.
@@ -100,6 +100,9 @@ Read from YouTube's own Help pages; full list, AI label, applying and appeal: `d
 - **Earns nothing:** template look-alikes, same situation with the same outcome, others' material with little change, shock or sad tricks (animals in danger as a series),
   an AI "doctor" or money / law expert giving advice, bought views.
 - **Applying:** clean up first, then apply; during the month of review delete nothing and change no titles in bulk.
+- **Community rules, strikes, copyright, health, AdSense, API (all read 2 Jan 2027): section 7 there.** Shortest version: new music, pictures and script every video;
+  say the danger inside the video, not only in the description; health and weight rules for @NeonPulse2D; the same idea never on two of our channels within 30 days;
+  a claim blocks a Short of 1 to 3 min; retention numbers are private: never post them publicly.
 - Earlier removed channels are an open risk (section 6 there): the owner checks the old e-mails before applying; never suggest a way around it.
 
 ## SHIP / FIX / KILL before every upload (owner, 29 Dec 2026: "jo zaroorat k mutabiq hain wo laga do"): every NEW video, every chat

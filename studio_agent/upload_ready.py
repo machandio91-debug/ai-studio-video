@@ -7,7 +7,7 @@ Folder layout (ready/<name>/):
   info.json        {"channel": "explainerwithmr", "title": "...", "description": "...",
                     "tags": [...], "ai_disclosure": false,
                     "publish_at": "2026-12-03T15:00:00Z"}   # optional: YouTube publishes it then (stays private until)
-  "variety": {"structure", "ending", "look"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
+  "variety": {"structure", "ending", "look", "music"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
   "search", "playlist", "timeline": subtitles, playlist and search words, see seo.py. Added right after the upload.
   Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it,
   and its subtitles / playlist when info.json has "timeline" / "playlist" (use it when one of them failed).
