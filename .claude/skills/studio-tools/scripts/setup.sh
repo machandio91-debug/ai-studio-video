@@ -1,6 +1,6 @@
 #!/bin/sh
 # Installs the extra video tools OUTSIDE this repo, in ~/studio-tools. Only what you ask for:
-#   sh setup.sh manim | blender | librosa | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | soundbox | all   (all = everything but soundbox: 11 GB)
+#   sh setup.sh manim | blender | librosa | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | skillscan | soundbox | all   (all = everything but soundbox: 11 GB)
 # (react-three-rapier is an npm package: `npm ci` in remotion/ brings it.)
 set -e
 T="$HOME/studio-tools"; mkdir -p "$T"
@@ -68,6 +68,7 @@ for t in "$@"; do case "$t" in
       git -C "$d" checkout -q --detach "$c"
     fi
     echo "ok: $d" ;;
-  all) sh "$0" diagrams papers librosa earshot pixelfx shotcraft cinetic upscale manim blender ;;
+  skillscan) venv skillscan skillspector skillspector==2.14.0 ;;   # NVIDIA SkillSpector, Apache-2.0
+  all) sh "$0" diagrams papers librosa earshot pixelfx shotcraft cinetic upscale manim blender skillscan ;;
   *) echo "unknown tool: $t"; exit 1 ;;
 esac; done

@@ -10,6 +10,8 @@ Folder layout (ready/<name>/):
   "variety": {"structure", "ending", "look", "music"}: needed for our three YouTube channels, see variety.py (no look-alike videos).
   Optional subtitles.srt with "video_id" (older videos without "timeline") is still added as captions.
   "search", "playlist", "timeline": subtitles, playlist and search words, see seo.py. Added right after the upload.
+  Every new video must pass preflight.py here too (title, sources, hook, story, gate, music, search words); it stops the upload.
+  "replacement_ok": "<the owner's words + date>": only when the owner said yes to a new copy of a video that is already uploaded.
   Optional "video_id": the video is already on YouTube, so nothing is uploaded; only thumbnail.jpg is set on it,
   and its subtitles / playlist when info.json has "timeline" / "playlist" (use it when one of them failed).
   {"channel": "...", "watermark": "<png path in the repo>"}: only sets the channel's video watermark, no video.
@@ -76,6 +78,14 @@ def main(argv=None):
         look = variety.problems(a.folder, info)
         if look:
             raise SystemExit('NOT UPLOADED, looks too much like earlier videos:\n - ' + '\n - '.join(look))
+    if not mark and not info.get('video_id') and not os.environ.get('IN_PREFLIGHT'):
+        # Every rule is checked again here, so no chat can skip it (owner, 2 Jan 2027).
+        sys.path.insert(0, os.path.join(HERE, '..', '.claude', 'skills', 'video-automation', 'scripts'))
+        import preflight
+        bad = preflight.check(a.folder.rstrip('/'))
+        if bad:
+            raise SystemExit('NOT UPLOADED, fix this first:\n - ' + '\n - '.join(bad))
+        print('preflight: READY')
     if a.dry_run:
         if not mark:
             for p in seo.problems(info, ch, a.folder):

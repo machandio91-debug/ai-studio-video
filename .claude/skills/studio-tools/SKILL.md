@@ -10,7 +10,7 @@ AI label stay as they are. Remotion stays the place where the final video is put
 
 ## Setup (once per container; install only what this video needs)
 ```bash
-sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | all
+sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blender | pixelfx | shotcraft | earshot | cinetic | upscale | diagrams | papers | skillscan | all
 ```
 `soundbox` is separate (about 11 GB with two models), never part of `all`. Everything goes to `~/studio-tools`, outside this repo. Physics needs only `npm ci` in `remotion/`.
 
@@ -29,6 +29,7 @@ sh .claude/skills/studio-tools/scripts/setup.sh librosa     # or: manim | blende
 | A photo too small for 1080x1920 (post, story, still) | **Upscale** (Real-ESRGAN) | `cd ~/studio-tools/upscale && ./realesrgan-ncnn-vulkan -i in.png -o out.png -n realesrgan-x4plus -s 4`. CPU only: a 200x200 crop took 45 s, so one still at a time, never video. Faster for drawings: `-n realesr-animevideov3` (270x338 in 9 s) |
 | A photo post or scene that explains with a diagram | **Diagram Design** | Pick a type in `~/studio-tools/diagram-design/skills/diagram-design/references/type-*.md` (`exploded`, `layers`, `timeline`, `unit-grid`, `nested`, `bar` with its dumbbell form), look at `assets/example-*.html`, then draw it in Remotion in our colours and fonts |
 | The real study behind a health, animal or space fact | **Paper Lookup** | Read `~/studio-tools/science-skills/skills/paper-lookup/SKILL.md` and the one `references/<database>.md` you use. See "Paper Lookup" below |
+| Is a new skill from GitHub safe? | **SkillSpector** (NVIDIA, Apache-2.0) | `~/studio-tools/venv-skillscan/bin/skillspector scan <folder> --no-llm`. See "New skills" below |
 
 (`examples/` and `scripts/` are in this skill's folder.)
 
@@ -91,3 +92,9 @@ Models it downloads from asset sites or AI generators have their own licences: c
 
 ## Updating
 Versions are pinned in `scripts/setup.sh` and `remotion/package.json`. Move a pin only after reading the changes and the licence, then run the examples again.
+
+## New skills: scan before install (SkillSpector)
+- Before any skill from outside goes into this repo or `~/.claude`: download it to a new folder, run nothing from it, scan that folder (always with `--no-llm`: free, no key),
+  then read every HIGH and CRITICAL line in the file itself. A clean scan is a help, not a proof; a red score is not a proof either.
+- 2 Jan 2027, our 20 skills: no real threat. Known false alarms: "access token" in the Remotion Mapbox guide (explains where a key goes),
+  `exec(open('script.py'))` in channel-inspired-video (reads our own script), and "partial" on very long files (not fully scanned: read those yourself).
