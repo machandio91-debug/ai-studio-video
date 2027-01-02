@@ -6,7 +6,7 @@ Exit 0 = OK to upload, 1 = fix the listed problems first. Uploads nothing; it on
 (subtitles_en.srt, see studio_agent/seo.py) into a YouTube folder.
 """
 import glob, json, os, subprocess, sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..'))
 sys.path.insert(0, os.path.join(ROOT, 'studio_agent'))
@@ -38,6 +38,21 @@ def earlier_cta(folder, info, last=10):
         if d.get('cta') and str(d.get(key)) == str(info.get(key)):
             rows.append((str(d.get('publish_at', '')), d['cta']))
     return [c for _, c in sorted(rows)[-last:]]
+
+
+def title_rules(info, dur):
+    """Title, tags, same topic within 14 days, max 2 a day (content_rules.py). YouTube only."""
+    import content_rules
+    try:
+        t = datetime.fromisoformat(info['publish_at'].replace('Z', '+00:00'))
+    except (KeyError, AttributeError, ValueError):
+        t = datetime.now(timezone.utc)
+    day = (t.astimezone(timezone.utc) + timedelta(hours=5)).date().isoformat()      # the stats table uses PKT days for scheduled videos
+    rows = content_rules.stats_rows(info['channel'])
+    if info.get('replacement_ok'):      # the owner said yes to a new copy of this very video
+        rows = [r for r in rows if r[1].strip().lower() != info.get('title', '').strip().lower()]
+    short = info.get('format', 'short' if (dur or 0) < 60 else 'long') == 'short'
+    return ['title: ' + p for p in content_rules.check(info.get('title', ''), info['channel'], info.get('tags', []), short, day, rows)]
 
 
 def check(folder):
@@ -85,8 +100,11 @@ def check(folder):
             problems.append(f'length {dur:.0f}s is outside the playbook range {limits} for Page {info["facebook_page"]}')
     elif 'channel' in info:
         ch = info['channel']
+        problems += title_rules(info, dur)
+        if 'source' not in desc.lower():
+            problems.append('description: list the sources ("Sources: ...")')
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'studio_agent', 'upload_ready.py'), folder, '--dry-run'],
-                           capture_output=True, text=True, cwd=ROOT)
+                           capture_output=True, text=True, cwd=ROOT, env={**os.environ, 'IN_PREFLIGHT': '1'})
         if r.returncode != 0:
             problems.append('upload_ready.py --dry-run failed:\n' + (r.stdout + r.stderr).strip()[-800:])
         import seo

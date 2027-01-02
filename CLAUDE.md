@@ -116,6 +116,11 @@ Read from YouTube's own Help pages; full list, AI label, applying and appeal: `d
   `info.json` needs `"story"` (`studio_agent/story_score.py`, in preflight).
 - **Retention graph from the owner, or "log kahan chhor rahe hain":** skill `viral-research` part C. **Reviewer View** (monthly, and before a monetization request): part D.
 
+## The upload itself checks every rule (owner, 2 Jan 2027: "kal se usi hisaab se uploading hogi"): all YouTube channels
+- "Upload Ready Video" runs the newest `preflight.py` from main before it uploads: title rules, 14-day topic, max 2 a day, sources, AI label, hook, story, gate, music, look,
+  search words, playlist, subtitles. One problem = nothing is uploaded. Fix the video or `info.json` honestly; never fill in a false value to pass, never upload another way.
+- A machine cannot see everything: `docs/YPP_RULES.md` (spam, copied material, children, shock, health and money advice) is still read by the chat for each video.
+
 ## Search help on every upload (owner, 31 Dec 2026: "teeno cheezen laga do, auto"): every NEW YouTube video, every chat
 `studio_agent/seo.py`, checked by `preflight.py` (NOT READY without it), done by the upload itself:
 - `info.json` needs `"search"` (2 to 6 words people really type; use them naturally in the first 150 characters of the description and as a tag),
