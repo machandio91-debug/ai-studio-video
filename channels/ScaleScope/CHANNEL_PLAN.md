@@ -290,6 +290,8 @@ Un sab mein common: (1) pehle lafz mein hi ajeeb/hairaan kun dawa ("If the talle
 9. Thumbnail: Shorts mein kam asar, is liye video ka climax frame + 2–3 bade lafz (`ss_news.thumbnail`) kaafi hai.
 10. Roz 1 Short, 10 PM PKT, poll 7 PM jaari.
 
+> ⚠️ **2 Jan 2027, naye number (niche wale purane hain):** 1 Feb 2027 se naye channel ko 1,000 subscribers + 90 din mein **20M** Shorts views (ya 365 din mein **8,000** watch hours) chahiye. 500-subscriber wala darja Pakistan mein nahi. Shorts feed ke views watch hours nahi dete. Template jaisi videos, "same situation, same outcome" par paisa nahi. Poora: `docs/YPP_RULES.md`.
+
 **Monetization ka raasta (YouTube Partner Program, Shorts):** 1,000 subscribers + 90 din mein 10M public Shorts views (ya 4,000 watch hours long videos se). Pehla darja (fan funding): 500 subs + 90 din mein 3M Shorts views. Abhi hum 0 par hain, is liye pehla goal: **ek Short 10K+**, phir 100 subs.
 
 **Channel ki galtiyan jo mili (14 Dec audit):**
