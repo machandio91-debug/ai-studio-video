@@ -123,6 +123,9 @@ Read from YouTube's own Help pages; full list, AI label, applying and appeal: `d
 ## The upload itself checks every rule (owner, 2 Jan 2027: "kal se usi hisaab se uploading hogi"): all YouTube channels
 - "Upload Ready Video" runs the newest `preflight.py` from main before it uploads: title rules, 14-day topic, max 2 a day, sources, AI label, hook, story, gate, music, look,
   search words, playlist, subtitles. One problem = nothing is uploaded. Fix the video or `info.json` honestly; never fill in a false value to pass, never upload another way.
+- **Binding for every chat (owner, 2 Jan 2027: "pabandi lagu kar do").** Every chat sees the short list of `studio_agent/start_rules.py` when it starts (`.claude/settings.json`).
+  The old daily agent cannot upload to our three channels any more (dry run only): "Upload Ready Video" is the only way up. It also opens every source link: a page that does not exist stops the upload.
+  No chat weakens a rule, limit or test to get a video through; such a change needs the owner's yes.
 - **No video may need to be hidden later (owner, 2 Jan 2027).** The reasons for 30+ hidden videos are now checked BEFORE the upload, on the finished file, not on what the chat wrote:
   `same_check.py` listens for the same music and looks for the same layout as the channel's last 8 videos; `fact_check.py` needs `"facts": [{"say", "source"}]` for every spoken number,
   record and "safe" line (open the source and read it, never from memory); `content_rules.py` also blocks the same idea on two of our channels within 30 days.

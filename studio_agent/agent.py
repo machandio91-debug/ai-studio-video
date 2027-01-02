@@ -318,6 +318,12 @@ def cmd_run(cfg, a):
         raise SystemExit('failed: ' + ', '.join(failed))
 
 
+def locked(key):
+    """Our three YouTube channels have one way up, with every check (owner, 2 Jan 2027)."""
+    import variety
+    return variety.base(key) in variety.CHANNELS
+
+
 def run_one(cfg, a, key, today):
     ch = cfg['channels'][key]
     if not a.force and a.channel not in (None, 'auto'):
@@ -327,6 +333,10 @@ def run_one(cfg, a, key, today):
     out = os.path.join(a.out, key, today.isoformat())
     os.makedirs(out, exist_ok=True)
     log(f'channel: {ch.get("handle", key)} ({key}, {ch.get("format", "long")})')
+
+    if not a.dry_run and locked(key):
+        log('LOCKED: this channel uploads only through "Upload Ready Video" (it runs every rule). Making the video as a DRY RUN.')
+        a.dry_run = True
 
     # credentials first, so we fail fast before spending an hour rendering
     yt = None

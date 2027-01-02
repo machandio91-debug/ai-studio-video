@@ -19,7 +19,7 @@ A chat may have a newer copy of its own plan on its own branch: that chat uses i
 ## 2. The way of one video, and where each step is written
 | Step | Read / run |
 |---|---|
-| 1. Start | `CLAUDE.md`, the channel's plan, newest file in `research/risk/`, `research/stats/`, `python studio_agent/variety.py <channel>` |
+| 1. Start | the list from `studio_agent/start_rules.py` (shown by itself), `CLAUDE.md`, the channel's plan, newest file in `research/risk/`, `research/stats/`, `python studio_agent/variety.py <channel>` |
 | 2. Topic | `docs/DAILY_ROADMAP.md` (vidIQ), skill `viral-research`, 3 of 5 test in `studio_agent/strategy.py` |
 | 3. Hook and story | `docs/HOOKS.md`, `docs/STORY.md`; where viewers left our last videos: `retention/` in the private repo `studio-private-reports` |
 | 4. Facts | `studio_agent/fact_check.py` (a source for every number), sources checked, studies with `papers` (section 3), YouTube's rules in `docs/YPP_RULES.md` |

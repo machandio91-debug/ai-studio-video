@@ -147,7 +147,7 @@ def render_test(tmp, models):
     env = dict(os.environ, YT_CLIENT_ID='cid', YT_CLIENT_SECRET='sec', YT_REFRESH_TOKEN_EXPLAINERWITHMR='good')
     cfgdir = os.path.join(tmp, 'cfg'); out = os.path.join(tmp, 'out')
     # minutes=0.2 so the short test script passes the length check
-    code = ("import sys,agent,json;agent.STATE=sys.argv[1];c=agent.load_config();c['channels']['explainerwithmr']['minutes']=0.2;"
+    code = ("import sys,agent,json;agent.locked=lambda k:False;agent.STATE=sys.argv[1];c=agent.load_config();c['channels']['explainerwithmr'].update(minutes=0.2,expected_channel_id='UCtest123');"
             "agent.load_config=lambda *a:c;sys.argv=['agent','run','--channel','explainerwithmr','--force','--project',sys.argv[2],'--out',sys.argv[3],'--models',sys.argv[4]];agent.main()")
     r = subprocess.run([sys.executable, '-c', code, os.path.join(cfgdir, 'state'), pp, out, models], cwd=HERE, env=env)
     check('end-to-end run exits OK', r.returncode == 0)
@@ -424,6 +424,22 @@ def measured_tests(tmp):
           and not content_rules.other_channel_problems('Whose Egg Is Biggest?', 'scalescope', '2027-01-05', rows))
 
 
+def lock_tests():
+    import agent, fact_check, io, urllib.error
+    def opener(req, timeout=0):
+        code = {'gone': 404, 'robot': 403}.get(req.full_url.rsplit('/', 1)[1])
+        if code:
+            raise urllib.error.HTTPError(req.full_url, code, '', {}, None)
+        return io.BytesIO(b'ok')
+    bad = fact_check.dead_links({'facts': [{'source': f'https://a.org/{x}'} for x in ('gone', 'robot', 'fine')]}, opener)
+    check('lock: a source page that does not exist is refused, a blocked robot is not', len(bad) == 1 and 'gone' in bad[0])
+    here = os.path.dirname(os.path.abspath(__file__))
+    r = subprocess.run([sys.executable, os.path.join(here, 'start_rules.py')], capture_output=True, text=True)
+    hook = json.load(open(os.path.join(here, '..', '.claude', 'settings.json')))['hooks']['SessionStart'][0]['hooks'][0]['command']
+    check('lock: every chat gets the binding list at the start', r.returncode == 0 and 'BINDING FOR EVERY CHAT' in r.stdout and 'start_rules.py' in hook)
+    check('lock: the old agent cannot upload to our channels', all(agent.locked(k) for k in ('explainerwithmr', 'explainerwithmr_shorts', 'scalescope', 'neonpulse2d')))
+
+
 def index_tests():
     """docs/STUDIO_INDEX.md is the one place for everything: its paths exist, and no skill or tool is missing."""
     import re
@@ -493,6 +509,7 @@ if __name__ == '__main__':
     upload_gate_tests(tmp)
     decisions_tests()
     index_tests()
+    lock_tests()
     measured_tests(tmp)
     muse_tests(tmp)
     omniroute_tests()
