@@ -1,0 +1,89 @@
+{
+  "channel": "scalescope",
+  "title": "How Fast Are You Moving While Sitting Still?",
+  "description": "How fast are you moving right now, sitting still in a chair? This speed comparison adds up what Earth, the Sun and the galaxy are doing under you.\nEarth's spin: ~1,000 mph at the equator (less where you live). Earth around the Sun: ~67,000 mph. The Sun around the Milky Way: ~500,000 mph (estimates run from about 450,000 to 540,000). Our solar system past the oldest light in space, the cosmic microwave background: ~825,000 mph.\n\nThese are four separate speeds, each measured against something different, so they do not simply add up. The mile counter at the end uses the last one: about 230 miles every second. Sizes and distances are not to scale. Animation made with code.\n\nSources (checked January 2027): NASA (Earth's orbit, 67,000 mph); Scientific American (Earth's spin); StarDate, McDonald Observatory (Sun around the galaxy); Planck Collaboration 2013, https://arxiv.org/abs/1303.5087 (369 km/s past the microwave background).\n\n👇 Which speed surprised you most?\n\n#space #speed #earth",
+  "tags": [
+    "how fast are you moving",
+    "how fast is earth moving",
+    "speed comparison",
+    "earth speed",
+    "earth orbit speed",
+    "speed of the sun",
+    "milky way",
+    "solar system speed",
+    "cosmic microwave background",
+    "space facts"
+  ],
+  "ai_disclosure": true,
+  "skip_base_tags": true,
+  "cta": "button only",
+  "publish_at": "2027-01-03T22:00:00+05:00",
+  "search": "how fast are you moving",
+  "playlist": "Space Size Comparisons",
+  "timeline": "no speech",
+  "hook": {
+    "line": "How fast are you moving?",
+    "next": "~1,000 mph: Earth's spin at the equator",
+    "subject": "moving",
+    "first_picture": "a person and a cat in an armchair shake and hurtle forward, hair and coffee flying back",
+    "others": [
+      "You are not sitting still",
+      "Your chair is doing 825,000 mph",
+      "Sit down and hold on"
+    ],
+    "second_picture": {
+      "at": 2.5,
+      "what": "the armchair rides around the edge of a spinning Earth"
+    },
+    "answer_at": 13.45
+  },
+  "story": {
+    "stake": "you think you are sitting still and find out how far your chair really carried you",
+    "turns": [
+      {
+        "at": 2.5,
+        "new": "the chair rides on the spinning Earth"
+      },
+      {
+        "at": 5.95,
+        "new": "1,000 mph turns out to be the slow one",
+        "but": true
+      },
+      {
+        "at": 9.9,
+        "new": "the Sun shrinks to a dot in the galaxy"
+      },
+      {
+        "at": 13.2,
+        "new": "the chair races past the oldest light in space"
+      },
+      {
+        "at": 16.3,
+        "new": "a calm room again with a running mile counter"
+      }
+    ],
+    "end": "back to the same armchair at rest, then it shoots off again as at second 0"
+  },
+  "variety": {
+    "structure": "one growing picture",
+    "ending": "loop",
+    "look": "comic book print with thick ink lines and halftone dots, one armchair with a person and a cat, camera pulls back from chair to Earth to Sun to galaxy, each scene in its own loud colour"
+  },
+  "strategy": {
+    "passes": [
+      "you",
+      "extreme",
+      "picture",
+      "science",
+      "demand"
+    ],
+    "proof": "https://www.youtube.com/watch?v=H2dwkdJ6Cxo"
+  },
+  "gate": {
+    "click": "PASS: a screaming person and a cat flying along in an armchair makes me want to know where they are going",
+    "cover": "PASS: SITTING STILL against 825,000 MPH over one big comic armchair, clear at phone size",
+    "opening": "PASS: at frame 0 the chair fills the screen and shakes with streaks rushing by, five words on top",
+    "promise": "PASS: four speeds appear one after the other, the biggest at 13.5 seconds, then the miles moved during the video",
+    "only us": "PASS: own code-drawn comic with cat and coffee, and a live counter of miles that matches the video time"
+  }
+}
