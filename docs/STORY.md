@@ -42,7 +42,7 @@ before and after · the camera dives to another scale · a short human reaction 
           "end": "you are back at the hole you jumped into"}
 ```
    Write what the finished video really does. An invented value only hides a weak middle from us.
-6. **Learn:** on the weekly check compare the drop at second 4 to 9 in `research/retention/<channel>.md` with the table in the research file.
+6. **Learn:** on the weekly check compare the drop at second 4 to 9 in `retention/<channel>.md` in the private repo `studio-private-reports` with the table in the research file.
 
 ## Never
 "Wait for the end", a question the video does not answer, a made-up danger or person, a twist that is not true, "comment WORD and I send you..." (Facebook calls that engagement bait).

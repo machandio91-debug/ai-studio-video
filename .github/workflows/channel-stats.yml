@@ -16,7 +16,7 @@ on:
         type: boolean
         default: false
       retention:
-        description: 'Only write the retention report (research/retention/), no stats, no title fixes'
+        description: 'Only write the retention report (private repo studio-private-reports), no stats, no title fixes'
         type: boolean
         default: false
 
@@ -31,6 +31,8 @@ jobs:
   stats:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      HAS_REPORTS: ${{ secrets.REPORTS_TOKEN != '' && 'yes' || 'no' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -63,17 +65,33 @@ jobs:
         run: |
           python studio_agent/title_audit.py
           python studio_agent/retitle.py research/stats/title_fixes_auto.json
-      - name: Where viewers leave (research/retention, needs the yt-analytics.readonly token)
-        if: always() && !inputs.review
+      - name: Open the private reports repo (secret REPORTS_TOKEN)
+        id: reports
+        if: always() && !inputs.review && env.HAS_REPORTS == 'yes'
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/studio-private-reports
+          token: ${{ secrets.REPORTS_TOKEN }}
+          path: private-reports
+      - name: Where viewers leave (private repo, needs the yt-analytics.readonly token)
+        if: always() && steps.reports.outcome == 'success'
         continue-on-error: true
         env:
+          RETENTION_DIR: ${{ github.workspace }}/private-reports/retention
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_EXPLAINERWITHMR: ${{ secrets.YT_REFRESH_TOKEN_EXPLAINERWITHMR }}
           YT_REFRESH_TOKEN_SCALESCOPE: ${{ secrets.YT_REFRESH_TOKEN_SCALESCOPE }}
           YT_REFRESH_TOKEN_NEONPULSE2D: ${{ secrets.YT_REFRESH_TOKEN_NEONPULSE2D }}
           CHANNEL: ${{ inputs.channel }}
-        run: python studio_agent/retention.py ${CHANNEL:+--channel "$CHANNEL"}
+        run: |
+          python studio_agent/retention.py ${CHANNEL:+--channel "$CHANNEL"}
+          cd private-reports
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add retention
+          git diff --cached --quiet || { git commit -qm "Retention $(date -u +%F)" && git push -q; }
       - name: Keep profile pictures + banners (download from the run page)
         uses: actions/upload-artifact@v4
         with:
@@ -85,8 +103,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p research/review research/retention
-          git add research/stats research/review research/retention
+          mkdir -p research/review
+          git add research/stats research/review
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "${{ inputs.review && 'Reviewer facts' || inputs.retention && 'Retention report' || 'Channel stats' }} $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
