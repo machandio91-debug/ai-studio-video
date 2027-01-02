@@ -91,6 +91,9 @@ def main(argv=None):
         sys.path.insert(0, os.path.join(HERE, '..', '.claude', 'skills', 'video-automation', 'scripts'))
         import preflight
         bad = preflight.check(a.folder.rstrip('/'))
+        if os.environ.get('GITHUB_ACTIONS'):      # the job has open internet: does every source page really exist?
+            import fact_check
+            bad += fact_check.dead_links(info)
         if bad:
             raise SystemExit('NOT UPLOADED, fix this first:\n - ' + '\n - '.join(bad))
         print('preflight: READY')
