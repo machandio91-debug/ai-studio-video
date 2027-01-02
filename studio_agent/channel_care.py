@@ -17,6 +17,8 @@ MAX_CAPTIONS files (all jobs together); run it again the next day for the rest.
 "meta" = search words for videos that are up: only the first paragraph, the "cut" words and the tags change (50 points a video).
 What is done already is skipped, so run it again after a quota stop.
 "category": "28" = that category on every upload of the channel (28 = Science & Technology).
+"ai_label": true = YouTube's "altered or synthetic content" answer set to Yes on every upload of that channel (50 points a video);
+privacy and schedule stay. Only for a new job: YouTube never shows the flag later, so a second run sets it again.
 "private" also stops a schedule. "about" keeps the name, keywords, country and banner as they are.
 "descriptions" goes over every public or scheduled video: swaps the words, keeps at most N hashtags and drops #shorts.
 Title, tags, category, privacy and schedule stay.
@@ -329,6 +331,22 @@ def set_about(yt, text, dry):
     return int(bool(changed) or new['channel'].get('description', '').strip() != text.strip())
 
 
+def set_ai_label(yt, own_id, dry):
+    """Uses ai_disclose.py: YouTube's answer to the update is the proof, reading the video later never shows the flag."""
+    from ai_disclose import set_ai_on
+    bad = 0
+    for v in uploads(yt):
+        if v['snippet']['channelId'] != own_id:
+            print(f"SKIP {v['id']}: not on this channel"); bad += 1; continue
+        ok = set_ai_on(yt, v['id'], dry)
+        if dry or not ok:
+            bad += not dry; continue
+        now = _get(yt, f"videos?part=status&id={v['id']}")['items'][0]['status']
+        if privacy_text(now) != privacy_text(v['status']):
+            print(f"   CHECK BY HAND: was {privacy_text(v['status'])}, now {privacy_text(now)}"); bad += 1
+    return bad
+
+
 def main(argv):
     if argv[0] in ('list', 'dump'):
         for name, ch in channels_to_check():
@@ -355,6 +373,8 @@ def main(argv):
         print(f"== {job['channel']}: {job.get('why', '')}")
         yt = client(ch)
         bad += make_private(yt, job.get('private', []), ch['expected_channel_id'], dry)
+        if job.get('ai_label'):
+            bad += set_ai_label(yt, ch['expected_channel_id'], dry)
         if job.get('covers'):
             bad += set_covers(yt, job['covers'], ch['expected_channel_id'], dry)
         if job.get('descriptions'):

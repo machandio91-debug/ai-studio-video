@@ -13,7 +13,7 @@
     "body facts"
   ],
   "skip_base_tags": true,
-  "ai_disclosure": false,
+  "ai_disclosure": true,
   "cta": "If you yawned, you owe me a subscribe.",
   "search": "try not to yawn",
   "playlist": "Body Facts in Neon",

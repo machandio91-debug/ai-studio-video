@@ -16,7 +16,7 @@
     "human body facts"
   ],
   "skip_base_tags": true,
-  "ai_disclosure": false,
+  "ai_disclosure": true,
   "cta": "Subscribe, and then go to bed.",
   "search": "24 hours without sleep",
   "playlist": "Body Facts in Neon",

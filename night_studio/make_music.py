@@ -12,9 +12,10 @@ Styles:
   tension  dark pulsing synth for suspense or reveal moments (96 BPM)
   desert   cinematic documentary: strings, piano, flute hook, frame drum, song form (84 BPM)
   piano    calm, emotional: soft piano + warm strings only, no drums (72 BPM)
-Different --seed values give different chord progressions and melodies.
+Different --seed values give different chords, keys, speeds and melodies. Without --seed the folder and file name pick
+one, so every video gets its own tune (YouTube's spam policy names "the same background music" across many videos).
 """
-import argparse, os, subprocess, wave
+import argparse, os, subprocess, wave, zlib
 import numpy as np
 
 SR = 44100
@@ -33,6 +34,11 @@ def T(d):
     return np.arange(int(d * SR)) / SR
 
 
+def own_seed(out):
+    """The same video always gets the same tune, another video another one."""
+    return zlib.crc32('/'.join(os.path.abspath(out).split(os.sep)[-2:]).encode()) % 10000
+
+
 def pluck(f, d, rng):
     n = int(SR / f); buf = rng.uniform(-1, 1, n); L = int(d * SR); out = np.empty(L)
     for i in range(L):
@@ -42,8 +48,9 @@ def pluck(f, d, rng):
 
 def make(seconds, style, seed=1):
     rng = np.random.default_rng(seed)
-    bpm = STYLE[style]; beat = 60 / bpm; bar = 4 * beat
-    prog = PROGS[seed % len(PROGS)]
+    bpm = STYLE[style] * (1, 0.94, 1.07, 0.9, 1.04)[seed // 28 % 5]; beat = 60 / bpm; bar = 4 * beat
+    key = (0, 2, -2, 4, -3, 3, -4)[seed // 4 % 7]
+    prog = [[m + key for m in chord] for chord in PROGS[seed % len(PROGS)]]
     n = int(seconds * SR); mix = np.zeros(n + SR * 3)
 
     def add(x, sig, g=1.0):
@@ -230,12 +237,13 @@ def save(sig, out):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('out'); ap.add_argument('--seconds', type=float, default=60)
-    ap.add_argument('--style', default='upbeat', choices=list(STYLE)); ap.add_argument('--seed', type=int, default=1)
+    ap.add_argument('--style', default='upbeat', choices=list(STYLE)); ap.add_argument('--seed', type=int)
     a = ap.parse_args()
+    a.seed = own_seed(a.out) if a.seed is None else a.seed
     if a.style == 'desert':
         sig = make_desert(a.seconds, a.seed)
     elif a.style == 'piano':
         sig = make_desert(a.seconds, a.seed, drums=False, flute=False, bpm=72)
     else:
         sig = make(a.seconds, a.style, a.seed)
-    print('saved', save(sig, a.out))
+    print('saved', save(sig, a.out), '| music for info.json:', f'{a.style} seed {a.seed}')
